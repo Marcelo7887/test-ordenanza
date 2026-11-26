@@ -1,0 +1,1242 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Test Ordenanza Córdoba</title>
+<style>[hidden]{display:none!important}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+  /* Layout: una sola columna de lectura, tres pantallas (inicio, test, resultados) que se alternan. */
+  :root {
+    --bg: #f1f4f3;
+    --surface: #ffffff;
+    --ink: #17211f;
+    --muted: #5a6a66;
+    --line: #d7dfdd;
+    --accent: #0f6b5c;
+    --accent-ink: #ffffff;
+    --accent-soft: #dcefeb;
+    --ok: #1d7a44;
+    --ok-bg: #def3e6;
+    --bad: #b3261e;
+    --bad-bg: #fae3e1;
+    --warn: #7a5200;
+    --warn-bg: #fff2d1;
+    --font-text: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0e1514; --surface: #162120; --ink: #e5eeec; --muted: #93a6a2; --line: #2a3b38;
+      --accent: #4cc2ab; --accent-ink: #06201b; --accent-soft: #1b3a35;
+      --ok: #6fd39a; --ok-bg: #143523; --bad: #ff9088; --bad-bg: #3a1b19;
+      --warn: #f0c36a; --warn-bg: #392d10;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0e1514; --surface: #162120; --ink: #e5eeec; --muted: #93a6a2; --line: #2a3b38;
+    --accent: #4cc2ab; --accent-ink: #06201b; --accent-soft: #1b3a35;
+    --ok: #6fd39a; --ok-bg: #143523; --bad: #ff9088; --bad-bg: #3a1b19;
+    --warn: #f0c36a; --warn-bg: #392d10;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-text);
+    font-size: 16px;
+    line-height: 1.5;
+    padding-block: 24px 48px;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  main { max-width: 680px; margin: 0 auto; display: grid; gap: 16px; }
+  h1, h2 { font-family: var(--font-head); text-wrap: balance; margin: 0; line-height: 1.2; }
+  h1 { font-size: 1.9rem; font-weight: 700; }
+  h2 { font-size: 1.25rem; font-weight: 500; line-height: 1.4; }
+  p { margin: 0; }
+  .muted { color: var(--muted); }
+  .small { font-size: 0.875rem; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 24px;
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+  }
+  header.cabecera { display: grid; gap: 4px; }
+  .etiqueta { font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+
+  label { font-weight: 600; font-size: 0.9rem; display: grid; gap: 6px; }
+  select {
+    width: 100%; padding: 11px 12px; font: inherit; color: var(--ink);
+    background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  }
+  select:disabled { opacity: 0.55; cursor: not-allowed; }
+  .check { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; cursor: pointer; }
+  .check input { margin-top: 4px; accent-color: var(--accent); width: 16px; height: 16px; flex: none; }
+
+  button { font: inherit; cursor: pointer; border: 0; border-radius: 10px; padding: 13px 18px; width: 100%; }
+  button:disabled { opacity: 0.5; cursor: not-allowed; }
+  .principal { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  .principal:not(:disabled):hover { filter: brightness(1.08); }
+  .secundario { background: var(--accent-soft); color: var(--ink); font-weight: 500; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  .aviso { background: var(--warn-bg); color: var(--ink); border-left: 4px solid var(--warn); border-radius: 8px; padding: 10px 12px; font-size: 0.9rem; }
+  .estado { color: var(--muted); font-size: 0.9rem; }
+  .estado.error { color: var(--bad); }
+
+  .progreso { height: 6px; background: var(--line); border-radius: 99px; overflow: hidden; }
+  .progreso > div { height: 100%; width: 0; background: var(--accent); transition: width 0.25s; }
+  .fila-test { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .tema-chip { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .reloj { font-family: var(--font-head); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
+  .reloj.urgente { color: var(--bad); }
+
+  .opciones { display: grid; gap: 10px; }
+  .opcion {
+    display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; text-align: left;
+    background: var(--bg); border: 2px solid var(--line); color: var(--ink); padding: 12px 14px;
+    overflow-wrap: anywhere;
+  }
+  .opcion .letra { font-family: var(--font-head); font-weight: 700; color: var(--muted); }
+  .opcion:not(:disabled):hover { border-color: var(--accent); }
+  .opcion:disabled { cursor: default; opacity: 1; }
+  .opcion.correcta { background: var(--ok-bg); border-color: var(--ok); }
+  .opcion.incorrecta { background: var(--bad-bg); border-color: var(--bad); }
+  .explicacion { background: var(--accent-soft); border-radius: 10px; padding: 12px 14px; font-size: 0.95rem; }
+
+  .nota { font-family: var(--font-head); font-size: 2.6rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
+  .fallo { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 4px; background: var(--bg); }
+  .fallo .tuya { color: var(--bad); }
+  .fallo .buena { color: var(--ok); }
+  .lista-fallos { display: grid; gap: 10px; }
+
+  .gest { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; display: grid; gap: 8px; margin-top: 8px; }
+  .gest .fila { display: flex; gap: 8px; flex-wrap: wrap; }
+  .gest .fila button { width: auto; padding: 8px 12px; font-size: 0.85rem; }
+  .gest .fila select, .gest .fila input { flex: 1 1 140px; min-width: 0; font: inherit; padding: 8px 10px; }
+  details summary { cursor: pointer; font-weight: 600; font-size: 0.9rem; }
+  .salir { width: auto; justify-self: start; padding: 8px 14px; font-size: 0.9rem; }
+  .panel { border-top: 1px solid var(--line); padding-top: 16px; display: grid; gap: 10px; }
+  .panel h2 { font-size: 1rem; font-weight: 600; }
+  .lista { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .lista li { display: flex; justify-content: space-between; gap: 12px; font-size: 0.9rem; }
+  .lista .pct { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--bad); }
+  .panel input[type=text], .panel textarea { width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .panel input[type=file] { font: inherit; max-width: 100%; }
+  .auto-tag { text-transform: none; letter-spacing: 0; color: var(--warn); }
+
+  @media (max-width: 480px) {
+    .card { padding: 18px; }
+    h1 { font-size: 1.6rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { .progreso > div { transition: none; } }
+</style>
+
+<body>
+<main>
+  <!-- PANTALLA 1: INICIO -->
+  <section id="pantalla-inicio" class="card">
+    <header class="cabecera">
+      <p class="etiqueta">Ayuntamiento de Córdoba · Subescala Subalterna</p>
+      <h1>Test Ordenanza</h1>
+      <p id="resumen" class="muted">Preparando las preguntas…</p>
+    </header>
+
+    <p id="estado" class="estado">Cargando preguntas…</p>
+
+    <label for="sel-tema">Tema
+      <select id="sel-tema"></select>
+    </label>
+
+    <label for="sel-cantidad">Número de preguntas
+      <select id="sel-cantidad">
+        <option value="5">5</option>
+        <option value="10" selected>10</option>
+        <option value="20">20</option>
+        <option value="0">Todas</option>
+      </select>
+    </label>
+
+    <label class="check" for="chk-barajar">
+      <input type="checkbox" id="chk-barajar" checked>
+      <span>Mezclar el orden de las respuestas</span>
+    </label>
+
+    <label class="check" for="chk-simulacro">
+      <input type="checkbox" id="chk-simulacro">
+      <span>Simulacro de examen: 45 preguntas de todos los temas, 60 minutos, se aprueba con 27 aciertos</span>
+    </label>
+    <p id="aviso-simulacro" class="aviso" hidden>Con el simulacro activado se usan todos los temas y 45 preguntas, por eso no se puede elegir tema. Desmarca la casilla para elegir uno.</p>
+
+    <button id="btn-empezar" class="principal" disabled>Empezar test</button>
+    <p id="mejor" class="muted small"></p>
+    <p id="dominadas" class="muted small"></p>
+    <button id="btn-reset" class="secundario" type="button" hidden>Empezar de cero (olvidar lo dominado)</button>
+
+    <div id="panel-flojos" class="panel" hidden>
+      <h2>Tus temas más flojos</h2>
+      <ul id="lista-flojos" class="lista"></ul>
+    </div>
+
+    <div id="generador" class="panel">
+      <h2>Pedir más preguntas</h2>
+      <p id="gen-ayuda" class="muted small"></p>
+      <button id="btn-generar" class="secundario" type="button" disabled>Pedir 10 preguntas más</button>
+      <button id="btn-parar" class="secundario" type="button" hidden>Parar</button>
+      <p id="gen-estado" class="estado" aria-live="polite"></p>
+    </div>
+
+    <div id="apuntes" class="panel">
+      <h2>Añadir preguntas desde tus apuntes</h2>
+      <p class="muted small">Elige un PDF (con texto, no escaneado) o pega el texto. Claude escribe las preguntas que dé de sí el texto (entre 5 y 30, según su longitud), basadas solo en él. Se leen como máximo las primeras 15.000 letras: si es largo, sube o pega por partes.</p>
+      <label for="ap-sel">¿A qué tema lo añado?
+        <select id="ap-sel"></select>
+      </label>
+      <label for="ap-tema" id="ap-nuevo-l" hidden>Nombre del tema nuevo
+        <input id="ap-tema" type="text" placeholder="Ej.: Convenio colectivo" maxlength="60">
+      </label>
+      <input id="ap-archivo" type="file" accept=".pdf,.txt,application/pdf,text/plain" aria-label="Elegir PDF o texto">
+      <textarea id="ap-texto" rows="6" placeholder="…o pega aquí el texto"></textarea>
+      <button id="btn-apuntes" class="secundario" type="button" disabled>Crear preguntas con este texto</button>
+      <p id="ap-estado" class="estado" aria-live="polite"></p>
+      <details id="gestion">
+        <summary>Corregir o borrar lo que he añadido</summary>
+        <div id="gest-lista"></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- PANTALLA 2: TEST -->
+  <section id="pantalla-test" class="card" hidden>
+    <button id="btn-salir" class="secundario salir" type="button">← Salir al inicio</button>
+    <div class="progreso"><div id="barra"></div></div>
+    <div class="fila-test">
+      <p id="contador" class="muted small"></p>
+      <p id="reloj" class="reloj" hidden></p>
+    </div>
+    <p id="tema-actual" class="tema-chip"></p>
+    <h2 id="enunciado"></h2>
+    <div id="opciones" class="opciones"></div>
+    <p id="explicacion" class="explicacion" hidden></p>
+    <button id="btn-siguiente" class="principal" hidden>Siguiente</button>
+  </section>
+
+  <!-- PANTALLA 3: RESULTADOS -->
+  <section id="pantalla-resultados" class="card" hidden>
+    <h1 id="res-titulo"></h1>
+    <p id="res-nota" class="nota"></p>
+    <p id="res-detalle" class="muted"></p>
+    <div id="res-fallos" class="lista-fallos"></div>
+    <button id="btn-repetir" class="principal" hidden>Repetir solo las falladas</button>
+    <button id="btn-inicio" class="secundario">Volver al inicio</button>
+  </section>
+</main>
+
+
+<script src="preguntas.js"></script>
+<script>
+/* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
+(function () {
+  var P = "ordenanza_";
+  function leer(k, def) { try { var v = localStorage.getItem(P + k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
+  function guardar(k, v) { try { localStorage.setItem(P + k, JSON.stringify(v)); } catch (e) {} }
+  var oyentes = { lotes: [], resultados: [], progreso: [] };
+  function lotes() {
+    var extra = leer("extra", []);
+    var ids = {};
+    extra.forEach(function (x) { ids[x.id] = 1; });
+    return (window.LOTES_BASE || []).filter(function (x) { return !ids[x.id]; }).concat(extra);
+  }
+  function snapLista(arr) {
+    return { metadata: { fromCache: false }, docs: arr.map(function (x) { return { id: x.id, data: function () { return x; } }; }) };
+  }
+  function avisar(n) { oyentes[n].forEach(function (f) { f(); }); }
+  function lista(n) {
+    return n === "lotes" ? lotes() : leer("resultados", []).map(function (x, i) { return Object.assign({ id: "r" + i }, x); });
+  }
+  var db = {
+    collection: function (nombre) {
+      return {
+        onSnapshot: function (cb) {
+          var f = function () { cb(snapLista(lista(nombre))); };
+          oyentes[nombre] = oyentes[nombre] || [];
+          oyentes[nombre].push(f);
+          setTimeout(f, 0);
+        },
+        add: function (x) {
+          var r = leer("resultados", []);
+          r.push(x);
+          guardar("resultados", r);
+          avisar("resultados");
+          return Promise.resolve();
+        },
+        doc: function (id) {
+          return {
+            set: function (x) {
+              var extra = leer("extra", []).filter(function (e) { return e.id !== id; });
+              extra.push(Object.assign({}, x, { id: id }));
+              guardar("extra", extra);
+              avisar("lotes");
+              return Promise.resolve();
+            },
+            delete: function () {
+              guardar("extra", leer("extra", []).filter(function (e) { return e.id !== id; }));
+              avisar("lotes");
+              return Promise.resolve();
+            }
+          };
+        }
+      };
+    },
+    doc: function () {
+      return {
+        onSnapshot: function (cb) {
+          var f = function () { var p = leer("progreso", null); cb({ exists: !!p, data: function () { return p ? { p: p } : undefined; } }); };
+          setTimeout(f, 0);
+        },
+        set: function (x) { guardar("progreso", (x && x.p) || {}); return Promise.resolve(); }
+      };
+    }
+  };
+  window.__ordenanzaDb = db;
+  window.claude = { use: function (n) { return Promise.resolve(n === "db" ? db : null); } };
+})();
+</script>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+
+  // Datos del primer ejercicio de las bases
+  var MINUTOS = 60, N_SIMULACRO = 45, PORCENTAJE_APROBADO = 0.6;
+
+  var banco = [];          // todas las preguntas, ya filtradas y sin repetir
+  var ultimaFecha = "";
+  var cargaCompleta = false;
+  var test = [], idx = 0, aciertos = 0, falladas = [], respondida = false;
+  var esSimulacro = false, segundos = 0, reloj = null;
+  var porTema = {};        // aciertos por tema del test en curso
+  var dbRef = null, sampleRef = null, sampleListo = false;
+  var historial = [];     // resultados guardados en la base de datos
+  var generando = null;    // AbortController mientras Claude escribe preguntas
+  var SIN_GENERAR = /^(Edificios|Distritos|Tema 3: Convenio)/;
+  var prog = {}, progSucio = false;   // progreso por pregunta: >=2 dominada, <0 fallada pendiente
+  var lotesPropios = [], gestKey = "";
+  var TXT_RESET = "Empezar de cero (olvidar lo dominado)", resetArmado = null;
+
+  function barajar(l) {
+    var c = l.slice();
+    for (var i = c.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = c[i]; c[i] = c[j]; c[j] = t;
+    }
+    return c;
+  }
+  function norm(t) { return String(t).trim().toLowerCase().replace(/\s+/g, " "); }
+  function valida(p) {
+    return p && typeof p.pregunta === "string" && p.pregunta.trim() &&
+      Array.isArray(p.opciones) && p.opciones.length >= 2 && p.opciones.length <= 6 &&
+      p.opciones.every(function (o) { return typeof o === "string" && o.trim(); }) &&
+      Number.isInteger(p.correcta) && p.correcta >= 0 && p.correcta < p.opciones.length;
+  }
+  function mostrar(id) {
+    ["pantalla-inicio", "pantalla-test", "pantalla-resultados"].forEach(function (x) { $(x).hidden = x !== id; });
+  }
+  function leerMejor() { try { return localStorage.getItem("mejorNota"); } catch (e) { return null; } }
+  function guardarMejor(n) {
+    try { if (n > Number(localStorage.getItem("mejorNota") || 0)) localStorage.setItem("mejorNota", String(n)); } catch (e) {}
+  }
+
+  // ---------- carga desde la base de datos de la página ----------
+  function procesar(snap) {
+    var docs = snap.docs.map(function (d) { return { id: d.id, x: d.data() || {} }; });
+    docs.sort(function (a, b) {
+      var oa = typeof a.x.orden === "number" ? a.x.orden : 9999;
+      var ob = typeof b.x.orden === "number" ? b.x.orden : 9999;
+      return oa - ob || (a.id < b.id ? -1 : 1);
+    });
+    lotesPropios = docs.filter(function (d) { return d.x.origen === "auto" || d.x.origen === "pdf"; });
+    var vistos = {}, lista = [], fecha = "";
+    docs.forEach(function (d) {
+      if (typeof d.x.fecha === "string" && d.x.fecha > fecha) fecha = d.x.fecha;
+      (Array.isArray(d.x.preguntas) ? d.x.preguntas : []).forEach(function (p) {
+        if (!valida(p)) return;
+        var k = norm(p.pregunta);
+        if (vistos[k]) return;
+        vistos[k] = true;
+        lista.push({
+          categoria: (p.categoria && String(p.categoria).trim()) || "General",
+          pregunta: p.pregunta.trim(),
+          opciones: p.opciones.map(function (o) { return o.trim(); }),
+          correcta: p.correcta,
+          explicacion: p.explicacion ? String(p.explicacion).trim() : "",
+          auto: p.auto === true || d.x.origen === "auto",
+          fijo: p.fijo === true,
+          clave: hashTxt(norm(p.pregunta)),
+          dudosa: p.dudosa === true
+        });
+      });
+    });
+    banco = lista;
+    ultimaFecha = fecha;
+  }
+
+  function fechaLegible(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || "");
+    return m ? m[3] + "/" + m[2] + "/" + m[1] : "";
+  }
+
+  // ---------- pantalla de inicio ----------
+  function pintarInicio() {
+    var sel = $("sel-tema");
+    var anterior = sel.value;
+    var cats = [];
+    banco.forEach(function (p) { if (cats.indexOf(p.categoria) < 0) cats.push(p.categoria); });
+
+    sel.innerHTML = "";
+    var todas = document.createElement("option");
+    todas.value = "";
+    todas.textContent = "Todos los temas (" + banco.length + ")";
+    sel.appendChild(todas);
+    cats.forEach(function (c) {
+      var n = banco.filter(function (p) { return p.categoria === c; }).length;
+      var o = document.createElement("option");
+      o.value = c;
+      o.textContent = c + " (" + n + ")";
+      sel.appendChild(o);
+    });
+    if (cats.indexOf(anterior) >= 0) sel.value = anterior;
+
+    if (banco.length > 0) {
+      var f = fechaLegible(ultimaFecha);
+      $("resumen").textContent = banco.length + " preguntas en " + cats.length + " temas" + (f ? " · última ampliación " + f : "");
+    } else if (cargaCompleta) {
+      $("resumen").textContent = "Todavía no hay preguntas. Pídele a Claude que añada las primeras.";
+    }
+    $("btn-empezar").disabled = banco.length === 0;
+    modoSimulacro();
+
+    var mejor = leerMejor();
+    $("mejor").textContent = mejor ? "Tu mejor nota hasta ahora: " + mejor + "%" : "";
+    pintarGestion();
+    pintarFlojos();
+    pintarGenerador();
+  }
+
+  // ---------- historial y temas flojos ----------
+  function puedeGenerar(c) { return !!c && !SIN_GENERAR.test(c); }
+
+  // ---------- progreso por pregunta ----------
+  function hashTxt(s) {
+    var h = 5381;
+    for (var i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+    return "q" + h.toString(36);
+  }
+  function dominada(p) { return (prog[p.clave] || 0) >= 2; }
+
+  function pintarDominadas() {
+    var cat = $("sel-tema").value;
+    var base = cat ? banco.filter(function (p) { return p.categoria === cat; }) : banco;
+    var dom = base.filter(dominada).length;
+    var mal = base.filter(function (p) { return prog[p.clave] < 0; }).length;
+    var t = "";
+    if (banco.length) t = "Dominadas: " + dom + " de " + base.length + (mal ? " · falladas pendientes: " + mal : "") + ". Una pregunta se da por dominada al acertarla 2 veces seguidas.";
+    $("dominadas").textContent = t;
+    $("btn-reset").hidden = Object.keys(prog).length === 0;
+  }
+
+  function guardarProgreso() {
+    if (!progSucio || !dbRef) return;
+    progSucio = false;
+    try {
+      var r = dbRef.doc("progreso/yo").set({ p: prog });
+      if (r && r.catch) r.catch(function () { progSucio = true; });
+    } catch (e) { progSucio = true; }
+  }
+
+  function suscribirProgreso(db) {
+    try {
+      db.doc("progreso/yo").onSnapshot(function (snap) {
+        if (progSucio) return;
+        var d = snap.exists ? snap.data() : null;
+        prog = d && d.p && typeof d.p === "object" ? Object.assign({}, d.p) : {};
+        if (!$("pantalla-inicio").hidden) pintarDominadas();
+      }, function () {});
+    } catch (e) {}
+  }
+
+  function pulsarReset() {
+    var b = $("btn-reset");
+    if (!resetArmado) {
+      b.textContent = "¿Seguro? Pulsa otra vez para borrar lo dominado";
+      resetArmado = setTimeout(function () { resetArmado = null; b.textContent = TXT_RESET; }, 4000);
+      return;
+    }
+    clearTimeout(resetArmado);
+    resetArmado = null;
+    b.textContent = TXT_RESET;
+    prog = {};
+    progSucio = true;
+    guardarProgreso();
+    pintarDominadas();
+  }
+
+  function flojos() {
+    var m = {};
+    historial.forEach(function (r) {
+      (Array.isArray(r.porTema) ? r.porTema : []).forEach(function (t) {
+        if (!t || typeof t.tema !== "string") return;
+        var e = m[t.tema] || (m[t.tema] = { n: 0, ok: 0 });
+        e.n += Number(t.n) || 0;
+        e.ok += Number(t.ok) || 0;
+      });
+    });
+    return Object.keys(m)
+      .filter(function (c) { return m[c].n >= 5; })
+      .map(function (c) { return { tema: c, n: m[c].n, pct: Math.round(m[c].ok / m[c].n * 100) }; })
+      .sort(function (a, b) { return a.pct - b.pct; })
+      .slice(0, 3);
+  }
+
+  function pintarFlojos() {
+    var f = flojos();
+    var ul = $("lista-flojos");
+    ul.innerHTML = "";
+    f.forEach(function (x) {
+      var li = document.createElement("li");
+      var a = document.createElement("span");
+      a.textContent = x.tema;
+      var b = document.createElement("span");
+      b.className = "pct";
+      b.textContent = x.pct + "% de aciertos (" + x.n + " resp.)";
+      li.append(a, b);
+      ul.appendChild(li);
+    });
+    $("panel-flojos").hidden = f.length === 0;
+  }
+
+  function guardarResultado(total) {
+    var temas = Object.keys(porTema);
+    if (!dbRef || total === 0 || temas.length === 0) return;
+    try {
+      var r = dbRef.collection("resultados").add({
+        fecha: new Date().toISOString(),
+        simulacro: !!esSimulacro,
+        total: total,
+        aciertos: aciertos,
+        porTema: temas.map(function (t) { return { tema: t, n: porTema[t].n, ok: porTema[t].ok }; })
+      });
+      if (r && r.catch) r.catch(function () {});
+    } catch (e) {}
+  }
+
+  // ---------- pedir más preguntas a Claude ----------
+  function temaParaGenerar() {
+    var c = $("sel-tema").value;
+    if (c) return c;
+    var f = flojos().filter(function (x) { return puedeGenerar(x.tema); });
+    return f.length ? f[0].tema : "";
+  }
+
+  function setGen(texto, error) {
+    var e = $("gen-estado");
+    e.textContent = texto || "";
+    e.className = "estado" + (error ? " error" : "");
+  }
+
+  function pintarGenerador() {
+    var cat = temaParaGenerar();
+    var elegido = $("sel-tema").value;
+    var ayuda;
+    var ok = true;
+    if (!sampleListo) { ayuda = "Comprobando si se pueden pedir preguntas desde aquí…"; ok = false; }
+    else if (!sampleRef) { ayuda = "Desde aquí no está disponible en tu cuenta. Pídeselo a Claude en el chat y añadirá preguntas igualmente."; ok = false; }
+    else if ($("chk-simulacro").checked) { ayuda = "Desmarca el simulacro para pedir preguntas de un tema."; ok = false; }
+    else if (elegido && !puedeGenerar(elegido)) { ayuda = "Este tema necesita datos oficiales y comprobados (calles, horarios, texto del convenio). Pídeselo a Claude en el chat, que lo busca y lo verifica."; ok = false; }
+    else if (!cat) { ayuda = "Elige un tema arriba, o haz algún test para que se detecte tu tema más flojo."; ok = false; }
+    else {
+      ayuda = (elegido ? "Claude escribirá 10 preguntas nuevas de «" : "Tu tema más flojo es «") + cat + (elegido ? "». " : "»: se añadirán 10 preguntas nuevas. ") + "Gasta tu propio uso de Claude. Claude las revisa después y avisa en las que puedan estar mal.";
+    }
+    $("gen-ayuda").textContent = ayuda;
+    $("btn-generar").disabled = !ok || !!generando;
+    $("btn-parar").hidden = !generando;
+    pintarApuntes();
+    pintarDominadas();
+  }
+
+  // ---------- preguntas a partir de apuntes (texto o PDF) ----------
+  var LIMITE_TEXTO = 15000;
+  function setAp(t, error) { var e = $("ap-estado"); e.textContent = t || ""; e.className = "estado" + (error ? " error" : ""); }
+  // ---------- corregir o borrar lotes añadidos ----------
+  function pintarGestion() {
+    var cats = [];
+    banco.forEach(function (p) { if (cats.indexOf(p.categoria) < 0) cats.push(p.categoria); });
+    var key = cats.join("|") + "#" + lotesPropios.map(function (l) {
+      var qs = Array.isArray(l.x.preguntas) ? l.x.preguntas : [];
+      return l.id + ":" + (qs[0] ? qs[0].categoria : "") + ":" + qs.length;
+    }).join(",");
+    if (key === gestKey) return;
+    gestKey = key;
+    var cont = $("gest-lista");
+    cont.innerHTML = "";
+    if (!lotesPropios.length) {
+      var v = document.createElement("p");
+      v.className = "muted small";
+      v.textContent = "Todavía no hay nada añadido desde aquí.";
+      cont.appendChild(v);
+      return;
+    }
+    lotesPropios.forEach(function (l) {
+      var qs = Array.isArray(l.x.preguntas) ? l.x.preguntas : [];
+      var actual = qs[0] && qs[0].categoria ? String(qs[0].categoria) : "";
+      var box = document.createElement("div");
+      box.className = "gest";
+      var t = document.createElement("p");
+      t.style.fontWeight = "600";
+      t.textContent = (l.x.titulo || l.id) + " · " + qs.length + " preguntas" + (l.x.fecha ? " · " + fechaLegible(l.x.fecha) : "");
+      var d = document.createElement("p");
+      d.className = "muted small";
+      d.textContent = "Ahora están en: " + actual;
+      var fila = document.createElement("div");
+      fila.className = "fila";
+      var sel = document.createElement("select");
+      sel.setAttribute("aria-label", "Mover a otro tema");
+      cats.forEach(function (c) {
+        var o = document.createElement("option");
+        o.value = c; o.textContent = c;
+        sel.appendChild(o);
+      });
+      if (cats.indexOf(actual) >= 0) sel.value = actual;
+      var inp = document.createElement("input");
+      inp.type = "text"; inp.maxLength = 60;
+      inp.placeholder = "…o escribe un tema nuevo";
+      var bm = document.createElement("button");
+      bm.type = "button"; bm.className = "secundario"; bm.textContent = "Mover";
+      var bb = document.createElement("button");
+      bb.type = "button"; bb.className = "secundario"; bb.textContent = "Borrar";
+      var armado = null;
+      bm.addEventListener("click", function () {
+        var dest = inp.value.trim().slice(0, 60) || sel.value;
+        if (!dest || dest === actual) { setAp("Ya están en ese tema."); return; }
+        bm.disabled = true;
+        var nuevo = Object.assign({}, l.x, { preguntas: qs.map(function (q) { return Object.assign({}, q, { categoria: dest }); }) });
+        dbRef.collection("lotes").doc(l.id).set(nuevo).then(
+          function () { setAp("Movidas " + qs.length + " preguntas a «" + dest + "»."); },
+          function () { bm.disabled = false; setAp("No se han podido mover ahora mismo.", true); });
+      });
+      bb.addEventListener("click", function () {
+        if (!armado) {
+          bb.textContent = "¿Seguro? Pulsa otra vez";
+          armado = setTimeout(function () { armado = null; bb.textContent = "Borrar"; }, 4000);
+          return;
+        }
+        clearTimeout(armado);
+        bb.disabled = true;
+        dbRef.collection("lotes").doc(l.id).delete().then(
+          function () { setAp("Borradas " + qs.length + " preguntas."); },
+          function () { bb.disabled = false; setAp("No se han podido borrar ahora mismo.", true); });
+      });
+      fila.append(sel, inp, bm, bb);
+      box.append(t, d, fila);
+      cont.appendChild(box);
+    });
+  }
+
+  // Segunda pasada: Claude revisa las preguntas nuevas; solo las dudosas llevan aviso.
+  async function verificar(nuevas, contexto, signal) {
+    var lista = nuevas.map(function (p, i) {
+      return i + ". " + p.pregunta + " | " + p.opciones.map(function (o, k) { return String.fromCharCode(65 + k) + ") " + o; }).join(" | ") +
+        " | Marcada como correcta: " + String.fromCharCode(65 + p.correcta) + " | Explicación: " + (p.explicacion || "");
+    }).join("\n");
+    var prompt =
+      "Eres un revisor estricto de preguntas tipo test de la oposición de Ordenanza del Ayuntamiento de Córdoba (España). " +
+      "Revisa cada pregunta y señala las que puedan estar mal: la respuesta marcada no es la correcta, hay más de una correcta o ninguna, " +
+      "el dato (artículo, plazo, cifra, nombre) no es seguro o la pregunta es ambigua" + (contexto ? ", o no está respaldada por el texto de referencia" : "") + ". " +
+      "Si dudas, inclúyela. Responde SOLO con un objeto JSON {\"dudosas\": [índices de las preguntas dudosas, empezando en 0]}; si todas están bien, {\"dudosas\": []}.\n\n" +
+      (contexto ? "TEXTO DE REFERENCIA:\n\"\"\"\n" + contexto + "\n\"\"\"\n\n" : "") +
+      "PREGUNTAS:\n" + lista;
+    try {
+      var r = await sampleRef.json(prompt, { modelTier: "default", cache: false, signal: signal });
+      var arr = Array.isArray(r) ? r : (r && Array.isArray(r.dudosas) ? r.dudosas : null);
+      if (!arr) throw new Error("formato");
+      nuevas.forEach(function (p, i) { p.dudosa = arr.indexOf(i) >= 0; });
+      return true;
+    } catch (e) {
+      if (e && (e.code === "cancelled" || e.code === "aborted" || e.name === "AbortError")) throw e;
+      nuevas.forEach(function (p) { p.dudosa = true; });
+      return false;
+    }
+  }
+  function resumenRevision(nuevas, revisado) {
+    var d = nuevas.filter(function (p) { return p.dudosa; }).length;
+    if (!revisado) return " No he podido revisarlas, así que todas llevan el aviso «puede que esté mal».";
+    return d ? " Revisadas: " + d + " llevan el aviso «puede que esté mal»." : " Revisadas, sin dudas.";
+  }
+  function numApuntes(len) { return Math.max(5, Math.min(30, Math.round(len / 450))); }
+  function estimarTexto() {
+    var len = $("ap-texto").value.trim().slice(0, LIMITE_TEXTO).length;
+    return len < 200 ? "Crear preguntas con este texto" : "Crear unas " + numApuntes(len) + " preguntas con este texto";
+  }
+  function mostrarApNuevo() { $("ap-nuevo-l").hidden = $("ap-sel").value !== "__nuevo"; }
+  function rellenarApSel() {
+    var cats = [];
+    banco.forEach(function (p) { if (cats.indexOf(p.categoria) < 0) cats.push(p.categoria); });
+    var key = cats.join("|");
+    var sel = $("ap-sel");
+    if (sel.dataset.key === key) return;
+    var prev = sel.value;
+    sel.innerHTML = "";
+    cats.forEach(function (c) {
+      var o = document.createElement("option");
+      o.value = c;
+      o.textContent = c;
+      sel.appendChild(o);
+    });
+    var n = document.createElement("option");
+    n.value = "__nuevo";
+    n.textContent = "+ Tema nuevo…";
+    sel.appendChild(n);
+    if (cats.indexOf(prev) >= 0 || (prev === "__nuevo" && sel.dataset.tocado === "1")) sel.value = prev;
+    else sel.value = cats[0] || "__nuevo";
+    sel.dataset.key = key;
+    mostrarApNuevo();
+  }
+  function pintarApuntes() {
+    rellenarApSel();
+    $("btn-apuntes").textContent = estimarTexto();
+    $("btn-apuntes").disabled = !sampleRef || !dbRef || !!generando || $("ap-texto").value.trim().length < 200;
+  }
+  function cargarPdfJs() {
+    if (window.pdfjsLib) return Promise.resolve();
+    return new Promise(function (ok, ko) {
+      var s = document.createElement("script");
+      s.src = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js";
+      s.onload = function () {
+        window.pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+        ok();
+      };
+      s.onerror = ko;
+      document.head.appendChild(s);
+    });
+  }
+  async function leerArchivo(f) {
+    if (/\.txt$/i.test(f.name) || f.type === "text/plain") return await f.text();
+    await cargarPdfJs();
+    var pdf = await window.pdfjsLib.getDocument({ data: await f.arrayBuffer() }).promise;
+    var partes = [], total = 0;
+    for (var i = 1; i <= pdf.numPages && total < LIMITE_TEXTO; i++) {
+      var pg = await pdf.getPage(i);
+      var c = await pg.getTextContent();
+      var t = c.items.map(function (x) { return x.str; }).join(" ");
+      partes.push(t);
+      total += t.length;
+    }
+    return partes.join("\n");
+  }
+  async function alElegirArchivo() {
+    var f = $("ap-archivo").files[0];
+    if (!f) return;
+    setAp("Leyendo el archivo…");
+    try {
+      var t = (await leerArchivo(f)).replace(/[ \t]+/g, " ").trim();
+      if (t.length < 200) { setAp("No he encontrado texto en el archivo (¿es un PDF escaneado?). Pega el texto a mano.", true); return; }
+      $("ap-texto").value = t.slice(0, LIMITE_TEXTO);
+      setAp(t.length > LIMITE_TEXTO ? "Leído. Solo se usarán las primeras 15.000 letras." : "Texto leído. Revisa y pulsa el botón.");
+    } catch (e) {
+      setAp("No he podido leer ese archivo. Pega el texto a mano.", true);
+    }
+    pintarApuntes();
+  }
+  async function crearDesdeApuntes() {
+    var texto = $("ap-texto").value.trim().slice(0, LIMITE_TEXTO);
+    var n = numApuntes(texto.length);
+    var cat = $("ap-sel").value === "__nuevo" ? $("ap-tema").value.trim().slice(0, 60) : $("ap-sel").value;
+    if (!cat) { setAp("Escribe el nombre del tema nuevo.", true); return; }
+    if (!sampleRef || !dbRef || generando || texto.length < 200) return;
+    var existentes = banco.filter(function (p) { return p.categoria === cat; }).map(function (p) { return p.pregunta; });
+    var prompt =
+      "Eres preparador de la oposición de Ordenanza del Ayuntamiento de Córdoba. Escribe unas " + n + " preguntas tipo test (menos si el texto no da para tantas sin repetir ideas), en español, con 4 opciones y una sola correcta, " +
+      "basadas EXCLUSIVAMENTE en el texto de abajo. No uses datos que no estén en el texto, no inventes nada y no copies frases enteras. " +
+      "Respuestas incorrectas plausibles pero falsas. Explicación breve indicando qué dice el texto. Varía la posición de la correcta.\n" +
+      (existentes.length ? "No repitas estas preguntas ya existentes:\n" + existentes.map(function (t) { return "- " + t; }).join("\n") + "\n" : "") +
+      "\nTEXTO:\n\"\"\"\n" + texto + "\n\"\"\"\n\n" +
+      "Responde SOLO con un array JSON de objetos: {\"pregunta\": string, \"opciones\": [string, string, string, string], \"correcta\": número de 0 a 3, \"explicacion\": string, \"dudosa\": boolean (true si no estás seguro de que sea correcta o no está respaldada por el texto)}.";
+    var ctl = new AbortController();
+    generando = ctl;
+    setAp("Claude está escribiendo las preguntas… puede tardar medio minuto.");
+    pintarGenerador();
+    try {
+      var r = await sampleRef.json(prompt, { modelTier: "default", cache: false, signal: ctl.signal });
+      var arr = Array.isArray(r) ? r : (r && Array.isArray(r.preguntas) ? r.preguntas : []);
+      var vistos = {};
+      banco.forEach(function (p) { vistos[norm(p.pregunta)] = 1; });
+      var nuevas = [];
+      arr.forEach(function (p) {
+        if (!valida(p)) return;
+        var k = norm(p.pregunta);
+        if (vistos[k]) return;
+        vistos[k] = 1;
+        nuevas.push({ categoria: cat, pregunta: p.pregunta.trim(), opciones: p.opciones.map(function (o) { return o.trim(); }), correcta: p.correcta, explicacion: p.explicacion ? String(p.explicacion).trim() : "", auto: true, dudosa: p.dudosa === true });
+      });
+      nuevas = nuevas.slice(0, 40);
+      if (!nuevas.length) { setAp("No salió ninguna pregunta válida. Inténtalo otra vez.", true); return; }
+      var okRev = true;
+      await dbRef.collection("lotes").doc("auto-" + Date.now()).set({ titulo: "Apuntes · " + cat, fecha: new Date().toISOString().slice(0, 10), orden: 210, origen: "auto", preguntas: nuevas });
+      setAp("Añadidas " + nuevas.length + " preguntas al tema «" + cat + "»." + resumenRevision(nuevas, okRev));
+    } catch (e) {
+      var c = e && e.code;
+      if (c === "cancelled" || c === "aborted" || (e && e.name === "AbortError")) setAp("Cancelado.");
+      else if (c === "not_granted") setAp("No has dado permiso.", true);
+      else if (c === "rate_limited") setAp(e.reason === "usage_limit" ? "Has agotado tu uso de Claude (plan gratuito) hasta que se renueve, normalmente en unas horas. Mientras, mándale el texto a Claude en el chat." : "Demasiadas peticiones seguidas, o la página está abierta en otra pestaña. Cierra las demás, espera un minuto y vuelve a pulsar.", true);
+      else setAp("No se han podido crear las preguntas ahora mismo.", true);
+    } finally {
+      generando = null;
+      pintarGenerador();
+    }
+  }
+
+  async function generar() {
+    var cat = temaParaGenerar();
+    if (!cat || !puedeGenerar(cat) || !sampleRef || !dbRef || generando) return;
+    var existentes = banco.filter(function (p) { return p.categoria === cat; }).map(function (p) { return p.pregunta; });
+    var prompt =
+      "Eres un preparador de la oposición de Ordenanza (Subescala Subalterna) del Ayuntamiento de Córdoba, España.\n" +
+      "Escribe 10 preguntas tipo test NUEVAS del tema «" + cat + "», en español de España, con 4 opciones y una sola correcta.\n" +
+      "Reglas: usa solo hechos que conozcas con certeza (artículos, plazos y cifras de normas vigentes); si dudas de un dato, no hagas esa pregunta. " +
+      "No inventes datos. Respuestas incorrectas plausibles pero claramente falsas. Explicación breve citando la norma o artículo. " +
+      "No repitas ninguna de las preguntas que ya existen.\n" +
+      "Preguntas existentes:\n" + existentes.map(function (t) { return "- " + t; }).join("\n") + "\n\n" +
+      "Responde SOLO con un array JSON de 10 objetos con esta forma exacta: " +
+      "{\"pregunta\": string, \"opciones\": [string, string, string, string], \"correcta\": número de 0 a 3 (posición de la correcta), \"explicacion\": string}. " +
+      "Varía la posición de la correcta. Después de escribir cada pregunta, revísala con espíritu crítico y añade en cada objeto el campo \"dudosa\": true si la respuesta marcada podría no ser la correcta, si hay más de una correcta o si no estás seguro del dato; si estás seguro, \"dudosa\": false.";
+    var ctl = new AbortController();
+    generando = ctl;
+    setGen("Claude está escribiendo las preguntas… puede tardar medio minuto.");
+    pintarGenerador();
+    try {
+      var r = await sampleRef.json(prompt, { modelTier: "default", cache: false, signal: ctl.signal });
+      var arr = Array.isArray(r) ? r : (r && Array.isArray(r.preguntas) ? r.preguntas : []);
+      var vistos = {};
+      banco.forEach(function (p) { vistos[norm(p.pregunta)] = 1; });
+      var nuevas = [];
+      arr.forEach(function (p) {
+        if (!valida(p)) return;
+        var k = norm(p.pregunta);
+        if (vistos[k]) return;
+        vistos[k] = 1;
+        nuevas.push({
+          categoria: cat,
+          pregunta: p.pregunta.trim(),
+          opciones: p.opciones.map(function (o) { return o.trim(); }),
+          correcta: p.correcta,
+          explicacion: p.explicacion ? String(p.explicacion).trim() : "",
+          auto: true,
+          dudosa: p.dudosa === true
+        });
+      });
+      nuevas = nuevas.slice(0, 10);
+      if (!nuevas.length) { setGen("No salió ninguna pregunta válida. Puedes intentarlo otra vez.", true); return; }
+      var okRev = true;
+      await dbRef.collection("lotes").doc("auto-" + Date.now()).set({
+        titulo: "Automáticas · " + cat,
+        fecha: new Date().toISOString().slice(0, 10),
+        orden: 200,
+        origen: "auto",
+        preguntas: nuevas
+      });
+      setGen("Añadidas " + nuevas.length + " preguntas de «" + cat + "»." + resumenRevision(nuevas, okRev));
+    } catch (e) {
+      var c = e && e.code;
+      if (c === "cancelled" || c === "aborted" || (e && e.name === "AbortError")) setGen("Cancelado.");
+      else if (c === "not_granted") setGen("No has dado permiso. Si quieres, pulsa otra vez y acepta.", true);
+      else if (c === "rate_limited") setGen(e.reason === "usage_limit" ? "Has agotado tu uso de Claude (plan gratuito) hasta que se renueve, normalmente en unas horas. Mientras, mándale el texto a Claude en el chat." : "Demasiadas peticiones seguidas, o la página está abierta en otra pestaña. Cierra las demás, espera un minuto y vuelve a pulsar.", true);
+      else if (c === "invalid_json") setGen("Claude no devolvió un formato válido. Puedes intentarlo otra vez.", true);
+      else setGen("No se han podido añadir las preguntas ahora mismo.", true);
+    } finally {
+      generando = null;
+      pintarGenerador();
+    }
+  }
+
+  function cargarSample() {
+    var p = window.claude && window.claude.use ? window.claude.use("sample") : Promise.resolve(null);
+    p.then(function (s) { sampleRef = s || null; sampleListo = true; pintarGenerador(); },
+           function () { sampleRef = null; sampleListo = true; pintarGenerador(); });
+  }
+
+  function suscribirResultados(db) {
+    try {
+      db.collection("resultados").onSnapshot(function (snap) {
+        historial = snap.docs.map(function (d) { return d.data() || {}; });
+        if (!$("pantalla-inicio").hidden) { pintarFlojos(); pintarGenerador(); }
+      }, function () {});
+    } catch (e) {}
+  }
+
+  function modoSimulacro() {
+    var on = $("chk-simulacro").checked;
+    $("sel-tema").disabled = on;
+    $("sel-cantidad").disabled = on;
+    $("aviso-simulacro").hidden = !on;
+    pintarGenerador();
+  }
+
+  function estado(texto, error) {
+    var e = $("estado");
+    e.textContent = texto;
+    e.hidden = !texto;
+    e.className = "estado" + (error ? " error" : "");
+  }
+
+  // ---------- cronómetro ----------
+  function pararReloj() {
+    if (reloj) { clearInterval(reloj); reloj = null; }
+    $("reloj").hidden = true;
+  }
+  function pintarReloj() {
+    var m = Math.floor(segundos / 60), s = segundos % 60;
+    var el = $("reloj");
+    el.textContent = String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+    el.classList.toggle("urgente", segundos <= 300);
+  }
+  function arrancarReloj() {
+    pararReloj();
+    segundos = MINUTOS * 60;
+    $("reloj").hidden = false;
+    pintarReloj();
+    reloj = setInterval(function () {
+      segundos--;
+      pintarReloj();
+      if (segundos <= 0) resultados(true);
+    }, 1000);
+  }
+
+  // ---------- test ----------
+  function empezar(base, cantidad, simulacro, ordenado) {
+    var lista = ordenado ? base.slice() : barajar(base);
+    if (cantidad > 0 && lista.length > cantidad) lista = lista.slice(0, cantidad);
+    var mezclar = $("chk-barajar").checked;
+    test = lista.map(function (p) {
+      var ops = p.opciones.map(function (t, i) { return { texto: t, ok: i === p.correcta }; });
+      if (mezclar && !p.fijo) ops = barajar(ops);
+      return { pregunta: p.pregunta, explicacion: p.explicacion, categoria: p.categoria, auto: !!p.auto, fijo: !!p.fijo, clave: p.clave, dudosa: !!p.dudosa, opciones: ops };
+    });
+    idx = 0; aciertos = 0; falladas = []; porTema = {};
+    esSimulacro = simulacro;
+    if (simulacro) arrancarReloj(); else pararReloj();
+    mostrar("pantalla-test");
+    pregunta();
+  }
+
+  function empezarDesdeInicio() {
+    if ($("chk-simulacro").checked) { empezar(banco, N_SIMULACRO, true); return; }
+    var cat = $("sel-tema").value;
+    var base = cat ? banco.filter(function (p) { return p.categoria === cat; }) : banco;
+    if (base.length === 0) return;
+    var pend = base.filter(function (p) { return !dominada(p); });
+    if (pend.length === 0) {
+      estado("¡Has dominado todas las preguntas de este tema! Elige otro tema o pulsa «Empezar de cero».", false);
+      return;
+    }
+    // primero las falladas pendientes, luego el resto, sin las dominadas
+    var malas = barajar(pend.filter(function (p) { return prog[p.clave] < 0; }));
+    var resto = barajar(pend.filter(function (p) { return !(prog[p.clave] < 0); }));
+    estado("");
+    empezar(malas.concat(resto), Number($("sel-cantidad").value), false, true);
+  }
+
+  function pregunta() {
+    var p = test[idx];
+    respondida = false;
+    $("contador").textContent = "Pregunta " + (idx + 1) + " de " + test.length;
+    $("barra").style.width = (idx / test.length) * 100 + "%";
+    var chip = $("tema-actual");
+    chip.textContent = p.categoria;
+    if (p.dudosa) {
+      var tag = document.createElement("span");
+      tag.className = "auto-tag";
+      tag.textContent = " · puede que esté mal";
+      chip.appendChild(tag);
+    }
+    $("enunciado").textContent = p.pregunta;
+    $("explicacion").hidden = true;
+    $("btn-siguiente").hidden = true;
+    var cont = $("opciones");
+    cont.innerHTML = "";
+    p.opciones.forEach(function (op, i) {
+      var b = document.createElement("button");
+      b.className = "opcion";
+      b.type = "button";
+      var l = document.createElement("span");
+      l.className = "letra";
+      l.textContent = String.fromCharCode(65 + i);
+      var t = document.createElement("span");
+      t.textContent = op.texto;
+      b.append(l, t);
+      b.addEventListener("click", function () { responder(i); });
+      cont.appendChild(b);
+    });
+  }
+
+  function responder(i) {
+    if (respondida) return;
+    respondida = true;
+    var p = test[idx];
+    var botones = document.querySelectorAll("#opciones .opcion");
+    var acierto = p.opciones[i].ok;
+    var pt = porTema[p.categoria] || (porTema[p.categoria] = { n: 0, ok: 0 });
+    pt.n++;
+    if (acierto) pt.ok++;
+    if (p.clave) {
+      var v = prog[p.clave] || 0;
+      prog[p.clave] = acierto ? (v < 0 ? 1 : v + 1) : -1;
+      progSucio = true;
+    }
+    botones.forEach(function (b, k) {
+      b.disabled = true;
+      if (p.opciones[k].ok) b.classList.add("correcta");
+    });
+    if (acierto) {
+      aciertos++;
+    } else {
+      botones[i].classList.add("incorrecta");
+      falladas.push({
+        p: p,
+        tuya: p.opciones[i].texto,
+        buena: p.opciones.filter(function (o) { return o.ok; })[0].texto
+      });
+    }
+    $("explicacion").textContent = (acierto ? "Correcto. " : "Incorrecto. ") + (p.explicacion || "");
+    $("explicacion").hidden = false;
+    $("btn-siguiente").textContent = idx + 1 < test.length ? "Siguiente" : "Ver resultados";
+    $("btn-siguiente").hidden = false;
+  }
+
+  function siguiente() {
+    idx++;
+    if (idx < test.length) pregunta(); else resultados(false);
+  }
+
+  // ---------- resultados ----------
+  function resultados(tiempoAgotado) {
+    pararReloj();
+    var total = test.length;
+    var pct = Math.round((aciertos / total) * 100);
+    guardarMejor(pct);
+    guardarResultado(total);
+    guardarProgreso();
+
+    if (esSimulacro) {
+      var minimo = Math.ceil(total * PORCENTAJE_APROBADO);
+      $("res-titulo").textContent = aciertos >= minimo ? "Aprobado en el simulacro" : "Suspenso en el simulacro";
+      var d = "Necesitas " + minimo + " aciertos de " + total + " para aprobar.";
+      if (tiempoAgotado) d += " Se agotó el tiempo y quedaron " + (total - aciertos - falladas.length) + " sin contestar.";
+      $("res-detalle").textContent = d;
+    } else {
+      $("res-titulo").textContent = pct >= 90 ? "Excelente" : pct >= 50 ? "Bien hecho" : "Sigue practicando";
+      $("res-detalle").textContent = "";
+    }
+    $("res-nota").textContent = aciertos + " / " + total + " · " + pct + "%";
+
+    var cont = $("res-fallos");
+    cont.innerHTML = "";
+    if (falladas.length > 0) {
+      var h = document.createElement("h2");
+      h.textContent = "Preguntas falladas";
+      cont.appendChild(h);
+      falladas.forEach(function (f) {
+        var div = document.createElement("div");
+        div.className = "fallo";
+        var a = document.createElement("p");
+        a.textContent = f.p.pregunta;
+        a.style.fontWeight = "600";
+        var b = document.createElement("p");
+        b.className = "tuya";
+        b.textContent = "Tu respuesta: " + f.tuya;
+        var c = document.createElement("p");
+        c.className = "buena";
+        c.textContent = "Correcta: " + f.buena;
+        div.append(a, b, c);
+        cont.appendChild(div);
+      });
+    }
+    $("btn-repetir").hidden = falladas.length === 0;
+    mostrar("pantalla-resultados");
+  }
+
+  function repetirFallos() {
+    var base = falladas.map(function (f) {
+      return {
+        categoria: f.p.categoria,
+        pregunta: f.p.pregunta,
+        opciones: f.p.opciones.map(function (o) { return o.texto; }),
+        correcta: f.p.opciones.findIndex(function (o) { return o.ok; }),
+        explicacion: f.p.explicacion,
+        auto: f.p.auto,
+        fijo: f.p.fijo,
+        clave: f.p.clave,
+        dudosa: f.p.dudosa
+      };
+    });
+    empezar(base, 0, false);
+  }
+
+  function volverAlInicio() {
+    pararReloj();
+    guardarProgreso();
+    mostrar("pantalla-inicio");
+    pintarInicio();
+  }
+
+  // ---------- eventos ----------
+  $("btn-empezar").addEventListener("click", empezarDesdeInicio);
+  $("btn-siguiente").addEventListener("click", siguiente);
+  $("btn-repetir").addEventListener("click", repetirFallos);
+  $("btn-inicio").addEventListener("click", volverAlInicio);
+  $("btn-salir").addEventListener("click", volverAlInicio);
+  $("chk-simulacro").addEventListener("change", modoSimulacro);
+  $("sel-tema").addEventListener("change", pintarGenerador);
+  $("btn-generar").addEventListener("click", generar);
+  $("btn-apuntes").addEventListener("click", crearDesdeApuntes);
+  $("ap-texto").addEventListener("input", pintarApuntes);
+  $("btn-reset").addEventListener("click", pulsarReset);
+  $("ap-sel").addEventListener("change", function () { $("ap-sel").dataset.tocado = "1"; mostrarApNuevo(); });
+  $("ap-archivo").addEventListener("change", alElegirArchivo);
+  $("btn-parar").addEventListener("click", function () { if (generando) generando.abort(); });
+
+  // ---------- arranque ----------
+  modoSimulacro();
+  var temporizador = null;
+
+  function suscribir(db) {
+    temporizador = setTimeout(function () {
+      estado("No se pueden cargar las preguntas todavía. Comprueba tu conexión; esta página se actualizará sola cuando lleguen.", true);
+    }, 10000);
+    db.collection("lotes").onSnapshot(function (snap) {
+      procesar(snap);
+      if (!snap.metadata.fromCache) {
+        clearTimeout(temporizador);
+        cargaCompleta = true;
+        estado("");
+      }
+      // No se interrumpe un test en marcha: solo se repinta el inicio si está a la vista.
+      if (!$("pantalla-inicio").hidden) pintarInicio();
+    }, function () {
+      clearTimeout(temporizador);
+      estado("No se han podido leer las preguntas. Abre la página desde tu cuenta de Claude.", true);
+    });
+  }
+
+  var usar = window.claude && window.claude.use ? window.claude.use("db") : Promise.resolve(null);
+  usar.then(function (db) {
+    if (!db) {
+      estado("Para cargar las preguntas hay que abrir esta página con tu sesión de Claude iniciada.", true);
+      return;
+    }
+    dbRef = db;
+    suscribir(db);
+    suscribirResultados(db);
+    suscribirProgreso(db);
+    cargarSample();
+  }, function () {
+    estado("No se han podido cargar las preguntas en este momento.", true);
+  });
+})();
+</script>
+<script>
+/* Panel para añadir preguntas desde un archivo .json que te da Claude. */
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var gen = $("generador"), ap = $("apuntes");
+  if (!gen || !ap) return;
+  gen.hidden = true; ap.hidden = true;   // esos dos paneles piden preguntas a Claude y solo funcionan dentro de claude.ai
+  var db = window.__ordenanzaDb;
+  var caja = document.createElement("div");
+  caja.className = "panel";
+  caja.innerHTML =
+    '<h2>Añadir preguntas nuevas</h2>' +
+    '<p class="muted small">Pídele a Claude en el chat que te prepare preguntas: te dará un archivo .json. Elígelo aquí o pega su contenido. Se guardan en este navegador.</p>' +
+    '<input id="imp-archivo" type="file" accept=".json,application/json" aria-label="Elegir archivo de preguntas">' +
+    '<textarea id="imp-texto" rows="5" placeholder="…o pega aquí el contenido del archivo"></textarea>' +
+    '<button id="btn-importar" class="secundario" type="button">Añadir estas preguntas</button>' +
+    '<p id="imp-estado" class="estado" aria-live="polite"></p>' +
+    '<details><summary>Lo que he añadido (se puede borrar)</summary><div id="imp-lista"></div></details>';
+  gen.parentNode.insertBefore(caja, gen);
+
+  function msg(t, error) { var e = $("imp-estado"); e.textContent = t || ""; e.className = "estado" + (error ? " error" : ""); }
+  function valida(p) {
+    return p && typeof p.pregunta === "string" && p.pregunta.trim() && Array.isArray(p.opciones) && p.opciones.length >= 2 && p.opciones.length <= 6 &&
+      p.opciones.every(function (o) { return typeof o === "string" && o.trim(); }) && Number.isInteger(p.correcta) && p.correcta >= 0 && p.correcta < p.opciones.length;
+  }
+  function extras() { try { return JSON.parse(localStorage.getItem("ordenanza_extra") || "[]"); } catch (e) { return []; } }
+
+  function pintarLista() {
+    var c = $("imp-lista");
+    c.innerHTML = "";
+    var l = extras();
+    if (!l.length) { var p = document.createElement("p"); p.className = "muted small"; p.textContent = "Todavía no has añadido nada."; c.appendChild(p); return; }
+    l.forEach(function (x) {
+      var d = document.createElement("div");
+      d.className = "gest";
+      var t = document.createElement("p");
+      t.style.fontWeight = "600";
+      t.textContent = (x.titulo || x.id) + " · " + (x.preguntas || []).length + " preguntas";
+      var b = document.createElement("button");
+      b.type = "button"; b.className = "secundario"; b.textContent = "Borrar"; b.style.width = "auto";
+      var armado = null;
+      b.addEventListener("click", function () {
+        if (!armado) { b.textContent = "¿Seguro? Pulsa otra vez"; armado = setTimeout(function () { armado = null; b.textContent = "Borrar"; }, 4000); return; }
+        clearTimeout(armado);
+        db.collection("lotes").doc(x.id).delete().then(function () { msg("Borradas."); pintarLista(); });
+      });
+      d.append(t, b);
+      c.appendChild(d);
+    });
+  }
+
+  $("imp-archivo").addEventListener("change", function () {
+    var f = $("imp-archivo").files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function () { $("imp-texto").value = String(r.result); msg("Archivo leído. Pulsa «Añadir estas preguntas»."); };
+    r.onerror = function () { msg("No se ha podido leer el archivo.", true); };
+    r.readAsText(f, "utf-8");
+  });
+
+  $("btn-importar").addEventListener("click", function () {
+    var datos;
+    try { datos = JSON.parse($("imp-texto").value); } catch (e) { msg("Ese contenido no es válido. Copia el archivo entero, desde la primera llave hasta la última.", true); return; }
+    var arr = Array.isArray(datos) ? datos : (datos && Array.isArray(datos.preguntas) ? datos.preguntas : []);
+    var buenas = arr.filter(valida).map(function (p) {
+      return { categoria: (p.categoria && String(p.categoria).trim()) || "General", pregunta: p.pregunta.trim(), opciones: p.opciones.map(function (o) { return o.trim(); }),
+               correcta: p.correcta, explicacion: p.explicacion ? String(p.explicacion) : "", fijo: p.fijo === true, dudosa: p.dudosa === true };
+    });
+    if (!buenas.length) { msg("No he encontrado ninguna pregunta válida en ese contenido.", true); return; }
+    var hoy = new Date().toISOString().slice(0, 10);
+    var id = "imp-" + Date.now();
+    db.collection("lotes").doc(id).set({
+      titulo: (datos && !Array.isArray(datos) && datos.titulo) || ("Añadidas " + hoy), fecha: hoy, orden: 300, origen: "importado", preguntas: buenas
+    }).then(function () {
+      var rechazadas = arr.length - buenas.length;
+      msg("Añadidas " + buenas.length + " preguntas" + (rechazadas ? " (" + rechazadas + " no eran válidas y se han saltado)" : "") + ". Las repetidas se ignoran solas.");
+      $("imp-texto").value = "";
+      $("imp-archivo").value = "";
+      pintarLista();
+    });
+  });
+  pintarLista();
+})();
+</script>
+</body>
+</html>
