@@ -1168,6 +1168,7 @@
     '<h2>Añadir preguntas nuevas</h2>' +
     '<p class="muted small">Pídele a Claude en el chat que te prepare preguntas: te dará un archivo .json. Elígelo aquí o pega su contenido. Se guardan en este navegador.</p>' +
     '<input id="imp-archivo" type="file" accept=".json,application/json" aria-label="Elegir archivo de preguntas">' +
+    '<input id="imp-tema" type="text" maxlength="60" placeholder="Tema para las preguntas que no traigan uno (opcional)">' +
     '<textarea id="imp-texto" rows="5" placeholder="…o pega aquí el contenido del archivo"></textarea>' +
     '<button id="btn-importar" class="secundario" type="button">Añadir estas preguntas</button>' +
     '<p id="imp-estado" class="estado" aria-live="polite"></p>' +
@@ -1216,10 +1217,32 @@
 
   $("btn-importar").addEventListener("click", function () {
     var datos;
-    try { datos = JSON.parse($("imp-texto").value); } catch (e) { msg("Ese contenido no es válido. Copia el archivo entero, desde la primera llave hasta la última.", true); return; }
-    var arr = Array.isArray(datos) ? datos : (datos && Array.isArray(datos.preguntas) ? datos.preguntas : []);
+    var txt = $("imp-texto").value;
+    try { datos = JSON.parse(txt); } catch (e) {
+      try { datos = JSON.parse("{" + txt.trim().replace(/^\{/, "").replace(/\}$/, "") + "}"); }   // por si falta alguna llave al copiar
+      catch (e2) { msg("Ese contenido no es válido. Copia el archivo entero, desde la primera llave hasta la última.", true); return; }
+    }
+    var tema = ($("imp-tema").value || "").trim().slice(0, 60);
+    function plano(x) {
+      if (!x) return [];
+      if (Array.isArray(x)) return x;
+      if (Array.isArray(x.preguntas)) return x.preguntas;
+      if (Array.isArray(x.tests)) { var r = []; x.tests.forEach(function (t) { (t.preguntas || []).forEach(function (p) { r.push(Object.assign({ _test: t.test }, p)); }); }); return r; }
+      return [];
+    }
+    function adapta(p) {
+      if (!p || typeof p !== "object") return p;
+      var q = Object.assign({}, p);
+      if (q.opciones && !Array.isArray(q.opciones) && typeof q.opciones === "object") {
+        var ks = Object.keys(q.opciones).sort();
+        q.correcta = ks.indexOf(String(q.respuesta_correcta || "").toLowerCase());
+        q.opciones = ks.map(function (k) { return q.opciones[k]; });
+      }
+      return q;
+    }
+    var arr = plano(datos).map(adapta);
     var buenas = arr.filter(valida).map(function (p) {
-      return { categoria: (p.categoria && String(p.categoria).trim()) || "General", pregunta: p.pregunta.trim(), opciones: p.opciones.map(function (o) { return o.trim(); }),
+      return { categoria: (p.categoria && String(p.categoria).trim()) || tema || (p._test && String(p._test).trim()) || "General", pregunta: p.pregunta.trim(), opciones: p.opciones.map(function (o) { return o.trim(); }),
                correcta: p.correcta, explicacion: p.explicacion ? String(p.explicacion) : "", fijo: p.fijo === true, dudosa: p.dudosa === true };
     });
     if (!buenas.length) { msg("No he encontrado ninguna pregunta válida en ese contenido.", true); return; }

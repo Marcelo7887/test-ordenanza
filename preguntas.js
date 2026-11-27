@@ -5628,5 +5628,3480 @@ window.LOTES_BASE = [
   ],
   "titulo": "LO 1/2004 · test aportado (1_04)",
   "id": "50-lo-1-2004-test-pdf"
+ },
+ {
+  "titulo": "PRL · tests aportados (PRL VI y Tema 10, partes I-III)",
+  "fecha": "2026-11-27",
+  "orden": 231,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La participación de los trabajadores se canalizará a través de sus representantes y de la representación especializada en empresas o centros de trabajo que cuenten con:",
+    "opciones": [
+     "6 o más trabajadores",
+     "10 o más trabajadores",
+     "30 o más trabajadores",
+     "50 o más trabajadores"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 1)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Corresponde la defensa de los intereses de los trabajadores en materia de prevención de riesgos en el trabajo a:",
+    "opciones": [
+     "los Comités de Empresa",
+     "los Delegados de Personal",
+     "los representantes sindicales",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 2).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Con carácter general, en el ámbito de la Administración General del Estado:",
+    "opciones": [
+     "se constituirá un único Comité de Seguridad y Salud integrado por los Delegados de Prevención y por representantes de la Administración en número superior al de Delegados",
+     "se constituirán diferentes Comités de Seguridad y Salud integrados por los Delegados de Prevención y por representantes de la Administración en número superior al de Delegados",
+     "se constituirá un único Comité de Seguridad y Salud integrado por los Delegados de Prevención y por representantes de la Administración en número no superior al de Delegados",
+     "se constituirá un único Comité de Seguridad y Salud integrado por los Delegados de Prevención y por representantes de la Administración en número igual al de Delegados"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 3)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo son:",
+    "opciones": [
+     "los servicios de prevención",
+     "los Delegados Sindicales",
+     "los Delegados de Personal",
+     "los Delegados de Prevención"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 4)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En una empresa de 70 trabajadores se elegirán:",
+    "opciones": [
+     "2 Delegados de Prevención",
+     "3 Delegados de Prevención",
+     "4 Delegados de Prevención",
+     "5 Delegados de Prevención"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 5)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En una empresa de 1000 trabajadores se elegirán:",
+    "opciones": [
+     "2 Delegados de Prevención",
+     "3 Delegados de Prevención",
+     "4 Delegados de Prevención",
+     "5 Delegados de Prevención"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 6)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En una empresa de 3500 trabajadores se elegirán:",
+    "opciones": [
+     "5 Delegados de Prevención",
+     "6 Delegados de Prevención",
+     "7 Delegados de Prevención",
+     "8 Delegados de Prevención"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 7)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las empresas de hasta 30 trabajadores:",
+    "opciones": [
+     "el Delegado de Prevención será el Delegado de Personal",
+     "habrá un Delegado de Prevención que será elegido por y entre los Delegados de Personal",
+     "habrá dos Delegados de Prevención que serán elegidos por y entre los Delegados de Personal",
+     "no habrá Delegados de Prevención"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 8)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las empresas de 31 a 49 trabajadores:",
+    "opciones": [
+     "el Delegado de Prevención será el Delegado de Personal",
+     "habrá un Delegado de Prevención que será elegido por y entre los Delegados de Personal",
+     "habrá dos Delegados de Prevención que serán elegidos por y entre los Delegados de Personal",
+     "no habrá Delegados de Prevención"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 9)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las empresas que no cuenten con Comité de Seguridad y Salud por no alcanzar el número mínimo de trabajadores establecido al efecto, las competencias atribuidas a aquél en la presente Ley serán ejercidas por:",
+    "opciones": [
+     "los servicios de prevención",
+     "los Delegados Sindicales",
+     "los Delegados de Prevención",
+     "los Delegados de Personal"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 10)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto a las garantías y sigilo profesional de los Delegados de Prevención no es correcto:",
+    "opciones": [
+     "el tiempo utilizado por los Delegados de Prevención para el desempeño de las funciones previstas en esta Ley será considerado como de ejercicio de funciones de representación a efectos de la utilización del crédito de horas mensuales retribuidas",
+     "la formación se deberá facilitar siempre por el empresario por sus propios medios",
+     "el tiempo dedicado a la formación será considerado como tiempo de trabajo a todos los efectos y su coste no podrá recaer en ningún caso sobre los Delegados de Prevención",
+     "a los Delegados de Prevención les será de aplicación lo dispuesto en el apartado 2 del artículo 65 del Estatuto de los Trabajadores en cuanto al sigilo profesional debido respecto de las informaciones a que tuviesen acceso como consecuencia de su actuación en la empresa"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 11)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "No es competencia de los Delegados de Prevención:",
+    "opciones": [
+     "colaborar con la dirección de la empresa en la mejora de la acción preventiva",
+     "promover y fomentar la cooperación de los trabajadores en la ejecución de la normativa sobre prevención de riesgos laborales",
+     "promover iniciativas sobre métodos y procedimientos para la efectiva prevención de los riesgos",
+     "ejercer una labor de vigilancia y control sobre el cumplimiento de la normativa de prevención de riesgos laborales"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 12)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los trabajadores y sus representantes si consideran que las medidas adoptadas y los medios utilizados por el empresario no son suficientes para garantizar la seguridad y la salud en el trabajo, podrán recurrir a:",
+    "opciones": [
+     "el Instituto Nacional de Seguridad e Higiene en el Trabajo",
+     "la Inspección de Trabajo y Seguridad Social",
+     "la Comisión Nacional de Seguridad y Salud en el Trabajo",
+     "todas son correctas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 13).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las visitas a los centros de trabajo para la comprobación del cumplimiento de la normativa sobre prevención de riesgos laborales, a fin de que puedan acompañarle durante el desarrollo de su visita y formularle las observaciones que estimen oportunas, el Inspector de Trabajo y Seguridad Social comunicará su presencia a:",
+    "opciones": [
+     "el empresario o a su representante o a la persona inspeccionada",
+     "el Comité de Seguridad y Salud",
+     "el Delegado de Prevención o, en su ausencia, a los representantes legales de los trabajadores",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 14).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La Inspección de Trabajo y Seguridad Social informará sobre los resultados de las visitas a los centros de trabajo y sobre las medidas adoptadas como consecuencia de las mismas a:",
+    "opciones": [
+     "los Delegados de Prevención",
+     "el Comité de Seguridad y Salud",
+     "las organizaciones sindicales y empresariales más representativas",
+     "el empresario"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 15)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Con carácter previo a la elaboración de los planes de actuación de la Inspección de Trabajo y Seguridad Social en materia de prevención de riesgos en el trabajo se consultará a:",
+    "opciones": [
+     "los Delegados de Prevención",
+     "el Comité de Seguridad y Salud",
+     "las organizaciones sindicales y empresariales más representativas",
+     "el empresario"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 16)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las organizaciones sindicales y empresariales más representativas serán consultadas con carácter previo a la elaboración de los planes de actuación de la Inspección de Trabajo y Seguridad Social en materia de prevención de riesgos en el trabajo, en especial de los programas específicos para empresas de:",
+    "opciones": [
+     "menos de 6 trabajadores",
+     "más de 6 trabajadores",
+     "menos de 50 trabajadores",
+     "más de 50 trabajadores"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 17)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La decisión negativa del empresario a la adopción de las medidas de carácter preventivo y para la mejora de los niveles de protección de la seguridad y la salud de los trabajadores propuestas por el Delegado de Prevención:",
+    "opciones": [
+     "deberá ser motivada siempre",
+     "deberá ser motivada si así se solicita",
+     "deberá ser motivada si se refiere a riesgos especialmente graves",
+     "no será motivada"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 18)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las reuniones del Comité de Seguridad y Salud participarán los Delegados Sindicales y los responsables técnicos de la prevención en la empresa:",
+    "opciones": [
+     "con voz y voto",
+     "con voz pero sin voto",
+     "sin voz ni voto",
+     "sin voz pero con voto"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 19)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los informes que deban emitir los Delegados de Prevención deberán elaborarse:",
+    "opciones": [
+     "en un plazo de 10 días",
+     "en un plazo de 15 días",
+     "en el tiempo imprescindible cuando se trate de adoptar medidas dirigidas a prevenir riesgos inminentes",
+     "b y c son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 20).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Transcurrido el plazo sin haberse emitido el informe de los Delegados de Prevención:",
+    "opciones": [
+     "el empresario podrá poner en práctica su decisión",
+     "el empresario deberá solicitar un nuevo y definitivo informe",
+     "el empresario deberá solicitar informe del Comité de Seguridad y Salud",
+     "el empresario no podrá poner en práctica su decisión al producirse silencio negativo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 21)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El Comité de Seguridad y Salud se reunirá siempre que lo solicite alguna de las representaciones en el mismo y:",
+    "opciones": [
+     "semanalmente",
+     "mensualmente",
+     "trimestralmente",
+     "anualmente"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 22)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las empresas que cuenten con varios centros de trabajo dotados de Comité de Seguridad y Salud podrán acordar con sus trabajadores la creación de un:",
+    "opciones": [
+     "Comité Regional",
+     "Comité Central",
+     "Comité Laboral",
+     "Comité Intercentros"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 23)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El Comité de Seguridad y Salud se constituye en todas las empresas o centros de trabajo que cuenten con:",
+    "opciones": [
+     "50 o más trabajadores",
+     "100 o más trabajadores",
+     "150 o más trabajadores",
+     "250 o más trabajadores"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 24)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El Comité de Seguridad y Salud en el Trabajo es:",
+    "opciones": [
+     "el órgano paritario y colegiado de participación destinado a la consulta regular y periódica de las actuaciones de la empresa en materia de prevención de riesgos",
+     "el órgano colegiado asesor de las Administraciones públicas en la formulación de las políticas de prevención",
+     "el órgano científico técnico especializado de la Administración General del Estado que tiene como misión el análisis y estudio de las condiciones de seguridad y salud en el trabajo",
+     "el órgano de participación institucional en materia de seguridad y salud en el trabajo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 25)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto al derecho a la protección frente a los riesgos laborales:",
+    "opciones": [
+     "los empresarios tienen derecho a una protección eficaz en materia de seguridad y salud en el trabajo",
+     "el derecho de paralización de la actividad en caso de riesgo probable no forma parte del derecho de los trabajadores a una protección eficaz en materia de seguridad y salud en el trabajo",
+     "el empresario deberá cumplir las obligaciones establecidas en la normativa sobre prevención de riesgos laborales",
+     "el coste de las medidas relativas a la seguridad y la salud en el trabajo podrá recaer sobre los trabajadores"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 1)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los principios de la acción preventiva por parte del empresario no incluyen:",
+    "opciones": [
+     "adoptar medidas que antepongan la protección individual a la colectiva",
+     "tener en cuenta la evolución de la técnica",
+     "adaptar el trabajo a la persona",
+     "evaluar los riesgos que no se puedan evitar"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 2)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En cuanto a la evaluación inicial de los riesgos laborales que debe realizar el empresario en su plan de prevención no es correcto:",
+    "opciones": [
+     "será actualizada cuando cambien las condiciones de trabajo",
+     "se tendrá en cuenta con carácter general, la naturaleza de la actividad, las características de los puestos de trabajo existentes y de los trabajadores que deban desempeñarlos",
+     "se someterá a consideración y se revisará, si fuera necesario, con ocasión de los daños para la salud que se hayan producido",
+     "independientemente del resultado de la evaluación, el empresario realizará controles periódicos de las condiciones de trabajo y de la actividad de los trabajadores en la prestación de sus servicios, para detectar situaciones potencialmente peligrosas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 3)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En el caso de que se haya producido un daño para la salud de los trabajadores, ¿Quién se debe encargar de llevar a cabo una investigación al respecto, a fin de detectar las causas de estos hechos?:",
+    "opciones": [
+     "el Comité de Seguridad y Salud",
+     "el empresario",
+     "el trabajador o los trabajadores afectados",
+     "los Delegados de Personal o los representantes de los trabajadores"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 4)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Deberán utilizarse equipos de protección individual:",
+    "opciones": [
+     "cuando los riesgos no puedan limitarse suficientemente por medios técnicos de protección colectiva",
+     "cuando los riesgos no puedan limitarse suficientemente mediante medidas, métodos o procedimientos de organización del trabajo",
+     "cuando los riesgos no se puedan evitar",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 5).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando la utilización de un equipo de trabajo pueda presentar un riesgo específico para la seguridad y la salud de los trabajadores, el empresario adoptará las medidas necesarias con el fin de que:",
+    "opciones": [
+     "la utilización del equipo de trabajo quede reservada a los encargados de dicha utilización o a los trabajadores específicamente capacitados para ello",
+     "los trabajos de reparación, transformación, mantenimiento o conservación sean realizados por los trabajadores específicamente capacitados para ello",
+     "la utilización del equipo de trabajo quede reservada a los trabajadores específicamente capacitados para ello",
+     "los trabajos de reparación, transformación, mantenimiento o conservación sean realizados por los encargados de dicha utilización"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 6)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En cuanto a la formación de los trabajadores:",
+    "opciones": [
+     "el empresario deberá garantizar que cada trabajador reciba una formación teórica y práctica, suficiente y adecuada, en materia preventiva en el momento de su contratación, salvo que se trate de un contrato temporal",
+     "su coste recaerá sobre los trabajadores",
+     "deberá impartirse siempre dentro de la jornada de trabajo",
+     "se podrá impartir por la empresa mediante medios propios o concertándola con servicios ajenos"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 7)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario deberá analizar las posibles situaciones de emergencia y adoptar las medidas necesarias en materia de (señala la incorrecta):",
+    "opciones": [
+     "lucha contra incendios",
+     "evacuación de los trabajadores",
+     "primeros auxilios",
+     "riesgo sanitario"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 8)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando los trabajadores estén o puedan estar expuestos a un riesgo grave e inminente con ocasión de su trabajo, el empresario estará obligado a:",
+    "opciones": [
+     "informar lo antes posible a todos los trabajadores afectados acerca de la existencia de dicho riesgo y de las medidas adoptadas o que, en su caso, deban adoptarse en materia de protección",
+     "adoptar las medidas y dar las instrucciones necesarias para que, en caso de peligro grave, inminente e inevitable, los trabajadores puedan interrumpir su actividad y, si fuera necesario, abandonar de inmediato el lugar de trabajo",
+     "disponer lo necesario para que el trabajador que no pudiera ponerse en contacto con su superior jerárquico, ante una situación de peligro grave e inminente para su seguridad, la de otros trabajadores o la de terceros a la empresa, esté en condiciones de adoptar las medidas necesarias para evitar las consecuencias de dicho peligro",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 9).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La vigilancia periódica del estado de la salud de los trabajadores es obligatoria cuando:",
+    "opciones": [
+     "el trabajador no preste su consentimiento",
+     "así se establezca en el plan de prevención",
+     "sea imprescindible para evaluar los efectos de las condiciones de trabajo sobre la salud de los trabajadores",
+     "lo considere oportuno el empresario previo aviso a los representantes legales de los trabajadores"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 10)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto a la vigilancia de la salud no es correcto:",
+    "opciones": [
+     "se llevará a cabo intentando respetar el derecho a la intimidad y a la dignidad de la persona del trabajador",
+     "los resultados serán comunicados a los trabajadores afectados",
+     "los datos relativos a la vigilancia de la salud de los trabajadores no podrán ser usados con fines discriminatorios ni en perjuicio del trabajador",
+     "se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias al trabajador y que sean proporcionales al riesgo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 11)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto a la información médica de carácter personal no es correcto:",
+    "opciones": [
+     "se limitará al personal médico y a las autoridades sanitarias que lleven a cabo la vigilancia de la salud de los trabajadores",
+     "en ningún caso podrá facilitarse al empresario",
+     "el empresario y las personas u órganos con responsabilidades en materia de prevención serán informados de las conclusiones que se deriven de los reconocimientos efectuados",
+     "las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 12)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "No se incluye en el plan de prevención elaborado por el empresario:",
+    "opciones": [
+     "recursos necesarios para realizar la acción de prevención",
+     "las responsabilidades en materia de prevención",
+     "evaluación de los riesgos para la seguridad y la salud en el trabajo",
+     "estructura organizativa de la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 13)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto a los daños para la salud de sus trabajadores producidos con motivo del desarrollo de su trabajo, el empresario:",
+    "opciones": [
+     "deberá comunicarlo por escrito a la autoridad laboral",
+     "deberá comunicarlo verbalmente a la autoridad laboral",
+     "deberá comunicarlo a la autoridad laboral si así se establece en el plan de prevención de la empresa",
+     "no está obligado a comunicarlo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 14)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Disfrutan del mismo nivel de protección en materia de seguridad y salud que los restantes trabajadores de la empresa en la que prestan sus servicios:",
+    "opciones": [
+     "los trabajadores con relaciones de trabajo temporales",
+     "los trabajadores con relaciones de duración determinada",
+     "los contratados por empresas de trabajo temporal",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 15).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las relaciones de trabajo a través de empresas de trabajo temporal, será responsable de las condiciones de ejecución del trabajo en todo lo relacionado con la protección de la seguridad y la salud de los trabajadores:",
+    "opciones": [
+     "la empresa usuaria",
+     "la empresa de trabajo temporal",
+     "la empresa usuaria junto con la empresa de trabajo temporal",
+     "el trabajador"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 16)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Será responsable del cumplimiento de las obligaciones en materia de formación y vigilancia de la salud:",
+    "opciones": [
+     "la empresa usuaria",
+     "la empresa de trabajo temporal",
+     "la empresa usuaria junto con la empresa de trabajo temporal",
+     "el trabajador"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 17)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El trabajador respecto a cualquier situación que, a su juicio, entrañe, por motivos razonables, un riesgo para la seguridad y la salud de los trabajadores debe informar de inmediato:",
+    "opciones": [
+     "a su superior jerárquico directo",
+     "a los trabajadores designados para realizar actividades de protección y de prevención",
+     "al servicio de prevención",
+     "a su superior jerárquico directo, y a los trabajadores designados para realizar actividades de protección y de prevención o, en su caso, al servicio de prevención"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 18)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El acuerdo de paralización de la actividad de los trabajadores en caso de riesgo grave e inminente será comunicado de inmediato a la empresa y a la autoridad laboral, la cual, en el plazo de:",
+    "opciones": [
+     "24 horas, anulará o ratificará la paralización acordada",
+     "48 horas, anulará o ratificará la paralización acordada",
+     "72 horas, anulará o ratificará la paralización acordada",
+     "5 días, anulará o ratificará la paralización acordada"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 19)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario aplicará las medidas que integran el deber general de prevención, con arreglo al principio general de:",
+    "opciones": [
+     "combatir los riesgos en su destino",
+     "evaluar los riesgos que no se puedan evitar",
+     "adaptar la persona al trabajo",
+     "adoptar medidas que antepongan la protección individual a la colectiva"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 20)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario deberá elaborar y conservar a disposición de la autoridad laboral la relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral superior a:",
+    "opciones": [
+     "un día de trabajo",
+     "dos días de trabajo",
+     "tres días de trabajo",
+     "cuatro días de trabajo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 21)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando se haya producido un daño para la salud de los trabajadores o cuando, con ocasión de la vigilancia de la salud prevista, aparezcan indicios de que las medidas de prevención resultan insuficientes, llevará a cabo una investigación al respecto, a fin de detectar las causas de estos hechos:",
+    "opciones": [
+     "el Instituto Nacional de Seguridad e Higiene en el Trabajo",
+     "la Comisión de Seguridad y Salud",
+     "el empresario",
+     "la Inspección de Trabajo y Seguridad Social"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 22)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario deberá elaborar y conservar a disposición de la autoridad laboral la siguiente documentación relativa a las obligaciones establecidas en los artículos anteriores (señala la incorrecta):",
+    "opciones": [
+     "plan de prevención de riesgos laborales",
+     "evaluación de los riesgos para la seguridad y la salud en el trabajo",
+     "planificación de la actividad preventiva, incluidas las medidas de protección y de prevención a adoptar y, en su caso, material de protección que deba utilizarse",
+     "relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral superior a dos días de trabajo"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 1)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Establecerá las limitaciones a la contratación de jóvenes menores de 18 años en trabajos que presenten riesgos específicos:",
+    "opciones": [
+     "el Ministerio de Trabajo",
+     "el Gobierno",
+     "la Comisión Nacional de Seguridad y Salud en el Trabajo",
+     "la autoridad laboral"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 2)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto al plan de prevención de riesgos laborales, el empresario:",
+    "opciones": [
+     "podrá realizar una evaluación inicial de los riesgos para la seguridad y salud de los trabajadores",
+     "podrá realizar una evaluación final de los riesgos para la seguridad y salud de los trabajadores",
+     "deberá realizar una evaluación inicial de los riesgos para la seguridad y salud de los trabajadores",
+     "deberá realizar una evaluación final de los riesgos para la seguridad y salud de los trabajadores"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 3)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando la utilización de un equipo de trabajo pueda presentar un riesgo específico para la seguridad y la salud de los trabajadores, el empresario adoptará las medidas necesarias con el fin de que: (otra versión)",
+    "opciones": [
+     "la utilización del equipo de trabajo quede reservada a los encargados de dicha utilización",
+     "los trabajos de reparación sean realizados por los trabajadores específicamente capacitados para ello",
+     "los trabajos de mantenimiento o conservación sean realizados por los trabajadores específicamente capacitados para ello",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 4).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La relación de los puestos de trabajo exentos de riesgos para la salud de la trabajadora embarazada o del feto se deberá determinar por:",
+    "opciones": [
+     "los Servicios Médicos del Instituto Nacional de la Seguridad Social",
+     "los representantes de los trabajadores",
+     "la autoridad laboral",
+     "el empresario, previa consulta con los representantes de los trabajadores"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 5)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El trabajador:",
+    "opciones": [
+     "tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, cuando considere oportuno",
+     "nunca podrá interrumpir ni abandonar su puesto de trabajo sin comunicarlo previamente al empresario o al delegado de prevención",
+     "cuando considere que dicha actividad entraña un riesgo grave e inminente para su vida o su salud podrá interrumpir la actividad pero nunca abandonar el puesto de trabajo",
+     "tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, cuando considere que dicha actividad entraña un riesgo grave e inminente para su vida o su salud"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 6)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario garantizará a los trabajadores a su servicio la vigilancia periódica de su estado de salud en función de:",
+    "opciones": [
+     "el convenio colectivo aplicable",
+     "las medidas previamente adoptadas",
+     "los riesgos inherentes al trabajo",
+     "el tamaño de la empresa y el número de trabajadores"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 7)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando los trabajadores estén o puedan estar expuestos a un riesgo grave e inminente con ocasión de su trabajo, el empresario estará obligado a: (otra versión)",
+    "opciones": [
+     "informar lo antes posible a todos los trabajadores afectados acerca de la existencia de dicho riesgo y de las medidas adoptadas o que, en su caso, deban adoptarse en materia de protección",
+     "comunicar dicha situación a los servicios de prevención",
+     "permanecer en su puesto de trabajo hasta que todos los trabajadores hayan abandonado el centro de trabajo",
+     "indemnizar a los trabajadores afectados por los daños que se produzcan"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 8)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando los trabajadores estén o puedan estar expuestos a un riesgo grave e inminente con ocasión de su trabajo y el empresario no adopte o no permita la adopción de las medidas necesarias para garantizar la seguridad y la salud de los trabajadores:",
+    "opciones": [
+     "los representantes legales de éstos podrán acordar, por mayoría de sus miembros, la paralización de la actividad de los trabajadores afectados por dicho riesgo",
+     "los representantes legales de éstos podrán acordar, por unanimidad de sus miembros, la paralización de la actividad de los trabajadores afectados por dicho riesgo",
+     "la autoridad laboral acordará la paralización de la actividad de los trabajadores afectados por dicho riesgo",
+     "la autoridad laboral acordará el cierre del centro de trabajo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 9)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El acuerdo de la paralización de la actividad de los trabajadores expuestos a un riesgo grave e inminente será comunicado de inmediato a la empresa y a la autoridad laboral, la cual anulará o ratificará la paralización acordada, en el plazo de:",
+    "opciones": [
+     "12 horas",
+     "24 horas",
+     "48 horas",
+     "72 horas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 10)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El acceso a la información médica de carácter personal se limitará a:",
+    "opciones": [
+     "el personal médico y a las autoridades sanitarias que lleven a cabo la vigilancia de la salud de los trabajadores",
+     "el personal médico y al empresario o a otras personas con el consentimiento expreso del trabajador",
+     "las personas que tengan el consentimiento expreso del trabajador",
+     "las autoridades sanitarias que lleven a cabo la vigilancia de la salud de los trabajadores"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 11)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El incumplimiento por los trabajadores de las obligaciones en materia de prevención de riesgos:",
+    "opciones": [
+     "dará lugar a la apertura de un expediente por falta grave siempre que así lo contemple el convenio colectivo aplicable",
+     "tendrá la consideración de incumplimiento laboral a los efectos previstos en el artículo 58.1 del Estatuto de los Trabajadores o de falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos o del personal estatutario al servicio de las Administraciones públicas",
+     "dará lugar a responsabilidades administrativas o penales",
+     "no implica ninguna consecuencia si no se producen daños"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 12)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Si los resultados de la evaluación revelasen un riesgo para la seguridad y la salud o una posible repercusión sobre el embarazo o la lactancia de las trabajadoras, el empresario adoptará las medidas necesarias para evitar la exposición a dicho riesgo, a través de:",
+    "opciones": [
+     "la adaptación de las condiciones o del tiempo de trabajo de la trabajadora afectada",
+     "la no realización de trabajo nocturno",
+     "la no realización de trabajo a turnos",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 13).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los trabajadores tendrán derecho a efectuar propuestas dirigidas a la mejora de los niveles de protección de la seguridad y la salud en la empresa a:",
+    "opciones": [
+     "los Delegados de Prevención",
+     "las organizaciones sindicales",
+     "el Comité de Seguridad y Salud",
+     "el empresario y los órganos de participación y representación"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 14)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Deberá analizar las posibles situaciones de emergencia y adoptar las medidas necesarias en materia de primeros auxilios, lucha contra incendios y evacuación de los trabajadores:",
+    "opciones": [
+     "el empresario",
+     "los Delegados de Prevención",
+     "la autoridad laboral",
+     "el Comité de Seguridad y Salud"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 15)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En casos de maternidad, el empresario adoptará las medidas necesarias para evitar la exposición a los riesgos, a través de la adaptación de las condiciones o del tiempo de trabajo. Cuando la adaptación no resultase posible, la trabajadora:",
+    "opciones": [
+     "deberá desempeñar un puesto de trabajo o función diferente y compatible con su estado",
+     "verá suspendido su contrato de trabajo, percibiendo únicamente las retribuciones básicas",
+     "verá suspendido su contrato de trabajo, sin merma de sus retribuciones",
+     "podrá optar entre desempeñar un puesto de trabajo o función diferente y compatible con su estado o la suspensión de su contrato"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 16)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario en cuanto a la vigilancia de la salud de los trabajadores debe garantizarla:",
+    "opciones": [
+     "antes y durante la relación laboral",
+     "en función de cualquier riesgo laboral",
+     "de manera objetiva en función de los riesgos",
+     "de forma periódica en función de los riesgos inherentes"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 17)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En relación con el embarazo, la ley de prevención de Riesgos Laborales:",
+    "opciones": [
+     "no hace ninguna alusión al trabajo nocturno",
+     "prevé la no realización del trabajo nocturno cuando resulte necesario",
+     "suprime el trabajo nocturno si la trabajadora es mayor de 40 años",
+     "prohíbe el trabajo nocturno"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 18)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La suspensión del contrato de la trabajadora embarazada se dará cuando:",
+    "opciones": [
+     "la trabajadora y el empresario así lo acuerden",
+     "el cambio de puesto de trabajo no resultara técnica u objetivamente posible, o no pueda razonablemente exigirse por motivos justificados",
+     "los servicios de prevención lo acuerden junto con el empresario",
+     "no se pueda adaptar el trabajo de la trabajadora embarazada"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 19)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La trabajadora deberá desempeñar un puesto de trabajo o función diferente y compatible con su estado cuando:",
+    "opciones": [
+     "la adaptación de las condiciones o del tiempo de trabajo no resultase posible",
+     "a pesar de la adaptación, las condiciones de un puesto de trabajo pudieran influir negativamente en la salud de la trabajadora embarazada",
+     "a pesar de la adaptación, las condiciones de un puesto de trabajo pudieran influir negativamente en la salud del feto",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 20).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo respetando siempre (señala la incorrecta):",
+    "opciones": [
+     "el derecho a la intimidad de la persona del trabajador",
+     "la opinión del trabajador",
+     "el derecho a la dignidad de la persona del trabajador",
+     "la confidencialidad de toda la información relacionada con el estado de salud del trabajador"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 1)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El incumplimiento por los trabajadores de las obligaciones en materia de prevención de riesgos tendrá la consideración de:",
+    "opciones": [
+     "incumplimiento contractual o de falta conforme a la normativa de funcionarios",
+     "incumplimiento laboral o de falta",
+     "falta",
+     "ninguna es correcta"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 2).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La suspensión del contrato de trabajadora embarazada cuando no resulta posible el cambio de puesto o no pueda exigirse por motivos justificados durará:",
+    "opciones": [
+     "mientras persista la imposibilidad de reincorporarse a su mismo puesto anterior",
+     "mientras la trabajadora esté embarazada",
+     "mientras no pueda reincorporarse a su mismo puesto o a otro compatible con su estado",
+     "hasta el momento de la reincorporación tras la maternidad que también es causa de suspensión del contrato"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 3)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los derechos que específicamente forman parte del derecho a la protección eficaz de los trabajadores son:",
+    "opciones": [
+     "información, consulta, participación, formación, paralización y vigilancia",
+     "información, consulta, participación, formación, paralización, vigilancia y protección de la maternidad",
+     "información, consulta, participación, paralización y vigilancia",
+     "información, consulta, participación, formación, paralización, vigilancia y evaluación de riesgos"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 4)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En cumplimiento del deber de protección, el empresario deberá garantizar que cada trabajador reciba una formación teórica y práctica, suficiente y adecuada, en materia preventiva:",
+    "opciones": [
+     "cuando se produzcan cambios en las funciones que desempeñe",
+     "en el momento de su contratación, cualquiera que sea la modalidad o duración de ésta",
+     "cuando se introduzcan nuevas tecnologías o cambios en los equipos de trabajo",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 5).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto a la formación impartida fuera de la jornada de trabajo:",
+    "opciones": [
+     "no es posible",
+     "se descontará de la jornada de trabajo el tiempo invertido en la misma",
+     "será voluntaria",
+     "deberá ser aceptada previamente por los Delegados de Prevención"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 6)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los resultados de la vigilancia de la salud se comunican a:",
+    "opciones": [
+     "la Inspección de Trabajo y Seguridad Social",
+     "los trabajadores afectados",
+     "los trabajadores y representantes",
+     "el empresario, representantes y trabajadores"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 7)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los trabajadores utilizarán correctamente los medios y equipos de protección facilitados por el empresario de acuerdo con:",
+    "opciones": [
+     "su formación",
+     "los riesgos inminentes",
+     "los riesgos previsibles",
+     "las instrucciones recibidas por el empresario"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 8)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Para que el reconocimiento médico sea obligatorio es necesario:",
+    "opciones": [
+     "previo informe de la Inspección de Trabajo y Seguridad Social",
+     "previo informe de los representantes de los trabajadores",
+     "previo acuerdo de la Inspección de Trabajo y Seguridad Social",
+     "previo acuerdo de los representantes de los trabajadores"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 9)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El personal encargado de las medidas de emergencia:",
+    "opciones": [
+     "debe obtener permiso previo para poder actuar en caso de necesidad",
+     "es designado por el servicio de prevención",
+     "es renovado parcialmente cada dos años",
+     "debe poseer la formación necesaria, ser suficiente en número y disponer del material adecuado"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 10)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario deberá elaborar y conservar a disposición de la autoridad laboral:",
+    "opciones": [
+     "la evaluación de los riesgos para la seguridad y la salud en el trabajo",
+     "las medidas de protección y de prevención a adoptar",
+     "el resultado de los controles periódicos de las condiciones de trabajo y de la actividad de los trabajadores",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 11).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Para la aplicación de las medidas adoptadas, el empresario deberá organizar las relaciones que sean necesarias con servicios externos a la empresa, en particular en materia de primeros auxilios, asistencia médica de urgencia, salvamento y lucha contra incendios, de forma que quede garantizada:",
+    "opciones": [
+     "su aplicación dentro del presupuesto de la empresa",
+     "la revisión de la misma por el empresario",
+     "su correcta utilización",
+     "la rapidez y eficacia de las mismas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 12)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los trabajadores tendrán derecho a efectuar propuestas dirigidas a la mejora de los niveles de protección de la seguridad y la salud en la empresa:",
+    "opciones": [
+     "al empresario y a los órganos de participación y representación",
+     "a los sindicatos",
+     "a los Delegados de Prevención",
+     "al empresario"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 13)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Deben tener la formación necesaria, ser suficiente en número y disponer del material adecuado:",
+    "opciones": [
+     "los Delegados de Prevención",
+     "los Delegados de Personal",
+     "el personal encargado en caso de emergencia",
+     "los representantes de los trabajadores"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 14)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por:",
+    "opciones": [
+     "personal al servicio de las Administraciones Públicas",
+     "personal designado por el empresario",
+     "personal sanitario con competencia técnica, formación y capacidad acreditada",
+     "personal ajeno a la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 15)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando se haya producido un daño para la salud de los trabajadores o cuando aparezcan indicios de que las medidas de prevención resultan insuficientes, el empresario:",
+    "opciones": [
+     "acordará la paralización de la actividad de los trabajadores",
+     "se reunirá con los servicios de prevención con carácter de urgencia",
+     "llevará a cabo una investigación al respecto, a fin de detectar las causas de estos hechos",
+     "todas son correctas"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 16).",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La protección eficaz en materia de seguridad y salud en el trabajo:",
+    "opciones": [
+     "es un deber de los trabajadores, del empresario y de las Administraciones Públicas",
+     "es un derecho y un deber de los trabajadores, del empresario y de las Administraciones Públicas",
+     "es un derecho de los trabajadores y un deber del empresario y de las Administraciones Públicas",
+     "es un derecho de los trabajadores y del empresario y un deber de las Administraciones Públicas"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 17)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "A las zonas de riesgo grave y específico:",
+    "opciones": [
+     "solo podrá acceder el empresario",
+     "solo podrán acceder los trabajadores que cuenten con los equipos de protección adecuados",
+     "solo podrán acceder los trabajadores que hayan recibido información suficiente y adecuada",
+     "no podrá acceder ningún trabajador"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 18)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los trabajadores deberán acerca de cualquier situación que, a su juicio, entrañe, por motivos razonables, un riesgo para la seguridad y la salud de los trabajadores:",
+    "opciones": [
+     "informar de inmediato a su superior jerárquico directo, y a los trabajadores designados para realizar actividades de protección y de prevención o, en su caso, al servicio de prevención",
+     "informar de inmediato al empresario, y a los trabajadores designados para realizar actividades de protección y de prevención o, en su caso, al servicio de prevención",
+     "informar de inmediato a los trabajadores designados para realizar actividades de protección y de prevención o, en su caso, al servicio de prevención",
+     "informar de inmediato a su superior jerárquico directo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 19)."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las trabajadoras embarazadas:",
+    "opciones": [
+     "tendrán derecho a ausentarse del trabajo, con derecho a remuneración, para la realización de exámenes prenatales y técnicas de preparación al parto, previo aviso al empresario y justificación de la necesidad de su realización dentro de la jornada de trabajo",
+     "tendrán derecho a ausentarse del trabajo, sin derecho a remuneración, para la realización de exámenes prenatales y técnicas de preparación al parto, previo aviso al servicio de prevención y justificación de la necesidad de su realización dentro de la jornada de trabajo",
+     "tendrán derecho a ausentarse del trabajo, sin derecho a remuneración, para la realización de exámenes prenatales y técnicas de preparación al parto, previo aviso al empresario y justificación de la necesidad de su realización dentro de la jornada de trabajo",
+     "tendrán derecho a ausentarse del trabajo, con derecho a remuneración, para la realización de exámenes prenatales y técnicas de preparación al parto, previo aviso al servicio de prevención y justificación de la necesidad de su realización dentro de la jornada de trabajo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 20)."
+   }
+  ],
+  "id": "51-prl-tests-pdf"
+ },
+ {
+  "titulo": "Tests aportados: Municipio, Gran población y Tema 2",
+  "fecha": "2026-11-27",
+  "orden": 232,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Administración Local",
+    "pregunta": "De acuerdo con el artículo 140 de la Constitución la potestad legislativa de los municipios corresponde a:",
+    "opciones": [
+     "Sus respectivos Ayuntamientos",
+     "El Pleno",
+     "Los vecinos del municipio mediante consulta vecinal",
+     "Ninguna es correcta"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 1).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En su calidad de Administraciones públicas de carácter territorial, y dentro de la esfera de sus competencias, corresponden en todo caso a los municipios, las provincias y las islas:",
+    "opciones": [
+     "Las potestades reglamentaria y de autoorganización",
+     "Las potestades tributaria y financiera",
+     "La potestad de programación o planificación",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 2).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Administración Local y las demás Administraciones públicas ajustarán sus relaciones recíprocas a los deberes de:",
+    "opciones": [
+     "información mutua, coordinación y respeto a los ámbitos competenciales respectivos",
+     "información mutua, colaboración, coordinación y respeto a los ámbitos competenciales respectivos",
+     "información mutua, colaboración y respeto a los ámbitos competenciales respectivos",
+     "información mutua, colaboración, coordinación"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 3)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Constitución regula el Municipio en su artículo:",
+    "opciones": [
+     "130",
+     "137",
+     "140",
+     "143"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 4)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La creación de nuevos municipios solo podrá realizarse sobre la base de núcleos de población territorialmente diferenciados, de al menos __________ habitantes y siempre que los municipios resultantes sean financieramente sostenibles, cuenten con recursos suficientes para el cumplimiento de las competencias municipales y no suponga disminución en la calidad de los servicios que venían siendo prestados.",
+    "opciones": [
+     "4000",
+     "5000",
+     "10000",
+     "2000"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 5)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La entidad básica de la organización territorial del Estado es:",
+    "opciones": [
+     "La provincia",
+     "El municipio",
+     "La Comunidad Autónoma",
+     "La región"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 6)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La inscripción en el Padrón Municipal sólo surtirá efecto por el tiempo que subsista el hecho que la motivó y, en todo caso, cuando se trate de la inscripción de extranjeros no comunitarios sin autorización de residencia permanente, deberá ser objeto de renovación periódica:",
+    "opciones": [
+     "Cada año",
+     "Cada dos años",
+     "Cada tres años",
+     "Cada cinco años"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 7)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La personalidad jurídica de los Municipios, según la Constitución Española, es:",
+    "opciones": [
+     "Propia",
+     "Plena",
+     "Reconocida por el Ente que los crea",
+     "Dependiente de su autonomía"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 8)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Las entidades locales sirven con objetividad los intereses públicos que les están encomendados y actúan de acuerdo con los principios de:",
+    "opciones": [
+     "eficacia, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho",
+     "eficacia, eficiencia, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho",
+     "eficacia, descentralización, concentración y coordinación, con sometimiento pleno a la ley y al Derecho",
+     "eficiencia, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 9)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los Concejales eligen:",
+    "opciones": [
+     "Al Alcalde",
+     "Al Secretario de la Corporación",
+     "A los Tenientes de Alcalde",
+     "A los miembros de la Comisión de Gobierno"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 10)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿No es obligatorio que conste en el Padrón municipal?",
+    "opciones": [
+     "La nacionalidad",
+     "El lugar de nacimiento",
+     "El certificado o título académico que se posea",
+     "El número de teléfono"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 11)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "No es un elemento del municipio:",
+    "opciones": [
+     "El territorio",
+     "La población",
+     "El ayuntamiento",
+     "La organización"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 12)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Quien resida en varios municipios debe inscribirse en el padrón municipal:",
+    "opciones": [
+     "De cualquiera de ellos",
+     "Del municipio en el que tenga su residencia habitual",
+     "Del municipio en el que resida mayor tiempo al año",
+     "No existe obligación de inscribirse en ninguno de ellos"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 13)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Cuándo se adquiere la condición de vecino?",
+    "opciones": [
+     "Con el nacimiento",
+     "Con la residencia continuada",
+     "Con la inscripción en el Padrón",
+     "Con la residencia temporal o continuada"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 14)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿En qué año se modificó el artículo de la Constitución española que establece el derecho de sufragio activo y pasivo en las elecciones municipales?",
+    "opciones": [
+     "1990",
+     "1991",
+     "1992",
+     "1993"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 15)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Quién representa al Ayuntamiento?",
+    "opciones": [
+     "El Pleno",
+     "La Comisión de Gobierno",
+     "El Alcalde",
+     "Todos los Concejales"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 16)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Quiénes forman la población de un municipio?",
+    "opciones": [
+     "Los inscritos en el Padrón municipal",
+     "Los inscritos y los no inscritos en el Padrón municipal",
+     "Los inscritos en el Padrón municipal que sean mayores de edad",
+     "Los domiciliados y los transeúntes"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 17)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Alcalde o Presidente de la Corporación puede celebrar un contrato de una entidad local cuyo importe ascienda a 4 millones de euros, siempre que su cuantía no exceda de los recursos ordinarios del Presupuesto en un:",
+    "opciones": [
+     "15 por ciento",
+     "10 por ciento",
+     "5 por ciento",
+     "20 por ciento"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 1)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Alcalde:",
+    "opciones": [
+     "Dicta ordenanzas",
+     "Dicta bandos",
+     "Aprueba reglamentos",
+     "Aprueba ordenanzas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 2)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El municipio resultante de la fusión de municipios colindantes dentro de la misma provincia, no podrá segregarse hasta transcurridos:",
+    "opciones": [
+     "Cinco años desde la adopción del convenio de fusión",
+     "Quince años desde la adopción del convenio de fusión",
+     "Diez años desde la adopción del convenio de fusión",
+     "Doce años desde la adopción del convenio de fusión"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 3)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En el caso de extranjeros no comunitarios sin autorización de residencia permanente, ¿cada cuánto tiempo están obligados a renovar su inscripción en el Padrón Municipal su registro?:",
+    "opciones": [
+     "Cada seis meses",
+     "Cada año",
+     "Cada tres años",
+     "Cada dos años"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 4)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La condición de vecino se adquiere:",
+    "opciones": [
+     "Desde la fecha de nacimiento de la persona",
+     "Al cumplir los dieciocho años de edad",
+     "En el momento de su inscripción en el Padrón",
+     "Ninguna respuesta es correcta"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 5).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La constitución en Concejo Abierto de los municipios en los que su localización geográfica, la mejor gestión de los intereses municipales u otras circunstancias lo hagan aconsejable requiere:",
+    "opciones": [
+     "Petición de la mayoría de los vecinos",
+     "Decisión favorable por mayoría de dos tercios de los miembros del Ayuntamiento",
+     "Aprobación por la Comunidad Autónoma",
+     "Todas son complementarias"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 6).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Jefatura superior del personal de una Entidad Local corresponde a:",
+    "opciones": [
+     "El Presidente/a",
+     "El Pleno",
+     "La Junta de Gobierno",
+     "Al Jefe del Área municipal con competencias en la materia"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 7)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Junta de Gobierno Local de un Ayuntamiento se integra por el Alcalde y:",
+    "opciones": [
+     "Un número de Concejales no superior al tercio del número legal de los mismos",
+     "Un número de Concejales no superior al tercio del número de hecho de los mismos",
+     "Un número de Concejales no superior a un cuarto del número legal de los mismos",
+     "El número de Concejales que él crea conveniente"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 8)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Ley de Bases del Régimen Local, no considera servicio mínimo que deberá prestarse en todos los municipios:",
+    "opciones": [
+     "Limpieza viaria",
+     "Recogida de residuos",
+     "Tratamiento de residuos",
+     "Acceso a los núcleos de población"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 9)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Las cuestiones suscitadas sobre deslinde de términos municipales de una misma Comunidad Autónoma corresponderán:",
+    "opciones": [
+     "A los Alcaldes de los Municipios afectados",
+     "A los Plenos de los Municipios afectados",
+     "A la Comunidad Autónoma",
+     "A la Diputación o Diputaciones Provinciales respectiva"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 10)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los Municipios gozan, según la Constitución, de:",
+    "opciones": [
+     "Personalidad jurídica plena",
+     "Personalidad jurídica propia",
+     "Personalidad jurídica limitada",
+     "Autonomía para la gestión de los intereses generales"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 11)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los municipios sólo podrán ejercer:",
+    "opciones": [
+     "Competencias propias",
+     "Competencias propias y atribuidas por delegación",
+     "Competencias atribuidas por delegación",
+     "Las opciones a) y b) son incorrectas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 12)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los Tenientes de Alcalde existen:",
+    "opciones": [
+     "Sólo en municipios con más de 5.000 habitantes",
+     "Sólo en municipios que lo establezca su Reglamento Orgánico",
+     "Sólo en municipios que lo establezca el Pleno",
+     "En todos los Ayuntamientos"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 13)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los Tenientes de Alcalde son nombrados por:",
+    "opciones": [
+     "El Pleno",
+     "La Junta de Gobierno Local",
+     "El Alcalde",
+     "Todas son ciertas"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 14).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Según la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local, en todos los Ayuntamientos existen:",
+    "opciones": [
+     "Exclusivamente, el Alcalde y el Pleno",
+     "El Alcalde, el Pleno y la Junta de Gobierno Local",
+     "El Alcalde, los Tenientes de Alcalde y el Pleno",
+     "Ninguna de las afirmaciones anteriores es correcta"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 16).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Según la Ley 7/1985, la formación, mantenimiento, revisión y custodia del Padrón municipal corresponde:",
+    "opciones": [
+     "El Ayuntamiento",
+     "La Diputación",
+     "Son correctas a) y b) cuando el municipio tenga una población inferior a 20.000 habitantes",
+     "El Ayuntamiento, la Diputación o la Comunidad Autónoma"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 17).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Son competencias del Alcalde entre otras:",
+    "opciones": [
+     "Representar al Ayuntamiento",
+     "Ejercer la Jefatura de la Policía Municipal",
+     "Dictar Bandos",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 18).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿A quién le corresponde el control y la fiscalización de los órganos de Gobierno de un municipio?:",
+    "opciones": [
+     "Al Pleno del Ayuntamiento",
+     "Al Consejo de Gobierno de la Junta de Andalucía",
+     "A la Diputación Provincial en todo caso",
+     "Al Ministerio de Administraciones Públicas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 19)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Cuál de los siguientes servicios no corresponde prestar a un municipio que cuente con menos de 50.000 habitantes?:",
+    "opciones": [
+     "Prevención de incendios",
+     "Medio ambiente urbano",
+     "Parque público",
+     "Extinción de incendios"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 20)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿En qué municipios de los siguientes debe existir siempre Junta de Gobierno Local?:",
+    "opciones": [
+     "En los que tengan más de 5.000 habitantes",
+     "En los que tengan más de 10.000 habitantes",
+     "En los que tengan más de 20.000 habitantes",
+     "En todos los anteriores"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 21)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Qué tipo de órgano son los Consejos Sectoriales?:",
+    "opciones": [
+     "Complementarios",
+     "Ordinarios",
+     "Especiales",
+     "Necesarios"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 22)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Cualquier moción de censura a un Presidente de Corporación Local debe aprobarse por el siguiente número de miembros de la Corporación:",
+    "opciones": [
+     "Una décima parte",
+     "Mayoría absoluta",
+     "La tercera parte",
+     "Mayoría simple"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 1)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "De conformidad con el artículo 22 de la Ley 7/1985, de 2 de abril, es una atribución del Pleno de la corporación municipal:",
+    "opciones": [
+     "Inspeccionar los servicios municipales",
+     "Dirigir la administración municipal",
+     "Representar al Ayuntamiento",
+     "Controlar y fiscalizar los órganos de gobierno"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 2)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "De conformidad con lo establecido en el art. 26 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local, todos los municipios deberán prestar, en todo caso, los servicios de:",
+    "opciones": [
+     "Recogida de residuos",
+     "Parque público",
+     "Instalaciones deportivas de uso público",
+     "Todas las respuestas anteriores son correctas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 3).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Estado se organiza territorialmente en:",
+    "opciones": [
+     "Municipios, provincias y las comunidades autónomas que se constituyan",
+     "Presidente del Gobierno, Parlamento y Tribunal Constitucional",
+     "Territorio peninsular e islas",
+     "Territorio insular, archipiélagos e islas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 4)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En el régimen del Concejo Abierto, el gobierno y la administración municipal corresponden a:",
+    "opciones": [
+     "Un Alcalde",
+     "Un Alcalde y una Asamblea Vecinal de la que forman parte todos los electores",
+     "Una Asamblea Vecinal que decide por mayoría",
+     "Un equipo de gobierno"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 5)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En los Ayuntamientos, los tenientes de alcalde:",
+    "opciones": [
+     "Sustituirán al Alcalde, por el orden de su nombramiento, en los casos de vacante, ausencia o enfermedad",
+     "Pueden ser libremente cesados por el Alcalde",
+     "Deben pertenecer a la Junta de Gobierno Local si existe",
+     "Todas las respuestas anteriores son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 6).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Indicar en qué Título de la Ley 7/1985, reguladora de las Bases de Régimen local, se establece el régimen de organización de los municipios de gran población:",
+    "opciones": [
+     "Título X",
+     "Título XI",
+     "Título XII",
+     "Título VIII"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 7)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Junta Municipal de Distrito es:",
+    "opciones": [
+     "Un órgano territorial de gestión descentralizada",
+     "Un órgano territorial de gestión desconcentrada",
+     "Un órgano no territorial de gestión descentralizada",
+     "Un órgano no territorial de gestión desconcentrada"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 8)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Ley de Bases de Régimen Local determina que corresponde al Alcalde:",
+    "opciones": [
+     "El control y fiscalización de los órganos de gobierno",
+     "Dictar bandos",
+     "La aprobación del reglamento orgánico y de las ordenanzas",
+     "El planteamiento de conflictos de competencias a otras entidades locales"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 9)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Las Áreas metropolitanas están integradas por:",
+    "opciones": [
+     "Municipios de pequeñas aglomeraciones urbanas",
+     "Provincias limítrofes",
+     "Mancomunidades",
+     "Ninguna de las respuestas anteriores es correcta"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 10).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los cambios de denominación de los Municipios sólo tendrán carácter oficial cuando:",
+    "opciones": [
+     "Se publiquen definitivamente en el Boletín Oficial de la Provincia los acuerdos plenarios que deciden los cambios de denominación",
+     "Se inscriban en el registro estatal correspondiente y se publiquen en el Boletín Oficial del Estado",
+     "Sean anotados en el registro creado al efecto por la Comunidad Autónoma",
+     "Se inscriban en el registro estatal correspondiente y se publiquen en el Boletín Oficial de la Comunidad Autónoma respectiva"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 11)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "No es competencia del Alcalde la siguiente atribución:",
+    "opciones": [
+     "La aprobación de la plantilla de personal y la relación de puestos de trabajo, la fijación de la cuantía de las retribuciones complementarias fijas y periódicas de los funcionarios y el número y régimen del personal eventual",
+     "Aprobar la oferta de empleo público",
+     "Desempeñar la jefatura superior de todo el personal, y acordar su nombramiento y sanciones, incluida la separación del servicio de los funcionarios de la Corporación y el despido del personal laboral",
+     "Dictar bandos"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 12)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Según el artículo 23 de la Ley 7/1985, de bases del Régimen Local, la Junta de Gobierno Local está formada por el Alcalde y:",
+    "opciones": [
+     "Un número de concejales no superior al tercio del número legal de los mismos",
+     "Un número de concejales no superior a un cuarto del número legal de los mismos",
+     "Por la cantidad que éste se considere designar, sin limitación en cuanto a su número",
+     "Un número de concejales no superior a la mitad del número legal de los mismos"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 13)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Según la Ley de Bases del Régimen Local, el estudio e informe de todas las cuentas presupuestarias y extrapresupuestarias que deba aprobar el Pleno de la Corporación le corresponde:",
+    "opciones": [
+     "Al propio Pleno Corporativo",
+     "A la Comisión Informativa de Economía, Hacienda y Patrimonio de la Entidad",
+     "A la Comisión Especial de Cuentas",
+     "A la Junta de Gobierno Local"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 14)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Si después de la primera votación, ningún candidato a Alcalde obtiene la mayoría absoluta:",
+    "opciones": [
+     "Se procederá a una segunda votación",
+     "Se sucederán nuevas votaciones hasta que al menos un candidato logre la mayoría simple",
+     "Será proclamado Alcalde el concejal que encabece la lista con mayor número de votos populares en el Municipio",
+     "Se procede a elegir Alcalde por sorteo"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 15)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Si se reside habitualmente en varios municipios, se deberá empadronar:",
+    "opciones": [
+     "En todos ellos",
+     "En el municipio que elija",
+     "En el que realice su actividad laboral principal",
+     "En el que habite durante más tiempo al año"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 16)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Teniendo en cuenta lo dispuesto en la ley reguladora de las Bases del Régimen Local, señale la respuesta correcta:",
+    "opciones": [
+     "El Municipio es la entidad local básica de la organización territorial del Estado",
+     "El Municipio y la Provincia son las entidades locales básicas de la organización territorial del Estado",
+     "Ambas respuestas son incorrectas",
+     "Ninguna de las respuestas anteriores es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 17).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Cuántos concejales deben existir en un municipio de 70.000 residentes?:",
+    "opciones": [
+     "25",
+     "20",
+     "30",
+     "35"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 18)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Qué Tratamiento ostenta el Alcalde de Madrid?",
+    "opciones": [
+     "Ilustrísima",
+     "Señoría",
+     "Vuecencia",
+     "Excelentísimo"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 19).",
+    "dudosa": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Qué Tratamiento tiene el Alcalde de una capital de provincia?:",
+    "opciones": [
+     "Ilustrísima",
+     "Señoría",
+     "Vuecencia",
+     "Excelentísimo"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 20)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Quién tiene la atribución de representar al Ayuntamiento?:",
+    "opciones": [
+     "El Pleno",
+     "La Junta de Gobierno Local",
+     "Los vecinos empadronados",
+     "El Alcalde"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 21)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Quienes forman la población de un municipio?:",
+    "opciones": [
+     "Los inscritos en el Padrón municipal",
+     "Los inscritos y los no inscritos en el Padrón municipal, siempre que residan en la localidad",
+     "Los inscritos y los no inscritos en el Padrón municipal, siempre que la razón de ello sea por emigración",
+     "Los domiciliados y los transeúntes"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 22)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Cada término municipal constituye una circunscripción en la que elige el número de concejales que resulte de la aplicación de la siguiente escala:",
+    "opciones": [
+     "Hasta 250 residentes…......... 7 concejales",
+     "De 2.001 a 5.001 residentes… 11 concejales",
+     "De 10.001 a 20.000 residentes. 17 concejales",
+     "Son correctas las respuestas a) y b)"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 1).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Pleno de una Corporación local se constituye válidamente con la asistencia de:",
+    "opciones": [
+     "La mayoría absoluta del número legal de miembros de la Corporación",
+     "La mayoría de dos tercios del número legal de miembros de la Corporación",
+     "La mayoría de un tercio del número legal de miembros de la Corporación",
+     "La mayoría simple del número legal de miembros de la Corporación"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 2)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Pleno es el máximo órgano de representación política de:",
+    "opciones": [
+     "El Municipio",
+     "El Ayuntamiento",
+     "La Comunidad Autónoma",
+     "Los ciudadanos"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 3)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En los Municipios de gran población, los titulares de órganos directivos serán, por regla general:",
+    "opciones": [
+     "Funcionarios con titulación superior .",
+     "Funcionarios de Administración Local con habilitación de carácter nacional que pertenezcan a cuerpos o escalas clasificados en el subgrupo A1",
+     "Titulados Superiores.",
+     "Licenciados en Derecho"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 4)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En los municipios de gran población, no es función del Alcalde:",
+    "opciones": [
+     "La Jefatura de la Policía Municipal",
+     "Ejercer la superior dirección del personal al servicio de la Administración municipal",
+     "Representar al Ayuntamiento",
+     "Todas las anteriores son competencias del Alcalde"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 5).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En los municipios de gran población, ostenta la máxima representación del municipio:",
+    "opciones": [
+     "El Alcalde",
+     "La Junta de Gobierno Local",
+     "El Pleno",
+     "El Observatorio Social"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 6)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En todo caso, el Pleno en gran población, contará con un:",
+    "opciones": [
+     "Coordinador General",
+     "Interventor General",
+     "Secretario General",
+     "Síndico General"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 7)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En un Municipio de gran población, ¿a quién compete el asesoramiento legal al Pleno y a sus Comisiones?",
+    "opciones": [
+     "A un funcionario del Grupo A.",
+     "A un funcionario de Administración Local con habilitación de carácter nacional, que actuará como secretario general del Pleno.",
+     "A un funcionario de Administración Local del Grupo A.",
+     "A un concejal miembro de la Junta de Gobierno Local, nombrado por el alcalde"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 8)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La competencia para aprobar las bases de las convocatorias de selección de personal, en los municipios de gran población, según el Título X, art. 127 h de la Ley 7/1985, de 2 de abril, la ostenta:",
+    "opciones": [
+     "El Pleno de la Corporación",
+     "El Delegado de Personal",
+     "El Alcalde",
+     "La Junta de Gobierno Local"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 9)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La resolución definitiva sobre la alteración del término municipal se acuerda por:",
+    "opciones": [
+     "Real Decreto",
+     "Decreto del Consejo de Gobierno de la Comunidad Autónoma correspondiente",
+     "Orden de la Consejería con competencias en la materia",
+     "Orden Ministerial"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 11)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los tenientes de alcalde de los Municipios de gran población tienen tratamiento de:",
+    "opciones": [
+     "Señoría.",
+     "Señoría Ilustrísima.",
+     "Ilustrísima.",
+     "Excelencia"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 12)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Según el artículo 130 de la LRBRL no son órganos directivos municipales los siguientes:",
+    "opciones": [
+     "El titular de la asesoría jurídica",
+     "Los miembros de la Junta de Gobierno Local",
+     "El interventor general municipal",
+     "Los directores generales u órganos similares que culminen la organización administrativa dentro de cada una de las grandes áreas o concejalías"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 14)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Si la Asamblea legislativa lo autoriza ¿qué circunstancia debe cumplir un municipio de 76.000 habitantes para que se le aplique el Título X de la 57/2003?",
+    "opciones": [
+     "Sólo que sea capital de provincia.",
+     "Que sea capital de provincia o de Comunidad Autónoma.",
+     "Que sea capital de provincia, de Comunidad Autónoma o sede de instituciones autonómicas, o que presente circunstancias económicas, sociales, históricas o culturales especiales.",
+     "Ninguna es correcta"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 15).",
+    "fijo": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Una de las siguientes atribuciones no corresponde al Alcalde según el Título X de la Ley Reguladora de las Bases del Régimen Local:",
+    "opciones": [
+     "Ordenar la publicación, ejecución y cumplimiento de los acuerdos de los órganos ejecutivos del Ayuntamiento",
+     "Representar al Ayuntamiento",
+     "Autorizar y disponer gastos en las materias de su competencia",
+     "Control y fiscalización de los órganos de gobierno"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 16)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Qué tratamiento tienen los alcaldes de los municipios de gran población?",
+    "opciones": [
+     "Señoría.",
+     "Señoría Ilustrísima.",
+     "Ilustrísima.",
+     "Excelencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 17)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Quién designa a los miembros de las Comisiones del Pleno en un municipio de gran población?:",
+    "opciones": [
+     "La Junta de Gobierno Local",
+     "El Pleno, determinando sus funciones y organización",
+     "El Alcalde",
+     "Los grupos políticos"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 18)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Quién integra la Junta de Gobierno Local en un Ayuntamiento de gran población?",
+    "opciones": [
+     "Como máximo, la tercera parte del número legal de componentes del Pleno.",
+     "Como máximo, la mitad más uno del número legal de componentes del Pleno.",
+     "En todo caso, la tercera parte del número legal de componentes del Pleno.",
+     "En todo caso, no podrá exceder de un tercio del número legal de miembros del Pleno, además del alcalde"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 19)."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Y uno de 57.000?",
+    "opciones": [
+     "Sólo que sea capital de provincia.",
+     "Que sea capital de provincia o de Comunidad Autónoma.",
+     "Que sea capital de provincia, de Comunidad Autónoma o sede de instituciones autonómicas, o que presente circunstancias económicas, sociales, históricas o culturales especiales.",
+     "Ninguna de las respuestas anteriores es correcta"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 20).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "El Alcalde puede delegar la presidencia del Pleno:",
+    "opciones": [
+     "Nunca Es una función indelegable",
+     "Cuando lo estime oportuno",
+     "Cuando así lo solicite una tercera parte del número legal de miembros del Pleno",
+     "Cuando así lo solicite una quinta parte del número legal de miembros del Pleno"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 1)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "El asesoramiento legal al Pleno y a las comisiones NO será preceptivo:",
+    "opciones": [
+     "Cuando así lo ordene el Presidente o cuando lo solicite una quinta de sus miembros con antelación suficiente a la celebración de la sesión en que el asunto hubiere de tratarse",
+     "Siempre que se trate de asuntos sobre materias para las que se exija una mayoría especial",
+     "Cuando una ley así lo exija en las materias de la competencia plenaria",
+     "Cuando, en el ejercicio de la función de control y fiscalización de los órganos de gobierno, lo solicite el Presidente o la cuarta parte, al menos, de los Concejales"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 2)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "El Pleno se dotará de su propio reglamento, que tendrá la naturaleza de:",
+    "opciones": [
+     "Orgánico",
+     "Orgánico municipal",
+     "No se dotará de su propio reglamento sino que la regulación de su organización y funcionamiento quedará contenida siempre en el reglamento orgánico municipal",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 4).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "En todo caso, el Pleno contará con un:",
+    "opciones": [
+     "Coordinador General",
+     "Interventor General",
+     "Secretario General",
+     "Síndico General"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 5)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "La aprobación y modificación de los reglamentos de naturaleza orgánica. Tendrán en todo caso naturaleza orgánica…",
+    "opciones": [
+     "La regulación del Pleno",
+     "La regulación en particular de cada una de las distintas Concejalías",
+     "La propia regular de la Alcaldía",
+     "Todas son correctas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 6).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "Las Comisiones del Pleno estarán formadas por los miembros designador por:",
+    "opciones": [
+     "La Junta de Gobierno",
+     "Los Grupos Políticos",
+     "El Alcalde",
+     "El Alcalde y los concejales"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 7)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "No corresponde a las Comisiones del Pleno:",
+    "opciones": [
+     "El estudio, informe o consulta de los asuntos que hayan de ser sometidos a la decisión del Pleno",
+     "El seguimiento de la gestión del Alcalde y de su equipo de gobierno",
+     "El superior control y fiscalización de la gestión del Alcalde y de su equipo de gobierno",
+     "Todas corresponden"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 8).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "NO es competencia del Pleno",
+    "opciones": [
+     "Los acuerdos relativos a la delimitación y alteración del término municipal",
+     "La alteración de la capitalidad del municipio y el cambio de denominación de éste o de aquellas Entidades",
+     "La adopción o modificación de su bandera, enseña o escudo así como de la moneda propia",
+     "Todas son competencias"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 9).",
+    "fijo": true,
+    "dudosa": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de los siguientes NO forma parte del Pleno de los municipios de gran población?:",
+    "opciones": [
+     "Alcalde",
+     "Concejales",
+     "Miembros de la Junta de Gobierno Local nombrados por el Alcalde aun cuando no ostenten la condición de concejales",
+     "Todas son correctas"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 10).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "El órgano municipal encargado de resolver las reclamaciones económico-administrativas lo componen:",
+    "opciones": [
+     "Como mínimo, tres miembros.",
+     "Un número impar de miembros, con un mínimo de tres.",
+     "Un número impar de miembros.",
+     "Un número impar de miembros, con un mínimo de cinco."
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 1)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "En los Municipios de gran población, la aprobación y modificación de las ordenanzas y reglamentos municipales por parte del Pleno:",
+    "opciones": [
+     "Es indelegable.",
+     "Es delegable en la Junta de Gobierno.",
+     "Es delegable en cualquier órgano municipal.",
+     "Es delegable en las Comisiones del Pleno."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 2).",
+    "dudosa": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "En los Municipios de gran población, los titulares de órganos directivos serán, por regla general: (otra versión)",
+    "opciones": [
+     "Funcionarios con titulación superior.",
+     "Funcionarios de Administración Local con habilitación de carácter nacional que pertenezcan a cuerpos o escalas clasificados en el subgrupo A1",
+     "Titulados Superiores.",
+     "Licenciados en Derecho."
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 3)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "En los Municipios de gran población, ¿puede el Alcalde delegar la convocatoria y presidencia del Pleno y la decisión de los empates con su voto de calidad?",
+    "opciones": [
+     "No, en ningún caso.",
+     "Sí, en todo caso.",
+     "Puede delegar la convocatoria y la presidencia, pero no la decisión de los empates con el voto de calidad.",
+     "Puede delegar la convocatoria, pero no la presidencia ni la decisión de los empates con el voto de calidad."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 4)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "En los Municipios de gran población, ¿quién aprueba la Oferta de Empleo Público?",
+    "opciones": [
+     "El Pleno.",
+     "El Alcalde.",
+     "La Junta de Gobierno Local.",
+     "El Pleno o el Alcalde."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 5)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "En los Municipios de gran población, ¿quién nombra al secretario general del Pleno?",
+    "opciones": [
+     "El propio Pleno.",
+     "El alcalde.",
+     "La Junta de Gobierno Local.",
+     "El Pleno o el Alcalde."
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 6).",
+    "dudosa": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "En un Municipio de gran población, ¿a quién compete el asesoramiento legal al Pleno y a sus Comisiones? (otra versión)",
+    "opciones": [
+     "A un funcionario del Grupo A.",
+     "A un funcionario de Administración Local con habilitación de carácter nacional, que actuará como Secretario General del Pleno.",
+     "A un funcionario de Administración Local del Grupo A.",
+     "A un Concejal miembro de la Junta de Gobierno Local, nombrado por el Alcalde."
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 7)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "La aprobación de los Reglamentos de naturaleza orgánica de la Corporación municipal es una atribución:",
+    "opciones": [
+     "Del Pleno y, además, indelegable.",
+     "Del Pleno, pudiendo ser delegada.",
+     "Del Alcalde y, además, indelegable.",
+     "De la Junta de Gobierno Local."
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 8)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "Los Tenientes de Alcalde de los Municipios de gran población tienen tratamiento de: (otra versión)",
+    "opciones": [
+     "Señoría.",
+     "Señoría Ilustrísima.",
+     "Ilustrísima.",
+     "Excelencia."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 9)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "Salvo que la legislación sectorial la atribuya expresamente a otro órgano, en un Municipio de gran población las licencias las concede:",
+    "opciones": [
+     "El Pleno.",
+     "El Alcalde.",
+     "La Junta de Gobierno Local.",
+     "El Alcalde o la Junta de Gobierno Local."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 10)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuántas personas que no sean concejales pueden formar parte como máximo de la Junta de Gobierno Local de un municipio de gran población?",
+    "opciones": [
+     "La mitad de sus miembros, incluido el Alcalde.",
+     "La mitad de sus miembros, excluido el Alcalde.",
+     "Un tercio de sus miembros, excluido el Alcalde.",
+     "Ninguna es correcta."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 12).",
+    "fijo": true,
+    "dudosa": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿De quién es la competencia de la separación del servicio de los funcionarios propios del Ayuntamiento de un Municipio de gran población?",
+    "opciones": [
+     "Del Alcalde.",
+     "Del Pleno.",
+     "Del Alcalde o del Pleno, según los casos.",
+     "De la Junta de Gobierno Local."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 13)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿En qué Municipios es necesaria la existencia de un órgano encargado de resolver las reclamaciones económico-administrativas?",
+    "opciones": [
+     "En todos.",
+     "En ninguno.",
+     "En los sujetos al régimen de gran población.",
+     "En los de más de 5.000 habitantes o en aquellos otros en que así lo disponga el Reglamento Orgánico o lo apruebe el Pleno por mayoría absoluta."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 14)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué función tiene el Consejo Social de la Ciudad?:",
+    "opciones": [
+     "La difusión de la cultura y costumbres de la ciudad.",
+     "Para la defensa de los derechos de los vecinos ante la administración municipal.",
+     "De participación de la sociedad en el gobierno y la administración municipal.",
+     "Para la coordinación de los órganos colegiados municipales."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 15)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué tratamiento tienen los Alcalde de los municipios de gran población?",
+    "opciones": [
+     "Señoría.",
+     "Señoría Ilustrísima.",
+     "Ilustrísima.",
+     "Excelencia."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 16)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién ejerce la Asesoría Jurídica en el Ayuntamiento de un Municipio de gran población, dando por sentado que posee la licenciatura en derecho?",
+    "opciones": [
+     "El secretario general del Pleno.",
+     "Un funcionario de Administración Local con habilitación de carácter nacional.",
+     "Un funcionario de Administración Local del Grupo A.",
+     "Estar en posesión del título de licenciado en derecho. Ostentar la condición de funcionario de administración local con habilitación de carácter nacional, o bien funcionario de carrera del Estado, de las comunidades autónomas o de las entidades locales, a los que se exija para su ingreso el título de doctor, licenciado, ingeniero, arquitecto o equivalente."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 17)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién ejerce la Secretaría de la Junta de Gobierno Local en un Municipio sujeto al régimen de gran población?",
+    "opciones": [
+     "Un funcionario de la Administración Local con habilitación de carácter nacional.",
+     "Uno cualquiera de sus miembros.",
+     "Uno de sus miembros que no reúna la condición de Concejal.",
+     "Uno de sus miembros que reúna la condición de Concejal."
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 18)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién integra la Junta de Gobierno Local en un Ayuntamiento de gran población? (otra versión)",
+    "opciones": [
+     "Como máximo, la tercera parte del número legal de componentes del Pleno.",
+     "Como máximo, la mitad más uno del número legal de componentes del Pleno.",
+     "En todo caso, la tercera parte del número legal de componentes del Pleno.",
+     "En todo caso, no podrá exceder de un tercio del número legal de miembros del Pleno, además del Alcalde"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 19)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién nombra al Secretario de la Junta de Gobierno Local en un Municipio de gran población?",
+    "opciones": [
+     "El Alcalde.",
+     "El Pleno.",
+     "La propia Junta de Gobierno Local, por mayoría simple.",
+     "La propia Junta de Gobierno Local, por mayoría absoluta."
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 20)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quiénes componen el Consejo Social de la Ciudad?",
+    "opciones": [
+     "Representantes de los grupos políticos en proporción al número de concejales que tengan en el Pleno.",
+     "Representantes de los partidos políticos.",
+     "Representantes de las organizaciones económicas, sociales, profesionales y de vecinos más representativas.",
+     "Ninguna es correcta."
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 21).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quiénes componen las Comisiones del Pleno en los Municipios de gran población?",
+    "opciones": [
+     "Miembros que designen los grupos políticos en proporción al número de Concejales que tengan en el Pleno.",
+     "Miembros que designe el Alcalde, de entre los que a su vez formen parte de la Junta de Gobierno Local.",
+     "Miembros que designen los grupos políticos, de entre los que a su vez formen parte de la Junta de Gobierno Local.",
+     "Miembros que designen los grupos políticos, de entre los que no formen parte de la Junta de Gobierno Local."
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 22)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Y uno de 57.000? (otra versión)",
+    "opciones": [
+     "Sólo que sea capital de provincia.",
+     "Que sea capital de provincia o de Comunidad Autónoma.",
+     "Que sea capital de provincia, de Comunidad Autónoma o sede de institucionesautonómicas, o que presente circunstancias económicas, sociales, históricas oculturales especiales.",
+     "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 23).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "Cuando un municipio alcance la población requerida para la aplicación del régimen de municipios de gran población, la nueva corporación dispondrá de un plazo para adaptar su organización, establecido en un máximo de:",
+    "opciones": [
+     "Doce meses",
+     "Tres meses",
+     "Seis meses",
+     "Cuatro meses"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 1)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "El Alcalde de un municipio de gran población ¿puede delegar la convocatoria y presidencia del Pleno?:",
+    "opciones": [
+     "Sí, cuando lo estime oportuno, en uno de los Concejales",
+     "En ningún caso",
+     "Sí, en uno de los Tenientes de Alcalde",
+     "Si, en cualquier miembro de la Corporación"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 2)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "El nombramiento de los coordinadores generales, y de los directores generales deberá efectuarse:",
+    "opciones": [
+     "En todo caso, entre funcionarios de carrera del Estado, de las Comunidades Autónomas, de las entidades locales o funcionarios de administración local con habilitación de carácter estatal, a los que se exija para su ingreso el título de doctor, licenciado, ingeniero, arquitecto o equivalente.",
+     "Como regla general, entre funcionarios de carrera del Estado, de las Comunidades Autónomas, de las entidades locales o funcionarios de administración local con habilitación de carácter estatal, a los que se exija para su ingreso el título de doctor, licenciado, ingeniero, arquitecto o equivalente, salvo que el Pleno, al determinar los niveles esenciales de la organización municipal, permita que, en atención a las características específicas del puesto directivo, su titular no reúna dicha condición de funcionario.",
+     "Como regla general, entre funcionarios de carrera de la propia administración.",
+     "Ninguna es correcta"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 3).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "Indique cual de las siguientes afirmaciones no es correcta:",
+    "opciones": [
+     "La Secretaría de la Junta de Gobierno Local corresponderá a uno de sus miembros que reúna la condición de concejal",
+     "El Alcalde no podrá nombrar como miembros de la Junta de Gobierno Local a personas que no ostenten la condición de concejales",
+     "Los miembros de la Junta de Gobierno Local no podrán asistir a las sesiones del Pleno e intervenir en los debates",
+     "Corresponde al Alcalde nombrar y separar libremente a los miembros de la Junta de Gobierno Local"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 4)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "La Junta de Gobierno Local responde políticamente ante:",
+    "opciones": [
+     "El Alcalde",
+     "La Junta de Gobierno Local",
+     "Los ciudadanos",
+     "El Pleno"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 5)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "Los municipios a los que resulte de aplicación el régimen de gran población y cuya población se reduzca por debajo del límite necesario para que ese régimen le resulte de aplicación:",
+    "opciones": [
+     "Pasarán a adoptar su estructura al régimen común",
+     "Deben solicitar la continuidad en el régimen especial",
+     "Ninguna respuesta es correcta",
+     "Continuarán rigiéndose por el mismo aun cuando su cifra oficial de población se reduzca posteriormente por debajo del límite establecido"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 6).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "Los titulares de los máximos órganos de dirección de los organismos autónomos y de las entidades públicas empresariales locales, tienen la consideración de órganos:",
+    "opciones": [
+     "Complementarios",
+     "Especializados",
+     "Superiores",
+     "Directivos"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 7)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿A cual de los siguientes municipios no les resulta de aplicación el régimen de municipios de gran población?",
+    "opciones": [
+     "A los municipios capitales de provincia cuya población sea superior a los 125.000 habitantes",
+     "A los municipios cuya población supere los 75.000 habitantes, que presenten circunstancias económicas, sociales, históricas o culturales especiales",
+     "A los municipios cuya población supere los 250.000 habitantes",
+     "A los municipios que sean capitales de provincia, capitales autonómicas o sedes de las instituciones autonómicas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 8)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿A qué órgano debe pertenecer un Concejal para poder ser nombrado Teniente de Alcalde, en los municipios de gran población?",
+    "opciones": [
+     "Al Pleno",
+     "A la Junta de Gobierno Local",
+     "A un Distrito",
+     "Las respuestas b) y c) son correctas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 9).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿A quién le corresponde acordar la incoación y la resolución del correspondiente expediente disciplinario contra miembros del órgano de reclamaciones económico-administrativas",
+    "opciones": [
+     "Al alcalde",
+     "Junta de Gobierno Local",
+     "Junta de Gobierno Local, dando cuenta al pleno",
+     "Al Pleno"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 10)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿A quién le corresponde determinar el número y régimen del personal eventual?",
+    "opciones": [
+     "Al alcalde",
+     "Junta de Gobierno Local con carácter delegable",
+     "Al pleno",
+     "A la junta de Gobierno Local, con carácter indelegable"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 11)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿A quién le corresponde el despido del personal laboral?",
+    "opciones": [
+     "Al alcalde",
+     "Junta de Gobierno Local",
+     "Junta de Gobierno Local, dando cuenta al pleno",
+     "A la junta de Gobierno Local, con carácter indelegable"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 12)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿A quién le corresponde el nombramiento del personal eventual?",
+    "opciones": [
+     "Al alcalde",
+     "Junta de Gobierno Local",
+     "Junta de Gobierno Local, dando cuenta al pleno",
+     "Al Pleno"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 13).",
+    "dudosa": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿A quien le corresponde, en un municipio de gran población, la expedición de las certificaciones de los actos que se acuerden en el Pleno?",
+    "opciones": [
+     "Al Alcalde",
+     "Al concejal de mayor edad",
+     "Al Secretario general del Pleno",
+     "Al Concejal designado por el Alcalde"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 14)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de las siguientes competencias está atribuida a las Comisiones del Pleno de un municipio de gran población?",
+    "opciones": [
+     "El estudio, informe o consulta de los asuntos que hayan de ser sometidos a la decisión del Pleno",
+     "Todas las respuestas son correctas",
+     "El seguimiento de la gestión del Alcalde y de su equipo de gobierno, sin perjuicio del superior control y fiscalización que, con carácter general, le corresponde al Pleno",
+     "Aquéllas que el Pleno les delegue"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 15).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de las siguientes competencias está atribuida al Alcalde de un municipio de gran población?",
+    "opciones": [
+     "La regulación del órgano para la resolución de las reclamaciones económico-administrativas",
+     "Establecer directrices generales de la acción de gobierno municipal y asegurar su continuidad",
+     "La división del municipio en distritos",
+     "Ninguna respuesta es correcta"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 16).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de las siguientes competencias está atribuida al Pleno del Ayuntamiento, en el régimen de municipios de gran población?",
+    "opciones": [
+     "Ejercer la superior dirección del personal al servicio de la Administración municipal",
+     "Establecer directrices generales de la acción de gobierno municipal y asegurar su continuidad",
+     "La aprobación y modificación de los reglamentos de naturaleza orgánica",
+     "La asistencia al concejal-secretario de la Junta de Gobierno Local"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 17)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de las siguientes competencias no está atribuida a la Junta de Gobierno Local?",
+    "opciones": [
+     "La aprobación del presupuesto",
+     "aprobación de los proyectos de ordenanzas y de los reglamentos",
+     "La concesión de cualquier tipo de licencia, salvo que la legislación sectorial la atribuya expresamente a otro órgano",
+     "El desarrollo de la gestión económica"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 18)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de las siguientes competencias no está atribuida al Pleno del Ayuntamiento, en el régimen de municipios de gran población?",
+    "opciones": [
+     "La determinación de los recursos propios de carácter tributario",
+     "Ordenar la publicación, ejecución y cumplimiento de los acuerdos de los órganos ejecutivos del ayuntamiento",
+     "La determinación de los niveles esenciales de la organización municipal",
+     "El planteamiento de conflictos de competencia a otras entidades locales y otras Administraciones públicas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 19)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de las siguientes funciones no es realizada por el Secretario general del Pleno de un municipio de gran población?",
+    "opciones": [
+     "La redacción y custodia de las actas, la supervisión y autorización de las mismas, con el visto bueno del Presidente del Pleno",
+     "La asistencia al Presidente del Pleno para asegurar la convocatoria de las sesiones, el orden en los debates y la correcta celebración de las votaciones, así como la colaboración en el normal desarrollo de los trabajos del Pleno y de las comisiones",
+     "La adopción, publicación y ejecución de los acuerdos plenarios",
+     "El asesoramiento legal al Pleno"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 20)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de las siguientes regulaciones tiene naturaleza orgánica en los municipios de gran población?",
+    "opciones": [
+     "La regulación del Consejo Social de la ciudad",
+     "Todas las respuestas son correctas",
+     "La regulación de los órganos complementarios",
+     "La regulación de la Comisión Especial de Sugerencias y Reclamaciones"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 21).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de los siguientes no forma parte de la Conferencia de Ciudades?",
+    "opciones": [
+     "Las Diputaciones",
+     "Los alcaldes de los municipios de gran población",
+     "Las Comunidades Autónomas",
+     "La Administración General del Estado"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 22)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál de los siguientes órganos es superior en la organización del Ayuntamiento de un municipio de gran población?",
+    "opciones": [
+     "El titular de la asesoría jurídica",
+     "Los coordinadores generales de cada área o concejalía",
+     "Los miembros de la Junta de Gobierno Local",
+     "El interventor general municipal"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 23)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál es el número máximo de Tenientes de Alcalde, en los municipios de gran población?",
+    "opciones": [
+     "No podrá exceder de un tercio del número legal de miembros del Pleno, además del Alcalde",
+     "No podrá exceder de dos cuartas partes del número legal de miembros del Pleno, además del Alcalde",
+     "No podrá exceder de un quinto del número legal de miembros del Pleno, además del Alcalde",
+     "No podrá exceder de dos terceras partes del número legal de miembros del Pleno, además del Alcalde"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 24).",
+    "dudosa": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Cuál es el órgano de máxima representación política de los ciudadanos en el gobierno municipal de los municipios de gran población?",
+    "opciones": [
+     "El Alcalde",
+     "La Junta de Gobierno Local",
+     "El Pleno",
+     "Los Distritos"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 25)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿En cuál de los siguientes casos es preceptivo el asesoramiento legal del Secretario general del Pleno?",
+    "opciones": [
+     "Cuando, en el ejercicio de la función de control y fiscalización de los órganos de gobierno, lo solicite el Presidente o la cuarta parte, al menos, de los Concejales",
+     "Cuando lo solicite una décima parte de sus miembros con antelación suficiente a la celebración de la sesión en que el asunto hubiere de tratarse",
+     "Cuando una norma así lo exija en las materias de la competencia del Alcalde",
+     "Siempre que se trate de asuntos sobre materias para las que se exija una mayoría no cualificada"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 26)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué carácter tienen las deliberaciones de la Junta de Gobierno Local?",
+    "opciones": [
+     "Secretas",
+     "Públicas",
+     "Privadas",
+     "Reservadas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 27)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué órgano debe adoptar la iniciativa para que se aplique a un municipio, que es sede del Consejo de Gobierno, el régimen de municipios de gran población?",
+    "opciones": [
+     "El Parlamento autonómico",
+     "El Senado",
+     "El Ayuntamiento respectivo",
+     "El Consejo de Ministros"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 28)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué órgano debe autorizar que a un municipio, sede del Consejo de Gobierno autonómico, se le aplique el régimen de municipios de gran población?",
+    "opciones": [
+     "El Alcalde",
+     "El Parlamento autonómico",
+     "El Consejo de Gobierno",
+     "El Pleno del Ayuntamiento respectivo"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 29)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué órgano debe emitir informes en materia de desarrollo económico local en los municipios de gran población?",
+    "opciones": [
+     "Los Distritos",
+     "El Asesor jurídico",
+     "La Junta de Gobierno Local",
+     "El Consejo Social de la Ciudad"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 30)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué órgano debe nombrar al asesor jurídico del Alcalde?",
+    "opciones": [
+     "El Pleno",
+     "La Junta de Gobierno Local",
+     "Ninguna respuesta es correcta",
+     "El Alcalde"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 31).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué órgano puede crear distritos en un municipio de gran población?",
+    "opciones": [
+     "Los Tenientes de Alcalde",
+     "El Pleno",
+     "La Junta de Gobierno Local",
+     "El Alcalde"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 32)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Qué título de la Ley 7/1985, de 2 de abril, regula el régimen de organización de los municipios de gran población?",
+    "opciones": [
+     "El Título VI",
+     "El Título IX",
+     "El Título VIII",
+     "El Título X"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 33)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quedan sometidos al régimen de incompatibilidades establecido en la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones públicas?",
+    "opciones": [
+     "Los funcionarios de las corporaciones locales",
+     "Los órganos superiores",
+     "Los órgano directivos",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 34).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién aprueba la retribución de los miembros de la Junta de Gobierno Local?",
+    "opciones": [
+     "Al alcalde",
+     "Junta de Gobierno Local",
+     "Junta de Gobierno Local, dando cuenta al pleno",
+     "Al Pleno"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 35)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién aprueba la retribución del secretario del Pleno?",
+    "opciones": [
+     "El alcalde",
+     "Junta de Gobierno Local",
+     "Junta de Gobierno Local, dando cuenta al pleno",
+     "El Pleno"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 36)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién debe presidir un distrito?",
+    "opciones": [
+     "Un vecino del distrito",
+     "Un concejal",
+     "Un Teniente de Alcalde",
+     "El Alcalde"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 37)."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "¿Quién designa a los miembros de las Comisiones del Pleno de un municipio de gran población?",
+    "opciones": [
+     "Los Grupos políticos",
+     "El Pleno",
+     "La Junta de Gobierno Local",
+     "El Alcalde"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 38)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Consiste en la apreciación discrecional por el órgano competente de la idoneidad de los candidatos en relación con los requisitos exigidos para el desempeño del puesto:",
+    "opciones": [
+     "El concurso",
+     "La oposición",
+     "El concurso-oposición",
+     "La libre designación"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 1)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Consistirá en la valoración de los méritos y capacidades y, en su caso, aptitudes de los candidatos por órganos colegiados de carácter técnico:",
+    "opciones": [
+     "El concurso",
+     "La oposición",
+     "El concurso-oposición",
+     "La libre designación"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 2)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El tiempo que el funcionario de carrera permanezca en situación de servicios especiales:",
+    "opciones": [
+     "Se le computará a efectos de ascensos y reconocimiento de trienios, pero no de promoción interna y derechos en el régimen de Seguridad Social que le sea de aplicación",
+     "No se le computará a efectos de ascensos, reconocimiento de trienios, pero sí de promoción interna y derechos en el régimen de Seguridad Social que le sea de aplicación",
+     "No se le computará a efectos de ascensos, reconocimiento de trienios, promoción interna y derechos en el régimen de Seguridad Social que le sea de aplicación",
+     "Se le computará a efectos de ascensos, reconocimiento de trienios, promoción interna y derechos en el régimen de Seguridad Social que le sea de aplicación"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 3)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "En todo caso, la ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo:",
+    "opciones": [
+     "Improrrogable de tres años",
+     "Prorrogable de dos años",
+     "Improrrogable de dos años",
+     "Prorrogable de tres años"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 4)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo improrrogable de:",
+    "opciones": [
+     "1 año",
+     "2 años",
+     "3 años",
+     "4 años"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 5)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La Oferta de empleo público o instrumento similar:",
+    "opciones": [
+     "Se aprobará anualmente por los órganos de Gobierno de las Administraciones Públicas y deberá ser publicada en el Boletín Oficial del Estado y en el Diario oficial correspondiente",
+     "Se aprobará anualmente por la asamblea legislativa de las Administraciones Públicas y deberá ser publicada en el Diario oficial correspondiente",
+     "Se aprobará anualmente por la asamblea legislativa de las Administraciones Públicas y deberá ser publicada en el Boletín Oficial del Estado y en el Diario oficial correspondiente",
+     "Se aprobará anualmente por los órganos de Gobierno de las Administraciones Públicas y deberá ser publicada en el Diario oficial correspondiente"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 6)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La provisión de puestos de trabajo en cada Administración Pública se llevará a cabo por los procedimientos de:",
+    "opciones": [
+     "Oposición y concurso",
+     "Concurso y libre designación",
+     "Oposición y concurso-oposición",
+     "Oposición, concurso y concurso-oposición"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 7)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las Administraciones Públicas proveerán los puestos de trabajo mediante procedimientos basados en los principios de:",
+    "opciones": [
+     "Mérito y capacidad",
+     "Igualdad, mérito y capacidad",
+     "Mérito, capacidad y publicidad",
+     "Igualdad, mérito, capacidad y publicidad"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 8)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los cuerpos y escalas de funcionarios se crean, modifican y suprimen por:",
+    "opciones": [
+     "Ley de las Cortes Generales",
+     "Ley de las Asambleas Legislativas de las Comunidades Autónomas",
+     "Decreto-Ley",
+     "a y b son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 9).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los cuerpos y escalas se clasifican, de acuerdo con la titulación exigida para el acceso a los mismos, en los siguientes grupos:",
+    "opciones": [
+     "A, B, C, D y E",
+     "A1, A2, B, y C",
+     "A1, A2, B, C1 y C2",
+     "A1, A2, B1, B2, C1 y C2"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 10).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios de carrera que, en virtud de los procesos de transferencias o por los procedimientos de provisión de puestos de trabajo, obtengan destino en una Administración Pública distinta, serán declarados en la situación de:",
+    "opciones": [
+     "Excedencia",
+     "Servicio en otras Administraciones Públicas",
+     "Servicios especiales",
+     "Suspensión de funciones"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 11)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios de carrera se hallarán en alguna de las siguientes situaciones:",
+    "opciones": [
+     "Servicio activo",
+     "Servicios especiales",
+     "Servicio en otras Administraciones Públicas",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 12).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios de carrera serán declarados en situación de servicios especiales (señala la incorrecta):",
+    "opciones": [
+     "Cuando sean designados miembros del Gobierno o de los órganos de gobierno de las comunidades autónomas",
+     "Cuando sean autorizados para realizar una misión por periodo determinado superior a tres meses en organismos internacionales, gobiernos o entidades públicas extranjeras o en programas de cooperación internacional",
+     "Cuando sean nombrados para desempeñar puestos o cargos en organismos públicos o entidades, dependientes o vinculados a las Administraciones Públicas que estén asimilados en su rango administrativo a altos cargos",
+     "Cuando sean adscritos a los servicios del Tribunal Constitucional o del Defensor del Pueblo o destinados al Tribunal de Cuentas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 13)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios de carrera serán declarados en situación de servicios especiales (señala la incorrecta): (otra versión)",
+    "opciones": [
+     "Cuando accedan a la condición de Diputado o Senador de las Cortes Generales o miembros de las asambleas legislativas de las comunidades autónomas si no perciben retribuciones periódicas por la realización de la función",
+     "Cuando se desempeñen cargos electivos retribuidos y de dedicación exclusiva en las Asambleas de las ciudades de Ceuta y Melilla y en las entidades locales",
+     "Cuando sean designados para formar parte del Consejo General del Poder Judicial o de los consejos de justicia de las comunidades autónomas",
+     "Cuando sean elegidos o designados para formar parte de los Órganos Constitucionales o de los órganos estatutarios de las comunidades autónomas u otros cuya elección corresponda al Congreso de los Diputados, al Senado o a las asambleas legislativas de las comunidades autónomas"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 14)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios de carrera serán declarados en situación de servicios especiales (señala la incorrecta): (otra versión)",
+    "opciones": [
+     "Cuando sean designados como personal eventual por ocupar puestos de trabajo con funciones expresamente calificadas como de confianza o asesoramiento político y no opten por permanecer en la situación de servicio activo",
+     "Cuando adquieran la condición de funcionarios al servicio de organizaciones internacionales",
+     "Cuando sean designados asesores de los grupos parlamentarios de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas",
+     "Cuando sean activados como reservistas forzosos para prestar servicios en las Fuerzas Armadas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 15)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Para el acceso a los cuerpos o escalas del Grupo B se exigirá estar en posesión de:",
+    "opciones": [
+     "Título universitario de Grado",
+     "Título de Técnico Superior",
+     "Título de bachiller o técnico",
+     "Título de graduado en educación secundaria obligatoria"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 16)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Para el acceso a los cuerpos o escalas del Grupo C2 se exigirá estar en posesión de:",
+    "opciones": [
+     "Título universitario de Grado",
+     "Título de Técnico Superior",
+     "Título de bachiller o técnico",
+     "Título de graduado en educación secundaria obligatoria"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 17)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Quienes se encuentren en situación de servicios especiales percibirán:",
+    "opciones": [
+     "Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin derecho a percibir los trienios que tengan reconocidos en cada momento",
+     "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento",
+     "Las retribuciones que les correspondan como funcionarios de carrera y no las del puesto o cargo que desempeñen, sin perjuicio del derecho a percibir los trienios que tengan reconocidos en cada momento",
+     "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin derecho a percibir los trienios que tengan reconocidos en cada momento"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 18)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Quienes, conforme a la normativa de función pública dictada en desarrollo del presente Estatuto, presten servicios en su condición de funcionarios públicos cualquiera que sea la Administración u organismo público o entidad en el que se encuentren destinados y no les corresponda quedar en otra situación, se hallarán en situación de:",
+    "opciones": [
+     "Excedencia",
+     "Servicio activo",
+     "Servicios especiales",
+     "Suspensión de funciones"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 19)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Respecto al concurso no es correcto:",
+    "opciones": [
+     "Consistirá en la valoración de los méritos y capacidades y, en su caso, aptitudes de los candidatos por órganos colegiados de carácter técnico",
+     "Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto establecerán el plazo máximo de ocupación de los puestos obtenidos por concurso para poder participar en otros concursos de provisión de puestos de trabajo",
+     "En el caso de supresión o remoción de los puestos obtenidos por concurso se deberá asignar un puesto de trabajo conforme al sistema de carrera profesional propio de cada Administración Pública y con las garantías inherentes de dicho sistema",
+     "La composición de los órganos que valoren los méritos y capacidades de los candidatos, responderá al principio de profesionalidad y especialización de sus miembros"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 20)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El tiempo de permanencia en excedencia por cuidado de familiares:",
+    "opciones": [
+     "Será computable a efectos de trienios, carrera y derechos en el régimen de Seguridad Social que sea de aplicación",
+     "No devengarán retribuciones, ni les será computable el tiempo que permanezcan en tal situación a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación",
+     "Devengarán retribuciones, pero no les será computable el tiempo que permanezcan en tal situación a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 1).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "En la excedencia por cuidado de familiares, el puesto de trabajo desempeñado se reservará:",
+    "opciones": [
+     "Al menos, durante dos años. Transcurrido este periodo, dicha reserva lo será a un puesto en la misma localidad y de igual retribución",
+     "Al menos, durante tres años. Transcurrido este periodo, dicha reserva lo será a un puesto en distinta localidad y de igual retribución",
+     "Al menos, durante dos años. Transcurrido este periodo, dicha reserva lo será a un puesto en distinta localidad y de igual retribución",
+     "Al menos, durante tres años. Transcurrido este periodo, dicha reserva lo será a un puesto en la misma localidad y de igual retribución"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 2)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La excedencia de los funcionarios de carrera podrá adoptar las siguientes modalidades (señala la incorrecta):",
+    "opciones": [
+     "Excedencia voluntaria por interés particular",
+     "Excedencia voluntaria por agrupación familiar",
+     "Excedencia por razón de violencia de género",
+     "Excedencia forzosa"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 3)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las funcionarias víctimas de violencia de género en excedencia:",
+    "opciones": [
+     "Durante los 6 primeros meses tendrán derecho a la reserva del puesto de trabajo que desempeñaran, sin que sea computable dicho período a efectos de antigüedad, carrera y derechos del régimen de Seguridad Social que sea de aplicación",
+     "Durante los 3 primeros meses tendrán derecho a la reserva del puesto de trabajo que desempeñaran, siendo computable dicho período a efectos de antigüedad, carrera y derechos del régimen de Seguridad Social que sea de aplicación",
+     "Durante los 6 primeros meses tendrán derecho a la reserva del puesto de trabajo que desempeñaran, siendo computable dicho período a efectos de antigüedad, carrera y derechos del régimen de Seguridad Social que sea de aplicación",
+     "Durante los 3 primeros meses tendrán derecho a la reserva del puesto de trabajo que desempeñaran, sin que sea computable dicho período a efectos de antigüedad, carrera y derechos del régimen de Seguridad Social que sea de aplicación"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 4)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las funcionarias víctimas de violencia de género en excedencia: (otra versión)",
+    "opciones": [
+     "Durante los dos primeros meses tendrán derecho a percibir las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo",
+     "Durante los tres primeros meses tendrán derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo",
+     "Durante los dos primeros meses tendrán derecho a percibir las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo",
+     "Durante los tres primeros meses tendrán derecho a percibir las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 5)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las funcionarias víctimas de violencia de género, para hacer efectiva su protección o su derecho a la asistencia social integral, tendrán derecho a solicitar la situación de excedencia:",
+    "opciones": [
+     "Sin tener que haber prestado un tiempo mínimo de servicios previos y permanenciendo un mínimo de 1 año en dicha situación",
+     "Habiendo prestado un tiempo mínimo de 2 años de servicios previos y sin que sea exigible plazo de permanencia en la misma",
+     "Habiendo prestado un tiempo mínimo de 2 años de servicios previos y permanenciendo un mínimo de 1 año en dicha situación",
+     "Sin tener que haber prestado un tiempo mínimo de servicios previos y sin que sea exigible plazo de permanencia en la misma"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 6)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las situaciones del personal laboral se regirán por:",
+    "opciones": [
+     "El Estatuto de los Trabajadores",
+     "Los Convenios Colectivos que les sean de aplicación",
+     "El Estatuto Básico del Empleado Público",
+     "a y b son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 7).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios de carrera para atender al cuidado de un familiar que se encuentre a su cargo, hasta el segundo grado inclusive de consanguinidad o afinidad que por razones de edad, accidente, enfermedad o discapacidad no pueda valerse por sí mismo y no desempeñe actividad retribuida tendrán derecho a un período de excedencia de duración:",
+    "opciones": [
+     "No superior a 1 año",
+     "No superior a 2 años",
+     "No inferior a 3 años",
+     "No superior a 3 años"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 8)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios de carrera podrán obtener la excedencia voluntaria por interés particular cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un:",
+    "opciones": [
+     "Periodo mínimo de 2 años inmediatamente anteriores",
+     "Periodo mínimo de 3 años inmediatamente anteriores",
+     "Periodo mínimo de 5 años inmediatamente anteriores",
+     "Periodo mínimo de 10 años inmediatamente anteriores"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 9)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Podrá concederse la excedencia voluntaria por agrupación familiar a los funcionarios cuyo cónyuge resida en otra localidad por haber obtenido y estar desempeñando un puesto de trabajo de carácter definitivo como funcionario de carrera o como laboral fijo en cualquiera de las Administraciones Públicas:",
+    "opciones": [
+     "Cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante el año inmediatamente anterior",
+     "Cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de dos años inmediatamente anteriores",
+     "Cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de cinco años inmediatamente anteriores",
+     "Sin el requisito de haber prestado servicios efectivos en cualquiera de las Administraciones Públicas durante el periodo establecido"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 10)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Quienes se encuentren en situación de excedencia por interés particular:",
+    "opciones": [
+     "Devengarán retribuciones y les será computable el tiempo que permanezcan en tal situación a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación",
+     "No devengarán retribuciones, ni les será computable el tiempo que permanezcan en tal situación a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación",
+     "Devengarán retribuciones, pero no les será computable el tiempo que permanezcan en tal situación a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación",
+     "No devengarán retribuciones, pero les será computable el tiempo que permanezcan en tal situación a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 11)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Respecto a la excedencia voluntaria por interés particular:",
+    "opciones": [
+     "Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto podrán establecer una duración mayor del periodo de prestación de servicios exigido para que el funcionario de carrera pueda solicitar la excedencia",
+     "Su concesión quedará subordinada a las necesidades del servicio debidamente motivadas",
+     "Podrá declararse cuando al funcionario público se le instruya expediente disciplinario",
+     "Procederá declararla de oficio cuando finalizada la causa que determinó el pase a una situación distinta a la de servicio activo, se incumpla la obligación de solicitar el reingreso al servicio activo en el plazo de 10 días"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 12)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Respecto a la suspensión de funciones:",
+    "opciones": [
+     "El funcionario declarado en la situación de suspensión quedará privado durante el tiempo de permanencia en la misma del ejercicio de sus funciones y de todos los derechos inherentes a la condición",
+     "La suspensión determinará la pérdida del puesto de trabajo cuando exceda de seis años",
+     "La suspensión no podrá imponerse en virtud de sanción disciplinaria",
+     "La suspensión firme por sanción disciplinaria no podrá exceder de seis meses"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 13)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Cuando de la instrucción de un procedimiento disciplinario resulte la existencia de indicios fundados de criminalidad, se suspenderá su tramitación poniéndolo en conocimiento de:",
+    "opciones": [
+     "El Ministerio Fiscal",
+     "Los Tribunales",
+     "La Administración",
+     "Su superior"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 1)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El funcionario suspenso provisional tendrá derecho a percibir durante la suspensión:",
+    "opciones": [
+     "Únicamente las retribuciones básicas",
+     "Únicamente las prestaciones familiares por hijo a cargo",
+     "Las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo",
+     "Las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 2)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El plazo de prescripción de las sanciones comenzará a contarse desde:",
+    "opciones": [
+     "Que la falta se hubiera cometido",
+     "La firmeza de la resolución sancionadora",
+     "El día siguiente a la firmeza de la resolución sancionadora",
+     "Que la falta se hubiera cometido o desde que se tenga conocimiento de la misma"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 3)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Es falta muy grave:",
+    "opciones": [
+     "El abandono del servicio, así como no hacerse cargo voluntariamente de las tareas o funciones que tienen encomendadas",
+     "El notorio incumplimiento de las funciones esenciales inherentes al puesto de trabajo o funciones encomendadas",
+     "La obstaculización al ejercicio de las libertades públicas y derechos sindicales",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 4).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Incurrirán en responsabilidad los funcionarios públicos o personal laboral que encubrieren:",
+    "opciones": [
+     "Las faltas consumadas graves, cuando de dichos actos se derive daño grave para la Administración o los ciudadanos",
+     "Las faltas consumadas muy graves, cuando de dichos actos se derive daño grave para la Administración o los ciudadanos",
+     "Las faltas consumadas muy graves o graves, cuando de dichos actos se derive daño grave para la Administración o los ciudadanos",
+     "Las faltas consumadas muy graves o graves, cuando de dichos actos se derive daño muy grave para la Administración o los ciudadanos"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 5)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La potestad disciplinaria se ejercerá de acuerdo con los siguientes principios (señala la incorrecta):",
+    "opciones": [
+     "Principio de legalidad y tipicidad de las faltas y sanciones",
+     "Principio de retroactividad de las disposiciones sancionadoras no favorables y de irretroactividad de las favorables al presunto infractor",
+     "Principio de proporcionalidad, aplicable tanto a la clasificación de las infracciones y sanciones como a su aplicación",
+     "Principio de culpabilidad y principio de presunción de inocencia"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 6)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La suspensión provisional como medida cautelar en la tramitación de un expediente disciplinario, salvo en caso de paralización del procedimiento imputable al interesado, no podrá exceder de:",
+    "opciones": [
+     "6 meses",
+     "1 año",
+     "2 años",
+     "6 años"
+    ],
+    "correcta": 0,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 7)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las faltas disciplinarias pueden ser:",
+    "opciones": [
+     "Muy graves y graves",
+     "Graves y leves",
+     "Muy graves y leves",
+     "Muy graves, graves y leves"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 8)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las faltas graves serán establecidas por ley de las Cortes Generales o de la asamblea legislativa de la correspondiente comunidad autónoma o por los convenios colectivos en el caso de personal laboral, atendiendo a las siguientes circunstancias (señala la incorrecta):",
+    "opciones": [
+     "El grado en que se haya vulnerado la legalidad",
+     "La gravedad de los daños causados al interés público, patrimonio o bienes de la Administración o de los ciudadanos",
+     "La reiteración o reincidencia",
+     "El descrédito para la imagen pública de la Administración"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 9)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las infracciones graves prescribirán:",
+    "opciones": [
+     "A los 3 años",
+     "A los 2 años",
+     "Al año",
+     "A los 6 meses"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 10)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las sanciones impuestas por faltas leves prescribirán:",
+    "opciones": [
+     "A los 3 años",
+     "A los 2 años",
+     "Al año",
+     "A los 6 meses"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 11)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "No podrá imponerse sanción por la comisión de:",
+    "opciones": [
+     "Faltas muy graves sino mediante el procedimiento previamente establecido",
+     "Faltas graves sino mediante el procedimiento previamente establecido",
+     "Faltas muy graves o graves sino mediante el procedimiento previamente establecido",
+     "Faltas leves sino mediante el procedimiento previamente establecido"
+    ],
+    "correcta": 2,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 12)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Respecto a la suspensión provisional no es correcto:",
+    "opciones": [
+     "Cuando la suspensión provisional se eleve a definitiva, el funcionario deberá devolver lo percibido durante el tiempo de duración de aquélla",
+     "Si la suspensión provisional no llegara a convertirse en sanción definitiva, la Administración deberá restituir al funcionario la diferencia entre los haberes realmente percibidos y los que hubiera debido percibir",
+     "El tiempo de permanencia en suspensión provisional será de abono para el cumplimiento de la suspensión firme",
+     "Cuando la suspensión provisional sea declarada firme, el tiempo de duración de la misma se computará como de servicio activo"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 13)."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Respecto a la suspensión provisional:",
+    "opciones": [
+     "No podrá acordarse durante la tramitación de un procedimiento judicial",
+     "Se mantendrá por el tiempo a que se extienda la prisión provisional",
+     "Si excediera de 6 meses supondrá pérdida del puesto de trabajo",
+     "Todas son correctas"
+    ],
+    "correcta": 1,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 14).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Respecto al procedimiento disciplinario:",
+    "opciones": [
+     "El procedimiento disciplinario que se establezca en el desarrollo de este Estatuto se estructurará atendiendo a los principios de eficacia, celeridad y economía procesal, con pleno respeto a los derechos y garantías de defensa del presunto responsable",
+     "En el procedimiento disciplinario quedará establecida la debida separación entre la fase instructora y la sancionadora, encomendándose a órganos distintos",
+     "Cuando así esté previsto en las normas que regulen los procedimientos sancionadores, se podrá adoptar mediante resolución motivada medidas de carácter provisional que aseguren la eficacia de la resolución final que pudiera recaer",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 15).",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Se llevará a cabo por procedimiento sumario con audiencia al interesado la imposición de sanciones por:",
+    "opciones": [
+     "Faltas muy graves y graves",
+     "Faltas muy graves",
+     "Faltas graves y leves",
+     "Faltas leves"
+    ],
+    "correcta": 3,
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 16)."
+   }
+  ],
+  "id": "52-tests-municipio-tema2"
  }
 ];
