@@ -902,7 +902,7 @@ window.LOTES_BASE = [
      "10 días hábiles",
      "5 días laborables"
     ],
-    "pregunta": "El convenio concede por matrimonio o pareja de hecho un permiso de:"
+    "pregunta": "Según el convenio colectivo del personal laboral del Ayuntamiento de Córdoba (2026-2029), el permiso por matrimonio o pareja de hecho es de:"
    },
    {
     "categoria": "Tema 3: Convenio colectivo",
@@ -927,6 +927,18 @@ window.LOTES_BASE = [
      "15 minutos diarios, con un máximo de 5 veces al mes"
     ],
     "pregunta": "La tolerancia de entrada del Anexo VI del convenio permite llegar tarde hasta:"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el TREBEP (artículo 48), el permiso por matrimonio o unión de hecho es de:",
+    "opciones": [
+     "Cinco días",
+     "Diez días",
+     "Quince días",
+     "Veinte días"
+    ],
+    "correcta": 2,
+    "explicacion": "El TREBEP fija quince días por matrimonio o unión de hecho. Ojo: el convenio del personal laboral del Ayuntamiento de Córdoba 2026-2029 lo mejora a 20 días naturales (art. 49.1)."
    }
   ],
   "titulo": "Tema 3: Convenio colectivo",
@@ -9103,5 +9115,1453 @@ window.LOTES_BASE = [
    }
   ],
   "id": "52-tests-municipio-tema2"
+ },
+ {
+  "titulo": "Más preguntas: atención, máquinas y correspondencia",
+  "fecha": "2026-11-30",
+  "orden": 233,
+  "preguntas": [
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Son elementos básicos de la comunicación: emisor, receptor, mensaje, canal y:",
+    "opciones": [
+     "código (y contexto)",
+     "sanción",
+     "plazo",
+     "registro"
+    ],
+    "correcta": 0,
+    "explicacion": "Además de emisor, receptor, mensaje y canal, intervienen el código compartido y el contexto."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La respuesta del receptor que permite comprobar si el mensaje se ha entendido se llama:",
+    "opciones": [
+     "ruido",
+     "retroalimentación (feedback)",
+     "canal",
+     "código"
+    ],
+    "correcta": 1,
+    "explicacion": "El feedback o retroalimentación cierra el ciclo de la comunicación."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cualquier factor que dificulta o distorsiona la transmisión de un mensaje se llama:",
+    "opciones": [
+     "feedback",
+     "canal",
+     "ruido o barrera de la comunicación",
+     "mensaje"
+    ],
+    "correcta": 2,
+    "explicacion": "El ruido puede ser físico (ambiente), psicológico (prejuicios) o semántico (lenguaje técnico)."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El tono, el volumen y el ritmo de la voz forman parte de la comunicación:",
+    "opciones": [
+     "exclusivamente escrita",
+     "exclusivamente gestual",
+     "institucional",
+     "paraverbal"
+    ],
+    "correcta": 3,
+    "explicacion": "Lo paraverbal es cómo se dice (tono, volumen, ritmo), no lo que se dice."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Ponerse en el lugar de la otra persona para comprender lo que siente se llama:",
+    "opciones": [
+     "empatía",
+     "apatía",
+     "antipatía",
+     "asertividad"
+    ],
+    "correcta": 0,
+    "explicacion": "La empatía es una de las claves de una buena atención al público."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El estilo de comunicación que defiende los propios derechos con respeto hacia los demás es el:",
+    "opciones": [
+     "pasivo",
+     "asertivo",
+     "agresivo",
+     "evasivo"
+    ],
+    "correcta": 1,
+    "explicacion": "La asertividad equilibra firmeza y respeto."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El estilo de comunicación que no expresa lo que se piensa por miedo al conflicto es el:",
+    "opciones": [
+     "asertivo",
+     "agresivo",
+     "pasivo",
+     "empático"
+    ],
+    "correcta": 2,
+    "explicacion": "La persona pasiva evita expresar sus opiniones o necesidades."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Para obtener información amplia de un ciudadano conviene formular preguntas:",
+    "opciones": [
+     "cerradas",
+     "retóricas",
+     "de sí o no",
+     "abiertas"
+    ],
+    "correcta": 3,
+    "explicacion": "Las preguntas abiertas (¿qué…?, ¿cómo…?) invitan a explicarse."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Una pregunta cerrada es aquella que se responde normalmente con:",
+    "opciones": [
+     "un sí o un no",
+     "un relato largo",
+     "una opinión extensa",
+     "una descripción detallada"
+    ],
+    "correcta": 0,
+    "explicacion": "Sirven para confirmar datos concretos."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Parafrasear al interlocutor consiste en:",
+    "opciones": [
+     "interrumpirle para corregirle",
+     "repetir con nuestras palabras lo que hemos entendido para confirmarlo",
+     "repetir literalmente sin atender",
+     "cambiar de tema"
+    ],
+    "correcta": 1,
+    "explicacion": "Es una técnica de la escucha activa."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Mantener los brazos cruzados mientras se atiende a una persona suele interpretarse como:",
+    "opciones": [
+     "una muestra de interés",
+     "una actitud de cordialidad",
+     "una actitud cerrada o defensiva",
+     "una señal de empatía"
+    ],
+    "correcta": 2,
+    "explicacion": "La postura corporal comunica aunque no hablemos."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Al atender a una persona sorda que lee los labios, conviene:",
+    "opciones": [
+     "gritar",
+     "hablar de espaldas",
+     "hablar muy rápido",
+     "hablar de frente, vocalizar con naturalidad y sin gritar"
+    ],
+    "correcta": 3,
+    "explicacion": "Gritar o exagerar deforma los labios y dificulta la lectura labial."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Un sistema que ayuda a oír mejor a personas con audífono en ventanillas y salas es:",
+    "opciones": [
+     "el bucle de inducción magnética",
+     "el megáfono",
+     "la alarma sonora",
+     "el timbre"
+    ],
+    "correcta": 0,
+    "explicacion": "El bucle magnético envía el sonido directamente al audífono."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El sistema de lectura y escritura táctil para personas ciegas es:",
+    "opciones": [
+     "el morse",
+     "el braille",
+     "la lengua de signos",
+     "la lectura fácil"
+    ],
+    "correcta": 1,
+    "explicacion": "El braille se basa en puntos en relieve."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La lectura fácil es:",
+    "opciones": [
+     "un sistema de lectura táctil",
+     "la lengua de signos",
+     "una adaptación de textos con lenguaje sencillo para facilitar su comprensión",
+     "una técnica de lectura rápida"
+    ],
+    "correcta": 2,
+    "explicacion": "Ayuda a personas con dificultades de comprensión lectora."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Al atender a una persona usuaria de silla de ruedas, conviene:",
+    "opciones": [
+     "hablar solo con su acompañante",
+     "empujar la silla sin avisar",
+     "apoyarse en la silla",
+     "situarse a su altura, sin apoyarse en la silla"
+    ],
+    "correcta": 3,
+    "explicacion": "La silla forma parte del espacio personal de la persona."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Si ve a una persona ciega que parece necesitar ayuda, lo correcto es:",
+    "opciones": [
+     "identificarse, preguntarle si necesita ayuda y ofrecerle el brazo si lo desea",
+     "cogerla del brazo y tirar",
+     "gritarle para que oiga",
+     "alejarse sin decir nada"
+    ],
+    "correcta": 0,
+    "explicacion": "Primero se pregunta; nunca se actúa sin su consentimiento."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Al atender a una persona con discapacidad intelectual conviene:",
+    "opciones": [
+     "hablar solo con su acompañante",
+     "usar un lenguaje sencillo y frases cortas, y dirigirse a ella directamente",
+     "hablarle como a un niño",
+     "apresurar la gestión"
+    ],
+    "correcta": 1,
+    "explicacion": "Se le trata con respeto y paciencia."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Para referirse a quien tiene una limitación funcional, el término adecuado es:",
+    "opciones": [
+     "minusválido",
+     "inválido",
+     "persona con discapacidad",
+     "deficiente"
+    ],
+    "correcta": 2,
+    "explicacion": "Se debe poner a la persona primero."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el art. 13 de la Ley 39/2015, las personas tienen derecho a ser asistidas por las Administraciones en el uso de:",
+    "opciones": [
+     "los vehículos oficiales",
+     "los medios de comunicación",
+     "las instalaciones deportivas",
+     "los medios electrónicos en sus relaciones con ellas"
+    ],
+    "correcta": 3,
+    "explicacion": "Art. 13.b Ley 39/2015."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según la Ley 39/2015, el interesado en un procedimiento tiene derecho a conocer, en cualquier momento:",
+    "opciones": [
+     "el estado de la tramitación",
+     "los datos personales de otros interesados",
+     "las notas internas privadas del personal",
+     "el sueldo del funcionario que tramita"
+    ],
+    "correcta": 0,
+    "explicacion": "Art. 53.1.a Ley 39/2015."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según la Ley 39/2015, el interesado tiene derecho a identificar:",
+    "opciones": [
+     "al ciudadano que denunció",
+     "a las autoridades y al personal bajo cuya responsabilidad se tramita su procedimiento",
+     "a los candidatos de otras convocatorias",
+     "a todos los empleados del edificio"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 53.1.b Ley 39/2015."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las oficinas de asistencia en materia de registros sirven, entre otras funciones, para:",
+    "opciones": [
+     "expedir el DNI",
+     "cobrar los impuestos",
+     "presentar documentos y recibir ayuda en el uso de medios electrónicos",
+     "conceder licencias de obra"
+    ],
+    "correcta": 2,
+    "explicacion": "Arts. 12 y 16 Ley 39/2015."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En una solicitud de acceso a la información pública (Ley 19/2013), el solicitante:",
+    "opciones": [
+     "debe justificar un interés legítimo",
+     "debe acreditar ser interesado en un procedimiento",
+     "debe pagar siempre una tasa",
+     "no está obligado a motivar su solicitud"
+    ],
+    "correcta": 3,
+    "explicacion": "Art. 17.3 Ley 19/2013."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El plazo máximo para resolver y notificar una solicitud de acceso a la información pública es de:",
+    "opciones": [
+     "un mes desde su recepción por el órgano competente (ampliable otro mes)",
+     "diez días",
+     "tres meses",
+     "seis meses"
+    ],
+    "correcta": 0,
+    "explicacion": "Art. 20.1 Ley 19/2013."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Los datos personales de otros ciudadanos que se conozcan al atender al público:",
+    "opciones": [
+     "pueden darse a quien los pida",
+     "no deben revelarse ni dejarse a la vista",
+     "pueden comentarse con cualquiera",
+     "pueden publicarse en el tablón"
+    ],
+    "correcta": 1,
+    "explicacion": "Deber de confidencialidad (LOPDGDD, art. 5)."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La normativa europea de protección de datos personales es el:",
+    "opciones": [
+     "Reglamento (UE) 1215/2012",
+     "Reglamento (UE) 910/2014",
+     "Reglamento (UE) 2016/679 (RGPD)",
+     "Reglamento (UE) 1169/2011"
+    ],
+    "correcta": 2,
+    "explicacion": "El RGPD es aplicable desde mayo de 2018."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La ley orgánica española vigente de protección de datos y garantía de los derechos digitales es la:",
+    "opciones": [
+     "Ley Orgánica 15/1999",
+     "Ley Orgánica 1/2004",
+     "Ley Orgánica 3/2007",
+     "Ley Orgánica 3/2018"
+    ],
+    "correcta": 3,
+    "explicacion": "La LO 3/2018 (LOPDGDD) sustituyó a la LO 15/1999."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Al terminar una llamada telefónica, lo correcto es:",
+    "opciones": [
+     "despedirse cordialmente y dejar que cuelgue primero el interlocutor",
+     "colgar de inmediato",
+     "cortar sin despedirse",
+     "colgar sin esperar a que termine"
+    ],
+    "correcta": 0,
+    "explicacion": "La despedida cuida la imagen del servicio."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Si un ciudadano llama a un departamento que no es el suyo, se debe:",
+    "opciones": [
+     "colgar",
+     "orientarle e indicarle el departamento correcto o transferir la llamada",
+     "decirle que no es asunto nuestro",
+     "dejarle en espera sin explicación"
+    ],
+    "correcta": 1,
+    "explicacion": "Siempre se le ayuda a llegar a donde debe."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Para tomar un recado telefónico de un compañero ausente, lo imprescindible es anotar:",
+    "opciones": [
+     "solo el nombre",
+     "solo la hora",
+     "nombre de quien llama, teléfono de contacto, motivo, fecha y hora",
+     "el nombre de la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "El recado debe permitir devolver la llamada."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Si no se entiende lo que dice el interlocutor por teléfono, lo adecuado es:",
+    "opciones": [
+     "responder cualquier cosa",
+     "colgar",
+     "hablarle más alto con tono molesto",
+     "pedirle amablemente que lo repita"
+    ],
+    "correcta": 3,
+    "explicacion": "Es mejor confirmar que suponer."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Al recibir a un ciudadano en el mostrador, lo primero es:",
+    "opciones": [
+     "saludarle, mirarle y ofrecerle ayuda",
+     "terminar sin mirarle lo que se está haciendo",
+     "pedirle que espere sin decir nada",
+     "preguntarle por qué ha venido"
+    ],
+    "correcta": 0,
+    "explicacion": "El primer contacto marca la imagen del servicio."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Atender el móvil o conversar con compañeros mientras se atiende a un ciudadano es:",
+    "opciones": [
+     "aceptable si es breve",
+     "una conducta inadecuada que da mala imagen",
+     "una muestra de eficacia",
+     "obligatorio en horas punta"
+    ],
+    "correcta": 1,
+    "explicacion": "El ciudadano debe sentir toda nuestra atención."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Si hay varias personas esperando, se atiende:",
+    "opciones": [
+     "por simpatía",
+     "a los conocidos primero",
+     "por orden de llegada o por turno/cita, respetando las prioridades establecidas",
+     "a quien más proteste"
+    ],
+    "correcta": 2,
+    "explicacion": "Se actúa con imparcialidad."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El sistema de cita previa sirve para:",
+    "opciones": [
+     "atender solo a funcionarios",
+     "cobrar tasas",
+     "impedir la presentación de documentos",
+     "ordenar la atención y reducir las esperas"
+    ],
+    "correcta": 3,
+    "explicacion": "Facilita planificar la atención."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Una queja de un ciudadano debe tratarse como:",
+    "opciones": [
+     "una oportunidad de mejora, escuchándola y canalizándola por el procedimiento establecido",
+     "una ofensa personal",
+     "algo que se debe ignorar",
+     "un motivo para discutir"
+    ],
+    "correcta": 0,
+    "explicacion": "Las quejas permiten mejorar el servicio."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las quejas y sugerencias de los ciudadanos sirven a la Administración para:",
+    "opciones": [
+     "sancionar a quien las presenta",
+     "mejorar la calidad de los servicios",
+     "retrasar los trámites",
+     "cerrar servicios"
+    ],
+    "correcta": 1,
+    "explicacion": "Son un instrumento de participación y calidad."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Una Carta de Servicios es un documento que:",
+    "opciones": [
+     "regula las oposiciones",
+     "recoge las nóminas del personal",
+     "informa a los ciudadanos de los servicios que presta un organismo y de sus compromisos de calidad",
+     "es una factura de servicios"
+    ],
+    "correcta": 2,
+    "explicacion": "Forma parte de las políticas de calidad de la Administración."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Con un ciudadano extranjero que no domina el castellano, conviene:",
+    "opciones": [
+     "hablarle más alto",
+     "hablarle muy rápido",
+     "negarse a atenderle",
+     "hablar despacio y claro, con frases sencillas, y apoyarse en gestos o carteles"
+    ],
+    "correcta": 3,
+    "explicacion": "Se busca hacerse entender con paciencia."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las dimensiones de una hoja DIN A5 son:",
+    "opciones": [
+     "148 × 210 mm",
+     "210 × 297 mm",
+     "105 × 148 mm",
+     "297 × 420 mm"
+    ],
+    "correcta": 0,
+    "explicacion": "A5 es la mitad de A4."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las dimensiones de una hoja DIN A2 son:",
+    "opciones": [
+     "297 × 420 mm",
+     "420 × 594 mm",
+     "594 × 841 mm",
+     "210 × 297 mm"
+    ],
+    "correcta": 1,
+    "explicacion": "A2 es el doble de A3."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una hoja DIN A0 tiene una superficie de:",
+    "opciones": [
+     "0,5 metros cuadrados",
+     "2 metros cuadrados",
+     "1 metro cuadrado",
+     "10 metros cuadrados"
+    ],
+    "correcta": 2,
+    "explicacion": "La serie A parte de A0 = 1 m²."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una caja estándar de folios suele contener 5 resmas, es decir:",
+    "opciones": [
+     "1.000 hojas",
+     "500 hojas",
+     "5.000 hojas",
+     "2.500 hojas"
+    ],
+    "correcta": 3,
+    "explicacion": "Una resma tiene 500 hojas."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El quitagrapas sirve para:",
+    "opciones": [
+     "retirar grapas sin dañar el papel",
+     "unir hojas con grapas",
+     "perforar el papel",
+     "cortar papel"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un accesorio de oficina muy básico."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El archivador de palanca (tipo AZ) se utiliza para:",
+    "opciones": [
+     "plastificar documentos",
+     "archivar documentos perforados con un mecanismo de palanca",
+     "destruir documentos",
+     "copiar documentos"
+    ],
+    "correcta": 1,
+    "explicacion": "Se llena con hojas perforadas con taladro."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El sello fechador sirve para:",
+    "opciones": [
+     "encuadernar",
+     "numerar facturas",
+     "estampar la fecha (por ejemplo, de recepción de un documento)",
+     "cortar papel"
+    ],
+    "correcta": 2,
+    "explicacion": "Se emplea en registros y recepción de documentos."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Un numerador es un sello que:",
+    "opciones": [
+     "imprime solo la fecha",
+     "plastifica el papel",
+     "dobla los documentos",
+     "imprime números correlativos"
+    ],
+    "correcta": 3,
+    "explicacion": "Se usa para numerar registros, entradas o documentos."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La almohadilla o tampón de un sello sirve para:",
+    "opciones": [
+     "entintar el sello",
+     "pegar sobres",
+     "cortar papel",
+     "encuadernar"
+    ],
+    "correcta": 0,
+    "explicacion": "Se recarga con tinta cuando se seca."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El alimentador automático de documentos (ADF) de una fotocopiadora permite:",
+    "opciones": [
+     "plastificar hojas",
+     "copiar o escanear varias hojas seguidas sin colocarlas una a una",
+     "encuadernar copias",
+     "grapar documentos únicamente"
+    ],
+    "correcta": 1,
+    "explicacion": "Se coloca sobre el cristal de exposición."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La función dúplex de una impresora o fotocopiadora permite:",
+    "opciones": [
+     "imprimir en color",
+     "imprimir en grande",
+     "imprimir o copiar por las dos caras del papel",
+     "reducir el tamaño"
+    ],
+    "correcta": 2,
+    "explicacion": "Ahorra papel."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La función de zoom de una fotocopiadora sirve para:",
+    "opciones": [
+     "cambiar el color del papel",
+     "contar páginas",
+     "grapar",
+     "ampliar o reducir el tamaño de la copia"
+    ],
+    "correcta": 3,
+    "explicacion": "Se expresa en porcentajes."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Los colores básicos de impresión en un tóner de color (CMYK) son:",
+    "opciones": [
+     "cian, magenta, amarillo y negro",
+     "rojo, verde, azul y negro",
+     "blanco, negro, gris y rojo",
+     "naranja, violeta, verde y negro"
+    ],
+    "correcta": 0,
+    "explicacion": "CMYK: Cyan, Magenta, Yellow, Key (negro)."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una impresora de inyección de tinta imprime mediante:",
+    "opciones": [
+     "tóner en polvo y fusor",
+     "cartuchos de tinta",
+     "agujas que golpean una cinta",
+     "cinta térmica únicamente"
+    ],
+    "correcta": 1,
+    "explicacion": "Proyecta microgotas de tinta sobre el papel."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una impresora matricial imprime mediante:",
+    "opciones": [
+     "tóner y fusor",
+     "chorro de tinta",
+     "agujas que golpean una cinta entintada",
+     "rayo láser"
+    ],
+    "correcta": 2,
+    "explicacion": "Por impacto, sigue usándose para papel autocopiativo."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué tipo de impresora permite imprimir copias simultáneas en papel autocopiativo?",
+    "opciones": [
+     "la de inyección de tinta",
+     "la láser",
+     "la térmica",
+     "la matricial (de impacto)"
+    ],
+    "correcta": 3,
+    "explicacion": "Solo las de impacto transmiten la presión al papel copiativo."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Un plotter se utiliza para imprimir:",
+    "opciones": [
+     "planos y gráficos de gran formato",
+     "sobres",
+     "etiquetas pequeñas",
+     "carnés"
+    ],
+    "correcta": 0,
+    "explicacion": "Es habitual en oficinas técnicas."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Un escáner sirve para:",
+    "opciones": [
+     "imprimir documentos",
+     "convertir documentos en papel en archivos digitales",
+     "destruir documentos",
+     "encuadernar documentos"
+    ],
+    "correcta": 1,
+    "explicacion": "La digitalización facilita archivar y compartir."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El formato PDF se utiliza para:",
+    "opciones": [
+     "crear hojas de cálculo",
+     "editar vídeo",
+     "conservar el aspecto de un documento en cualquier dispositivo",
+     "grabar audio"
+    ],
+    "correcta": 2,
+    "explicacion": "PDF: Portable Document Format."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Un SAI (sistema de alimentación ininterrumpida) sirve para:",
+    "opciones": [
+     "aumentar la memoria",
+     "enfriar el equipo",
+     "conectar a internet",
+     "mantener alimentado un equipo unos minutos ante un corte de corriente"
+    ],
+    "correcta": 3,
+    "explicacion": "En inglés, UPS."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Un videoproyector (cañón) se conecta habitualmente a:",
+    "opciones": [
+     "un ordenador u otra fuente de vídeo",
+     "una fotocopiadora",
+     "una franqueadora",
+     "una destructora"
+    ],
+    "correcta": 0,
+    "explicacion": "Proyecta la imagen sobre una pantalla o pared."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una guillotina de papel sirve para:",
+    "opciones": [
+     "plastificar",
+     "cortar papel en línea recta",
+     "grapar",
+     "escanear"
+    ],
+    "correcta": 1,
+    "explicacion": "Debe usarse con el protector de la cuchilla bajado."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Al usar una destructora de papel hay que evitar acercar a la boca de entrada:",
+    "opciones": [
+     "hojas de papel",
+     "sobres",
+     "corbatas, pelo largo y ropa suelta",
+     "folios"
+    ],
+    "correcta": 2,
+    "explicacion": "Pueden engancharse y causar un accidente."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una ensobradora sirve para:",
+    "opciones": [
+     "abrir correspondencia",
+     "plastificar documentos",
+     "imprimir sobres",
+     "introducir automáticamente documentos en sobres"
+    ],
+    "correcta": 3,
+    "explicacion": "Se emplea en envíos masivos."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una plegadora de papel:",
+    "opciones": [
+     "dobla documentos para introducirlos en sobres",
+     "plastifica",
+     "perfora",
+     "destruye papel"
+    ],
+    "correcta": 0,
+    "explicacion": "Suele usarse con la ensobradora."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La máquina de franquear:",
+    "opciones": [
+     "abre sobres",
+     "imprime en el envío el importe del franqueo, sustituyendo a los sellos",
+     "pesa paquetes solamente",
+     "sella documentos de registro"
+    ],
+    "correcta": 1,
+    "explicacion": "Es el franqueo mecánico."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una etiquetadora sirve para:",
+    "opciones": [
+     "destruir documentos",
+     "plastificar",
+     "imprimir etiquetas",
+     "fotocopiar"
+    ],
+    "correcta": 2,
+    "explicacion": "Se usa para rotular archivadores, cajas y envíos."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tóner es un polvo muy fino, por lo que se debe:",
+    "opciones": [
+     "aspirarlo con la boca",
+     "esparcirlo para limpiar",
+     "tirarlo a un desagüe",
+     "evitar inhalarlo y no soplarlo"
+    ],
+    "correcta": 3,
+    "explicacion": "Los residuos de tóner deben gestionarse adecuadamente."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las impresoras y fotocopiadoras láser pueden emitir en pequeña cantidad:",
+    "opciones": [
+     "ozono, por lo que conviene ventilar",
+     "monóxido de carbono",
+     "cloro",
+     "amoníaco"
+    ],
+    "correcta": 0,
+    "explicacion": "Se recomienda ubicarlas en zonas ventiladas."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las regletas de enchufes:",
+    "opciones": [
+     "pueden encadenarse sin límite",
+     "no deben sobrecargarse ni encadenarse unas con otras",
+     "deben taparse con papeles",
+     "se pueden humedecer para limpiarlas"
+    ],
+    "correcta": 1,
+    "explicacion": "Evita riesgo de sobrecalentamiento e incendio."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si un equipo de oficina huele a quemado o echa humo, se debe:",
+    "opciones": [
+     "seguir usándolo",
+     "echarle agua",
+     "desconectarlo de la corriente si es seguro hacerlo y avisar al responsable",
+     "taparlo con papel"
+    ],
+    "correcta": 2,
+    "explicacion": "Nunca se usa agua en equipos eléctricos."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si un equipo se avería, el ordenanza debe:",
+    "opciones": [
+     "abrirlo e intentar repararlo",
+     "desecharlo",
+     "seguir usándolo",
+     "comunicar la avería al responsable o al servicio técnico y no manipular su interior"
+    ],
+    "correcta": 3,
+    "explicacion": "Solo personal cualificado repara los equipos."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El material fungible es el que:",
+    "opciones": [
+     "se consume con el uso (papel, bolígrafos, tóner)",
+     "no se consume nunca",
+     "figura siempre en el inventario",
+     "se alquila siempre"
+    ],
+    "correcta": 0,
+    "explicacion": "Se repone periódicamente."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El material inventariable es el que:",
+    "opciones": [
+     "se gasta con el uso",
+     "no se consume con el uso y se registra en el inventario (mobiliario, ordenadores)",
+     "se compra cada semana",
+     "se tira a diario"
+    ],
+    "correcta": 1,
+    "explicacion": "Se controla por su vida útil."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En la gestión de un almacén, FIFO significa:",
+    "opciones": [
+     "el último que entra es el primero que sale",
+     "solo se usa el más caro",
+     "el primero que entra es el primero que sale",
+     "solo se usa el más nuevo"
+    ],
+    "correcta": 2,
+    "explicacion": "Evita que el material caduque o se deteriore."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El stock mínimo es:",
+    "opciones": [
+     "la cantidad máxima que cabe",
+     "el precio más bajo",
+     "el pedido de mañana",
+     "la cantidad mínima en almacén a partir de la cual hay que hacer un nuevo pedido"
+    ],
+    "correcta": 3,
+    "explicacion": "Evita quedarse sin existencias."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Para ahorrar papel lo más recomendable es:",
+    "opciones": [
+     "imprimir a doble cara y solo lo necesario",
+     "imprimir todo en color",
+     "imprimir cada documento tres veces",
+     "tirar las hojas por una cara"
+    ],
+    "correcta": 0,
+    "explicacion": "Reducir, reutilizar y reciclar."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una centralita telefónica sirve para:",
+    "opciones": [
+     "imprimir documentos",
+     "distribuir las llamadas exteriores a las extensiones internas",
+     "destruir papel",
+     "escanear"
+    ],
+    "correcta": 1,
+    "explicacion": "Permite pasar llamadas entre departamentos."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El art. 18.3 de la Constitución garantiza el secreto de las comunicaciones postales, salvo:",
+    "opciones": [
+     "resolución judicial",
+     "orden del superior",
+     "petición de un vecino",
+     "decisión del alcalde"
+    ],
+    "correcta": 0,
+    "explicacion": "Art. 18.3 CE."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El registro de salida de un Ayuntamiento recoge:",
+    "opciones": [
+     "los escritos que recibe",
+     "los escritos y documentos oficiales que el Ayuntamiento envía a otros organismos o personas",
+     "solo las facturas recibidas",
+     "solo las llamadas"
+    ],
+    "correcta": 1,
+    "explicacion": "El registro de entrada recoge lo recibido."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Al registrar un documento se anotan, entre otros datos:",
+    "opciones": [
+     "solo el color del sobre",
+     "el sueldo del remitente",
+     "número de orden, fecha y hora, remitente o destinatario y extracto del contenido",
+     "el peso del documento únicamente"
+    ],
+    "correcta": 2,
+    "explicacion": "Identifica de forma única cada asiento."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La fecha de registro de un escrito que llega es:",
+    "opciones": [
+     "la fecha en que se redactó",
+     "la del último día del mes",
+     "la de apertura del sobre por el destinatario",
+     "la fecha en que se presenta o entra en el registro"
+    ],
+    "correcta": 3,
+    "explicacion": "El registro acredita la fecha de presentación."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Quien presenta un escrito en un registro tiene derecho a:",
+    "opciones": [
+     "que se le entregue un recibo o copia sellada con la fecha y hora de presentación",
+     "que no se anote su escrito",
+     "que se archive sin registrar",
+     "que no conste fecha"
+    ],
+    "correcta": 0,
+    "explicacion": "Arts. 16 y 66 Ley 39/2015."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Además de en el registro de la Administración, los documentos pueden presentarse en las oficinas de Correos:",
+    "opciones": [
+     "en sobre cerrado",
+     "en sobre abierto, para que se feche y selle el documento",
+     "sin sobre y sin sello",
+     "solo por el interesado en persona sin sello"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 16.4 Ley 39/2015."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El correo ordinario se diferencia del certificado en que:",
+    "opciones": [
+     "deja constancia de la entrega",
+     "requiere firma del destinatario",
+     "no deja constancia de la entrega",
+     "siempre incluye aviso de recibo"
+    ],
+    "correcta": 2,
+    "explicacion": "El certificado acredita la entrega."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los dos primeros dígitos de un código postal indican:",
+    "opciones": [
+     "el municipio",
+     "la calle",
+     "el distrito postal",
+     "la provincia"
+    ],
+    "correcta": 3,
+    "explicacion": "Ejemplo: 14 = Córdoba, 41 = Sevilla."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El código postal de la provincia de Córdoba empieza por:",
+    "opciones": [
+     "14",
+     "41",
+     "23",
+     "18"
+    ],
+    "correcta": 0,
+    "explicacion": "Córdoba capital: 14001 a 14014."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Al rotular un sobre, los datos del destinatario deben incluir:",
+    "opciones": [
+     "solo el nombre",
+     "nombre, dirección, código postal y localidad",
+     "solo el teléfono",
+     "solo la localidad"
+    ],
+    "correcta": 1,
+    "explicacion": "Se escriben de forma clara y legible."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un apartado de correos es:",
+    "opciones": [
+     "un buzón de la calle",
+     "un tipo de sello",
+     "una casilla en una oficina de Correos donde se recoge la correspondencia",
+     "un servicio de mensajería urgente"
+    ],
+    "correcta": 2,
+    "explicacion": "El destinatario la retira en la oficina."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La valija interna sirve para:",
+    "opciones": [
+     "enviar cartas al extranjero",
+     "archivar documentos",
+     "pesar envíos",
+     "transportar correspondencia entre las dependencias de una misma organización"
+    ],
+    "correcta": 3,
+    "explicacion": "Evita usar el correo externo."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para justificar la entrega de documentos dentro del edificio es recomendable:",
+    "opciones": [
+     "que el receptor firme un recibí o una hoja de reparto",
+     "entregarlos sin dejar constancia",
+     "dejarlos en cualquier mesa",
+     "avisar solo de palabra"
+    ],
+    "correcta": 0,
+    "explicacion": "Deja prueba de la entrega."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Si llega un sobre dirigido a un departamento que no es el suyo, se debe:",
+    "opciones": [
+     "abrirlo para ver de quién es",
+     "hacérselo llegar al destinatario correcto sin abrirlo",
+     "tirarlo",
+     "guardarlo sin decir nada"
+    ],
+    "correcta": 1,
+    "explicacion": "Se respeta el secreto de la correspondencia."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La correspondencia con plazo próximo o marcada como urgente se debe:",
+    "opciones": [
+     "dejar para el final",
+     "repartir cuando se pueda sin orden",
+     "repartir con prioridad",
+     "devolver a Correos"
+    ],
+    "correcta": 2,
+    "explicacion": "Se prioriza por urgencia."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Antes de repartir la correspondencia se:",
+    "opciones": [
+     "archiva sin leer el destinatario",
+     "abre toda",
+     "destruye",
+     "clasifica por destinatario o departamento"
+    ],
+    "correcta": 3,
+    "explicacion": "La clasificación agiliza el reparto."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según el art. 40.2 de la Ley 39/2015, la notificación debe contener:",
+    "opciones": [
+     "el texto íntegro de la resolución, si pone fin o no a la vía administrativa, los recursos que procedan y el plazo",
+     "solo el nombre del interesado",
+     "solo la fecha",
+     "únicamente una referencia al expediente"
+    ],
+    "correcta": 0,
+    "explicacion": "Art. 40.2 Ley 39/2015."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según la Ley 39/2015, las notificaciones se practicarán preferentemente:",
+    "opciones": [
+     "en papel",
+     "por medios electrónicos",
+     "verbalmente",
+     "por correo ordinario"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 41.1 Ley 39/2015."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En una notificación en papel, si el interesado no está, en el domicilio puede hacerse cargo:",
+    "opciones": [
+     "solo el interesado",
+     "solo un familiar de primer grado",
+     "cualquier persona que se encuentre en el domicilio y haga constar su identidad",
+     "solo un vecino"
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 42.2 Ley 39/2015."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La notificación electrónica se entiende practicada cuando:",
+    "opciones": [
+     "se envía el aviso",
+     "se dicta el acto",
+     "se publica en el tablón",
+     "se produce el acceso a su contenido"
+    ],
+    "correcta": 3,
+    "explicacion": "Art. 43.2 Ley 39/2015."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un paquete postal se diferencia de una carta en que:",
+    "opciones": [
+     "es un envío de objetos, normalmente de mayor peso o volumen",
+     "solo contiene papeles",
+     "no puede certificarse",
+     "es siempre gratuito"
+    ],
+    "correcta": 0,
+    "explicacion": "Se rige por tarifas distintas."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En el registro, los asientos se anotarán respetando:",
+    "opciones": [
+     "el orden alfabético",
+     "el orden temporal de recepción o salida de los documentos",
+     "el tamaño de los documentos",
+     "el criterio del registrador"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 16.1 Ley 39/2015."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según el RD 487/1997, se entiende por carga:",
+    "opciones": [
+     "solo los objetos de más de 25 kg",
+     "solo los paquetes",
+     "cualquier objeto susceptible de ser movido, incluyendo personas y animales",
+     "solo las cajas"
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 2 RD 487/1997."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El riesgo más característico de la manipulación manual de cargas es:",
+    "opciones": [
+     "las quemaduras",
+     "las intoxicaciones",
+     "la pérdida de audición",
+     "las lesiones dorsolumbares"
+    ],
+    "correcta": 3,
+    "explicacion": "Art. 2 RD 487/1997."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según la guía técnica del INSST, una carga de más de 3 kg:",
+    "opciones": [
+     "puede entrañar riesgo si se manipula en condiciones ergonómicas desfavorables",
+     "nunca entraña riesgo",
+     "solo es peligrosa por encima de 50 kg",
+     "no debe pesarse"
+    ],
+    "correcta": 0,
+    "explicacion": "Por debajo de 3 kg no se justifica evaluar el riesgo."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según la guía técnica del INSST, el peso máximo recomendado para mujeres, trabajadores jóvenes y mayores es de:",
+    "opciones": [
+     "25 kg",
+     "15 kg",
+     "40 kg",
+     "5 kg"
+    ],
+    "correcta": 1,
+    "explicacion": "25 kg es para la población general."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según la guía técnica del INSST, trabajadores sanos y entrenados, de forma ocasional, pueden manejar hasta:",
+    "opciones": [
+     "15 kg",
+     "25 kg",
+     "40 kg",
+     "60 kg"
+    ],
+    "correcta": 2,
+    "explicacion": "Solo en condiciones muy concretas."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Al levantar una carga, esta debe mantenerse:",
+    "opciones": [
+     "lejos del cuerpo",
+     "por encima de la cabeza",
+     "a un solo lado",
+     "pegada al cuerpo"
+    ],
+    "correcta": 3,
+    "explicacion": "Cuanto más cerca, menos esfuerzo en la espalda."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para evitar giros del tronco al transportar una carga:",
+    "opciones": [
+     "girar moviendo los pies",
+     "girar solo la cintura",
+     "girar con la cabeza",
+     "inclinar el tronco"
+    ],
+    "correcta": 0,
+    "explicacion": "Se evita torsionar la columna."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Al levantar una carga, los pies deben separarse aproximadamente:",
+    "opciones": [
+     "la mitad de esa anchura",
+     "la anchura de los hombros",
+     "el doble de esa anchura",
+     "juntos"
+    ],
+    "correcta": 1,
+    "explicacion": "Da estabilidad y equilibrio."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para agarrar una carga conviene:",
+    "opciones": [
+     "agarrar con dos dedos",
+     "agarrarla de un tirón",
+     "hacer un agarre firme con las dos manos, evitando movimientos bruscos",
+     "agarrarla con una mano"
+    ],
+    "correcta": 2,
+    "explicacion": "Un buen agarre evita caídas."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Si la carga es muy pesada o voluminosa, lo correcto es:",
+    "opciones": [
+     "levantarla de un tirón",
+     "arrastrarla",
+     "levantarla sin pensar",
+     "pedir ayuda a un compañero o usar un medio mecánico"
+    ],
+    "correcta": 3,
+    "explicacion": "Se evita el sobreesfuerzo."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Si dos personas levantan juntas una carga, deben:",
+    "opciones": [
+     "coordinarse, y una de ellas dirige el movimiento",
+     "actuar cada una por su cuenta",
+     "levantar en tiempos distintos",
+     "no hablar entre ellas"
+    ],
+    "correcta": 0,
+    "explicacion": "La coordinación evita lesiones."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para mover cajas pesadas son recomendables:",
+    "opciones": [
+     "sandalias",
+     "guantes y calzado de seguridad",
+     "guantes de látex finos únicamente",
+     "ropa muy suelta"
+    ],
+    "correcta": 1,
+    "explicacion": "Protegen las manos y los pies."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Al subir o bajar escaleras con una carga:",
+    "opciones": [
+     "se debe ir corriendo",
+     "se debe cargar al máximo",
+     "la carga no debe tapar la visión, y conviene usar ascensor o montacargas si es pesada",
+     "no se debe usar la barandilla"
+    ],
+    "correcta": 2,
+    "explicacion": "Evita caídas."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La altura más recomendable para coger o dejar una carga es la comprendida entre:",
+    "opciones": [
+     "el suelo y las rodillas",
+     "por encima de los hombros",
+     "por encima de la cabeza",
+     "la altura de los codos y de los nudillos"
+    ],
+    "correcta": 3,
+    "explicacion": "Es la zona de menor esfuerzo para la espalda."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Una transpaleta se utiliza para:",
+    "opciones": [
+     "mover palés o cargas paletizadas",
+     "plastificar",
+     "enviar paquetes por correo",
+     "archivar documentos"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un medio mecánico de manutención."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para manejar una carretilla elevadora es necesario:",
+    "opciones": [
+     "ser mayor de 30 años",
+     "tener formación y autorización",
+     "tener experiencia con bicicletas",
+     "ninguna condición"
+    ],
+    "correcta": 1,
+    "explicacion": "Se exige formación específica en PRL."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según el art. 3 del RD 487/1997, el empresario debe, siempre que sea posible:",
+    "opciones": [
+     "exigir que se manipulen siempre a mano",
+     "prohibir las carretillas",
+     "evitar la manipulación manual de cargas mediante medios mecánicos u organizativos",
+     "aumentar el peso de las cargas"
+    ],
+    "correcta": 2,
+    "explicacion": "Es la medida preventiva prioritaria."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un envío con \"aviso de recibo\" sirve para:",
+    "opciones": [
+     "que el remitente reciba la prueba de que el destinatario recibió el envío",
+     "que el envío llegue más barato",
+     "que no se registre la entrega",
+     "que se abra en Correos"
+    ],
+    "correcta": 0,
+    "explicacion": "El aviso de recibo acredita la entrega al remitente."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El gramaje del papel se mide en:",
+    "opciones": [
+     "gramos por metro cuadrado (g/m²)",
+     "milímetros",
+     "kilogramos por resma únicamente",
+     "puntos por pulgada"
+    ],
+    "correcta": 0,
+    "explicacion": "El folio estándar es de 80 g/m²."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La grapadora de sobremesa sirve para:",
+    "opciones": [
+     "unir hojas mediante grapas",
+     "cortar papel",
+     "plastificar",
+     "sellar sobres"
+    ],
+    "correcta": 0,
+    "explicacion": "Es material básico de oficina."
+   }
+  ],
+  "id": "60-mas-3-temas"
  }
 ];
