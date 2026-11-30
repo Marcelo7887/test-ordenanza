@@ -114,6 +114,7 @@
   .opcion:disabled { cursor: default; opacity: 1; }
   .opcion.correcta { background: var(--ok-bg); border-color: var(--ok); }
   .opcion.incorrecta { background: var(--bad-bg); border-color: var(--bad); }
+  .duda-box { margin: 10px 0; } .duda-box textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--border, #8884); background: transparent; color: inherit; margin: 8px 0; } .duda-botones { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
   .explicacion { background: var(--accent-soft); border-radius: 10px; padding: 12px 14px; font-size: 0.95rem; }
 
   .nota { font-family: var(--font-head); font-size: 2.6rem; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1; }
@@ -230,6 +231,17 @@
     <h2 id="enunciado"></h2>
     <div id="opciones" class="opciones"></div>
     <p id="explicacion" class="explicacion" hidden></p>
+    <div id="duda-box" class="duda-box" hidden>
+      <button id="btn-duda" type="button" class="secundario">¿Tienes una duda sobre esta pregunta?</button>
+      <div id="duda-form" hidden>
+        <textarea id="duda-texto" rows="3" placeholder="Escribe tu duda, por ejemplo: ¿no sería la B porque…?"></textarea>
+        <div class="duda-botones">
+          <button id="duda-copiar" type="button" class="principal">Copiar para Claude</button>
+          <a id="duda-abrir" href="https://claude.ai/new" target="_blank" rel="noopener">Abrir Claude</a>
+        </div>
+        <p id="duda-msg" class="muted small"></p>
+      </div>
+    </div>
     <button id="btn-siguiente" class="principal" hidden>Siguiente</button>
   </section>
 
@@ -971,6 +983,7 @@
     }
     $("enunciado").textContent = p.pregunta;
     $("explicacion").hidden = true;
+    $("duda-box").hidden = true; $("duda-form").hidden = true; $("duda-texto").value = ""; $("duda-msg").textContent = "";
     $("btn-siguiente").hidden = true;
     var cont = $("opciones");
     cont.innerHTML = "";
@@ -1019,9 +1032,26 @@
     }
     $("explicacion").textContent = (acierto ? "Correcto. " : "Incorrecto. ") + (p.explicacion || "");
     $("explicacion").hidden = false;
+    $("duda-box").hidden = false;
     $("btn-siguiente").textContent = idx + 1 < test.length ? "Siguiente" : "Ver resultados";
     $("btn-siguiente").hidden = false;
   }
+
+  // ---------- dudas para Claude ----------
+  function textoDuda() {
+    var p = test[idx];
+    var ls = p.opciones.map(function (o, k) { return String.fromCharCode(65 + k) + ") " + o.texto; }).join("\n");
+    var ok = p.opciones.filter(function (o) { return o.ok; })[0].texto;
+    return "Estoy preparando la oposición de Ordenanza (Subescala Subalterna) del Ayuntamiento de Córdoba. Tengo una duda sobre esta pregunta de test. Busca información fiable y dime si la respuesta marcada es correcta y por qué.\n\nTema: " + p.categoria + "\nPregunta: " + p.pregunta + "\n" + ls + "\nRespuesta marcada como correcta en mi test: " + ok + "\n\nMi duda: " + ($("duda-texto").value.trim() || "(¿es correcta?)");
+  }
+  $("btn-duda").addEventListener("click", function () { $("duda-form").hidden = !$("duda-form").hidden; });
+  $("duda-copiar").addEventListener("click", function () {
+    var t = textoDuda(), m = $("duda-msg");
+    function manual() { $("duda-texto").value = t; $("duda-texto").select(); m.textContent = "Copia este texto (Ctrl+C) y pégalo en Claude."; }
+    try {
+      navigator.clipboard.writeText(t).then(function () { m.textContent = "Copiado. Pulsa «Abrir Claude» y pégalo (Ctrl+V)."; }, manual);
+    } catch (e) { manual(); }
+  });
 
   function siguiente() {
     idx++;
@@ -1167,7 +1197,7 @@
   caja.innerHTML =
     '<h2>Añadir preguntas nuevas</h2>' +
     '<p class="muted small">Pídele a Claude en el chat que te prepare preguntas: te dará un archivo .json. Elígelo aquí o pega su contenido. Se guardan en este navegador.</p>' +
-    '<input id="imp-archivo" type="file" accept=".json,application/json" aria-label="Elegir archivo de preguntas">' +
+    '<input id="imp-archivo" type="file" aria-label="Elegir archivo de preguntas (.json o .txt)">' +
     '<input id="imp-tema" type="text" maxlength="60" placeholder="Tema para las preguntas que no traigan uno (opcional)">' +
     '<textarea id="imp-texto" rows="5" placeholder="…o pega aquí el contenido del archivo"></textarea>' +
     '<button id="btn-importar" class="secundario" type="button">Añadir estas preguntas</button>' +

@@ -10563,5 +10563,4314 @@ window.LOTES_BASE = [
    }
   ],
   "id": "60-mas-3-temas"
+ },
+ {
+  "titulo": "Tests PDF: Atención al público y Tema 6",
+  "fecha": "2026-11-30",
+  "orden": 234,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano comprenderá las funciones siguientes: CUAL DE LAS SIGUIENTES RESPUESTAS ES INCORRECTA:",
+    "opciones": [
+     "De recepción y acogida a los ciudadanos, al objeto de facilitarles la orientación y ayuda que precisen en el momento inicial de su visita, y, en particular, la relativa a la localización de dependencias y funcionarios",
+     "De desarrollo en relación con los procedimientos administrativos, que comprenderá la recepción de la documentación inicial de un expediente cuando así se haya dispuesto reglamentariamente",
+     "De recepción de las iniciativas o sugerencias formuladas por los ciudadanos, o por los propios empleados públicos para mejorar la calidad de los servicios",
+     "De recepción de las quejas y reclamaciones de los ciudadanos por las tardanzas, desatenciones o por cualquier otro tipo de actuación irregular que observen en el funcionamiento de las dependencias administrativas. -"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La identificación nominal de los informadores contribuye a la personalización de las relaciones y elimina la sensación de anonimato e irresponsabilidad de la Administración, SEÑALE LA CORRECTA:",
+    "opciones": [
+     "Rótulo de despacho: si se trata de un espacio no singularizado o despacho de uso común, su rotulación reflejará la denominación más significativa de la Unidad, y la relación nominal del personal que trabaje en dicho espacio común, siempre que no recargue el rótulo",
+     "Identificación telefónica: se distingue el caso en que el funcionario se pone en contacto con el administrado en el que la identificación se realizará en el momento de iniciar la conversación",
+     "Distintivo personal: en espacios no singularizados en los que se produce una interacción entre los ciudadanos y empleados públicos, especialmente con funciones de recepción o información",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 2.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuando hablamos de la situación en que se encuentra una persona con discapacidad cuando es tratada de manera menos favorable que otra en situación análoga por motivo de o por razón de su discapacidad, nos estamos refiriendo a:",
+    "opciones": [
+     "Discriminación por asociación",
+     "Discriminación indirecta",
+     "Discriminacion directa.",
+     "Acoso."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 3."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cual de los siguientes conceptos es incorrecto:",
+    "opciones": [
+     "Discapacidad: es una situación que resulta de la interacción entre las personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.",
+     "Igualdad de oportunidades: es la ausencia de toda discriminación, directa o indirecta, por motivo de o por razón de discapacidad.",
+     "Acoso: es toda conducta no deseada relacionada con la discapacidad de una persona, que tenga como objetivo o consecuencia atentar contra su dignidad o crear un entorno intimidatorio, hostil, degradante, humillante u ofensivo",
+     "Vida independiente: es el principio en virtud del cual las personas con discapacidad deben poder llevar una vida en igualdad de condiciones, accediendo a los mismos lugares, ámbitos, bienes y servicios que están a disposición de cualquier otra persona"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 4."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Que es la transversalidad de las políticas en materia de discapacidad:",
+    "opciones": [
+     "Es el principio en virtud del cual las organizaciones representativas de personas con discapacidad y de sus familias participan, en los términos que establecen las leyes y demás disposiciones normativas, en la elaboración, ejecución, seguimiento y evaluación de las políticas oficiales que se desarrollan en la esfera de las personas con discapacidad.",
+     "Son las modificaciones y adaptaciones necesarias y adecuadas del ambiente físico, social y actitudinal a las necesidades específicas de las personas con discapacidad que no impongan una carga desproporcionada o indebida, cuando se requieran en un caso particular de manera eficaz y práctica, para facilitar la accesibilidad y la participación y para garantizar a las personas con discapacidad el goce o ejercicio, en igualdad de condiciones con las demás, de todos los derechos.",
+     "Es el principio en virtud del cual las actuaciones que desarrollan las Administraciones Públicas no se limitan únicamente a planes, programas y acciones específicos, pensados exclusivamente para estas personas, sino que comprenden las políticas y líneas de acción de carácter general en cualquiera de los ámbitos de actuación pública, en donde se tendrán en cuenta las necesidades y demandas de las personas con discapacidad.",
+     "Es la condición que deben cumplir los entornos, procesos, bienes, productos y servicios, así como los objetos, instrumentos, herramientas y dispositivos, para ser comprensibles, utilizables y practicables por todas las personas en condiciones de seguridad y comodidad y de la forma más autónoma y natural posible."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 5.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las condiciones básicas de accesibilidad y no discriminación establecerán, para cada ámbito o área, medidas concretas para prevenir o suprimir discriminaciones, y para compensar desventajas o dificultades. Señala la respuesta incorrecta:",
+    "opciones": [
+     "Condiciones más favorables en el acceso, participación y utilización de los recursos de cada ámbito o área y condiciones de no discriminación en normas, criterios y prácticas.",
+     "La adopción de normas internas en las empresas o centros que promuevan y estimulen la eliminación de desventajas o situaciones generales de discriminación a las personas con discapacidad, incluidos los ajustes razonables.",
+     "Planes y calendario para la implantación de las exigencias de accesibilidad y para el establecimiento de las condiciones más favorables y de no discriminación.",
+     "Recursos materiales exclusivamente para la promoción de la accesibilidad y la no discriminación en el ámbito de que se trate."
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención a personas con algún tipo de discapacidad requiere ciertas pautas específicas de actuación. En relación con la Atención a personas ciegas, señala la respuesta incorrecta:",
+    "opciones": [
+     "Llevar la iniciativa en el saludo para que capte nuestra presencia, estableciendo un leve contacto de nuestra mano con su brazo y preguntando en qué podemos ayudar.",
+     "Hablar directamente con la persona invidente que atendamos y no utilizaremos de intérprete a algún posible acompañante.",
+     "Hablar con un volumen de voz alto",
+     "Utilizar un lenguaje explícito en sí mismo, ya que la persona ciega no ve los gestos que hacemos con las manos ni capta nuestro lenguaje corporal."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 7."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención a personas con algún tipo de discapacidad requiere ciertas pautas específicas de actuación. En relación con Atención a personas sordas: señala la respuesta incorrecta:",
+    "opciones": [
+     "Vocalizar con claridad, pero no gritar.",
+     "Hablar poco",
+     "Construir frases cortas y simples.",
+     "Acompañar nuestros mensajes con gestos y palabras escritas tantas veces como sea necesario."
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La actuación de la Administración General del Estado asegurará a los ciudadanos con discapacidad la efectividad de sus derechos en sus relaciones con la Administración mediante: señala la respuesta incorrecta. –",
+    "opciones": [
+     "La garantía de la igualdad de oportunidades, la no discriminación por razón de discapacidad y la accesibilidad universal.",
+     "La acción positiva para compensar las ventajas que estos ciudadanos en sus relaciones con la Administración pudieran presentar.",
+     "La adopción de medidas y la puesta a disposición de los ciudadanos con discapacidad, en su caso, de medios y apoyos humanos y materiales suplementarios a fin de que puedan ejercitar, regular y normalizadamente, los derechos que les asisten.",
+     "La eliminación y corrección de cualquier norma, criterio, instrucción, actuación, práctica o decisión que suponga una vulneración de la igualdad de oportunidades de las personas con discapacidad."
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano comprenderá las funciones siguientes: SEÑALA LA RESPUESTA INCORRECTA:",
+    "opciones": [
+     "De recepción y acogida a los ciudadanos, al objeto de facilitarles la orientación y ayuda que precisen en el momento inicial de su visita, y, en particular, la relativa a la localización de dependencias y funcionarios",
+     "Esta forma de facilitar a los ciudadanos el ejercicio de sus derechos, en ningún caso podrá entrañar una interpretación normativa, sino una simple determinación de conceptos, información de opciones legales o colaboración en la cumplimentación de impresos o solicitudes.",
+     "De gestión, en relación con los procedimientos administrativos, que comprenderá la recepción de la documentación inicial de un expediente cuando así se haya dispuesto reglamentariamente, así como las actuaciones de trámite y resolución de las cuestiones cuya urgencia y simplicidad demanden una respuesta inmediata.",
+     "De recepción de las peticiones y reclamaciones de los ciudadanos por las tardanzas, desatenciones o por cualquier otro tipo de actuación irregular que observen en el funcionamiento de las dependencias administrativa"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público I), pregunta 10."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La identificación nominal de los informadores contribuye a la personalización de las relaciones y elimina la sensación de anonimato e irresponsabilidad de la Administración. La Administración General del Estado, establece los siguientes sistemas. Señala la respuesta incorrecta:",
+    "opciones": [
+     "Identificación telefónica: se distingue el caso en que el funcionario se pone en contacto con el administrado en el que la identificación se realizará en el momento de iniciar la conversación, indicando de forma sucinta y claramente comprensible la denominación de la Unidad, el nombre y apellidos, y el objeto de la llamada.",
+     "Rótulo de mesa: si se trata de un espacio no singularizado o despacho de uso común, su rotulación reflejará la denominación más significativa de la Unidad, y la relación nominal del personal que trabaje en dicho espacio común, siempre que ésta no recargue el contenido del rótulo",
+     "Tarjeta o autoadhesivo de identidad institucional: a efectos de facilitar información personalizada al ciudadano sobre las Unidades con las que se relaciona, podrá utilizarse una tarjeta de identidad institucional, o un autoadhesivo",
+     "Formatos de las comunicaciones escritas: en las resoluciones administrativas y comunicaciones escritas, en particular en lo referente a la identificación de los firmantes mediante la inclusión de antefirma y pie de firma, así como a la expresión de la dirección postal y número de teléfono o télex, incluyendo la información referente a número de telefax u otros medios de comunicación electrónica cuando sea procedente"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El principio en virtud del cual las organizaciones representativas de personas con discapacidad y de sus familias participan, en los términos que establecen las leyes y demás disposiciones normativas, en la elaboración, ejecución, seguimiento y evaluación de las políticas oficiales que se desarrollan en la esfera de las personas con discapacidad, se denomina:",
+    "opciones": [
+     "Transversalidad de las políticas en materia de discapacidad",
+     "Diseño universal o diseño para todas las personas",
+     "Inclusión social",
+     "Diálogo civil"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 2.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El principio en virtud del cual las personas con discapacidad deben poder llevar una vida en igualdad de condiciones, accediendo a los mismos lugares, ámbitos, bienes y servicios que están a disposición de cualquier otra persona:",
+    "opciones": [
+     "Vida independiente",
+     "Normalización",
+     "Inclusión social",
+     "Igualdad de oportunidades"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 3."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención a personas con algún tipo de discapacidad requiere ciertas pautas específicas de actuación. Se enumeran algunas de ellas con relación a las personas ciegas. Señala la respuesta incorrecta. -",
+    "opciones": [
+     "Utilizar un lenguaje explícito en sí mismo, ya que la persona ciega no ve los gestos que hacemos con las manos ni capta nuestro lenguaje corporal",
+     "No mostrar nerviosismo, pues se puede captar nuestra actitud tensa.",
+     "Hablar moderadamente con la persona invidente que atendamos y utilizar un intérprete si es posible, el acompañante del invidente. -",
+     "Hablar con un volumen de voz moderado"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 4."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las condiciones básicas de accesibilidad y no discriminación establecerán, para cada ámbito o área, medidas concretas para prevenir o suprimir discriminaciones, y para compensar desventajas o dificultades. Se incluirán disposiciones sobre, al menos, los siguientes aspectos:",
+    "opciones": [
+     "Exigencias de accesibilidad de los edificios y entornos, de los instrumentos, equipos y tecnologías, y de los bienes y productos utilizados en el sector o área.",
+     "Condiciones más favorables en el acceso, participación y utilización de los recursos de cada ámbito o área y condiciones de no discriminación en normas, criterios y prácticas",
+     "Planes y calendario para la implantación de las exigencias de accesibilidad y para el establecimiento de las condiciones más favorables y de discriminación.",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 5.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "las decisiones sobre ubicación de estas Oficinas tendrán en consideración las siguientes recomendaciones: SEÑALA LA RESPUESTA INCORRECTA:",
+    "opciones": [
+     "Con carácter preferente y siempre que resulte posible, la Oficina se ubicará en planta a nivel de la vía pública. En caso contrario, deberá disponer de rampas de acceso o ascensores con características que permitan su uso autónomo y seguro por personas con discapacidad.",
+     "La Oficina debe estar correctamente señalizada visualmente desde el exterior, de tal forma que sea fácilmente identificable. La señalización deberá ser diseñada de modo que resulte inteligible y comprensible por parte de las personas con discapacidad intelectual.",
+     "El itinerario que una los accesos de la Oficina con la vía pública, con los servicios o edificaciones anexas y con los aparcamientos, deberá ser accesible de acuerdo con las condiciones establecidas para un itinerario urbano accesible.",
+     "Las Oficinas de Atención al Ciudadano, en el caso de disponer de plazas de aparcamiento, reservarán un número suficiente de plazas, convenientemente señalizadas, destinadas en exclusividad a personas con movilidad reducida, con dimensiones adecuadas para el acceso lateral y posterior a los vehículos, garantizando la existencia de itinerarios accesibles entre las plazas y la propia Oficina."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En el diseño y ejecución de las zonas y sistemas de recepción en las Oficinas se tendrán en consideración las siguientes recomendaciones:",
+    "opciones": [
+     "Los sistemas de control de acceso no supondrán obstáculo para la circulación de personas con problemas de deambulación o usuarias de sillas de ruedas, ni para la circulación de personas que utilicen otros dispositivos de ayuda a la movilidad como perros-guía o de asistencia o bastón de movilidad",
+     "El suelo será continuo entre el espacio exterior e interior. Cualquier elemento en el suelo como canaletas de recogida de agua, felpudos, etc., estará enrasado con el pavimento.",
+     "Los sistemas de seguridad tienen que estar debidamente señalizados y ofrecer indicaciones precisas sobre qué se debe hacer en casos particulares, como sillas de ruedas, prótesis auditivas o marcapasos.",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 7.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En la configuración de los sistemas de información complementaria se tendrán en cuenta las siguientes recomendaciones: señala la respuesta incorrecta:",
+    "opciones": [
+     "Su ubicación será accesible y fácilmente localizable.",
+     "Su altura y demás dimensiones deberán ser las adecuadas para un uso normalizado por todo tipo de personas con discapacidad. Deberá asegurarse su interacción regular con personas con dificultades de manipulación.",
+     "Toda la información debe estar en modo sonoro.",
+     "Toda la información sonora debe estar transcrita en formato texto."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Quienes tienen capacidad de obrar ante las Administraciones Públicas, son titulares, en sus relaciones con ellas, de los siguientes derechos: SEÑALA LA INCORRECTA",
+    "opciones": [
+     "A ser asistidos en el uso los medios electrónicos en sus relaciones con las Administraciones Públicas.",
+     "A ser tratados con respeto y deferencia por las autoridades y empleados públicos, que habrán de facilitarles el ejercicio de sus derechos y el cumplimiento de sus obligaciones.",
+     "A exigir las responsabilidades civiles y penales de las Administraciones Públicas y autoridades, cuando así corresponda legalmente.",
+     "A la protección de datos de carácter personal, y en particular a la seguridad y confidencialidad de los datos que figuren en los ficheros, sistemas y aplicaciones de las Administraciones Públicas."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Por razón de quién la solicita la información administrativa la misma puede ser:",
+    "opciones": [
+     "Información interna, que es la que se facilita a otro órgano de la Administración.",
+     "Todas son correctas. -",
+     "Información externa, dirigida a los ciudadanos o a los grupos en que éstos se integran.",
+     "Información de retorno, que se produce en dirección contraria, es decir, de los ciudadanos hacia la Administración. -"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 10.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "A qué Administraciones, organismos y entidades se aplicará lo dispuesto en materia de acceso a la información pública: señala la respuesta incorrecta:",
+    "opciones": [
+     "La Administración General del Estado, las Administraciones de las Comunidades Autónomas y de las Ciudades de Ceuta y Melilla y las entidades que integran la Administración Local.",
+     "Las entidades gestoras y los servicios comunes de la Seguridad Social, así como las mutuas de accidentes de trabajo y enfermedades profesionales colaboradoras de la Seguridad Social.",
+     "Las asociaciones constituidas por la Administración General del Estado, organismos y entidades previstos",
+     "Las corporaciones de Derecho Público, en lo relativo a sus actividades sujetas a Derecho Administrativo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El derecho de acceso a la información pública podrá ser limitado, cuando acceder a la información suponga un perjuicio para:",
+    "opciones": [
+     "Las relaciones exteriores.",
+     "La prevención, investigación y sanción de los ilícitos penales, administrativos o disciplinarios.",
+     "La protección del medio ambiente",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 12.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La regulación principal de la atención al público se encuentra contenida en:",
+    "opciones": [
+     "El Real Decreto 208/ 1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano.",
+     "La Ley 39/2015 de Procedimiento Administrativo Común de las Administraciones Públicas",
+     "La Ley 40/2015 de Régimen Jurídico del Sector Público",
+     "La Constitución Española de 1978"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El Real Decreto 951/2005 por el que se establece el marco general para la mejora de la calidad en la Administración General del Estado, establece el marco general para la mejora de la calidad en la AGE, que se integra por los siguientes programas:",
+    "opciones": [
+     "Programa de cartas de servicios.",
+     "Programa de evaluación de la calidad de las organizaciones.",
+     "Programa de reconocimiento.",
+     "Todos son programas recogidos en el Real Decreto"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información particular:",
+    "opciones": [
+     "Es la concerniente al estado o contenido de los procedimientos en tramitación",
+     "Es la concerniente a identificación de las autoridades y personal al servicio de las Administración General del Estado y de las entidades de derecho público vinculadas o dependientes de la misma que sean responsables de la tramitación de procedimientos administrativos.",
+     "Sólo podrá ser facilitada a las personas que tengan la condición de interesados en cada procedimiento.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 3.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información general cuando resulte conveniente una mayor difusión:",
+    "opciones": [
+     "Deberá ofrecerse a los grupos sociales o instituciones que estén interesados en su conocimiento.",
+     "Al tratarse de información general no deberá ofrecerse a grupos sociales concretos, pues podría resultar discriminatorio",
+     "No se utilizarán los medios de difusión como sistemas telefónicos o cualquier otra forma de comunicación que los avances tecnológicos permitan.",
+     "Ninguna de las respuestas es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 4.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El derecho constitucional de petición:",
+    "opciones": [
+     "Se regula en el artículo 49 de la Constitución Española",
+     "Se regula en el artículo 39 de la Constitución Española",
+     "Ha sido regulado por la Ley Orgánica 4/2001, de 12 de noviembre.",
+     "Ha sido regulado por la Ley Orgánica 1/2004, de 12 de noviembre"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 5."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Señale la respuesta incorrecta en relación a la información particular:",
+    "opciones": [
+     "Podrá referirse a los datos de carácter personal que afecten de alguna forma a la intimidad o privacidad de las personas físicas.",
+     "No podrá referirse a los datos de carácter personal que afecten de alguna forma a la intimidad o privacidad de las personas físicas.",
+     "La información sobre documentos que contengan datos de esta naturaleza estará reservada a las personas a que se refieran con las limitaciones y en los términos establecidos en la normativa sobre protección de datos."
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano comprenderá las siguientes funciones:",
+    "opciones": [
+     "De recepción y acogida a los ciudadanos",
+     "De recepción de las iniciativas o sugerencias formuladas por los ciudadanos",
+     "De gestión en relación con los procedimientos administrativos",
+     "Todas son funciones propias de la atención al público"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 7.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En las conversaciones telefónicas de los funcionarios y los administrados se aconseja que:",
+    "opciones": [
+     "En el caso en que el funcionario se haya puesto en contacto con el administrado la identificación del funcionario se realizará en el momento de iniciar la conversación.",
+     "En el caso en que el funcionario se haya puesto en contacto con el administrado la identificación del funcionario se realizará en el momento de finalizar la conversación.",
+     "En el caso en que el administrado se haya puesto en contacto con la Administración la identificación del funcionario se realizará en el momento de iniciar la conversación.",
+     "En el caso en que el administrado se haya puesto en contacto con la Administración el funcionario no debe identificarse personalmente."
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El Rótulo de mesa como fórmula para identificar al funcionario se dará en:",
+    "opciones": [
+     "El caso de una relación verbal directa a través de una mesa personalizada en un espacio singularizado",
+     "El caso de una relación verbal directa a través de una mesa personalizada en un espacio no singularizado",
+     "No requiere de medios complementarios para asegurar que la identificación dentro del espacio administrativo.",
+     "Se debe usar también en caso de despacho de uso individual"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, debemos entender la discapacidad como:",
+    "opciones": [
+     "La situación que resulta de la interacción entre las personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.",
+     "La condición física que resulta de la interacción entre las personas con deficiencias previsiblemente permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.",
+     "La situación que resulta de la interacción entre las personas con deficiencias previsiblemente no permanentes y cualquier tipo de barreras que limiten o impidan su participación plena y efectiva en la sociedad, en igualdad de condiciones con las demás.",
+     "No se regula la discapacidad en el Real Decreto Legislativo 1/2013, sino en la RAE"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 10."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La regulación en la Administración General del Estado sobre la atención a personas con discapacidad la encontramos:",
+    "opciones": [
+     "En el Real Decreto 366/2007, de 16 de marzo, por el que se establecen las condiciones de accesibilidad y no discriminación de las personas con discapacidad en sus relaciones con la Administración General del Estado.",
+     "En el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano.",
+     "Exclusivamente en el Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social.",
+     "Está pendiente el desarrollo legislativo del artículo 49 de la Constitución"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las Oficinas de Atención al Ciudadano, en el caso de disponer de plazas de aparcamiento:",
+    "opciones": [
+     "De no ser posible, no reservarán un número suficiente de plazas, convenientemente señalizadas, destinadas en exclusividad a personas con movilidad reducida, con dimensiones adecuadas para el acceso lateral y posterior a los vehículos, garantizando la existencia de itinerarios accesibles entre las plazas y la propia Oficina.",
+     "Reservarán un número suficiente de plazas, convenientemente señalizadas, destinadas en exclusividad a personas con movilidad reducida, con dimensiones adecuadas para el acceso lateral y posterior a los vehículos, garantizando la existencia de itinerarios accesibles entre las plazas y la propia Oficina.",
+     "Reservarán un número mínimo de plazas, convenientemente señalizadas, destinadas en exclusividad a personas con movilidad reducida, con dimensiones adecuadas para el acceso lateral y posterior a los vehículos, garantizando la existencia de itinerarios accesibles entre las plazas y la propia Oficina.",
+     "Reservarán un número suficiente de plazas, convenientemente señalizadas, destinadas en exclusividad a personas con movilidad reducida, con dimensiones mínimas para el acceso lateral y posterior a los vehículos, garantizando la existencia de itinerarios accesibles entre las plazas y la propia Oficina."
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 12."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Los accesos a las Oficinas de Atención al Ciudadano deberán diseñarse de modo que faciliten su utilización por las personas con discapacidad, en especial en lo relativo a las puertas, intercomunicadores y sistemas de aviso o llamada, por ello:",
+    "opciones": [
+     "Junto a la entrada principal, preferiblemente a la izquierda de la puerta, un cartel indicará, en su caso, el número y letra del portal, además del uso, en casos de edificios de interés general. Dichos carteles tendrán buen contraste, diferenciación de textura o color, y se situarán a la altura adecuada.",
+     "El espacio adyacente, tanto interior como exterior, a la puerta de acceso a la Oficina debe ser horizontal y no presentar obstáculos, permitiendo la aproximación y la apertura de la puerta de forma autónoma a todos los usuarios.",
+     "El espacio adyacente, tanto interior como exterior, a la puerta de acceso a la Oficina debe ser vertical y no presentar obstáculos, permitiendo la aproximación y la apertura de la puerta de forma autónoma a todos los usuarios.",
+     "El suelo será continuo entre el espacio exterior, aunque no en el interior"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 13."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La señalización interior estará expuesta en un lugar cercano a la entrada o fácilmente localizable y por ello:",
+    "opciones": [
+     "Los paneles de información gráfica, permanente o temporal, estarán situados en sentido contrario a la dirección de la marcha.",
+     "Se protegerán con cristales y siempre permitirán el acercamiento para poder interactuar con los mismos.",
+     "La información relevante se dispondrá, al menos, en dos de las tres modalidades sensoriales: visual, acústica y táctil",
+     "La información relevante se dispondrá, al menos, en una de las tres modalidades sensoriales: visual, acústica y táctil"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 14."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De conformidad con las medidas para garantizar la accesibilidad en relación con los impresos y documentos administrativos, señale la respuesta incorrecta:",
+    "opciones": [
+     "Se garantizará la disponibilidad en estantes o dispensadores que permitan la máxima autonomía de estas personas para obtenerlos.",
+     "Los documentos e impresos estarán redactados con un lenguaje simple y directo,",
+     "Los documentos e impresos podrán tener siglas o abreviaturas.",
+     "Los documentos básicos de información de uso más habitual deberán contar con versiones simplificadas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 15."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El acceso a los ciudadanos a la información pública está regulada en la Constitución en:",
+    "opciones": [
+     "El artículo 20.1.d)",
+     "El artículo 115.c)",
+     "El artículo 105.b)",
+     "El artículo 18.4"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 16."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La contestación a la presentación y tramitación de las quejas y sugerencias.",
+    "opciones": [
+     "Recibida la queja o sugerencia, la unidad informará al interesado de las actuaciones realizadas en el plazo de 20 días hábiles.",
+     "Recibida la queja o sugerencia, la unidad informará al interesado de las actuaciones realizadas en el plazo de 20 días naturales.",
+     "Recibida la queja o sugerencia, la unidad informará al interesado de las actuaciones realizadas en el plazo de 10 días hábiles.",
+     "Recibida la queja o sugerencia, la unidad informará al interesado de las actuaciones realizadas en el plazo de 10 días naturales"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 17."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Pasos a seguir en la recepción de las llamadas telefónicas:",
+    "opciones": [
+     "Informarse, identificarse, identificar al emisor, desarrollo y conclusión de la llamada.",
+     "Identificar al emisor, informarse, desarrollo y conclusión de la llamada.",
+     "Informarse, desarrollo, identificar al emisor y conclusión de la llamada."
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Un bloqueo en la comunicación se produce cuando la comunicación es totalmente interrumpida. Esta interrupción se puede producir por muy diversos motivos, entre otros:",
+    "opciones": [
+     "El receptor envía respuesta al emisor.",
+     "Cuando el canal de comunicación no es la voz.",
+     "El contexto es inadecuado."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Ante una llamada de una persona grosera, se puede provocar por parte de la misma la ira, para ello es necesario conocer sus distintas etapas para poder responder con profesionalidad y actuar en consecuencia. ¿Cuáles son las etapas de la ira?:",
+    "opciones": [
+     "Usuario molesto, usuario alterado y usuario destructivo.",
+     "Usuario irritado, usuario insatisfecho y usuario desinteresado.",
+     "Usuario desequilibrado, usuario provocado y usuario desatendido"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 3."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Que caracteres, entre otros, intervienen en el estilo telefónico:",
+    "opciones": [
+     "La actitud",
+     "La postura",
+     "El tono de voz",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 4.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Es ideal coger el teléfono al:",
+    "opciones": [
+     "Segundo sonido",
+     "Tercer sonido",
+     "Primer sonido",
+     "Es indiferente"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 5."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La actuación telefónica ha de ser………….. y con una actitud positiva:",
+    "opciones": [
+     "Personal",
+     "Concreta",
+     "Objetiva",
+     "Profesional"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El vocabulario ha de ser vocabulario:",
+    "opciones": [
+     "Ambiguo",
+     "Objetivo",
+     "Difuso",
+     "Positivo"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 7."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Lo más común es que el interlocutor realice a continuación su demanda, que será habitualmente de dos tipos:",
+    "opciones": [
+     "Solicitar información, pero sin requerir la intervención telefónica de nadie en particular",
+     "Solicitar la intervención de una persona en particular",
+     "Ambas son correctas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "No es recomendable utilizar una expresión como: “Lo siento, pero en este momento no puede atenderle, ¿podría ayudarle en algo?:",
+    "opciones": [
+     "Verdadero",
+     "Falso"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuáles son las fases de la realización de llamadas:",
+    "opciones": [
+     "Planificación, Presentación, Desarrollo, Despedida",
+     "Presentación, Planificación, Desarrollo, Despedida",
+     "Planificación, Desarrollo, Presentación, Despedida",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 10.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El mensaje debe ser:",
+    "opciones": [
+     "simple y largo",
+     "simple y corto",
+     "corto y objetivo",
+     "corto y subjetivo"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El estilo de comunicación asertivo es:",
+    "opciones": [
+     "Abierto a las opiniones ajenas, dándoles la misma importancia que a las propias.",
+     "Se caracteriza por la sobrevaloración de las opiniones y sentimientos personales.",
+     "Se caracteriza por infravalorar las opiniones propias."
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Un bloqueo en la comunicación se produce cuando la comunicación es totalmente interrumpida. Esta interrupción se puede producir por muy diversos motivos, entre otros: (otra versión)",
+    "opciones": [
+     "El receptor envía respuesta al emisor.",
+     "Cuando el canal de comunicación no es la voz.",
+     "El contexto es inadecuado."
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Identifica cuáles son las barreras de la comunicación:",
+    "opciones": [
+     "Bloqueos y pantallas.",
+     "Bloqueos y filtros.",
+     "Ninguna de las anteriores respuestas es correcta."
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 3.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Existen tres tipos básicos de comunicación diferenciados por la actitud que revelan hacia el interlocutor:",
+    "opciones": [
+     "Asertivo, pasivo y agresivo.",
+     "Asertivo, tranquilo y agresivo.",
+     "Asertivo, tranquilo y ruidoso."
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 4."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La traducción de un mensaje a una versión comprensible para la persona receptora es una parte del proceso de comunicación. ¿A qué parte del proceso de comunicación corresponde?::",
+    "opciones": [
+     "Descodificación.",
+     "Codificación.",
+     "Aceptación"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 5."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Traducir la idea en palabras, gráficos u otros símbolos adecuados para dar a conocer el mensaje, se denomina.",
+    "opciones": [
+     "Codificación",
+     "Traducción",
+     "Transmisión",
+     "Recepción"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Intercambio de información que produce una variación en la eficacia de cualquiera de las vías de acción del receptor, se denomina.",
+    "opciones": [
+     "Información",
+     "Instrucción",
+     "Motivación"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 7."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Situación donde se desarrolla la comunicación:",
+    "opciones": [
+     "Emisor",
+     "Contexto",
+     "Canal",
+     "Código"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuando la comunicación es totalmente interrumpida, como se denomina la barrera de la comunicación:",
+    "opciones": [
+     "Bloqueo",
+     "Filtro",
+     "Ambas son correctas"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La comunicación existe en parte, pero la confianza entre los interlocutores disminuye, cómo se denomina el bloqueo:",
+    "opciones": [
+     "Bloqueo",
+     "Filtro",
+     "Ambas son correctas"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 10."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuántos tipos de comunicación existen por regla general:",
+    "opciones": [
+     "Verbal",
+     "No verbal",
+     "Ambas son correctas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Aquel estilo de comunicación propio de personas que evitan mostrar sus sentimientos o pensamientos por temor a ser rechazados o incomprendidos o a ofender a otras personas, se denomina:",
+    "opciones": [
+     "Pasivo",
+     "Agresivo",
+     "Asertivo"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 12."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Características del estilo de comunicación asertivo:",
+    "opciones": [
+     "Postura relajada.",
+     "Mirada directa.",
+     "Expresión de la cara acorde con las circunstancias",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 13.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuáles de las siguientes son técnicas del estilo asertivo en la comunicación:",
+    "opciones": [
+     "Disco rayado",
+     "Banco de niebla",
+     "Oposición asertiva",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 14.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Capacidad que tenemos para ponernos en el lugar del otro, comprendiendo a los demás, esto es, experimentar los sentimientos y las perspectivas de los demás e interesarse activamente por sus preocupaciones, se denomina:",
+    "opciones": [
+     "Asertividad",
+     "Empatía",
+     "Sinceridad",
+     "Comprensión"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 15."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Los interesados en un procedimiento administrativo, tienen derecho a (señala la incorrecta):",
+    "opciones": [
+     "conocer, antes del trámite de audiencia, el estado de la tramitación de los procedimientos en los que tengan la condición de interesados",
+     "conocer el sentido del silencio administrativo que corresponda, en caso de que la Administración no dicte ni notifique resolución expresa en plazo",
+     "conocer el órgano competente para la instrucción de los procedimientos en los que tengan la condición de interesados",
+     "acceder y a obtener copia de los documentos contenidos en los procedimientos en los que tengan la condición de interesados"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Los interesados en un procedimiento administrativo, tienen derecho a (señala la incorrecta): (otra versión)",
+    "opciones": [
+     "identificar a las autoridades y al personal al servicio de las Administraciones Públicas bajo cuya responsabilidad se tramiten los procedimientos",
+     "no presentar documentos originales en ningún caso",
+     "no presentar datos y documentos no exigidos por las normas aplicables al procedimiento de que se trate, que ya se encuentren en poder de las Administraciones Públicas o que hayan sido elaborados por éstas",
+     "formular alegaciones, utilizar los medios de defensa admitidos por el Ordenamiento Jurídico, y a aportar documentos en cualquier fase del procedimiento anterior al trámite de audiencia, que deberán ser tenidos en cuenta por el órgano competente al redactar la propuesta de resolución"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Los interesados en un procedimiento administrativo, tienen derecho a (señala la incorrecta): (versión 3)",
+    "opciones": [
+     "obtener información y orientación acerca de los requisitos jurídicos o técnicos que las disposiciones vigentes impongan a los proyectos, actuaciones o solicitudes que se propongan realizar",
+     "actuar asistidos de asesor cuando lo consideren conveniente en defensa de sus intereses",
+     "cumplir las obligaciones de pago a través de los medios electrónicos",
+     "cualesquiera que les reconozcan la Constitución, las leyes o los reglamentos"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 3."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En el trato a un cliente presuntuoso no es correcto:",
+    "opciones": [
+     "Mostrar humildad",
+     "Competir con él",
+     "Mostrar mucha amabilidad",
+     "Adularle alguna vez"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 4."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En el trato a un cliente escéptico no es correcto:",
+    "opciones": [
+     "Mostrar paciencia y perseverancia",
+     "Ser sincero",
+     "Mantenerse firme",
+     "Dar garantías"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 5."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Quienes tienen capacidad de obrar ante las Administraciones Públicas, son titulares, en sus relaciones con ellas, del derecho: (señala la incorrecta)",
+    "opciones": [
+     "a utilizar las lenguas oficiales en el territorio de su Comunidad Autónoma",
+     "al acceso a la información pública, archivos y registros",
+     "a ser tratados con respeto y deferencia por las autoridades y empleados públicos",
+     "a no ser asistidos en el uso de medios electrónicos en sus relaciones con las Administraciones Públicas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Quienes tienen capacidad de obrar ante las Administraciones Públicas, son titulares, en sus relaciones con ellas, del derecho: (señala la incorrecta) (otra versión)",
+    "opciones": [
+     "a exigir las responsabilidades de las Administraciones Públicas y autoridades, cuando así corresponda legalmente",
+     "a la obtención y utilización de los medios de identificación y firma electrónica contemplados en esta Ley",
+     "a la protección de datos de carácter personal, excepto la seguridad y confidencialidad de los datos que figuren en los ficheros, sistemas y aplicaciones de las Administraciones Públicas",
+     "cualesquiera que les reconozcan la Constitución y las leyes"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 7."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En relación con el comportamiento agresivo de un cliente no es correcto:",
+    "opciones": [
+     "El agresivo se enfada con el empleado público, aún sabiendo que no es responsable de sus problemas",
+     "El funcionario no puede perder las buenas maneras",
+     "SE intentará frenar la parte irracional de su comportamiento, haciéndole sentir que su problema le preocupa",
+     "NO es conveniente aplicar en esta situación la escucha activa"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuál de lo ss tipos de comportamiento se caracteriza por dar afirmaciones claras, expresarse con franqueza y de manera constructiva:",
+    "opciones": [
+     "Comportamiento asertivo",
+     "Comportamiento agresivo",
+     "Comportamiento pasivo",
+     "Comportamiento pasivo agresivo"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Para establecer un tono positivo con los clientes que no tiene razón en sus argumentos, hemos de:",
+    "opciones": [
+     "Decirles que no llevan la razón",
+     "Decirles que están equivocados",
+     "Hacerles sentir culpables",
+     "Esforzarnos en ser positivos en nuestras respuestas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 10."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Parafrasear es una forma de asegurar nuestra comprensión del mensaje diciéndole al cliente lo que pensamos o lo que hemos comprendido:",
+    "opciones": [
+     "Añadiendo la información no incluida por el cliente",
+     "Asegurándonos de que nuestro tono incluye juicio",
+     "Asegurándonos de que nuestro tono incluye evaluación",
+     "Dando a entender al cliente que queremos saber si entendemos adecuadamente nuestro mensaje"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cunado los clientes de acercan a la AAPP, a menudo tenemos que explicarles nuestra tarea o servicio. NO es cierto que en la explicación:",
+    "opciones": [
+     "Nos aseguremos de dar la información correcta",
+     "Evitemos los tecnicismos, utilizando lenguaje claro y coloquial",
+     "Utilizamos explicaciones de carrerilla, para no ser desigual con otros clientes",
+     "Facilitaremos los detalles imprescindibles, porque no asumiremos que el cliente sabe de temas de la AAPP"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 12."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuál de las ss explicaciones es correcta en cuanto a convencer al cliente:",
+    "opciones": [
+     "Convencer es coaccionar al cliente para que este realice algo que no desea",
+     "Tenemos que persuadirle",
+     "Los ciudadanos quieren creer lo que le decimos",
+     "No es tarea del personal ganarse la confianza"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 13.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Para tratar a un cliente enfadado aplicando la técnica de la escucha física:",
+    "opciones": [
+     "Miramos al ciudadano directamente, prestamos toda nuestra atención a la conversación",
+     "Cruzamos los brazos o las piernas",
+     "Le miramos a los ojos fijamente por largo tiempo",
+     "Mantendremos una postura rígida e inamovible"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 14."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La escucha física nos va a permitir relajar y tranquilizar al cliente. Cuál frase es correcta:",
+    "opciones": [
+     "Primero la persona, después el problema. Primero, los sentimientos, después los hechos",
+     "Primero la persona, después los sentimientos. Primero, el problema, después los hechos",
+     "Primero los sentimientos, después la persona. Primero, hechos, después el problema",
+     "Primero el problema, después la persona. Primero, los hechos, después los sentimientos"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte III), pregunta 15."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Para disminuir la tensión en una reclamación de un ciudadano agresivo:",
+    "opciones": [
+     "Hay que sentirse personalmente afectado",
+     "Hay que evitar la responsabilidad",
+     "Dejar hablar y escuchar",
+     "Procurar entrar en discusión"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Ante un cliente que solicita información con mucha meticulosidad, numerosas preguntas y una actitud crítica, el trato del informador público debe caracterizarse por:",
+    "opciones": [
+     "Permanecer impasible",
+     "Dar pocos detalles",
+     "Aportar conocimientos técnicos",
+     "Mantenerse firme"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Para proporcionar un servicio de calidad que satisfaga a los clientes:",
+    "opciones": [
+     "Se deben aplicar técnicas de escucha activa, feedback y reformulación",
+     "La información debe ser ofrecida por más de un empleado",
+     "La prioridad será mantener una buena imagen de la administración",
+     "El empleado se muestra indiferente a las necesidades del ciudadano"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 3."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Un visitante te pregunta por una determinada unidad, le facilitará una información:",
+    "opciones": [
+     "Totalmente detallada",
+     "Clara y sucinta",
+     "Que incluya un croquis de las dependencias",
+     "Ninguna es correcta"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 4.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El cliente que avasalla e insulta pertenece al tipo:",
+    "opciones": [
+     "Hablador",
+     "Excitable",
+     "Inquisitivo",
+     "Irrazonable"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 5."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La diferencia entre una reclamación y una queja es que la primera:",
+    "opciones": [
+     "Expresa el desacuerdo con el trato personal",
+     "Expresa insatisfacción con el contenido dado a la demanda",
+     "Se basa en una percepción subjetiva que no afecta a todos los clientes por igual",
+     "Informa sobre como es percibida la calidad de los servicios por los ciudadanos"
+    ],
+    "correcta": 1,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cuál de los ss elementos de la comunicación refleja el lenguaje en el que emitimos el mensaje:",
+    "opciones": [
+     "Emisor",
+     "Receptor",
+     "Canal",
+     "Código"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 7."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "NO ayuda a la comunicación:",
+    "opciones": [
+     "La escucha activa",
+     "Feedback",
+     "La reformulación",
+     "Utilizar el lenguaje lo más técnico posible"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Es un fallo en la comunicación:",
+    "opciones": [
+     "Entender lo que queremos entender",
+     "Establecer un clima agradable",
+     "Estar dispuestos a oír a la otra persona en sus propios términos",
+     "Ser comprensivos con la circunstancia del interlocutor"
+    ],
+    "correcta": 0,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "no ayuda a mejorar nuestra comunicación cuando hablamos:",
+    "opciones": [
+     "Organizar nuestro pensamiento",
+     "Expresarnos con precisión",
+     "Encerrar muchas ideas de un enunciado",
+     "Hablar con naturalidad"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 10."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El portero que recibe una reclamación de un cliente:",
+    "opciones": [
+     "Se niega a recibirla",
+     "Debe convencer al usuario para que no la presente",
+     "Debe recibir cualquier reclamación que el cliente presente",
+     "El cliente no puede realizar reclamaciones"
+    ],
+    "correcta": 2,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Es importante que la voz del portero en la atención telefónica sea:",
+    "opciones": [
+     "Clara, monótona y agresiva",
+     "Apagada, natural y agradable",
+     "Regresiva, con silencios",
+     "Agradable, clara y armónica"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 12."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano no recoge la función de:",
+    "opciones": [
+     "Recepción y acogida a los ciudadanos",
+     "Orientación e información",
+     "Gestión",
+     "Enjuiciamiento"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 13."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La escucha activa:",
+    "opciones": [
+     "Es un conjunto de acciones no verbales destinadas a conseguir una escucha positiva",
+     "Es una comunicación bidireccional",
+     "Es el objeto de acciones verbales destinadas a conseguir una escucha óptima",
+     "Conjunto de acciones verbales y no verbales destinada a conseguir una escucha óptima"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 14."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El feedback significa:",
+    "opciones": [
+     "Alimentación verbal",
+     "Impacto emocional",
+     "Escucha óptima",
+     "Retroalimentación"
+    ],
+    "correcta": 3,
+    "explicacion": "Test oficial de preparación (Tema 6 parte IV), pregunta 15."
+   }
+  ],
+  "id": "53-tests-atencion-tema6-pdf"
+ },
+ {
+  "titulo": "Tests reprografía, máquinas y portero-ordenanza",
+  "fecha": "2026-11-30",
+  "orden": 235,
+  "origen": "importado",
+  "preguntas": [
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Tarea de reproducir una o más copias de un documento. Es el conjunto de técnicas y medios empleados para la reproducción de documentos.",
+    "opciones": [
+     "reprografía",
+     "fotografía",
+     "digitalización"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Formato de papel, que es la mitad de un estándar",
+    "opciones": [
+     "DIN-A3",
+     "DIN-A5",
+     "DIN-A4"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Recogida y transmisión de mensajes",
+    "opciones": [
+     "encargo",
+     "tarea",
+     "encargo y tarea"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál es una función de una fotocopiadora?",
+    "opciones": [
+     "ampliar y reducir un documento",
+     "copiar en tres tamaños de papel",
+     "las dos son correctas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué significa la tecla ON de una fotocopiadora?",
+    "opciones": [
+     "fotocopiadora encendida",
+     "fotocopiadora apagada",
+     "ninguna de las dos"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Cuando encendemos la fotocopiadora y la ponemos en posición ON se inicia un proceso llamado...",
+    "opciones": [
+     "fotocopiado",
+     "calentamiento",
+     "reproducción"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si hacemos una fotocopia tamaño estándar a que nos referimos...",
+    "opciones": [
+     "DIN-A3",
+     "DIN-A4",
+     "DIN-A5"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Cuando en el panel frontal de una fotocopiadora aparece 100% el tamaño de la copia será:",
+    "opciones": [
+     "dos veces el original",
+     "exactamente igual que el original",
+     "más pequeño que el original"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Cuantos tipos de fotocopiadora con tóner existen:",
+    "opciones": [
+     "fotocopiadoras con tóner en polvo",
+     "fotocopiadoras con tóner liquido",
+     "las dos son correctas."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Aparato que permite transmitir a distancia copias de documentos por medio de la línea telefónica",
+    "opciones": [
+     "escáner",
+     "fax",
+     "fotocopiadora"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿cuál es un tipo de fotocopiadora según el tamaño y la capacidad?",
+    "opciones": [
+     "fotocopiadora profesional y de oficina",
+     "fotocopiadora con tóner liquido",
+     "fotocopiadora con tóner en polvo"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Máquina de reprografía más empleada en la administración pública para la obtención de copias en papel",
+    "opciones": [
+     "fotocopiadora",
+     "escáner",
+     "fax"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Máquina que se conecta al ordenador y que permite hacer fotocopias en papel de los documentos que tenemos en el ordenador",
+    "opciones": [
+     "fotocopiadora",
+     "escáner",
+     "impresora"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las máquinas multifunción pueden...",
+    "opciones": [
+     "fotocopiar y escanear",
+     "fotocopiar, escanear y imprimir",
+     "no pueden hacer nada de eso"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué es un escáner?",
+    "opciones": [
+     "máquina que permite digitalizar imágenes o documentos en papel para archivarlos en el ordenador",
+     "esta máquina no existe",
+     "en la actualidad esta máquina no existe"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál de estas impresoras es más costosa?",
+    "opciones": [
+     "cartucho de tinta",
+     "tecnología láser",
+     "ninguna de las dos son caras"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las grapadoras pueden ser...",
+    "opciones": [
+     "manuales y eléctricas",
+     "manuales",
+     "ninguna de las dos"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "pieza metálica en la que sus extremos se clavan en el papel y se doblan para unir las hojas del documento",
+    "opciones": [
+     "pegamento",
+     "grapa",
+     "esta pieza no existe"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "para destruir papeles se utilizan aparatos llamados...",
+    "opciones": [
+     "grapadoras",
+     "fotocopiadoras",
+     "destructoras"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué máquina utiliza canutillo?",
+    "opciones": [
+     "termoencuadernadora",
+     "encuadernadora",
+     "grapadora"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si hacemos una fotocopia al 90% la estamos...",
+    "opciones": [
+     "dejando al mismo tamaño",
+     "aumentando de tamaño",
+     "reduciendo de tamaño"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La posición off de una fotocopiadora indica que....",
+    "opciones": [
+     "que está encendida",
+     "que está apagada",
+     "que no funciona"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "para saber utilizar una máquina de reprografía hay que",
+    "opciones": [
+     "leer los manuales de utilización",
+     "en caso de avería llamar al técnico",
+     "las dos son correctas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "fijo": true
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Nos piden que coloquemos en el balcón principal del Ayuntamiento las banderas de España, Europa, El Puerto y Andalucía. ¿En que posiciones deberemos colocarlas?",
+    "opciones": [
+     "La de España en el centro y las otras a su lado en este orden: Europa, Andalucía y El Puerto.",
+     "La de España se colocará en la posición izquierda de las dos centrales, vistas desde la plaza, la de Andalucía en la otra posición central y las de Europa y El Puerto en los extremos.",
+     "La de España se colocará en la posición derecha de las dos centrales, vistas desde la plaza, la de Andalucía en la otra posición central y las de Europa y El Puerto en los extremos."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Nos piden que coloquemos en un salón del Ayuntamiento las banderas de España, El Puerto y Andalucía para un acto oficial ¿En que posiciones deberemos colocarlas?",
+    "opciones": [
+     "La de España a la derecha de la Presidencia y las otras dos en el otro lado.",
+     "La de España se colocará en la posición central y las de Andalucía y El Puerto a ambos lados.",
+     "La de España se colocará en la posición que presida el acto, la de Andalucía a su derecha y la de El Puerto a la izquierda."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Tenemos que realizar 20 copias de unos originales que constan de 82 hojas escritas por las dos caras y 18 por una sola cara. ¿Con cuántos folios deberemos cargar la máquina fotocopiadora, teniendo en cuenta que dicha máquina admite la copia automática por ambas caras?",
+    "opciones": [
+     "2000",
+     "3640",
+     "1680 folios de doble cara y 360 de una sola."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Hay que realizar 150 copias de un bando del Alcalde que nos entregan en un original de tamaño normalizado A4 y se nos pide que las copias sean a doble tamaño. ¿Qué formato de papel deberemos seleccionar?",
+    "opciones": [
+     "A8",
+     "B4",
+     "A3"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Realizando las copias, la máquina se detiene indicando falta de toner ¿Qué debemos hacer?",
+    "opciones": [
+     "Anotar el número de copias efectuadas y apagar la máquina.",
+     "Reponer el toner y reanudar el copiado.",
+     "Avisar al responsable del mantenimiento y continuar con el copiado cuando se haya solucionado la incidencia."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué es el burofax?",
+    "opciones": [
+     "Es un servicio que tiene por objeto la reproducción instantánea y exacta de cualquier documento a través de una oficina de Correos y Telégrafos.",
+     "Es un servicio que tiene por objeto la reproducción instantánea y exacta de cualquier documento a través de una Oficina de Correos y Telégrafos o cualquier otra de Mensajería que tenga reconocimiento oficial.",
+     "a) y b) son correctas."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "dudosa": true,
+    "fijo": true
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Cuando ocupemos un puesto de recepción o portería en una dependencia municipal y un ciudadano se dirija a nosotros le contestaremos:",
+    "opciones": [
+     "Amistosamente.",
+     "Diplomáticamente.",
+     "Amablemente."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Hasta que peso puede tener un envío por Correos para que sea considerado carta ordinaria?",
+    "opciones": [
+     "2.000 gr.",
+     "120 gr",
+     "25 gr."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los envíos de Correos considerados como carta ordinaria se pueden enviar:",
+    "opciones": [
+     "Sólo a España, Andorra y Gibraltar.",
+     "A España, y a otros países.",
+     "De manera urgente si es preciso."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los envíos de correos certificados tienen la característica de que:",
+    "opciones": [
+     "Es más seguro que lleguen.",
+     "Tardan menos que los ordinarios.",
+     "Correos garantiza la recepción con firma del destinatario."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "No es una operación del Servicio Postal de Correos:",
+    "opciones": [
+     "La recogida.",
+     "La preparación de los envios",
+     "La admisión"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "De acuerdo con las garantías que el servicio de Correos otorga a los envíos postales, estos se clasifican en:",
+    "opciones": [
+     "Generales, urgentes y certificados",
+     "Generales, certificados y con valor declarado",
+     "Especiales, urgentes y certificados"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Si nos piden efectuar un envío de documentación de 13 Kg. de peso a otra ciudad española, que debe tardar menos de 24 hora y con entrega registrada a través del servicio de Correos deberemos usar:",
+    "opciones": [
+     "Carta certificada",
+     "Postal exprés",
+     "No existe esa posibilidad."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Lo característico del Paquete Azul de Correos es:",
+    "opciones": [
+     "Un plazo de entrega inferior a 24 horas",
+     "Que puede ser nacional o internacional.",
+     "Que se entrega en el domicilio de forma registrada."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Tenemos que efectuar una notificación en el puesto de trabajo del interesado, pero este se encuentra ausente. En ese caso podrá hacerse cargo de la misma:",
+    "opciones": [
+     "Ninguna otra persona",
+     "Cualquier persona que se identifique.",
+     "Cualquier persona que trabaje en la misma empresa."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En caso de que intentemos practicar una notificación en el domicilio del interesado y nadie abra la puerta deberemos:",
+    "opciones": [
+     "Dejar la notificación en el buzón.",
+     "Dejar aviso para que le interesado la recoja en las dependencias municipales",
+     "Realizar otro intento de notificación."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Si en un primer intento no se ha podido llevar a cabo la notificación en el domicilio deberemos realizar un segundo intento:",
+    "opciones": [
+     "Ese mismo día, a hora distinta.",
+     "En ningún caso, basta con acreditar el intento realizado en el expediente.",
+     "Antes de los tres días y en una hora distinta."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En la práctica del segundo intento de notificación en el domicilio tendremos que tener en cuenta:",
+    "opciones": [
+     "Que sólo el interesado podrá hacerse cargo.",
+     "Que tendrá que efectuarse a hora distinta del primer intento y que, para mayor seguridad, la haremos en distinta franja horaria.",
+     "Que bastará con que la hora no sea exactamente la misma que en el primer intento."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿ Cómo se clasifican los telegramas?",
+    "opciones": [
+     "Ordinario.",
+     "Ordinario y urgentes.",
+     "Todos los telegramas son urgentes."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En caso de que no se encuentre el interesado en el domicilio podrá hacerse cargo de la notificación:",
+    "opciones": [
+     "Cualquier persona siempre que se identifique mediante DNI o equivalente y firme la recepción.",
+     "Cualquier persona siempre que sea mayor de edad.",
+     "Sólo una persona que viva en ese mismo domicilio."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "En caso de estar destinado con funciones de portero a un edificio municipal el ordenanza deberá:",
+    "opciones": [
+     "Vigilar que no acceda la edificio ninguna persona no autorizada expresamente por el alcalde.",
+     "No ausentarse del mismo durante toda la jornada laboral",
+     "Encargarse de la apertura y cierre del edificio."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "En el mismo caso de la pregunta anterior. Si el ordenanza, antes de marcharse comprueba que los funcionarios se han marchado pero hay luces y ordenadores encendidos deberá:",
+    "opciones": [
+     "Cortar el suministro eléctrico",
+     "Apagarlos y comunicar la incidencia a sus superiores",
+     "No tocar nada y avisar al jefe de la dependencia."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Si estando el ordenanza encargado de un edificio municipal ve a una persona fumando en un patio al aire libre ¿qué deberá hacer?",
+    "opciones": [
+     "Nada.",
+     "Recordarle a esa persona que la Ley prohíbe fumar en los edificios público.",
+     "Asegurarse de que está en una zona en la que no molesta a otras personas."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "¿Cuál de estas frases se considera más adecuada para dirigirse a una persona que deambula por una zona de acceso restringido en un edificio municipal?",
+    "opciones": [
+     "¿Por favor, a quién desea Vd. ver?",
+     "Aquí no puede permanecer. Haga el favor de ir a la entrada y preguntar alli.",
+     "Espere aquí hasta que venga al vigilante."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cuando a un ordenanza se le confíe una documentación para trasladarla a otra dependencia municipal deberá:",
+    "opciones": [
+     "Llevarla al edificio dónde esta se encuentre y entregársela al ordenanza allí destinado.",
+     "Llevarla hasta la persona o unidad de destino.",
+     "Guardarla y avisar para que vengan a recogerla"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Qué significa la expresión \"acuse de recibo\" en un documento administrativo?",
+    "opciones": [
+     "Que el receptor deberá dejar constancia con fecha y firma de su recepción.",
+     "Que el ordenanza deberá comunicar a la unidad que envió el documento que ha sido entregado.",
+     "Es igual que una notificación."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Cuál de estas funciones no está entre las que normalmente ha de desempeñar el personal al servicio de las administraciones públicas.",
+    "opciones": [
+     "En las ocasiones solemnes, portar los símbolos y vestir las ropas ceremoniales.",
+     "Poner faxes",
+     "Elaborar informes sobre el funcionamiento del servicio de notificaciones."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "En el caso de que el ordenanza observe una gotera en el edificio municipal al que está destinado deberá:",
+    "opciones": [
+     "Avisar al servicio de mantenimiento.",
+     "Solicitar los materiales adecuados y proceder a la reparación del desperfecto.",
+     "Avisar al servicio de mantenimiento y proteger la documentación o enseres que pudieran resultar dañados."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Estando el ordenanza en la recepción del Registro General del Ayuntamiento estará obligado a:",
+    "opciones": [
+     "Dar recepción a los escritos dirigidos al Ayuntamiento que le presenten los ciudadanos a los que facilitará copia sellada de los mismos.",
+     "No abandonar el puesto bajo ningún concepto.",
+     "No admitir las peticiones que el Ayuntamiento no pueda conceder."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En un primer intento de notificación ésta no se ha podido practicar, por lo que el encargado deberá:",
+    "opciones": [
+     "Realizar un segundo intento trascurridos más de tres días.",
+     "Dejar aviso para que el interesado se pase por la dependencia.",
+     "Dejar constancia del intento con expresión de la fecha y la hora"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuántas clases de \"toner\" podemos encontrar?",
+    "opciones": [
+     "Toner polvo y toner líquido.",
+     "Solo existe el toner polvo.",
+     "Toner polvo (monocomponente o bicomponente)"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Entre las funciones habituales del ordenanza del Ayuntamiento está:",
+    "opciones": [
+     "La limpieza de los edificios municipales",
+     "Explicar a los visitantes de las características de los edificios municipales de interés histórico y artístico.",
+     "Preparar el salón en que se celebren las sesiones del Pleno de la Corporación."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para realizar una notificación en otra localidad mediante un envío de Correos el medio más adecuado es:",
+    "opciones": [
+     "Postal exprés.",
+     "Certificado con acuse de recibo.",
+     "Notificación administrativa."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Qué diferencia la notificación administrativa de Correos del certificado con acuse de recibo?",
+    "opciones": [
+     "Que las primeras van certificadas y se realizan hasta dos intentos de entrega en domicilio.",
+     "En la práctica no hay diferencia, más que en el nombre.",
+     "El certificado con acuse de recibo es más rápido."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si tenemos que notificar una resolución a una empresa que tiene fax, ¿Podemos usar ese medio?",
+    "opciones": [
+     "No, en ningún caso.",
+     "Si, si podemos tener constancia de la recepción.",
+     "Sólo si el representante lo ha señalado expresamente."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Cuántas veces hay que doblar un folio de formato normalizado A4 para introducirlo en un sobre DL de 210x100 mm.?",
+    "opciones": [
+     "Tres veces",
+     "Sólo una.",
+     "Dos veces a lo ancho."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Cómo se dobla un folio normalizado A4 para introducirlo correctamente en un sobre C6 de 114 x1 62 mm?",
+    "opciones": [
+     "Primero por la mitad a lo ancho y luego otra vez por la mitad.",
+     "Con las esquinas hacia dentro.",
+     "Haciendo cuatro dobleces."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Nos piden que preparemos unos envíos de documentación en formato A4, pero sin doblar los documentos ¿Que tipo de sobre deberemos usar?",
+    "opciones": [
+     "C5 de 229x162 mm",
+     "C4 de 324x229 mm.",
+     "E4 de 400x280 mm."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Señale la continuación verdadera de esta frase: La Notificación Administrativa es el tipo de envío que Correos ha diseñado para que las administraciones puedan notificar a los ciudadanos con todas las garantías legales, pero:",
+    "opciones": [
+     "Sólo se puede emplear en procedimientos masivos.",
+     "No se puede mandar a otros países.",
+     "Sólo se puede utilizar en la misma localidad del remitente."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "En los casos en que así se le haya señalado ¿Puede el ordenanza pedir a un ciudadano que se identifique mediante la presentación del DNI o similar?",
+    "opciones": [
+     "No, sólo lo pueden hacer los agentes de la autoridad.",
+     "Si",
+     "Sólo si el alcalde lo ha autorizado mediante decreto."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Si nos piden que notifiquemos un acto administrativo a unos interesados desconocidos ¿Cómo podremos actuar?",
+    "opciones": [
+     "Devolver la notificación a la oficina emisora para que la remita al BOP.",
+     "Preguntar a los vecinos hasta averiguar la identidad del interesado.",
+     "Notificar mediante exposición en el tablón de edictos del Ayuntamiento."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Qué mayor dimensión (alto, ancho, o fondo) puede tener un envío de cartas o documentación por cualquiera de las modalidades de Correos?",
+    "opciones": [
+     "60 cm, excepto el Postal exprés que puede llegar a 100 cm.",
+     "En ningún caso se pueden superar los 90 cm.",
+     "20 cm. En todos los casos."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "En los municipios de gran población, los Tenientes de Alcalde tendrán el tratamiento de,",
+    "opciones": [
+     "Ilustrísima.",
+     "Señor Don.",
+     "Excelencia."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "¿Cuánto tiempo han de estar abiertos los registros de entrada del Ayuntamiento?",
+    "opciones": [
+     "Más de dos horas diarias.",
+     "Todos los días hábiles",
+     "El que decidan los órganos competentes del Ayuntamiento, siempre que garantice el derecho de los ciudadanos a presentar documentos."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Dado que la Ley establece que los registros deberán instalarse en soporte informático. Si se pide a un ordenanza que se haga cargo de la recepción de documentos en un Registro de Entrada pero no se le provee de medios informáticos ¿Cómo deberá actuar?",
+    "opciones": [
+     "Deberá rehusar la tarea para no incurrir en delito o falta.",
+     "Deberá advertir a los ciudadanos de que sus escritos pueden quedar sin efecto.",
+     "Deberá proceder a registrar los documentos o comunicados que le presenten los ciudadanos sellando manualmente originales y copias y anotando cuidadosamente la fecha y hora para su posterior informatización."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Si estando en ordenanza en la portería de un edificio municipal observa que un ciudadano intenta acceder a los despachos o zonas en los que no está autorizado y ante la indicación toma una posición de fuerza, deberá el ordenanza:",
+    "opciones": [
+     "Avisar a la Policía Local.",
+     "Estará en ese caso, justificado que utilice la fuerza para impedir.",
+     "Avisar a sus superiores de inmediato."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Si estando en una dependencia municipal advertimos un pequeño fuego en una papelera ¿Cómo debemos actuar?",
+    "opciones": [
+     "Apagar el fuego usando los medios adecuados a nuestro alcance como los extintores",
+     "Llamar a los bomberos y esperarlos en la calle para indicaries el lugar del fuego.",
+     "Gritar para evacuar el edificio."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El clasificador automático de las fotocopiadoras nos permite:",
+    "opciones": [
+     "Registrar el número de copias.",
+     "Introducir los folios de un documento original con varias páginas de una sola vez.",
+     "Que las copias salgan ordenadas de la misma forma que el original."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El alimentador automático de las fotocopiadoras nos permite:",
+    "opciones": [
+     "Que no se acabe el toner durante el copiado.",
+     "Introducir los folios de un documento original con varias páginas de una sola vez.",
+     "Que las copias salgan ordenadas de la misma forma que el original."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Si estando en la recepción del registro nos presentan un recurso contra una sanción de tráfico escrito en catalán deberemos:",
+    "opciones": [
+     "Informar al ciudadano de que no podrá ser tramitado al no estar en español.",
+     "Pedirle al ciudadano que aporte una traducción al español.",
+     "Destruirlo en ese momento."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La reprografía es:",
+    "opciones": [
+     "Archivo y custodia de documentos oficiales",
+     "Envío de documentos por línea telefónica",
+     "Reproducción múltiple de imágenes o textos mediante técnicas de duplicado o fotocopiado",
+     "Impresión industrial con tinta oleosa únicamente"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las máquinas copiadoras se clasifican en:",
+    "opciones": [
+     "Láser y tinta",
+     "Multicopistas y fotocopiadoras",
+     "Impresoras y escáneres",
+     "Térmicas y de rodillo"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La multicopista se caracteriza por:",
+    "opciones": [
+     "Copiar sin usar cliché",
+     "Copiar solo en tamaño original",
+     "Copiar con tóner líquido siempre",
+     "Obtener muchas copias a gran velocidad a partir de un cliché, abaratando el coste"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Elementos básicos de una multicopista (señala el correcto):",
+    "opciones": [
+     "Sistema de admisión de papel",
+     "Fusor térmico",
+     "Corona de transferencia",
+     "Lente y espejos"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En multicopistas, los clichés pueden ser:",
+    "opciones": [
+     "De tambor o de rodillo",
+     "De tóner líquido o en polvo",
+     "Manuales únicamente",
+     "Manuales o electrónicos"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Los clichés manuales suelen consistir en:",
+    "opciones": [
+     "Papel normal DIN A4",
+     "Papel térmico en rollo",
+     "Papel encerado para ser perforado por un punzón o una máquina de escribir",
+     "Lámina metálica grabada"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La fotocopiadora obtiene la copia mediante:",
+    "opciones": [
+     "Transferencia por presión con tinta oleosa",
+     "Proceso electrostático (xerografía)",
+     "Perforación de cliché y entintado",
+     "Baño químico húmedo de tinta"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Una fotocopiadora, además de copiar, puede:",
+    "opciones": [
+     "Solo plastificar y encuadernar",
+     "Solo grapar y taladrar",
+     "Ampliar o reducir, copiar a dos caras y clasificar/encuadernar/grapar",
+     "Solo enviar por fax"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las fotocopiadoras reproducen sobre papel:",
+    "opciones": [
+     "Directamente, sin necesidad de utilizar clichés",
+     "Siempre mediante cliché manual",
+     "Solo si el papel es térmico",
+     "Solo si el papel es sensible especial"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál aparece como característica principal de fotocopiadoras?",
+    "opciones": [
+     "Impresión con tinta oleosa",
+     "Copia por calor sin tóner",
+     "Alimentación automática",
+     "Uso obligatorio de papel especial"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "\"Duplexing\" se refiere a:",
+    "opciones": [
+     "Copia con colores CMYK",
+     "Copia por ambos lados del papel",
+     "Copia con papel sensible especial",
+     "Copia mediante cliché"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El \"auditor de copia\" es:",
+    "opciones": [
+     "Un rodillo fusor de salida",
+     "Un sistema de entintado",
+     "Un tipo de tóner",
+     "Un control/registro del uso de la fotocopiadora"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La tecla Reset es:",
+    "opciones": [
+     "Reinicio del servidor de red",
+     "Apagado de emergencia",
+     "Regreso automático a valores iniciales",
+     "Activación del modo color"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Según su sistema de funcionamiento, las fotocopiadoras se clasifican en:",
+    "opciones": [
+     "Xerográficas y electrostáticas",
+     "Monocromo y color",
+     "Láser y LED",
+     "Planas y de rodillo"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el proceso xerográfico (papel normal), el primer paso es:",
+    "opciones": [
+     "Mezclar tóner con dispersante",
+     "Calentar el papel antes de copiar",
+     "Bañar el papel en tóner",
+     "Barrido del original por luz intensa proyectando la imagen al tambor fotosensible"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el proceso xerográfico, el polvo pigmentado se llama:",
+    "opciones": [
+     "Cliché",
+     "Tóner",
+     "Dispersante",
+     "Develóper"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué significa \"Xerografía\" según el tema?",
+    "opciones": [
+     "'Seco', porque no intervienen diluyentes",
+     "'Rápido', por su velocidad",
+     "'Color', por el CMYK",
+     "'Luz', por la lámpara"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Fotocopiadoras personales: característica indicada en el tema:",
+    "opciones": [
+     "Alcanzan 120 copias por minuto",
+     "Usan siempre A3 y A4",
+     "Llevan casete de alimentación siempre",
+     "Suelen copiar al mismo tamaño; no cabe reducción o ampliación"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Fotocopiadoras personales: sobre el papel, el tema dice que:",
+    "opciones": [
+     "Siempre se coloca por recirculación automática",
+     "Entran en bandeja exterior obligatoria",
+     "No van provistas de casete; el papel se coloca manualmente de uno en uno",
+     "Solo admiten papel térmico"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En fotocopiadoras de oficina, es correcto que:",
+    "opciones": [
+     "Siempre superan 120 copias/min",
+     "Nunca permiten clasificadores",
+     "Solo admiten un tipo de papel",
+     "Tienen reducción/ampliación, usan al menos DIN A3 y DIN A4 y pueden llevar alimentador y clasificador"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En las fotocopiadoras profesionales o de alta producción, pueden llegar:",
+    "opciones": [
+     "A 120 copias por minuto en algunos tipos",
+     "A 10 copias por minuto como máximo",
+     "A 5 copias por minuto por seguridad",
+     "A 40 copias por minuto como límite fijo"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En tóner en polvo, una clase es:",
+    "opciones": [
+     "Dispersante",
+     "Monocomponente: se usa tal como viene en el envase",
+     "Tricomponente: se mezcla con agua",
+     "Electrolítico: se activa con calor"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Según el tipo de tóner, el tema distingue:",
+    "opciones": [
+     "Tóner de color y tóner negro",
+     "Tóner en polvo y tóner líquido",
+     "Tóner de papel normal y tóner de papel sensible",
+     "Tóner térmico y tóner húmedo"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tóner bicomponente se mezcla con:",
+    "opciones": [
+     "Alcohol isopropílico",
+     "Disolvente de limpieza",
+     "Dispersante",
+     "Develóper"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tóner líquido se disuelve en un líquido llamado:",
+    "opciones": [
+     "Dispersante",
+     "Revelador",
+     "Adhesivo",
+     "Fijador"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En una fotocopiadora, el vidrio de contacto sirve para:",
+    "opciones": [
+     "Contener el tóner",
+     "Colocar el original en el cristal superior portaoriginales",
+     "Fijar el tóner por calor",
+     "Atraer el papel por carga"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La \"corona\" es:",
+    "opciones": [
+     "La lámpara que ilumina el original",
+     "La bandeja exterior de salida",
+     "El cargador de transferencia que impulsa el papel eléctricamente",
+     "El depósito de tóner"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tambor hace que:",
+    "opciones": [
+     "Caliente el papel para fijar",
+     "Corte el papel sobrante",
+     "Mezcle el tóner con dispersante",
+     "Reciba la imagen y reproduzca la imagen del vidrio de contacto"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La lámpara de exposición se usa para:",
+    "opciones": [
+     "Transmitir la imagen original al tambor",
+     "Secar la copia al final",
+     "Perforar el cliché manual",
+     "Activar el modo dúplex"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El fusor fija el tóner:",
+    "opciones": [
+     "Por presión mecánica únicamente",
+     "Mediante calor del rodillo fusor",
+     "Mediante agua y detergente",
+     "Mediante aire frío"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Bandeja de recepción es:",
+    "opciones": [
+     "Entrada de originales",
+     "Depósito de tóner",
+     "Corona de transferencia",
+     "Parte exterior que recibe el documento fotocopiado"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En la tabla de piezas, ¿qué aparece como N° 1?",
+    "opciones": [
+     "Lámpara de descarga",
+     "Tapa móvil y vidrio de contacto",
+     "Tambor electrostático",
+     "Distribuidor de tóner"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En la explicación del tambor y el tóner, se busca:",
+    "opciones": [
+     "Cargar blanco y negro por igual",
+     "Evitar cualquier carga electrostática",
+     "Que donde es negro el tambor se cargue y donde es blanco no",
+     "Que el papel sea siempre sensible especial"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el tema, las partes negras:",
+    "opciones": [
+     "Reflejan mucha luz y pierden carga",
+     "No reflejan luz, por lo que la carga permanece y se adhiere el tóner",
+     "Se borran con el fusor",
+     "Se transforman en blanco por calor"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Pasos al fotocopiar: tras encender, viene:",
+    "opciones": [
+     "Calentamiento",
+     "Grapado",
+     "Encuadernado",
+     "Plastificado"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Durante el calentamiento, la fotocopiadora:",
+    "opciones": [
+     "Permite copias con menor calidad",
+     "Solo imprime si es color",
+     "No se pueden realizar copias",
+     "Trabaja únicamente en modo fax"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Colocación del original: se coloca:",
+    "opciones": [
+     "Con lo que queremos copiar hacia arriba",
+     "Con la cara a copiar mirando al techo",
+     "Con lo que queremos copiar hacia abajo, mirando al cristal",
+     "Da igual la orientación"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el anexo, cerrar la tapa sirve para:",
+    "opciones": [
+     "Aumentar la temperatura del tóner",
+     "Activar el modo dúplex",
+     "Que la luz de exposición no moleste",
+     "Secar la tinta"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Indicadores en el anexo: cuando termina el calentamiento:",
+    "opciones": [
+     "Se apaga el de copiado y se enciende el de esperar",
+     "Se apaga el de esperar y se enciende el de copiado",
+     "Parpadean los dos a la vez siempre",
+     "Se apagan ambos"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el tema, antes de fotocopiar se debe:",
+    "opciones": [
+     "Cambiar el fusor",
+     "Comprobar que no existe impedimento para el correcto funcionamiento",
+     "Abrir la cubierta frontal",
+     "Vaciar el depósito de tóner siempre"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Anomalía: atasco de papel. Se recomienda:",
+    "opciones": [
+     "Tirar fuerte para arrancarlo",
+     "Sacar el papel suavemente para no dañar el tambor u otros elementos",
+     "Echar agua para aflojar",
+     "Usar disolventes"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Con el atasco, hay que tener precaución con:",
+    "opciones": [
+     "La bandeja exterior por frío",
+     "El teclado por electricidad",
+     "El fusor por la alta temperatura",
+     "El vidrio por humedad"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si no sale ninguna copia, lo primero es vigilar:",
+    "opciones": [
+     "Que la cubierta frontal no esté abierta",
+     "Que el papel sea térmico",
+     "Que el tóner sea líquido",
+     "Que el original sea A3"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Indicador \"añadir papel\": solución:",
+    "opciones": [
+     "Llamar directo al servicio técnico sin más",
+     "Reponer papel",
+     "Cambiar el fusor",
+     "Agitar el cartucho aunque esté lleno"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Copias excesivamente claras: lo más normal es:",
+    "opciones": [
+     "Falta de papel",
+     "Cubierta abierta",
+     "Falta de tóner: cambiar cartucho",
+     "Fusor demasiado frío por defecto"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el anexo, si la cubierta frontal está abierta:",
+    "opciones": [
+     "La máquina funciona igual",
+     "La fotocopiadora se bloquea y no funciona",
+     "Solo falla el modo color",
+     "Solo falla el modo dúplex"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el anexo, \"destellos\" en indicador de papel pueden significar:",
+    "opciones": [
+     "Rotura del tambor siempre",
+     "No hay papel o el lugar donde se guarda está mal colocado",
+     "Falta de develóper siempre",
+     "Exceso de tóner"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Para solucionar lo anterior:",
+    "opciones": [
+     "Cambiar el cartucho de tóner",
+     "Comprobar si hay papel y colocarlo bien en su sitio",
+     "Limpiar vidrio con disolvente",
+     "Abrir todas las cubiertas para ventilar"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Cambio de tóner: paso 3:",
+    "opciones": [
+     "Insertar cartucho nuevo",
+     "Cerrar cubierta delantera",
+     "Quitar tapa del cartucho nuevo",
+     "Agitar el nuevo cartucho para ablandar el tóner"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Cambio de tóner: tras insertar el nuevo cartucho:",
+    "opciones": [
+     "Cerrar la cubierta delantera",
+     "Abrir el cuerpo principal",
+     "Mojar el cartucho",
+     "Dejar la cubierta abierta para ventilar"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Atasco interior: al retirar el papel:",
+    "opciones": [
+     "Da igual si queda un trocito",
+     "Asegurarse de que no queda ningún trocito en el interior",
+     "Empujar el papel hacia dentro",
+     "Cortarlo con tijeras dentro"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Mantenimiento: antes de limpiar la fotocopiadora:",
+    "opciones": [
+     "Dejarla en ON siempre",
+     "Desconectar el interruptor principal",
+     "Ponerla en modo fax",
+     "Vaciar la bandeja de recepción"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Limpieza del vidrio: se hace con:",
+    "opciones": [
+     "Paño humedecido en alcohol o detergente muy suave",
+     "Disolventes fuertes",
+     "Diluyentes",
+     "Lija fina"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tema indica que NO se deben usar:",
+    "opciones": [
+     "Paño suave",
+     "Alcohol",
+     "Disolventes o diluyentes",
+     "Detergente suave"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si no se va a usar mucho tiempo, se recomienda:",
+    "opciones": [
+     "Dejar papel dentro para que no se seque",
+     "Sacar el enchufe de la corriente eléctrica",
+     "Abrir la cubierta frontal",
+     "Ponerlo en modo continuo"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tema explica que aunque esté en OFF:",
+    "opciones": [
+     "Puede funcionar un calentador para prevenir la condensación",
+     "Nunca circula corriente",
+     "Se activa el escáner solo",
+     "Se recalienta el fusor al máximo"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Fax: elementos imprescindibles incluyen:",
+    "opciones": [
+     "Cable HDMI",
+     "Línea telefónica",
+     "WiFi obligatorio",
+     "Bluetooth"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Fax: además se necesitan:",
+    "opciones": [
+     "Una sola unidad",
+     "Dos unidades: emisora y receptora",
+     "Solo impresora",
+     "Solo escáner"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tema dice que los faxes antiguos usaban:",
+    "opciones": [
+     "Papel normal A3",
+     "Papel adhesivo",
+     "Papel térmico en rollos",
+     "Papel fotográfico"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Inconvenientes del papel térmico:",
+    "opciones": [
+     "Más barato y durable",
+     "Mejor calidad siempre",
+     "Alto precio, mala calidad y la impresión se borra con el tiempo",
+     "Exige tóner líquido"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Limpieza del fax: se limpian con:",
+    "opciones": [
+     "Agua y detergente",
+     "Paño humedecido en alcohol (rodillos y cabezales)",
+     "Disolvente industrial",
+     "Vapor caliente"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tema dice 'Nunca' usar para el fax:",
+    "opciones": [
+     "Papel normal",
+     "Alcohol",
+     "Paño seco",
+     "Agua ni detergente"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Encuadernadoras se usan para:",
+    "opciones": [
+     "Destruir papel",
+     "Ordenar y presentar adecuadamente documentos incorporando portadas/tapas",
+     "Transferir tóner al papel",
+     "Digitalizar imágenes"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Encuadernadoras que taladran el papel usan:",
+    "opciones": [
+     "Adhesivo caliente sin perforar",
+     "Punzones que hacen orificios para canutillos o espirales",
+     "Dispersante líquido",
+     "Corona de transferencia"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Termoencuadernadoras:",
+    "opciones": [
+     "Calientan una sustancia adhesiva que al enfriarse une las hojas",
+     "Unen hojas con grapas metálicas",
+     "Unen hojas con tóner",
+     "Unen hojas con papel térmico"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Encuadernadoras que fresan:",
+    "opciones": [
+     "Taladran y ponen espiral",
+     "Grapan automáticamente",
+     "Fresan antes de aplicar adhesivo para que penetre mejor",
+     "Plastifican el lomo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el anexo, encuadernadoras que taladran se dividen en:",
+    "opciones": [
+     "Solo termo y fresado",
+     "Canutillo y espiral o gusanillo",
+     "Térmica y LED",
+     "Láser y tinta"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Grapadora sirve para:",
+    "opciones": [
+     "Escanear documentos",
+     "Coser y sujetar papeles mediante grapas",
+     "Unir hojas con adhesivo caliente",
+     "Triturar papel"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Grapadora manual tiene:",
+    "opciones": [
+     "Cargador de grapas y una cabeza que por presión cierra sobre una base",
+     "Corona y tambor",
+     "Dispersante y tóner líquido",
+     "Lente y espejos"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Grapadora eléctrica:",
+    "opciones": [
+     "Se acciona siempre a mano",
+     "Solo grapa una hoja",
+     "Grapa automáticamente incorporando una o más grapas",
+     "Solo se usa en destructoras"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Destructoras tienen como función:",
+    "opciones": [
+     "Guardar documentos",
+     "Destruir papel dejándolo inservible e ilegible",
+     "Plastificar hojas",
+     "Entintar clichés"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el anexo, las destructoras trituran:",
+    "opciones": [
+     "Solo en tiras anchas",
+     "En finas tiras o cuadraditos",
+     "En hojas completas dobladas",
+     "En polvo como tóner"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Uso de destructora: paso 1:",
+    "opciones": [
+     "Vaciar la bolsa",
+     "Encender y esperar calentamiento",
+     "Introducir el papel por la ranura",
+     "Agitar el cartucho"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Uso de destructora: cuando casi está lleno:",
+    "opciones": [
+     "Reponer tóner",
+     "Vaciar el recipiente o bolsa",
+     "Llamar al servicio técnico",
+     "Cambiar el fusor"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El encargo puede recibirse:",
+    "opciones": [
+     "Directamente, con nota o por teléfono",
+     "Solo por email",
+     "Solo por fax",
+     "Solo por mensajería instantánea"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de reprografía y ordenanza/portero."
+   }
+  ],
+  "id": "54-reprografia-portero"
+ },
+ {
+  "titulo": "Tests Tema 7 y Tema 9: envíos, correos y cargas",
+  "fecha": "2026-11-30",
+  "orden": 236,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El Servicio Postal Universal se caracteriza fundamentalmente por:",
+    "opciones": [
+     "Prestarse permanentemente en todo el territorio nacional a precios asequibles.",
+     "Prestar servicios únicamente en capitales de provincia.",
+     "Prestar servicios solo a empresas públicas.",
+     "Limitar la recogida de envíos transfronterizos."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El derecho al secreto de las comunicaciones postales implica que:",
+    "opciones": [
+     "Solo afecta a cartas certificadas.",
+     "Solo protege el contenido del envío.",
+     "Prohíbe facilitar datos sobre remitente, destinatario o características del envío.",
+     "Solo se aplica a correspondencia privada."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La propiedad de un envío postal corresponde:",
+    "opciones": [
+     "Al operador postal desde su admisión.",
+     "Al remitente hasta que el envío llega al destinatario.",
+     "Al destinatario desde que se deposita en Correos.",
+     "A la Administración pública."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un envío con valor declarado permite:",
+    "opciones": [
+     "Asegurar el contenido solo en transporte internacional.",
+     "Obtener seguimiento gratuito.",
+     "Garantizar entrega en mano.",
+     "Asegurar el envío por el valor declarado por el remitente."
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El servicio de envío certificado se diferencia del ordinario porque:",
+    "opciones": [
+     "Permite modificar el destinatario.",
+     "Incluye prueba de depósito y garantía ante pérdida o deterioro.",
+     "Permite pago en destino obligatorio.",
+     "Garantiza siempre entrega urgente."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El correo transfronterizo es:",
+    "opciones": [
+     "Correo entre provincias.",
+     "Correo urgente.",
+     "Correo con origen o destino en otro país.",
+     "Correo entre administraciones."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Se considera envío postal:",
+    "opciones": [
+     "Solo la correspondencia escrita.",
+     "Solo paquetes comerciales.",
+     "Cualquier objeto destinado a ser transportado y entregado en dirección indicada.",
+     "Solo documentos administrativos."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un envío NO puede considerarse postal cuando:",
+    "opciones": [
+     "Incluye publicidad.",
+     "Incluye libros.",
+     "Contiene objetos prohibidos por ley o convenios internacionales.",
+     "Incluye mercancía sin valor comercial."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los servicios postales incluyen obligatoriamente:",
+    "opciones": [
+     "Clasificación, transporte y venta.",
+     "Distribución, entrega y archivo.",
+     "Recogida, admisión, entrega y destrucción.",
+     "Recogida, clasificación, transporte, distribución y entrega."
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El operador designado para el Servicio Postal Universal en España es:",
+    "opciones": [
+     "SEUR.",
+     "MRW.",
+     "DHL.",
+     "Correos."
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El derecho a reclamación obliga al operador postal a resolverla en:",
+    "opciones": [
+     "15 días.",
+     "Un mes máximo.",
+     "Tres meses.",
+     "Una semana."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El derecho a indemnización se aplica cuando:",
+    "opciones": [
+     "Existe retraso leve.",
+     "Se entrega fuera de horario.",
+     "Hay pérdida, robo, destrucción o deterioro del envío.",
+     "El destinatario rechaza el envío."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El derecho a reexpedición permite:",
+    "opciones": [
+     "Cancelar el envío.",
+     "Solicitar que los envíos se redirijan a otra dirección.",
+     "Devolver automáticamente al remitente.",
+     "Abrir el envío antes de la entrega."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El rehúse de un envío consiste en:",
+    "opciones": [
+     "Devolverlo automáticamente al operador.",
+     "Rechazar el envío antes de abrirlo.",
+     "Retenerlo en oficina.",
+     "Modificar su contenido."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El derecho a información sobre servicios postales obliga a los operadores a:",
+    "opciones": [
+     "Informar solo sobre tarifas.",
+     "Informar solo en oficinas.",
+     "Ofrecer información completa sobre condiciones, calidad, precios y reclamaciones.",
+     "Informar únicamente a empresas."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La equidad en el servicio postal significa:",
+    "opciones": [
+     "Aplicar tarifas diferentes según el usuario.",
+     "Ofrecer el mismo tratamiento a usuarios en condiciones similares.",
+     "Priorizar envíos urgentes.",
+     "Garantizar entrega solo en capitales."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La continuidad del servicio postal implica:",
+    "opciones": [
+     "Suspender el servicio por mantenimiento.",
+     "No interrumpir el servicio salvo fuerza mayor.",
+     "Entregar solo días laborables en ciudades.",
+     "Suspender el servicio en zonas rurales."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Una carta ordinaria puede pesar como máximo:",
+    "opciones": [
+     "500 gramos.",
+     "2 kilogramos.",
+     "10 kilogramos.",
+     "30 kilogramos."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para considerarse correspondencia normalizada, el sobre debe:",
+    "opciones": [
+     "Ser cualquier color.",
+     "Ser cuadrado.",
+     "Ser rectangular y de colores claros.",
+     "Ser obligatoriamente blanco mate."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El peso máximo de correspondencia normalizada es:",
+    "opciones": [
+     "50 gramos.",
+     "100 gramos.",
+     "20 gramos.",
+     "10 gramos."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Una carta certificada garantiza:",
+    "opciones": [
+     "Entrega urgente.",
+     "Entrega bajo firma del destinatario o autorizado.",
+     "Entrega en buzón.",
+     "Seguimiento solo nacional."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cuando una carta certificada no puede entregarse:",
+    "opciones": [
+     "Se destruye.",
+     "Se deja aviso para recogida durante 15 días.",
+     "Se devuelve automáticamente.",
+     "Se entrega a cualquier vecino."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El servicio adicional e-AR corresponde a:",
+    "opciones": [
+     "Pago diferido.",
+     "Reembolso electrónico.",
+     "Aviso de recibo electrónico.",
+     "Seguimiento postal básico."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En carta urgente nacional, el peso máximo permitido es:",
+    "opciones": [
+     "2 kg.",
+     "1 kg.",
+     "750 g.",
+     "500 g."
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Las cartas urgentes se identifican mediante:",
+    "opciones": [
+     "Etiqueta azul.",
+     "Etiqueta roja con código de barras.",
+     "Sello especial.",
+     "Franqueo en destino."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 1)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los envíos comerciales dirigidos a Canarias deben incluir:",
+    "opciones": [
+     "CN22",
+     "CN23",
+     "Impreso DA1",
+     "Declaración fiscal"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En envíos internacionales comerciales, la etiqueta aduanera habitual es:",
+    "opciones": [
+     "DA1",
+     "AR",
+     "CN22",
+     "PD"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La paquetería Paq Standard permite:",
+    "opciones": [
+     "Peso máximo 20 kg",
+     "Peso máximo 40 kg",
+     "Peso máximo 30 kg",
+     "Peso máximo 10 kg"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En envíos voluminosos, el cálculo peso/volumen se basa en:",
+    "opciones": [
+     "Multiplicar dimensiones por peso real",
+     "Dividir largo x ancho x alto entre 6000",
+     "Dividir peso entre volumen",
+     "Multiplicar peso por superficie"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La Zona A en paquetería internacional incluye:",
+    "opciones": [
+     "América",
+     "África",
+     "Asia",
+     "Países europeos seleccionados como Francia o Alemania"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los envíos económicos internacionales NO pueden dirigirse a:",
+    "opciones": [
+     "Empresas",
+     "Apartados postales",
+     "Países europeos",
+     "Domicilios particulares"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cronoexpress se utiliza para:",
+    "opciones": [
+     "Paquetería económica",
+     "Mensajería urgente con entrega al día siguiente",
+     "Envíos certificados internacionales",
+     "Envíos administrativos internos"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El peso máximo por bulto en Cronoexpress es:",
+    "opciones": [
+     "20 kg",
+     "30 kg",
+     "40 kg",
+     "50 kg"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El programa GANES sirve para:",
+    "opciones": [
+     "Seguimiento de paquetes",
+     "Control de incidencias",
+     "Generar albaranes de entrega",
+     "Clasificación automática"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cada albarán generado en GANES:",
+    "opciones": [
+     "Puede incluir varios productos distintos",
+     "Puede incluir varios clientes distintos",
+     "Puede incluir distintos contratos",
+     "Se asocia a un cliente, contrato y producto concreto"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los albaranes GANES deben imprimirse:",
+    "opciones": [
+     "Una copia",
+     "Tres copias",
+     "Cuatro copias",
+     "Dos copias"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La nube de puntos en los albaranes permite:",
+    "opciones": [
+     "Decoración gráfica",
+     "Identificación manual",
+     "Codificar la información del documento",
+     "Validación por el cliente"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El franqueo pagado está pensado para:",
+    "opciones": [
+     "Usuarios ocasionales",
+     "Envíos urgentes",
+     "Depósitos masivos y periódicos",
+     "Paquetería internacional"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El franqueo pagado se identifica por:",
+    "opciones": [
+     "Sello postal",
+     "Código QR",
+     "Etiqueta roja",
+     "Rectángulo impreso en la esquina superior derecha del sobre"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El franqueo en destino implica:",
+    "opciones": [
+     "Pago anticipado",
+     "Pago fraccionado",
+     "Pago del servicio por el destinatario",
+     "Pago por operador"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los servicios rápidos se caracterizan por:",
+    "opciones": [
+     "Menor seguridad",
+     "Prestaciones suplementarias como seguimiento o entrega en fecha determinada",
+     "Menor coste",
+     "Entrega solo en buzón"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los servicios especiales incluyen:",
+    "opciones": [
+     "Carta ordinaria",
+     "Carta urgente",
+     "Contra reembolso",
+     "Tarjeta postal"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La operación postal denominada \"curso\" corresponde a:",
+    "opciones": [
+     "Admisión del envío",
+     "Clasificación final",
+     "Traslado del envío dentro del sistema postal",
+     "Entrega al destinatario"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Las tarjetas postales se caracterizan por:",
+    "opciones": [
+     "Circular en sobre cerrado",
+     "Circular al descubierto",
+     "Ser siempre certificadas",
+     "Exigir franqueo especial"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los telegramas nacionales se caracterizan por:",
+    "opciones": [
+     "Envío económico",
+     "Entrega urgente registrada en menos de 24 horas",
+     "Uso exclusivo internacional",
+     "Entrega en buzón"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El burofax se utiliza principalmente para:",
+    "opciones": [
+     "Envíos masivos",
+     "Envíos publicitarios",
+     "Documentos con validez legal y prueba frente a terceros",
+     "Paquetería urgente"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El paquete azul permite:",
+    "opciones": [
+     "Peso máximo 30 kg",
+     "Peso máximo 20 kg",
+     "Peso máximo 10 kg",
+     "Peso máximo 40 kg"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El paquete internacional prioritario ofrece:",
+    "opciones": [
+     "Coste más económico",
+     "Entrega preferente con mayor rapidez",
+     "Solo envíos comerciales",
+     "Entrega sin firma"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El paquete internacional económico ofrece:",
+    "opciones": [
+     "Entrega en 24 horas",
+     "Menor coste con plazos de entrega más largos",
+     "Seguimiento solo nacional",
+     "Peso máximo 10 kg"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "EMS Postal Exprés permite:",
+    "opciones": [
+     "Entrega sin seguimiento",
+     "Envíos urgentes con firma y seguro opcional",
+     "Envíos solo nacionales",
+     "Pago diferido obligatorio"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 2)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje protege principalmente frente a:",
+    "opciones": [
+     "Costes administrativos.",
+     "Riesgos mecánicos, climáticos y manipulación.",
+     "Impuestos aduaneros.",
+     "Errores administrativos."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje también permite:",
+    "opciones": [
+     "Reducir peso del envío.",
+     "Identificar y facilitar manipulación del producto.",
+     "Eliminar necesidad de transporte.",
+     "Reducir volumen siempre."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El papel kraft se caracteriza por:",
+    "opciones": [
+     "Baja resistencia.",
+     "Alta resistencia y protección frente a polvo o humedad leve.",
+     "Uso exclusivo en paquetería pesada.",
+     "Uso exclusivo en envíos internacionales."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje de cartón canal doble soporta aproximadamente:",
+    "opciones": [
+     "20 kg.",
+     "70 kg.",
+     "350 kg.",
+     "10 kg."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje de cartón canal triple soporta:",
+    "opciones": [
+     "70 kg.",
+     "150 kg.",
+     "350 kg.",
+     "500 kg."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje de madera se emplea cuando:",
+    "opciones": [
+     "El envío es ligero.",
+     "Se requieren protecciones especiales o cargas pesadas.",
+     "Se busca menor coste.",
+     "Se transporta documentación."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La manipulación manual de cargas incluye:",
+    "opciones": [
+     "Solo levantamiento.",
+     "Cualquier operación de transporte o sujeción realizada por trabajadores.",
+     "Solo empuje.",
+     "Solo carga mecánica."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El objetivo del Real Decreto 487/1997 es:",
+    "opciones": [
+     "Regular envíos postales.",
+     "Establecer medidas de seguridad en manipulación manual de cargas.",
+     "Regular embalaje.",
+     "Regular transporte internacional."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El empresario debe evitar manipulación manual mediante:",
+    "opciones": [
+     "Formación únicamente.",
+     "Evaluación médica.",
+     "Uso de equipos mecánicos.",
+     "Reducción de jornada."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cuando no puede evitarse la manipulación manual:",
+    "opciones": [
+     "Se suspende la actividad.",
+     "Debe reducirse el riesgo con medidas organizativas o medios adecuados.",
+     "Se delega en el trabajador.",
+     "Se elimina el transporte."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La formación sobre manipulación de cargas debe incluir:",
+    "opciones": [
+     "Solo normativa.",
+     "Forma correcta de manipular y riesgos asociados.",
+     "Solo peso máximo.",
+     "Solo procedimientos administrativos."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La vigilancia de la salud en manipulación de cargas se aplica:",
+    "opciones": [
+     "Solo a trabajadores eventuales.",
+     "Cuando la actividad habitual implique manipulación manual.",
+     "Solo a operarios logísticos.",
+     "Solo en empresas privadas."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Una carga presenta riesgo cuando:",
+    "opciones": [
+     "Es ligera.",
+     "Es voluminosa o difícil de sujetar.",
+     "Está correctamente embalada.",
+     "Se manipula con carretilla."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El riesgo dorsolumbar aumenta cuando:",
+    "opciones": [
+     "La carga está cerca del cuerpo.",
+     "Se manipula con torsión del tronco.",
+     "Se manipula en equipo.",
+     "Se transporta en palet."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los palets permiten:",
+    "opciones": [
+     "Reducir volumen.",
+     "Apilar y transportar mercancía mediante equipos mecánicos.",
+     "Sustituir el embalaje.",
+     "Clasificar correspondencia."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Las normas ISO en palets sirven para:",
+    "opciones": [
+     "Reducir peso.",
+     "Estandarizar manipulación, dimensiones y reparación.",
+     "Regular el transporte postal.",
+     "Regular el etiquetado."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los medios mecánicos autopropulsados son:",
+    "opciones": [
+     "Equipos manuales.",
+     "Equipos que se desplazan mediante motor propio.",
+     "Equipos de suspensión.",
+     "Equipos de embalaje."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El transporte interno de materiales es función del ordenanza cuando:",
+    "opciones": [
+     "Es transporte externo.",
+     "Forma parte del servicio en la dependencia.",
+     "Es paquetería urgente.",
+     "Es transporte internacional."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El almacenamiento adecuado busca:",
+    "opciones": [
+     "Reducir costes administrativos.",
+     "Preservar la calidad y seguridad de los materiales.",
+     "Reducir volumen.",
+     "Eliminar el embalaje."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje facilita:",
+    "opciones": [
+     "Reducción de impuestos.",
+     "Conteo y transporte de mercancías.",
+     "Eliminación de manipulación.",
+     "Reducción del tamaño."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje protege frente a riesgos climáticos como:",
+    "opciones": [
+     "Vibraciones.",
+     "Humedad y temperatura.",
+     "Golpes.",
+     "Apilamiento."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El embalaje protege frente a riesgos mecánicos como:",
+    "opciones": [
+     "Temperatura.",
+     "Humedad.",
+     "Colisiones o vibraciones.",
+     "Contaminación."
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El uso de embalajes reutilizables permite:",
+    "opciones": [
+     "Reducir la seguridad.",
+     "Reducir costes logísticos en transporte repetido.",
+     "Reducir la protección.",
+     "Reducir la clasificación."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La función de identificación del embalaje permite:",
+    "opciones": [
+     "Reducir peso.",
+     "Informar sobre la manipulación y las características del producto.",
+     "Reducir volumen.",
+     "Reducir transporte."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El contenido descentrado de una carga:",
+    "opciones": [
+     "Reduce el riesgo.",
+     "Incrementa el riesgo de lesión en la manipulación manual.",
+     "Reduce el peso.",
+     "Mejora la estabilidad."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 7 test 3)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En relación con la clasificación de los servicios postales, se consideran servicios especiales:",
+    "opciones": [
+     "Cuando el servicio se caracteriza por la garantía de entrega en una fecha determinada y entrega en mano al destinatario.",
+     "Si se trata de servicios que contemplan prestaciones de naturaleza específica.",
+     "Cuando los envíos son confiados al operador postal acogiéndose a condiciones y calidades regulares."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El sistema de franqueo de pago diferido admitir las siguientes modalidades de pago:",
+    "opciones": [
+     "Franqueo pagado, concertado y otras fijadas por el proveedor.",
+     "Franqueo pagado, concertado y estampillado.",
+     "Franqueo pagado, concertado por el proveedor y estampillado."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El peso máximo del sistema de envió EMS postal exprés es:",
+    "opciones": [
+     "20 kg",
+     "40 kg",
+     "30 kg"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El programa GANES de correos, sirve:",
+    "opciones": [
+     "Para la generación de albaranes de entrega de correos desde un equipo informático.",
+     "Para la generación de facturas de entrega de correos desde un equipo informático.",
+     "Para imprimir sellos desde un equipo informático."
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un envío telegráfico urgente y bajo firma de documentos relevantes que tiene carácter de",
+    "opciones": [
+     "prueba frente a terceros es:",
+     "Un Burofax.",
+     "Un Telegrama nacional.",
+     "Un Telegrama nacional certificado con acuse de recibo."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Dentro de los productos postales tenemos la Carta Certificada. ¿Cuánto peso máximo admite",
+    "opciones": [
+     "dicho envío?:",
+     "Máximo 2000 gramos.",
+     "Máximo 1000 gramos.",
+     "Máximo 500 gramos."
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Todo objeto destinado a ser expedido a la dirección indicada por el remitente sobre el objeto mismo o sobre su envoltorio, una vez presentado en la forma definitiva en la cual debe ser recogido, transportado y entregado:",
+    "opciones": [
+     "Envío postal",
+     "Envío de correspondencia",
+     "Servicio de envío certificado",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test I).",
+    "fijo": true
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Conjunto de la organización y de los medios de todo orden que, empleados por el operador designado para la prestación del servicio postal universal:",
+    "opciones": [
+     "Puntos de acceso a la red postal",
+     "Dirección postal",
+     "Operador designado",
+     "Red postal"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La Carta admite un peso que no podrá ser superior a los:",
+    "opciones": [
+     "2 Kg",
+     "3 Kg",
+     "4Kg",
+     "5 Kg"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La correspondencia normalizada tiene un formato:",
+    "opciones": [
+     "Cuadrado",
+     "Rectangular",
+     "Circular"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En la correspondencia normalizada, el peso máximo unitario es de:",
+    "opciones": [
+     "15 gr",
+     "25 gr",
+     "30 gr",
+     "20 gr"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El peso de la carta urgente nacional es de hasta:",
+    "opciones": [
+     "20 gr",
+     "200 gr",
+     "50 gr",
+     "500 gr"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El peso máximo del paquete estándar es de hasta.",
+    "opciones": [
+     "20 kg",
+     "30 kg",
+     "40 kg",
+     "50 kg"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En la actualidad el servicio de valija inter Centros de la UCO es realizado por la empresa",
+    "opciones": [
+     "UNIPOST:",
+     "Verdadero",
+     "Falso"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test I).",
+    "dudosa": true
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Las principales funciones del programa Ganes en la gestión de albaranes de entrega son las siguientes:",
+    "opciones": [
+     "Registro de Albaranes de Entrega",
+     "Importación y exportación de Albaranes",
+     "Consulta de Albaranes de Entrega",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test I).",
+    "fijo": true
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "De acuerdo con las garantías que se otorgan al envío, los servicios postales se clasifican en:",
+    "opciones": [
+     "servicios de envíos generales",
+     "servicios de envíos certificados",
+     "servicios de envíos con valor declarado",
+     "todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test I).",
+    "fijo": true
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "A estos efectos, y tratándose de cartas, tarjetas postales y paquetes postales, la cantidad máxima por la que se podrá asegurar un envío con valor declarado será de.",
+    "opciones": [
+     "500 e",
+     "1000 e",
+     "2000 e",
+     "3000 e"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Por las prestaciones básicas o complementarias que conllevan, los servicios pueden ser:",
+    "opciones": [
+     "Ordinarios",
+     "Rápidos",
+     "Especiales",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test I).",
+    "fijo": true
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los envíos nacionales y transfronterizos de publicidad directa, de libros, de catálogos, de publicaciones periódicas y los restantes cuya circulación no esté prohibida, cuando el envío se realice como carta o como paquete postal de hasta:",
+    "opciones": [
+     "2 y 10 kilogramos respectivamente",
+     "3 y 14 kilogramos respectivamente",
+     "3 y 10kilogramos",
+     "4 y 10 kilogramos"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En la carta certificada, si no pudiera entregarse, se advertirá al receptor mediante un aviso de que dispone de……………….. días para recoger el envío en una oficina de Correos:",
+    "opciones": [
+     "15 días",
+     "10 días",
+     "3 días",
+     "2 días"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El peso máximo permitido del paquete azul es de:",
+    "opciones": [
+     "15 kg",
+     "20 kg",
+     "30kg",
+     "10 kg"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test I)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los envíos postales en tanto no lleguen a poder del destinatario:",
+    "opciones": [
+     "Son propiedad del servicio postal",
+     "Son propiedad del destinatario",
+     "Son propiedad del remitente",
+     "Carecen de propietario"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "cualquier servicio consistente en la recogida, la admisión, la clasificación, el transporte, la distribución y la entrega de envíos postales, es:",
+    "opciones": [
+     "Un servicio postal",
+     "En servicio universal",
+     "Un servicio postal universal",
+     "Un servicio estándar de correspondencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cada servicio integrado en el servicio postal universal incluirá la recogida, admisión, clasificación, tratamiento, curso, transporte, distribución y entrega de:",
+    "opciones": [
+     "Paquetes postales cuyo peso no exceda de 2 Kg",
+     "Cartas y tarjetas postales de hasta 10 Kg de peso",
+     "Cartas y tarjetas postales de hasta 5 Kg de peso",
+     "Paquetes postales cuyo peso no exceda de 20 Kg"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Quién tiene la condición de operador designado por el Estado para prestar el servicio postal universal:",
+    "opciones": [
+     "La sociedad estatal de correos y telégrafos, SA",
+     "Cualquier operador postal con base en territorio español que lo solicite",
+     "Ay b son correctas",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test II).",
+    "fijo": true
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Qué articulo de la CE garantiza el secreto de las comunicaciones:",
+    "opciones": [
+     "16",
+     "19",
+     "14",
+     "18"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cuál de estas condiciones no es propia de una carta:",
+    "opciones": [
+     "Personal",
+     "cerrado",
+     "inviolable",
+     "Contenido conocido"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "De acuerdo con las garantías del envío los servicios postales se clasifican en, señala la INCORRECTA:",
+    "opciones": [
+     "Ordinarios",
+     "Certificados",
+     "Generales",
+     "Con valor declarado"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Dónde se consigna la palabra certificado en los envíos certificados en territorio nacional:",
+    "opciones": [
+     "En el ángulo superior izquierdo del anverso del envío",
+     "En el ángulo derecho izquierdo del anverso del envío",
+     "En el ángulo superior izquierdo del reverso del envío",
+     "En el centro de la parte superior del anverso del envío"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según la ley del servicio postal universal, los derechos de los usuarios y del mercado postal son los ss:",
+    "opciones": [
+     "Secreto de las comunicaciones postales",
+     "Protección de datos",
+     "Detención arbitraria",
+     "Inviolabilidad de los envíos postales"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Una comunicación formal de una acto advo , de la que se hace depender la eficacia de aquel, es un:",
+    "opciones": [
+     "Certificado",
+     "Acuse de recibo",
+     "Telegrama",
+     "Notificación"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test II)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El almacenamiento de los productos sueltos, es decir, de aquellos que no están estructurados en forma de unidades de carga, se llama:",
+    "opciones": [
+     "Almacenamiento en bloque",
+     "Almacenamiento a granel",
+     "Almacenamiento desordenado",
+     "Almacenamiento caótico"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un instrumento manual con horquillas que eleva la carga unos pocos centímetros, lo justo para moverla, es:",
+    "opciones": [
+     "Apilador",
+     "Transpaleta",
+     "Carretilla",
+     "Plataforma con ruedas"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En general el peso máximo que se recomienda no sobrepasar en la manipulación manual de cargas es:",
+    "opciones": [
+     "25 Kg",
+     "30 Kg",
+     "50 Kg",
+     "20 Kg"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Unas condiciones ideales de manipulación manual de cargas incluyen:",
+    "opciones": [
+     "Levantamientos rápidos y continuados",
+     "Espalda inclinada hacia delante",
+     "Manejo de la carga sin giros ni inclinaciones",
+     "Sujeción del objeto con una posición de la muñeca en ángulo de 90 grados"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "En relación con la manipulación manual de cargas, la primera obligación del empresario es:",
+    "opciones": [
+     "La formación e información de trabajadores",
+     "La vigilancia de la salud",
+     "Evaluar los riesgos",
+     "Evitar la manipulación manual"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La guía técnica para la evaluación y prevención de los riesgos derivados de la manipulación manual de cargas considera carga a los objetos de:",
+    "opciones": [
+     "Mas de 1 kg",
+     "Mas de 3 kg",
+     "Mas de 5 kg",
+     "Menos de 60 kg"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El riesgo de lesión será menor:",
+    "opciones": [
+     "Cuanto mas alejada este la carga del cuerpo",
+     "Cuanto más se gire el tronco",
+     "Cuanto menor sea la frecuencia de la manipulación",
+     "Cuanto menor sea el tiempo de descanso entre manipulaciones"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La guía técnica para la evaluación y prevención de los riesgos derivados de la manipulación manual de cargas recomienda que la profundidad de la carga no supere:",
+    "opciones": [
+     "Los 25 cm",
+     "Los 35 cm",
+     "Los 60 cm",
+     "Los 90"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La guía técnica para la evaluación y prevención de los riesgos derivados de la manipulación manual de cargas, lo ideal es no transportar la carga una distancia superior a:",
+    "opciones": [
+     "1 metro",
+     "3 metros",
+     "5 metros",
+     "10 metros"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Cuando los trayectos de manipulación manual de cargas no superen los 10 metros, el peso máximo acumulado transportado en una jornada de 8 horas de trabajo será:",
+    "opciones": [
+     "3000 kg",
+     "6000 kg",
+     "10000 kg",
+     "12000 kg"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "SE recomienda en locales interiores el rango de temperatura para trabajos ligeros se encuentre entre:",
+    "opciones": [
+     "10 y 30 grados",
+     "14 y 25 grados",
+     "5 y 35 grados",
+     "20 y 24 grados"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El desplazamiento vertical ideal de una carga es de:",
+    "opciones": [
+     "Hasta 25 cm",
+     "Hasta 50 cm",
+     "Hasta 100 cm",
+     "Hasta 175 cm"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La guía técnica recomienda que no se deberían manipular cargas en postura sentada de más de:",
+    "opciones": [
+     "3 kilos",
+     "5 kilos",
+     "10 kilos",
+     "15 kilos"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de preparación (Tema 9 test III)."
+   }
+  ],
+  "id": "55-tema7-tema9"
  }
 ];
