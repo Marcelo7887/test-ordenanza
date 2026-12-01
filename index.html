@@ -1205,20 +1205,57 @@
     '<details><summary>Lo que he añadido (se puede borrar)</summary><div id="imp-lista"></div></details>';
   gen.parentNode.insertBefore(caja, gen);
 
-  // ---- copia de seguridad: pasar el progreso de un dispositivo a otro ----
+  // ---- copia de seguridad y sincronización entre dispositivos ----
+  var SB_URL = "https://hrbvsnonybouukiuvdbw.supabase.co";
+  var SB_KEY = "sb_publishable_mv6i_QqCM8LJhRQcl4XMWw_gEbD9P3I";
   var cop = document.createElement("div");
   cop.className = "panel";
   cop.innerHTML =
-    '<h2>Copia de seguridad (pasar tu progreso a otro dispositivo)</h2>' +
-    '<p class="muted small">Tu progreso se guarda en este navegador. Pulsa «Guardar copia» y se descargará un archivo. En el otro dispositivo (PC, tablet…) elige ese archivo en «Cargar copia» y se unirá a lo que ya tengas.</p>' +
+    '<h2>Sincronizar tu progreso (PC, tablet…)</h2>' +
+    '<div id="sy-off">' +
+    '<p class="muted small">Activa la sincronización y tu progreso, resultados y preguntas dominadas se guardarán solos en internet y los verás en todos tus dispositivos. En el primero pulsa «Crear código»; en los demás pega ese mismo código.</p>' +
+    '<button id="sy-crear" class="secundario" type="button">Crear código y activar</button>' +
+    '<input id="sy-codigo" type="text" placeholder="…o pega aquí el código que ya tienes" autocomplete="off">' +
+    '<button id="sy-usar" class="secundario" type="button">Usar este código</button></div>' +
+    '<div id="sy-on" hidden>' +
+    '<p>Sincronización <b>activada</b>. Tu código (guárdalo, es tu llave para los demás dispositivos):</p>' +
+    '<p><code id="sy-ver" style="word-break:break-all;user-select:all"></code></p>' +
+    '<button id="sy-copiar" class="secundario" type="button">Copiar código</button> ' +
+    '<button id="sy-ahora" class="secundario" type="button">Sincronizar ahora</button> ' +
+    '<button id="sy-quitar" class="secundario" type="button">Desactivar en este dispositivo</button></div>' +
+    '<p id="sy-estado" class="estado" aria-live="polite"></p>' +
+    '<details><summary>Copia de seguridad manual (archivo)</summary>' +
+    '<p class="muted small">Alternativa sin internet: «Guardar copia» descarga un archivo; en otro dispositivo cárgalo con «Cargar copia» y se une a lo que ya tengas.</p>' +
     '<button id="cop-guardar" class="secundario" type="button">Guardar copia</button>' +
     '<input id="cop-archivo" type="file" aria-label="Elegir archivo de copia">' +
-    '<p id="cop-estado" class="estado" aria-live="polite"></p>';
+    '<p id="cop-estado" class="estado" aria-live="polite"></p></details>';
   gen.parentNode.insertBefore(cop, gen);
   function cmsg(t, err) { var e = $("cop-estado"); e.textContent = t; e.className = "estado" + (err ? " error" : ""); }
+  function smsg(t, err) { var e = $("sy-estado"); e.textContent = t; e.className = "estado" + (err ? " error" : ""); }
   function leerLS(k, def) { try { var v = localStorage.getItem("ordenanza_" + k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
+  function estadoLocal() { return { tipo: "copia-ordenanza", extra: leerLS("extra", []), resultados: leerLS("resultados", []), progreso: leerLS("progreso", {}) }; }
+  // une los datos de otro dispositivo con los de este; devuelve true si ha cambiado algo
+  function mezclar(o) {
+    var antes = JSON.stringify(estadoLocal());
+    var ex = leerLS("extra", []), ids = {};
+    ex.forEach(function (x) { ids[x.id] = 1; });
+    (o.extra || []).forEach(function (x) { if (!ids[x.id]) ex.push(x); });
+    var res = leerLS("resultados", []), vistos = {};
+    res.forEach(function (x) { vistos[JSON.stringify(x)] = 1; });
+    (o.resultados || []).forEach(function (x) { if (!vistos[JSON.stringify(x)]) res.push(x); });
+    var pr = leerLS("progreso", {}), pi = o.progreso || {};
+    Object.keys(pi).forEach(function (k) {
+      var a = pr[k], b = pi[k];
+      if (a === undefined || (b >= 2 && !(a >= 2)) || (!(a >= 2) && b !== a)) pr[k] = b;
+      if (a >= 2 && b >= 2) pr[k] = Math.max(a, b);
+    });
+    localStorage.setItem("ordenanza_extra", JSON.stringify(ex));
+    localStorage.setItem("ordenanza_resultados", JSON.stringify(res));
+    localStorage.setItem("ordenanza_progreso", JSON.stringify(pr));
+    return JSON.stringify(estadoLocal()) !== antes;
+  }
   $("cop-guardar").addEventListener("click", function () {
-    var o = { tipo: "copia-ordenanza", fecha: new Date().toISOString(), extra: leerLS("extra", []), resultados: leerLS("resultados", []), progreso: leerLS("progreso", {}) };
+    var o = estadoLocal(); o.fecha = new Date().toISOString();
     try {
       var a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([JSON.stringify(o)], { type: "application/json" }));
@@ -1235,26 +1272,84 @@
       try {
         var o = JSON.parse(r.result);
         if (!o || o.tipo !== "copia-ordenanza") throw new Error("x");
-        var ex = leerLS("extra", []), ids = {};
-        ex.forEach(function (x) { ids[x.id] = 1; });
-        (o.extra || []).forEach(function (x) { if (!ids[x.id]) ex.push(x); });
-        var res = leerLS("resultados", []), vistos = {};
-        res.forEach(function (x) { vistos[JSON.stringify(x)] = 1; });
-        (o.resultados || []).forEach(function (x) { if (!vistos[JSON.stringify(x)]) res.push(x); });
-        var pr = leerLS("progreso", {}), pi = o.progreso || {};
-        Object.keys(pi).forEach(function (k) {
-          var a = pr[k], b = pi[k];
-          if (a === undefined || (b >= 2 && !(a >= 2)) || (!(a >= 2) && b !== a)) pr[k] = b;
-          if (a >= 2 && b >= 2) pr[k] = Math.max(a, b);
-        });
-        localStorage.setItem("ordenanza_extra", JSON.stringify(ex));
-        localStorage.setItem("ordenanza_resultados", JSON.stringify(res));
-        localStorage.setItem("ordenanza_progreso", JSON.stringify(pr));
+        mezclar(o);
         cmsg("Copia cargada. Recargando…");
         setTimeout(function () { location.reload(); }, 800);
       } catch (e) { cmsg("Ese archivo no es una copia válida de esta web.", true); }
     };
     r.readAsText(f);
+  });
+
+  // ---- sincronización con Supabase ----
+  function codigo() { try { return localStorage.getItem("ordenanza_synccode") || ""; } catch (e) { return ""; } }
+  function rpc(fn, cuerpo, keepalive) {
+    var ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    var t = ctl ? setTimeout(function () { ctl.abort(); }, 15000) : null;
+    return fetch(SB_URL + "/rest/v1/rpc/" + fn, {
+      method: "POST", keepalive: !!keepalive, signal: ctl ? ctl.signal : undefined,
+      headers: { "apikey": SB_KEY, "Content-Type": "application/json" },
+      body: JSON.stringify(cuerpo)
+    }).then(function (r) {
+      if (t) clearTimeout(t);
+      if (!r.ok) throw new Error("http " + r.status);
+      return r.text();
+    }).then(function (txt) { return txt ? JSON.parse(txt) : null; });
+  }
+  var ultimoEnviado = "";
+  function sincronizar(opciones) {
+    var cod = codigo();
+    if (!cod) return Promise.resolve();
+    opciones = opciones || {};
+    return rpc("ordenanza_get", { p_code: cod }).then(function (remoto) {
+      var cambio = remoto && remoto.tipo === "copia-ordenanza" ? mezclar(remoto) : false;
+      var est = estadoLocal();
+      return rpc("ordenanza_put", { p_code: cod, p_data: est }, opciones.keepalive).then(function () {
+        ultimoEnviado = JSON.stringify(est);
+        smsg("Sincronizado a las " + new Date().toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" }) + ".");
+        if (cambio && opciones.recargar) { smsg("Datos de otro dispositivo recibidos. Recargando…"); setTimeout(function () { location.reload(); }, 600); }
+      });
+    }).catch(function () { smsg("No he podido sincronizar ahora (¿sin internet?). Lo reintentaré.", true); });
+  }
+  function pintarSync() {
+    var c = codigo();
+    $("sy-off").hidden = !!c; $("sy-on").hidden = !c;
+    if (c) $("sy-ver").textContent = c;
+  }
+  function nuevoCodigo() {
+    var abc = "abcdefghjkmnpqrstuvwxyz23456789", out = "", b = new Uint8Array(24);
+    (window.crypto || window.msCrypto).getRandomValues(b);
+    for (var i = 0; i < b.length; i++) out += abc[b[i] % abc.length];
+    return out.slice(0, 6) + "-" + out.slice(6, 12) + "-" + out.slice(12, 18) + "-" + out.slice(18, 24);
+  }
+  function activar(cod) {
+    try { localStorage.setItem("ordenanza_synccode", cod); } catch (e) { smsg("Este navegador no deja guardar datos.", true); return; }
+    pintarSync(); smsg("Sincronizando…");
+    sincronizar({ recargar: true });
+  }
+  $("sy-crear").addEventListener("click", function () { activar(nuevoCodigo()); });
+  $("sy-usar").addEventListener("click", function () {
+    var c = $("sy-codigo").value.trim().toLowerCase();
+    if (c.length < 16) { smsg("Ese código es demasiado corto. Cópialo completo.", true); return; }
+    activar(c);
+  });
+  $("sy-copiar").addEventListener("click", function () {
+    var c = codigo();
+    try { navigator.clipboard.writeText(c).then(function () { smsg("Código copiado."); }, function () { smsg("Selecciona el código y cópialo con Ctrl+C."); }); }
+    catch (e) { smsg("Selecciona el código y cópialo con Ctrl+C."); }
+  });
+  $("sy-ahora").addEventListener("click", function () { smsg("Sincronizando…"); sincronizar({ recargar: true }); });
+  $("sy-quitar").addEventListener("click", function () {
+    try { localStorage.removeItem("ordenanza_synccode"); } catch (e) {}
+    pintarSync(); smsg("Sincronización desactivada en este dispositivo. Tus datos siguen aquí.");
+  });
+  pintarSync();
+  if (codigo()) { smsg("Sincronizando…"); sincronizar({ recargar: true }); }
+  setInterval(function () {
+    if (!codigo() || document.visibilityState === "hidden") return;
+    if (JSON.stringify(estadoLocal()) !== ultimoEnviado) sincronizar({});
+  }, 20000);
+  document.addEventListener("visibilitychange", function () {
+    if (document.visibilityState === "hidden" && codigo() && JSON.stringify(estadoLocal()) !== ultimoEnviado) sincronizar({ keepalive: true });
   });
 
   function msg(t, error) { var e = $("imp-estado"); e.textContent = t || ""; e.className = "estado" + (error ? " error" : ""); }
