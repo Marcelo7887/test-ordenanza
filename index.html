@@ -235,6 +235,7 @@
     <button id="btn-empezar" class="principal" disabled>Empezar test</button>
     <p id="mejor" class="muted small"></p>
     <p id="dominadas" class="muted small"></p>
+    <button id="btn-repaso" class="principal" type="button" hidden>Repasar lo que toca hoy</button>
     <button id="btn-reset" class="secundario" type="button" hidden>Empezar de cero (olvidar lo dominado)</button>
 
     <div id="panel-flojos" class="panel" hidden>
@@ -516,15 +517,26 @@
     return "q" + h.toString(36);
   }
   function dominada(p) { return (prog[p.clave] || 0) >= 2; }
+  // repaso espaciado: una pregunta dominada vuelve a salir pasados unos días (3, 7, 14 y 30 según cuántas veces seguidas la aciertes)
+  function hoyDia() { return Math.floor(Date.now() / 86400000); }
+  function intervaloDias(v) { return v <= 2 ? 3 : v === 3 ? 7 : v === 4 ? 14 : 30; }
+  function toca(p) {
+    var v = prog[p.clave] || 0, d = prog["d_" + p.clave];
+    return v >= 2 && !!d && hoyDia() - d >= intervaloDias(v);
+  }
 
   function pintarDominadas() {
     var cat = $("sel-tema").value;
     var base = cat ? banco.filter(function (p) { return p.categoria === cat; }) : banco;
     var dom = base.filter(dominada).length;
     var mal = base.filter(function (p) { return prog[p.clave] < 0; }).length;
+    var rep = base.filter(toca).length;
     var t = "";
-    if (banco.length) t = "Dominadas: " + dom + " de " + base.length + (mal ? " · falladas pendientes: " + mal : "") + ". Una pregunta se da por dominada al acertarla 2 veces seguidas.";
+    if (banco.length) t = "Dominadas: " + dom + " de " + base.length + (mal ? " · falladas pendientes: " + mal : "") + (rep ? " · toca repasar: " + rep : "") + ". Una pregunta se da por dominada al acertarla 2 veces seguidas y vuelve a salir pasados unos días para que no se te olvide.";
     $("dominadas").textContent = t;
+    var hoy = banco.filter(toca);
+    $("btn-repaso").hidden = hoy.length === 0;
+    $("btn-repaso").textContent = "Repasar lo que toca hoy (" + hoy.length + ")";
     $("btn-reset").hidden = Object.keys(prog).length === 0;
   }
 
@@ -543,6 +555,10 @@
         if (progSucio) return;
         var d = snap.exists ? snap.data() : null;
         prog = d && d.p && typeof d.p === "object" ? Object.assign({}, d.p) : {};
+        Object.keys(prog).forEach(function (k) {
+          if (k.charAt(0) === "q" && prog[k] >= 2 && !prog["d_" + k]) { prog["d_" + k] = hoyDia(); progSucio = true; }
+        });
+        if (progSucio) guardarProgreso();
         if (!$("pantalla-inicio").hidden) { pintarDominadas(); pintarFlojos(); }
       }, function () {});
     } catch (e) {}
@@ -1120,16 +1136,17 @@
     var cat = $("sel-tema").value;
     var base = cat ? banco.filter(function (p) { return p.categoria === cat; }) : banco;
     if (base.length === 0) return;
-    var pend = base.filter(function (p) { return !dominada(p); });
+    var pend = base.filter(function (p) { return !dominada(p) || toca(p); });
     if (pend.length === 0) {
       estado("¡Has dominado todas las preguntas de este tema! Elige otro tema o pulsa «Empezar de cero».", false);
       return;
     }
     // primero las falladas pendientes, luego el resto, sin las dominadas
     var malas = barajar(pend.filter(function (p) { return prog[p.clave] < 0; }));
-    var resto = barajar(pend.filter(function (p) { return !(prog[p.clave] < 0); }));
+    var repasos = barajar(pend.filter(toca));
+    var nuevas = barajar(pend.filter(function (p) { return !(prog[p.clave] < 0) && !toca(p); }));
     estado("");
-    empezar(malas.concat(resto), Number($("sel-cantidad").value), false, true);
+    empezar(malas.concat(repasos, nuevas), Number($("sel-cantidad").value), false, true);
   }
 
   function pregunta() {
@@ -1178,6 +1195,7 @@
     if (p.clave) {
       var v = prog[p.clave] || 0;
       prog[p.clave] = acierto ? (v < 0 ? 1 : v + 1) : -1;
+      prog["d_" + p.clave] = hoyDia();
       progSucio = true;
     }
     botones.forEach(function (b, k) {
@@ -1295,6 +1313,10 @@
 
   // ---------- eventos ----------
   $("btn-empezar").addEventListener("click", empezarDesdeInicio);
+  $("btn-repaso").addEventListener("click", function () {
+    var l = barajar(banco.filter(toca));
+    if (l.length) { $("chk-simulacro").checked = false; empezar(l, 20, false, true); }
+  });
   $("btn-siguiente").addEventListener("click", siguiente);
   $("btn-repetir").addEventListener("click", repetirFallos);
   $("btn-inicio").addEventListener("click", volverAlInicio);
