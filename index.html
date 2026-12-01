@@ -1205,6 +1205,58 @@
     '<details><summary>Lo que he añadido (se puede borrar)</summary><div id="imp-lista"></div></details>';
   gen.parentNode.insertBefore(caja, gen);
 
+  // ---- copia de seguridad: pasar el progreso de un dispositivo a otro ----
+  var cop = document.createElement("div");
+  cop.className = "panel";
+  cop.innerHTML =
+    '<h2>Copia de seguridad (pasar tu progreso a otro dispositivo)</h2>' +
+    '<p class="muted small">Tu progreso se guarda en este navegador. Pulsa «Guardar copia» y se descargará un archivo. En el otro dispositivo (PC, tablet…) elige ese archivo en «Cargar copia» y se unirá a lo que ya tengas.</p>' +
+    '<button id="cop-guardar" class="secundario" type="button">Guardar copia</button>' +
+    '<input id="cop-archivo" type="file" aria-label="Elegir archivo de copia">' +
+    '<p id="cop-estado" class="estado" aria-live="polite"></p>';
+  gen.parentNode.insertBefore(cop, gen);
+  function cmsg(t, err) { var e = $("cop-estado"); e.textContent = t; e.className = "estado" + (err ? " error" : ""); }
+  function leerLS(k, def) { try { var v = localStorage.getItem("ordenanza_" + k); return v ? JSON.parse(v) : def; } catch (e) { return def; } }
+  $("cop-guardar").addEventListener("click", function () {
+    var o = { tipo: "copia-ordenanza", fecha: new Date().toISOString(), extra: leerLS("extra", []), resultados: leerLS("resultados", []), progreso: leerLS("progreso", {}) };
+    try {
+      var a = document.createElement("a");
+      a.href = URL.createObjectURL(new Blob([JSON.stringify(o)], { type: "application/json" }));
+      a.download = "copia-ordenanza-" + new Date().toISOString().slice(0, 10) + ".json";
+      document.body.appendChild(a); a.click(); a.remove();
+      cmsg("Copia guardada. Revisa la carpeta de descargas.");
+    } catch (e) { cmsg("No se ha podido guardar la copia.", true); }
+  });
+  $("cop-archivo").addEventListener("change", function () {
+    var f = this.files && this.files[0];
+    if (!f) return;
+    var r = new FileReader();
+    r.onload = function () {
+      try {
+        var o = JSON.parse(r.result);
+        if (!o || o.tipo !== "copia-ordenanza") throw new Error("x");
+        var ex = leerLS("extra", []), ids = {};
+        ex.forEach(function (x) { ids[x.id] = 1; });
+        (o.extra || []).forEach(function (x) { if (!ids[x.id]) ex.push(x); });
+        var res = leerLS("resultados", []), vistos = {};
+        res.forEach(function (x) { vistos[JSON.stringify(x)] = 1; });
+        (o.resultados || []).forEach(function (x) { if (!vistos[JSON.stringify(x)]) res.push(x); });
+        var pr = leerLS("progreso", {}), pi = o.progreso || {};
+        Object.keys(pi).forEach(function (k) {
+          var a = pr[k], b = pi[k];
+          if (a === undefined || (b >= 2 && !(a >= 2)) || (!(a >= 2) && b !== a)) pr[k] = b;
+          if (a >= 2 && b >= 2) pr[k] = Math.max(a, b);
+        });
+        localStorage.setItem("ordenanza_extra", JSON.stringify(ex));
+        localStorage.setItem("ordenanza_resultados", JSON.stringify(res));
+        localStorage.setItem("ordenanza_progreso", JSON.stringify(pr));
+        cmsg("Copia cargada. Recargando…");
+        setTimeout(function () { location.reload(); }, 800);
+      } catch (e) { cmsg("Ese archivo no es una copia válida de esta web.", true); }
+    };
+    r.readAsText(f);
+  });
+
   function msg(t, error) { var e = $("imp-estado"); e.textContent = t || ""; e.className = "estado" + (error ? " error" : ""); }
   function valida(p) {
     return p && typeof p.pregunta === "string" && p.pregunta.trim() && Array.isArray(p.opciones) && p.opciones.length >= 2 && p.opciones.length <= 6 &&
