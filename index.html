@@ -25,6 +25,8 @@
     --bad-bg: #fae3e1;
     --warn: #7a5200;
     --warn-bg: #fff2d1;
+    --hero-a: #0f6b5c; --hero-b: #0a3f4a; --hero-ink: #ffffff;
+    --fuerte: #1d7a44; --regular: #b07a00; --debil: #b3261e;
     --font-text: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --font-head: "Space Grotesk", "Inter", system-ui, sans-serif;
   }
@@ -34,6 +36,8 @@
       --accent: #4cc2ab; --accent-ink: #06201b; --accent-soft: #1b3a35;
       --ok: #6fd39a; --ok-bg: #143523; --bad: #ff9088; --bad-bg: #3a1b19;
       --warn: #f0c36a; --warn-bg: #392d10;
+      --hero-a: #14574b; --hero-b: #0e2f3a; --hero-ink: #eafaf6;
+      --fuerte: #6fd39a; --regular: #f0c36a; --debil: #ff9088;
       color-scheme: dark;
     }
   }
@@ -42,6 +46,8 @@
     --accent: #4cc2ab; --accent-ink: #06201b; --accent-soft: #1b3a35;
     --ok: #6fd39a; --ok-bg: #143523; --bad: #ff9088; --bad-bg: #3a1b19;
     --warn: #f0c36a; --warn-bg: #392d10;
+    --hero-a: #14574b; --hero-b: #0e2f3a; --hero-ink: #eafaf6;
+    --fuerte: #6fd39a; --regular: #f0c36a; --debil: #ff9088;
     color-scheme: dark;
   }
 
@@ -138,6 +144,51 @@
   .panel input[type=file] { font: inherit; max-width: 100%; }
   .auto-tag { text-transform: none; letter-spacing: 0; color: var(--warn); }
 
+
+  /* ---- aspecto renovado ---- */
+  body { background: radial-gradient(1200px 500px at 50% -120px, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%), var(--bg); }
+  .card { border-radius: 20px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 10px 30px -12px rgba(0,0,0,.18); }
+  #pantalla-inicio > header.cabecera {
+    margin: -24px -24px 4px; padding: 28px 24px 24px; border-radius: 20px 20px 0 0; color: var(--hero-ink);
+    background: radial-gradient(circle at 92% 12%, rgba(255,255,255,.18) 0 70px, transparent 71px), radial-gradient(circle at 80% 95%, rgba(255,255,255,.10) 0 90px, transparent 91px), linear-gradient(135deg, var(--hero-a), var(--hero-b));
+  }
+  #pantalla-inicio > header.cabecera .etiqueta { color: var(--hero-ink); opacity: .85; }
+  #pantalla-inicio > header.cabecera .muted { color: var(--hero-ink); opacity: .8; }
+  #pantalla-inicio > header.cabecera h1 { font-size: 2.2rem; letter-spacing: -0.01em; }
+  button { border-radius: 12px; transition: transform .08s, filter .15s, box-shadow .15s; }
+  button:not(:disabled):active { transform: scale(.985); }
+  .principal { box-shadow: 0 6px 16px -6px color-mix(in srgb, var(--accent) 70%, transparent); padding: 15px 18px; font-size: 1.02rem; }
+  select { border-radius: 12px; }
+  .opcion { border-radius: 14px; }
+  .opcion:not(:disabled):hover { transform: translateX(2px); }
+  .opcion .letra { background: var(--line); border-radius: 8px; height: 26px; width: 26px; display: grid; place-items: center; font-size: .85rem; color: var(--ink); }
+  .opcion.correcta .letra { background: var(--ok); color: var(--surface); }
+  .opcion.incorrecta .letra { background: var(--bad); color: var(--surface); }
+  .progreso { height: 8px; }
+  .explicacion { border-left: 4px solid var(--accent); }
+  @media (max-width: 480px) { #pantalla-inicio > header.cabecera { margin: -18px -18px 4px; padding: 22px 18px 20px; } #pantalla-inicio > header.cabecera h1 { font-size: 1.9rem; } }
+
+  /* ---- análisis ---- */
+  .an-chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .an-chip { background: var(--accent-soft); border-radius: 14px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
+  .an-chip b { font-family: var(--font-head); font-size: 1.35rem; line-height: 1.1; }
+  .an-chip span { font-size: .75rem; color: var(--muted); }
+  .an-com { display: grid; gap: 8px; }
+  .an-com p { border-radius: 12px; padding: 10px 12px; background: var(--bg); border-left: 4px solid var(--line); font-size: .92rem; }
+  .an-com p.fuerte { border-left-color: var(--fuerte); }
+  .an-com p.debil { border-left-color: var(--debil); }
+  .an-com p.info { border-left-color: var(--accent); }
+  .an-temas { display: grid; gap: 10px; }
+  .an-fila { display: grid; gap: 4px; }
+  .an-fila .top { display: flex; justify-content: space-between; gap: 10px; font-size: .88rem; align-items: baseline; }
+  .an-fila .top b { font-weight: 600; overflow-wrap: anywhere; }
+  .an-fila .top span { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
+  .an-barra { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+  .an-barra > div { height: 100%; border-radius: 99px; }
+  .an-fila small { color: var(--muted); font-size: .75rem; }
+  .an-botones { display: grid; gap: 8px; }
+  .an-botones a { text-align: center; font-size: .9rem; }
+  @media (max-width: 380px) { .an-chips { grid-template-columns: 1fr; } }
   @media (max-width: 480px) {
     .card { padding: 18px; }
     h1 { font-size: 1.6rem; }
@@ -187,8 +238,17 @@
     <button id="btn-reset" class="secundario" type="button" hidden>Empezar de cero (olvidar lo dominado)</button>
 
     <div id="panel-flojos" class="panel" hidden>
-      <h2>Tus temas más flojos</h2>
-      <ul id="lista-flojos" class="lista"></ul>
+      <h2>Tu análisis</h2>
+      <div id="an-chips" class="an-chips"></div>
+      <div id="an-com" class="an-com"></div>
+      <div id="an-temas" class="an-temas"></div>
+      <div class="an-botones">
+        <button id="an-practicar" class="principal" type="button" hidden>Practicar mi tema más débil</button>
+        <button id="an-copiar" class="secundario" type="button">Copiar mi informe para que Claude lo comente</button>
+        <a href="https://claude.ai/new" target="_blank" rel="noopener">Abrir Claude</a>
+        <p id="an-msg" class="muted small"></p>
+      </div>
+      <ul id="lista-flojos" class="lista" hidden></ul>
     </div>
 
     <div id="generador" class="panel">
@@ -483,7 +543,7 @@
         if (progSucio) return;
         var d = snap.exists ? snap.data() : null;
         prog = d && d.p && typeof d.p === "object" ? Object.assign({}, d.p) : {};
-        if (!$("pantalla-inicio").hidden) pintarDominadas();
+        if (!$("pantalla-inicio").hidden) { pintarDominadas(); pintarFlojos(); }
       }, function () {});
     } catch (e) {}
   }
@@ -521,22 +581,126 @@
       .slice(0, 3);
   }
 
-  function pintarFlojos() {
-    var f = flojos();
-    var ul = $("lista-flojos");
-    ul.innerHTML = "";
-    f.forEach(function (x) {
-      var li = document.createElement("li");
-      var a = document.createElement("span");
-      a.textContent = x.tema;
-      var b = document.createElement("span");
-      b.className = "pct";
-      b.textContent = x.pct + "% de aciertos (" + x.n + " resp.)";
-      li.append(a, b);
-      ul.appendChild(li);
+  // ---------- análisis de puntos fuertes y débiles ----------
+  var informeTexto = "", temaDebil = "";
+  function estadisticas() {
+    var m = {};
+    historial.forEach(function (r) {
+      (Array.isArray(r.porTema) ? r.porTema : []).forEach(function (t) {
+        if (!t || typeof t.tema !== "string") return;
+        var e = m[t.tema] || (m[t.tema] = { n: 0, ok: 0 });
+        e.n += Number(t.n) || 0; e.ok += Number(t.ok) || 0;
+      });
     });
-    $("panel-flojos").hidden = f.length === 0;
+    var cats = [];
+    banco.forEach(function (p) { if (cats.indexOf(p.categoria) < 0) cats.push(p.categoria); });
+    return cats.map(function (c) {
+      var base = banco.filter(function (p) { return p.categoria === c; });
+      var e = m[c] || { n: 0, ok: 0 };
+      return { tema: c, total: base.length, dom: base.filter(dominada).length, n: e.n, pct: e.n ? Math.round(e.ok / e.n * 100) : null };
+    });
   }
+  function nivel(x) { return x.pct === null || x.n < 5 ? "sin" : x.pct >= 80 ? "fuerte" : x.pct >= 60 ? "regular" : "debil"; }
+  function pintarFlojos() {
+    var cont = $("panel-flojos");
+    var st = estadisticas();
+    var tests = historial.slice().sort(function (a, b) { return String(a.fecha).localeCompare(String(b.fecha)); }).filter(function (r) { return r.total > 0; });
+    if (!banco.length || (!tests.length && !Object.keys(prog).length)) { cont.hidden = true; return; }
+    cont.hidden = false;
+    var totalDom = st.reduce(function (a, x) { return a + x.dom; }, 0), totalBanco = banco.length;
+    var sumN = 0, sumOk = 0;
+    tests.forEach(function (r) { sumN += r.total; sumOk += r.aciertos || 0; });
+    var global = sumN ? Math.round(sumOk / sumN * 100) : null;
+    var notas = tests.map(function (r) { return Math.round((r.aciertos || 0) / r.total * 100); });
+    // chips
+    var chips = $("an-chips"); chips.innerHTML = "";
+    [[totalDom + "/" + totalBanco, "dominadas"], [global === null ? "–" : global + "%", "aciertos totales"], [String(tests.length), "tests hechos"]].forEach(function (c) {
+      var d = document.createElement("div"); d.className = "an-chip";
+      var b = document.createElement("b"); b.textContent = c[0];
+      var sp = document.createElement("span"); sp.textContent = c[1];
+      d.append(b, sp); chips.appendChild(d);
+    });
+    // comentarios
+    var con = st.filter(function (x) { return x.n >= 5; });
+    var fuertes = con.filter(function (x) { return x.pct >= 80; }).sort(function (a, b) { return b.pct - a.pct; });
+    var debiles = con.slice().sort(function (a, b) { return a.pct - b.pct; }).filter(function (x) { return x.pct < 70; });
+    var sinPracticar = st.filter(function (x) { return x.n === 0 && x.dom === 0; });
+    var com = []; // [clase, texto]
+    if (fuertes.length) com.push(["fuerte", "Punto fuerte: " + fuertes.slice(0, 2).map(function (x) { return x.tema + " (" + x.pct + "%)"; }).join(" y ") + ". Aquí basta con repasar de vez en cuando para no olvidarlo."]);
+    if (debiles.length) com.push(["debil", "Punto débil: " + debiles.slice(0, 2).map(function (x) { return x.tema + " (" + x.pct + "%)"; }).join(" y ") + ". Empieza por aquí: mejor tests cortos de 10 preguntas, cada día, hasta dominarlas."]);
+    else if (con.length) com.push(["fuerte", "Ahora mismo no tienes ningún tema por debajo del 70%. Sigue así y practica los que aún tienes menos hechos."]);
+    if (global !== null) {
+      var ap = Math.round(PORCENTAJE_APROBADO * 100);
+      com.push(["info", global >= ap + 10 ? "Con un " + global + "% de aciertos en total vas por encima del " + ap + "% que se pide para aprobar el examen. Cuida los temas flojos para no confiarte."
+        : global >= ap ? "Con un " + global + "% de aciertos estás justo en el límite del " + ap + "% para aprobar. Mejorar los temas débiles te da margen."
+        : "Con un " + global + "% de aciertos aún estás por debajo del " + ap + "% que se pide para aprobar. Es normal al principio: lo importante es repetir las falladas."]);
+    }
+    if (notas.length >= 4) {
+      var ult = notas.slice(-3), prev = notas.slice(0, -3);
+      var mu = Math.round(ult.reduce(function (a, b) { return a + b; }, 0) / ult.length), mp = Math.round(prev.reduce(function (a, b) { return a + b; }, 0) / prev.length);
+      com.push(["info", mu > mp + 3 ? "Vas mejorando: tus últimos 3 tests promedian " + mu + "% (antes " + mp + "%)." : mu < mp - 3 ? "Tus últimos 3 tests promedian " + mu + "% (antes " + mp + "%). Si te cuesta, haz tests más cortos y repasa las falladas." : "Estás estable: tus últimos 3 tests promedian " + mu + "%."]);
+    }
+    if (sinPracticar.length) com.push(["info", "Todavía no has practicado: " + sinPracticar.slice(0, 4).map(function (x) { return x.tema; }).join(", ") + (sinPracticar.length > 4 ? " y " + (sinPracticar.length - 4) + " más" : "") + "."]);
+    var cc = $("an-com"); cc.innerHTML = "";
+    com.forEach(function (c) { var p = document.createElement("p"); p.className = c[0]; p.textContent = c[1]; cc.appendChild(p); });
+    // barras por tema (de más débil a más fuerte; sin datos al final)
+    var orden = st.slice().sort(function (a, b) {
+      var pa = nivel(a) === "sin" ? 999 : a.pct, pb = nivel(b) === "sin" ? 999 : b.pct;
+      return pa - pb;
+    });
+    var tt = $("an-temas"); tt.innerHTML = "";
+    orden.forEach(function (x) {
+      var lv = nivel(x);
+      var fila = document.createElement("div"); fila.className = "an-fila";
+      var top = document.createElement("div"); top.className = "top";
+      var b = document.createElement("b"); b.textContent = x.tema;
+      var sp = document.createElement("span");
+      sp.textContent = lv === "sin" ? "sin datos" : x.pct + "%";
+      sp.style.color = lv === "fuerte" ? "var(--fuerte)" : lv === "regular" ? "var(--regular)" : lv === "debil" ? "var(--debil)" : "var(--muted)";
+      top.append(b, sp);
+      var bar = document.createElement("div"); bar.className = "an-barra";
+      var fill = document.createElement("div");
+      fill.style.width = (lv === "sin" ? 0 : x.pct) + "%";
+      fill.style.background = lv === "fuerte" ? "var(--fuerte)" : lv === "regular" ? "var(--regular)" : "var(--debil)";
+      bar.appendChild(fill);
+      var sm = document.createElement("small");
+      sm.textContent = "Dominadas " + x.dom + " de " + x.total + (x.n ? " · " + x.n + " respuestas" : "");
+      fila.append(top, bar, sm); tt.appendChild(fila);
+    });
+    if (orden.length > 6) {
+      var filas = tt.querySelectorAll(".an-fila"), ocultas = [];
+      for (var q = 6; q < filas.length; q++) { filas[q].hidden = true; ocultas.push(filas[q]); }
+      var mas = document.createElement("button");
+      mas.type = "button"; mas.className = "secundario";
+      var abierto = false;
+      mas.textContent = "Ver los " + ocultas.length + " temas restantes";
+      mas.addEventListener("click", function () {
+        abierto = !abierto;
+        ocultas.forEach(function (f) { f.hidden = !abierto; });
+        mas.textContent = abierto ? "Ver menos" : "Ver los " + ocultas.length + " temas restantes";
+      });
+      tt.appendChild(mas);
+    }
+    // botón practicar
+    var peor = con.slice().sort(function (a, b) { return a.pct - b.pct; })[0];
+    temaDebil = peor && peor.pct < 80 ? peor.tema : "";
+    $("an-practicar").hidden = !temaDebil;
+    if (temaDebil) $("an-practicar").textContent = "Practicar mi tema más débil: " + temaDebil;
+    // informe para Claude
+    informeTexto = "Soy opositor a Ordenanza (Subescala Subalterna) del Ayuntamiento de Córdoba. Este es mi informe del test. Coméntame mis puntos fuertes y débiles y dime qué temas estudiar primero y cómo organizar la semana.\n\nPreguntas dominadas: " + totalDom + " de " + totalBanco + (global !== null ? "\nAciertos totales: " + global + "% en " + tests.length + " tests" : "") + (notas.length ? "\nÚltimas notas: " + notas.slice(-8).join("%, ") + "%" : "") + "\n\nPor temas (aciertos · dominadas):\n" +
+      orden.map(function (x) { return "- " + x.tema + ": " + (x.pct === null ? "sin datos" : x.pct + "% (" + x.n + " resp.)") + " · dominadas " + x.dom + "/" + x.total; }).join("\n");
+  }
+  $("an-copiar").addEventListener("click", function () {
+    var m = $("an-msg");
+    function manual() { m.textContent = "No he podido copiar solo. Vuelve a pulsar o selecciona el texto manualmente."; }
+    try { navigator.clipboard.writeText(informeTexto).then(function () { m.textContent = "Informe copiado. Pulsa «Abrir Claude», pégalo (Ctrl+V) y te lo comento."; }, manual); } catch (e) { manual(); }
+  });
+  $("an-practicar").addEventListener("click", function () {
+    if (!temaDebil) return;
+    $("chk-simulacro").checked = false; modoSimulacro();
+    $("sel-tema").value = temaDebil; $("sel-cantidad").value = "10";
+    $("btn-empezar").click();
+  });
 
   function guardarResultado(total) {
     var temas = Object.keys(porTema);
