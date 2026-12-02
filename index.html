@@ -168,6 +168,16 @@
   .explicacion { border-left: 4px solid var(--accent); }
   @media (max-width: 480px) { #pantalla-inicio > header.cabecera { margin: -18px -18px 4px; padding: 22px 18px 20px; } #pantalla-inicio > header.cabecera h1 { font-size: 1.9rem; } }
 
+  .multi-temas { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin: 4px 0 8px; display: grid; gap: 8px; }
+  .multi-botones { display: flex; gap: 8px; flex-wrap: wrap; }
+  .multi-botones button { padding: 8px 12px; font-size: .85rem; }
+  #multi-lista { display: grid; gap: 4px; max-height: 260px; overflow-y: auto; }
+  #multi-lista label { display: flex; gap: 8px; align-items: flex-start; font-size: .9rem; font-weight: 400; }
+  #quitadas { margin: 8px 0; font-size: .9rem; }
+  #quitadas summary { cursor: pointer; color: var(--muted); }
+  .quitada { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--line); }
+  .quitada span { min-width: 0; overflow-wrap: anywhere; font-size: .85rem; }
+  .quitada button { padding: 6px 10px; font-size: .8rem; flex: none; }
   /* ---- análisis ---- */
   .an-chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .an-chip { background: var(--accent-soft); border-radius: 14px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
@@ -216,7 +226,9 @@
       <select id="sel-cantidad">
         <option value="5">5</option>
         <option value="10" selected>10</option>
+        <option value="15">15</option>
         <option value="20">20</option>
+        <option value="25">25</option>
         <option value="0">Todas</option>
       </select>
     </label>
@@ -230,12 +242,24 @@
       <input type="checkbox" id="chk-simulacro">
       <span>Simulacro de examen: 45 preguntas de todos los temas, 60 minutos, se aprueba con 27 aciertos</span>
     </label>
+    <label class="check" for="chk-multi">
+      <input type="checkbox" id="chk-multi">
+      <span>Elegir varios temas a la vez (las preguntas se mezclan)</span>
+    </label>
+    <div id="multi-temas" class="multi-temas" hidden>
+      <div class="multi-botones">
+        <button id="multi-todos" type="button" class="secundario">Marcar todos</button>
+        <button id="multi-ninguno" type="button" class="secundario">Quitar todos</button>
+      </div>
+      <div id="multi-lista"></div>
+    </div>
     <p id="aviso-simulacro" class="aviso" hidden>Con el simulacro activado se usan todos los temas y 45 preguntas, por eso no se puede elegir tema. Desmarca la casilla para elegir uno.</p>
 
     <button id="btn-empezar" class="principal" disabled>Empezar test</button>
     <p id="mejor" class="muted small"></p>
     <p id="dominadas" class="muted small"></p>
     <button id="btn-repaso" class="principal" type="button" hidden>Repasar lo que toca hoy</button>
+    <details id="quitadas" hidden><summary id="quitadas-t"></summary><div id="quitadas-lista"></div></details>
     <button id="btn-reset" class="secundario" type="button" hidden>Empezar de cero (olvidar lo dominado)</button>
 
     <div id="panel-flojos" class="panel" hidden>
@@ -302,6 +326,10 @@
         </div>
         <p id="duda-msg" class="muted small"></p>
       </div>
+    </div>
+    <div id="quitar-box" class="duda-box" hidden>
+      <button id="btn-quitar" type="button" class="secundario">Quitar esta pregunta (no entra en mi temario)</button>
+      <p id="quitar-msg" class="muted small"></p>
     </div>
     <button id="btn-siguiente" class="principal" hidden>Siguiente</button>
   </section>
@@ -461,9 +489,13 @@
         });
       });
     });
-    banco = lista;
+    bancoTodo = lista;
+    aplicarOcultas();
     ultimaFecha = fecha;
   }
+
+  var bancoTodo = [];
+  function aplicarOcultas() { banco = bancoTodo.filter(function (p) { return !prog["x_" + p.clave]; }); }
 
   function fechaLegible(iso) {
     var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || "");
@@ -503,6 +535,9 @@
     var mejor = leerMejor();
     $("mejor").textContent = mejor ? "Tu mejor nota hasta ahora: " + mejor + "%" : "";
     pintarGestion();
+    pintarMulti();
+    pintarQuitadas();
+    actualizarMulti();
     pintarFlojos();
     pintarGenerador();
   }
@@ -525,9 +560,47 @@
     return v >= 2 && !!d && hoyDia() - d >= intervaloDias(v);
   }
 
-  function pintarDominadas() {
+  var multiMarcados = {};
+  function baseTemas() {
+    if ($("chk-multi").checked) return banco.filter(function (p) { return multiMarcados[p.categoria]; });
     var cat = $("sel-tema").value;
-    var base = cat ? banco.filter(function (p) { return p.categoria === cat; }) : banco;
+    return cat ? banco.filter(function (p) { return p.categoria === cat; }) : banco;
+  }
+  function pintarMulti() {
+    var cats = [], cont = $("multi-lista");
+    banco.forEach(function (p) { if (cats.indexOf(p.categoria) < 0) cats.push(p.categoria); });
+    cont.innerHTML = "";
+    cats.forEach(function (c) {
+      var n = banco.filter(function (p) { return p.categoria === c; }).length;
+      var l = document.createElement("label");
+      var i = document.createElement("input"); i.type = "checkbox"; i.checked = !!multiMarcados[c];
+      i.addEventListener("change", function () { multiMarcados[c] = i.checked; pintarDominadas(); });
+      var t = document.createElement("span"); t.textContent = c + " (" + n + ")";
+      l.append(i, t); cont.appendChild(l);
+    });
+  }
+  function actualizarMulti() {
+    var on = $("chk-multi").checked && !$("chk-simulacro").checked;
+    $("multi-temas").hidden = !on;
+    $("sel-tema").disabled = $("chk-simulacro").checked || $("chk-multi").checked;
+    pintarDominadas();
+  }
+  function pintarQuitadas() {
+    var q = bancoTodo.filter(function (p) { return prog["x_" + p.clave]; });
+    $("quitadas").hidden = q.length === 0;
+    $("quitadas-t").textContent = "Preguntas quitadas (" + q.length + ")";
+    var cont = $("quitadas-lista"); cont.innerHTML = "";
+    q.forEach(function (p) {
+      var d = document.createElement("div"); d.className = "quitada";
+      var t = document.createElement("span"); t.textContent = p.pregunta.length > 120 ? p.pregunta.slice(0, 120) + "…" : p.pregunta;
+      var b = document.createElement("button"); b.type = "button"; b.className = "secundario"; b.textContent = "Devolver";
+      b.addEventListener("click", function () { prog["x_" + p.clave] = 0; progSucio = true; guardarProgreso(); aplicarOcultas(); pintarInicio(); });
+      d.append(t, b); cont.appendChild(d);
+    });
+  }
+
+  function pintarDominadas() {
+    var base = baseTemas();
     var dom = base.filter(dominada).length;
     var mal = base.filter(function (p) { return prog[p.clave] < 0; }).length;
     var rep = base.filter(toca).length;
@@ -559,7 +632,8 @@
           if (k.charAt(0) === "q" && prog[k] >= 2 && !prog["d_" + k]) { prog["d_" + k] = hoyDia(); progSucio = true; }
         });
         if (progSucio) guardarProgreso();
-        if (!$("pantalla-inicio").hidden) { pintarDominadas(); pintarFlojos(); }
+        aplicarOcultas();
+        if (!$("pantalla-inicio").hidden) pintarInicio();
       }, function () {});
     } catch (e) {}
   }
@@ -574,7 +648,9 @@
     clearTimeout(resetArmado);
     resetArmado = null;
     b.textContent = TXT_RESET;
-    prog = {};
+    var guardadas = {};
+    Object.keys(prog).forEach(function (k) { if (k.indexOf("x_") === 0) guardadas[k] = prog[k]; });
+    prog = guardadas;
     progSucio = true;
     guardarProgreso();
     pintarDominadas();
@@ -714,6 +790,7 @@
   $("an-practicar").addEventListener("click", function () {
     if (!temaDebil) return;
     $("chk-simulacro").checked = false; modoSimulacro();
+    $("chk-multi").checked = false; actualizarMulti();
     $("sel-tema").value = temaDebil; $("sel-cantidad").value = "10";
     $("btn-empezar").click();
   });
@@ -1078,7 +1155,9 @@
 
   function modoSimulacro() {
     var on = $("chk-simulacro").checked;
-    $("sel-tema").disabled = on;
+    $("sel-tema").disabled = on || $("chk-multi").checked;
+    $("chk-multi").disabled = on;
+    $("multi-temas").hidden = on || !$("chk-multi").checked;
     $("sel-cantidad").disabled = on;
     $("aviso-simulacro").hidden = !on;
     pintarGenerador();
@@ -1133,8 +1212,8 @@
 
   function empezarDesdeInicio() {
     if ($("chk-simulacro").checked) { empezar(banco, N_SIMULACRO, true); return; }
-    var cat = $("sel-tema").value;
-    var base = cat ? banco.filter(function (p) { return p.categoria === cat; }) : banco;
+    if ($("chk-multi").checked && !Object.keys(multiMarcados).some(function (k) { return multiMarcados[k]; })) { estado("Marca al menos un tema de la lista.", true); return; }
+    var base = baseTemas();
     if (base.length === 0) return;
     var pend = base.filter(function (p) { return !dominada(p) || toca(p); });
     if (pend.length === 0) {
@@ -1164,6 +1243,7 @@
     }
     $("enunciado").textContent = p.pregunta;
     $("explicacion").hidden = true;
+    $("quitar-box").hidden = true; $("btn-quitar").disabled = false; $("quitar-msg").textContent = "";
     $("duda-box").hidden = true; $("duda-form").hidden = true; $("duda-texto").value = ""; $("duda-msg").textContent = "";
     $("btn-siguiente").hidden = true;
     var cont = $("opciones");
@@ -1215,6 +1295,7 @@
     $("explicacion").textContent = (acierto ? "Correcto. " : "Incorrecto. ") + (p.explicacion || "");
     $("explicacion").hidden = false;
     $("duda-box").hidden = false;
+    $("quitar-box").hidden = false;
     $("btn-siguiente").textContent = idx + 1 < test.length ? "Siguiente" : "Ver resultados";
     $("btn-siguiente").hidden = false;
   }
@@ -1322,6 +1403,15 @@
   $("btn-inicio").addEventListener("click", volverAlInicio);
   $("btn-salir").addEventListener("click", volverAlInicio);
   $("chk-simulacro").addEventListener("change", modoSimulacro);
+  $("chk-multi").addEventListener("change", function () { actualizarMulti(); });
+  $("multi-todos").addEventListener("click", function () { banco.forEach(function (p) { multiMarcados[p.categoria] = true; }); pintarMulti(); pintarDominadas(); });
+  $("multi-ninguno").addEventListener("click", function () { multiMarcados = {}; pintarMulti(); pintarDominadas(); });
+  $("btn-quitar").addEventListener("click", function () {
+    var p = test[idx];
+    prog["x_" + p.clave] = 1; progSucio = true; guardarProgreso(); aplicarOcultas();
+    $("btn-quitar").disabled = true;
+    $("quitar-msg").textContent = "Pregunta quitada: no volverá a salir. Puedes devolverla desde la pantalla de inicio.";
+  });
   $("sel-tema").addEventListener("change", pintarGenerador);
   $("btn-generar").addEventListener("click", generar);
   $("btn-apuntes").addEventListener("click", crearDesdeApuntes);
