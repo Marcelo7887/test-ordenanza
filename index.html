@@ -178,6 +178,8 @@
   .quitada { display: flex; gap: 10px; align-items: center; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--line); }
   .quitada span { min-width: 0; overflow-wrap: anywhere; font-size: .85rem; }
   .quitada button { padding: 6px 10px; font-size: .8rem; flex: none; }
+  .fila-siguiente { display: flex; justify-content: flex-end; margin: 10px 0 4px; }
+  .fila-siguiente #btn-siguiente { width: auto; padding: 10px 22px; font-size: .95rem; }
   /* ---- análisis ---- */
   .an-chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .an-chip { background: var(--accent-soft); border-radius: 14px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
@@ -315,6 +317,7 @@
     <p id="tema-actual" class="tema-chip"></p>
     <h2 id="enunciado"></h2>
     <div id="opciones" class="opciones"></div>
+    <div class="fila-siguiente"><button id="btn-siguiente" class="principal" hidden>Siguiente</button></div>
     <p id="explicacion" class="explicacion" hidden></p>
     <div id="duda-box" class="duda-box" hidden>
       <button id="btn-duda" type="button" class="secundario">¿Tienes una duda sobre esta pregunta?</button>
@@ -331,7 +334,6 @@
       <button id="btn-quitar" type="button" class="secundario">Quitar esta pregunta (no entra en mi temario)</button>
       <p id="quitar-msg" class="muted small"></p>
     </div>
-    <button id="btn-siguiente" class="principal" hidden>Siguiente</button>
   </section>
 
   <!-- PANTALLA 3: RESULTADOS -->
@@ -1402,6 +1404,13 @@
   $("btn-repetir").addEventListener("click", repetirFallos);
   $("btn-inicio").addEventListener("click", volverAlInicio);
   $("btn-salir").addEventListener("click", volverAlInicio);
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Enter" && e.key !== "ArrowRight") return;
+    if ($("pantalla-test").hidden || $("btn-siguiente").hidden) return;
+    var t = e.target && e.target.tagName;
+    if (t === "TEXTAREA" || t === "INPUT" || t === "SELECT") return;
+    e.preventDefault(); $("btn-siguiente").click();
+  });
   $("chk-simulacro").addEventListener("change", modoSimulacro);
   $("chk-multi").addEventListener("change", function () { actualizarMulti(); });
   $("multi-todos").addEventListener("click", function () { banco.forEach(function (p) { multiMarcados[p.categoria] = true; }); pintarMulti(); pintarDominadas(); });
