@@ -199,6 +199,7 @@
   .an-fila .top span { font-variant-numeric: tabular-nums; white-space: nowrap; font-weight: 600; }
   .an-barra { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
   .an-barra > div { height: 100%; border-radius: 99px; }
+  .hoy-com { font-size: .92rem; }
   .an-fila small { color: var(--muted); font-size: .75rem; }
   .an-botones { display: grid; gap: 8px; }
   .an-botones a { text-align: center; font-size: .9rem; }
@@ -265,6 +266,13 @@
     <button id="btn-repaso" class="principal" type="button" hidden>Repasar lo que toca hoy</button>
     <details id="quitadas" hidden><summary id="quitadas-t"></summary><div id="quitadas-lista"></div></details>
     <button id="btn-reset" class="secundario" type="button" hidden>Empezar de cero (olvidar lo dominado)</button>
+
+    <div id="panel-hoy" class="panel" hidden>
+      <h2>Lo de hoy</h2>
+      <div id="hoy-chips" class="an-chips"></div>
+      <p id="hoy-com" class="hoy-com"></p>
+      <div id="hoy-temas" class="an-temas"></div>
+    </div>
 
     <div id="panel-flojos" class="panel" hidden>
       <h2>Tu análisis</h2>
@@ -699,7 +707,61 @@
     });
   }
   function nivel(x) { return x.pct === null || x.n < 5 ? "sin" : x.pct >= 80 ? "fuerte" : x.pct >= 60 ? "regular" : "debil"; }
+  // ---------- resumen de hoy ----------
+  function diaLocal(d) { return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); }
+  function pintarHoy() {
+    var cont = $("panel-hoy"), hoy = diaLocal(new Date()), hd = hoyDia();
+    var m = {}, nTests = 0, n = 0, ok = 0;
+    historial.forEach(function (r) {
+      var d = new Date(r.fecha);
+      if (isNaN(d) || diaLocal(d) !== hoy || !(r.total > 0)) return;
+      nTests++; n += r.total; ok += r.aciertos || 0;
+      (Array.isArray(r.porTema) ? r.porTema : []).forEach(function (t) {
+        if (!t || typeof t.tema !== "string") return;
+        var e = m[t.tema] || (m[t.tema] = { n: 0, ok: 0, dom: 0 });
+        e.n += Number(t.n) || 0; e.ok += Number(t.ok) || 0;
+      });
+    });
+    // dominadas hoy: racha exactamente 2 y última respuesta hoy (llegó a 2 hoy)
+    var domHoy = 0;
+    banco.forEach(function (p) {
+      if (prog[p.clave] === 2 && prog["d_" + p.clave] === hd) {
+        domHoy++;
+        var e = m[p.categoria] || (m[p.categoria] = { n: 0, ok: 0, dom: 0 });
+        e.dom++;
+      }
+    });
+    if (!nTests && !domHoy) { cont.hidden = true; return; }
+    cont.hidden = false;
+    var chips = $("hoy-chips"); chips.innerHTML = "";
+    [[String(nTests), nTests === 1 ? "test hoy" : "tests hoy"], [n ? Math.round(ok / n * 100) + "%" : "–", "aciertos (" + ok + "/" + n + ")"], [String(domHoy), domHoy === 1 ? "dominada hoy" : "dominadas hoy"]].forEach(function (c) {
+      var d = document.createElement("div"); d.className = "an-chip";
+      var b = document.createElement("b"); b.textContent = c[0];
+      var sp = document.createElement("span"); sp.textContent = c[1];
+      d.append(b, sp); chips.appendChild(d);
+    });
+    var temas = Object.keys(m).sort(function (a, b) { return m[b].n - m[a].n; });
+    var pct = n ? Math.round(ok / n * 100) : null;
+    $("hoy-com").textContent = !n ? "Hoy has consolidado preguntas, pero aún no has cerrado ningún test completo."
+      : "Hoy has respondido " + n + " preguntas en " + nTests + (nTests === 1 ? " test" : " tests") + (domHoy ? " y has dominado " + domHoy + " nuevas" : "") + ". " + (pct >= 80 ? "Buen día." : pct >= 60 ? "Día correcto; repasa las falladas." : "Día flojo, pero eso es lo que te hace avanzar: repite las falladas.");
+    var tt = $("hoy-temas"); tt.innerHTML = "";
+    temas.forEach(function (t) {
+      var e = m[t], p = e.n ? Math.round(e.ok / e.n * 100) : null;
+      var fila = document.createElement("div"); fila.className = "an-fila";
+      var top = document.createElement("div"); top.className = "top";
+      var b = document.createElement("b"); b.textContent = t;
+      var sp = document.createElement("span"); sp.textContent = p === null ? "–" : p + "%";
+      sp.style.color = p === null ? "var(--muted)" : p >= 80 ? "var(--fuerte)" : p >= 60 ? "var(--regular)" : "var(--debil)";
+      top.append(b, sp);
+      var sm = document.createElement("small");
+      sm.textContent = e.n + (e.n === 1 ? " respuesta" : " respuestas") + (e.n ? " · " + e.ok + (e.ok === 1 ? " acierto" : " aciertos") : "") + (e.dom ? " · " + e.dom + (e.dom === 1 ? " dominada hoy" : " dominadas hoy") : "");
+      fila.append(top, sm);
+      if (p !== null) { var bar = document.createElement("div"); bar.className = "an-barra"; var fl = document.createElement("div"); fl.style.width = p + "%"; fl.style.background = p >= 80 ? "var(--fuerte)" : p >= 60 ? "var(--regular)" : "var(--debil)"; bar.appendChild(fl); fila.insertBefore(bar, sm); }
+      tt.appendChild(fila);
+    });
+  }
   function pintarFlojos() {
+    pintarHoy();
     var cont = $("panel-flojos");
     var st = estadisticas();
     var tests = historial.slice().sort(function (a, b) { return String(a.fecha).localeCompare(String(b.fecha)); }).filter(function (r) { return r.total > 0; });
