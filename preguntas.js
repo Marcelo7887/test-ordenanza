@@ -14890,5 +14890,302 @@ window.LOTES_BASE = [
    }
   ],
   "id": "56-rd208"
+ },
+ {
+  "titulo": "Test I Atención al público (24) · FMA",
+  "fecha": "2026-12-03",
+  "orden": 238,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De conformidad con el artículo 5 del Real Decreto 366/2007, ¿cuál de las siguientes condiciones se recomienda para el acceso a una Oficina de Atención al Ciudadano?",
+    "opciones": [
+     "Que los espacios adyacentes a ambos lados de la puerta sean horizontales y estén libres de obstáculos.",
+     "Que el espacio exterior a la puerta sea horizontal, aunque el interior pueda presentar escalones.",
+     "Que el suelo sea continuo únicamente en el interior de la oficina, admitiendo desniveles en el umbral.",
+     "Que la señalización de la entrada sustituya las condiciones de accesibilidad física del acceso."
+    ],
+    "correcta": 0,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Basándonos en el art. 4 del RD 208/1996; cuando se realiza la acción de facilitar al ciudadano la orientación y ayuda que precisen en el momento inicial de su visita, y, en particular, la relativa a la localización de dependencias y funcionarios, estamos realizando la función de:",
+    "opciones": [
+     "De recepción y acogida a los ciudadanos",
+     "De orientación e información",
+     "De gestión",
+     "De recepción de las iniciativas o sugerencias"
+    ],
+    "correcta": 0,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según art. 1 del RD 366/2007, las «dependencias o espacios físicos que la Administración General del Estado dedica exclusiva o prioritariamente al contacto directo con los ciudadanos y sus representantes », son definidas como:",
+    "opciones": [
+     "Puntos de Servicio Ciudadano",
+     "Oficinas de Información y Asistencia Ciudadana",
+     "Oficinas de Servicio al Público",
+     "Oficinas de Atención al Ciudadano"
+    ],
+    "correcta": 3,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 3."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 12 del Real Decreto 366/2007, si una persona con discapacidad necesita ayuda para cumplimentar un impreso, ¿qué medida está prevista?",
+    "opciones": [
+     "Facilitar únicamente una explicación oral, sin ofrecer el impreso en formatos alternativos.",
+     "Ofrecer, a petición de la persona, formatos alternativos o apoyo personal para su cumplimentación.",
+     "Sustituir el impreso por una declaración verbal, sin atender a la naturaleza del trámite.",
+     "Entregar exclusivamente el modelo ordinario cuando exista una versión electrónica."
+    ],
+    "correcta": 1,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 4."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 11 del Real Decreto 366/2007, ¿cuándo podrán exceptuarse parcialmente determinadas condiciones de accesibilidad de una Oficina de Atención al Ciudadano?",
+    "opciones": [
+     "Cuando las circunstancias de infraestructura o protección del patrimonio hagan imposible material o económicamente su aplicación.",
+     "Cuando el personal de la oficina considere suficiente la atención telefónica como alternativa general.",
+     "Cuando el edificio se utilice solo en horario de mañana, con independencia de sus condiciones físicas.",
+     "Cuando la oficina registre un número reducido de visitas, sin necesidad de justificar otras circunstancias."
+    ],
+    "correcta": 0,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 5."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el art. 5 del Real Decreto 366/2007, cuando las puertas sean acristaladas o de vidrio se protegerán para evitar roturas por impacto y se señalizarán mediante dos bandas horizontales de:",
+    "opciones": [
+     "10 centímetros de ancho.",
+     "20 centímetros de ancho.",
+     "30 centímetros de ancho.",
+     "40 centímetros de ancho."
+    ],
+    "correcta": 1,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Conforme al artículo 7 del Real Decreto 366/2007, ¿en cuántas modalidades sensoriales debe disponerse, al menos, la información relevante de la señalización interior?",
+    "opciones": [
+     "En una modalidad, siempre que sea visual.",
+     "En dos de las tres modalidades: visual, acústica y táctil.",
+     "En las tres modalidades sin posibilidad de excepción.",
+     "En dos modalidades, necesariamente visual y acústica."
+    ],
+    "correcta": 1,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 7."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el art. 4 del Real Decreto 366/2007, es CORRECTO que:",
+    "opciones": [
+     "A fin de atender a las personas que usan prótesis auditivas, el nivel de presión sonora de los mensajes audibles no debe superar el nivel sonoro de fondo.",
+     "La señalización táctil se proporciona mediante texturas lisas.",
+     "La Administración General del Estado ubicará las Oficinas de Atención al Ciudadano en entornos que garanticen el acceso de las personas con discapacidad.",
+     "Las Oficinas de Atención deberán contar al menos con dos áreas higiénico-sanitarias accesibles."
+    ],
+    "correcta": 2,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De acuerdo con el artículo 49.2 de la Constitución Española, ¿a qué grupos de personas con discapacidad se prestará particular atención por sus necesidades específicas?",
+    "opciones": [
+     "A los mayores de 65 años y a las personas residentes en zonas rurales.",
+     "A las personas desempleadas y a quienes soliciten prestaciones económicas.",
+     "A las personas mayores y a quienes tengan reconocida gran dependencia.",
+     "A las mujeres y a los menores con discapacidad."
+    ],
+    "correcta": 3,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el art. 6 del Real Decreto 366/2007, es INCORRECTO que, en el diseño y ejecución de las zonas y sistemas de recepción en las Oficinas de Atención al Ciudadano:",
+    "opciones": [
+     "Los sistemas de seguridad deben estar debidamente señalizados y ofrecer indicaciones precisas sobre qué se debe hacer en casos particulares, como sillas de ruedas, prótesis auditivas o marcapasos.",
+     "El vestíbulo de recepción se organizará de forma que facilite la orientación a los usuarios.",
+     "Si la Oficina dispone de zona de espera, esta contará con mobiliario concebido con arreglo a criterios de diseño para todos.",
+     "Los sistemas de control de acceso estarán exentos de las recomendaciones de accesibilidad."
+    ],
+    "correcta": 3,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 10."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Basándonos en el art. 9 del Real Decreto 366/2007, es CORRECTO que:",
+    "opciones": [
+     "Los puntos con información telefónica deberán disponer en todo caso de videotelefonía para facilitar la lectura labial.",
+     "Los puntos de información que no estén atendidos directamente por personal estarán dotados de sistemas de información complementaria, como paneles gráficos, sistemas audiovisuales y planos táctiles.",
+     "Los documentos básicos de información de uso más habitual deberán contar con versiones extendidas y complejas para personas con discapacidad intelectual o problemas de comprensión escrita.",
+     "El nivel de presión sonora de los mensajes audibles no debe superar el nivel sonoro de fondo."
+    ],
+    "correcta": 1,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 14 del Real Decreto 366/2007, ¿qué aspecto debe recibir especial atención en la formación del personal encargado de la atención al ciudadano?",
+    "opciones": [
+     "El aprendizaje exclusivo de programas informáticos de gestión de turnos.",
+     "La sustitución de toda interlocución presencial por procedimientos automáticos.",
+     "El conocimiento de las distintas discapacidades y el uso de medios auxiliares que faciliten la interacción.",
+     "La exigencia de que las personas con discapacidad acudan acompañadas a la oficina."
+    ],
+    "correcta": 2,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 12."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 1 del Real Decreto 366/2007, los impresos puestos por la Administración General del Estado a disposición de los ciudadanos para formular solicitudes, declaraciones, alegaciones, recursos u otras manifestaciones de voluntad reciben el nombre de:",
+    "opciones": [
+     "Estándares regularizados.",
+     "Modelos regularizados.",
+     "Estándares normalizados.",
+     "Modelos normalizados."
+    ],
+    "correcta": 3,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 13."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De acuerdo con el artículo 3 del Real Decreto 1112/2018, ¿cuál de los siguientes contenidos está comprendido en las exigencias de accesibilidad de los sitios web y aplicaciones móviles del sector público?",
+    "opciones": [
+     "Únicamente los textos de las páginas informativas y los documentos descargables.",
+     "Solo los servicios que se utilizan desde un ordenador de sobremesa.",
+     "Los formularios digitales y los procesos de identificación, autenticación, firma y pago.",
+     "Exclusivamente el contenido audiovisual pregrabado de las páginas principales."
+    ],
+    "correcta": 2,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 14."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Conforme al artículo 8 del Real Decreto 366/2007, en la configuración de los puestos de atención se tendrán en cuenta las siguientes recomendaciones (señale la respuesta INCORRECTA):",
+    "opciones": [
+     "La altura de los mostradores y puntos de información debe ser adecuada para recibir a todo tipo de usuarios.",
+     "Los mostradores y puntos de atención deberán contar con sistemas de bucle de inducción magnética, debidamente señalizados, para permitir a las personas usuarias de prótesis auditivas la mejor audición y comprensión posibles.",
+     "Los mostradores y puntos de atención dispondrán de vidrios u otros obstáculos que dificulten la transmisión del sonido y la comunicación visual entre el usuario y el empleado.",
+     "El espacio de circulación inmediato a los mostradores y puntos de información debe estar libre de obstáculos y disponer del suficiente espacio de maniobra para que los usuarios de silla de ruedas puedan aproximarse a ellos."
+    ],
+    "correcta": 2,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 15."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 4 del Real Decreto 208/1996, la función de orientación e información al ciudadano comprende:",
+    "opciones": [
+     "La resolución de los recursos administrativos dirigidos contra actos del órgano consultado.",
+     "La emisión de dictámenes jurídicos vinculantes sobre solicitudes todavía no presentadas.",
+     "Las aclaraciones prácticas sobre trámites, requisitos y documentación, sin efectuar interpretaciones normativas.",
+     "La sustitución del órgano competente en la instrucción y resolución de procedimientos."
+    ],
+    "correcta": 2,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 16."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 9 del Real Decreto 366/2007, cuando una pantalla táctil proporciona información al público, ¿qué medida de accesibilidad se recomienda?",
+    "opciones": [
+     "Habilitar un sistema alternativo de acceso a la información basado en verbalizar las opciones.",
+     "Eliminar las alternativas auditivas cuando se pueda aumentar el tamaño de letra.",
+     "Sustituir los iconos y etiquetas por instrucciones exclusivamente visuales.",
+     "Reducir el tiempo de respuesta para impedir que se acumulen usuarios en la oficina."
+    ],
+    "correcta": 0,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 17."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 4 del Real Decreto 208/1996, ¿qué función de atención personalizada al ciudadano realiza un funcionario cuando ayuda a un ciudadano en el ejercicio del derecho de petición reconocido por los artículos 29 y 77 de la Constitución?",
+    "opciones": [
+     "Recepción de quejas y reclamaciones.",
+     "Gestión.",
+     "Recepción de iniciativas o sugerencias.",
+     "Asistencia."
+    ],
+    "correcta": 3,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 18."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Conforme al artículo 12 del Real Decreto 366/2007, ¿cómo deben estar disponibles los documentos e impresos administrativos en las páginas web correspondientes?",
+    "opciones": [
+     "En formato electrónico accesible, además de las condiciones de disponibilidad física previstas.",
+     "Solo mediante imágenes escaneadas cuando exista una versión en papel.",
+     "Únicamente a solicitud de quienes acrediten un grado de discapacidad.",
+     "En cualquier formato, aunque impida la lectura mediante tecnologías de apoyo."
+    ],
+    "correcta": 0,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 19."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De conformidad con el artículo 2 del Real Decreto 366/2007, ¿cuál de las siguientes medidas se integra en la actuación de la Administración General del Estado respecto de las personas con discapacidad?",
+    "opciones": [
+     "Condicionar con carácter general el acceso a la oficina a la asistencia de un representante.",
+     "Facilitar, cuando proceda, apoyos humanos y materiales suplementarios para el ejercicio de sus derechos.",
+     "Limitar las medidas de acción positiva exclusivamente a las barreras de los edificios.",
+     "Exigir el uso de idénticos medios de atención aunque una persona precise apoyos específicos."
+    ],
+    "correcta": 1,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 20."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según los arts. 3 y 4 del Real Decreto 366/2007, respecto a la determinación y ubicación de las Oficinas de Atención al Ciudadano, señale la respuesta INCORRECTA:",
+    "opciones": [
+     "Las Oficinas se ubicarán únicamente en planta a nivel de la vía pública.",
+     "La determinación de las Oficinas que habrán de ajustarse a las condiciones de accesibilidad se realizará previa consulta con los Departamentos Ministeriales afectados.",
+     "Se hará pública una relación de dichas Oficinas que estará permanentemente actualizada y a disposición pública.",
+     "La determinación de dichas Oficinas se efectuará mediante Resolución de la Secretaría General para la Administración Pública."
+    ],
+    "correcta": 0,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 21."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el art. 1 del Real Decreto 1112/2018, del conjunto de principios y técnicas que se deben respetar al diseñar, construir, mantener y actualizar los sitios web y las aplicaciones para dispositivos móviles para garantizar la igualdad y la no discriminación en el acceso de las personas usuarias se entiende por:",
+    "opciones": [
+     "Interacción bidireccional.",
+     "Accesibilidad.",
+     "Soluciones automatizadas.",
+     "Perceptibilidad."
+    ],
+    "correcta": 1,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 22."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 4 del Real Decreto 208/1996, la función de gestión en la atención al ciudadano podrá comprender:",
+    "opciones": [
+     "La recepción de documentación inicial cuando así se haya previsto reglamentariamente y la actuación inmediata en cuestiones urgentes y sencillas.",
+     "La recepción obligatoria de la documentación inicial de cualquier expediente, sin necesidad de previsión reglamentaria.",
+     "La resolución de todos los expedientes presentados, aunque requieran actuaciones complejas de instrucción.",
+     "Únicamente la recepción de quejas por retrasos o desatenciones de las dependencias administrativas."
+    ],
+    "correcta": 0,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 23."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De conformidad con el artículo 9 del Real Decreto 366/2007, ¿qué requisito se recomienda para la información sonora de los sistemas interactivos instalados en una oficina?",
+    "opciones": [
+     "Que solo se emita cuando la pantalla carezca de texto.",
+     "Que se suprima cuando exista un teclado adaptado.",
+     "Que se facilite exclusivamente mediante auriculares.",
+     "Que esté transcrita también en formato texto."
+    ],
+    "correcta": 3,
+    "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 24."
+   }
+  ],
+  "id": "57-fma-atencion-24"
  }
 ];
