@@ -14632,5 +14632,263 @@ window.LOTES_BASE = [
    }
   ],
   "id": "55-tema7-tema9"
+ },
+ {
+  "titulo": "Test 2 RD 208/1996",
+  "fecha": "2026-12-03",
+  "orden": 237,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Entre las funciones de Atención al Ciudadano según el RD 208/1996 se encuentra la de:",
+    "opciones": [
+     "Recepción y acogida",
+     "Acompañamiento a dependencias",
+     "Cumplimentación de formularios",
+     "Dar todo tipo de información."
+    ],
+    "correcta": 0,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En qué artículos de la CE se reconoce la asistencia a los ciudadanos en el ejercicio del derecho de petición:",
+    "opciones": [
+     "En los artículos 29 y 77",
+     "En los artículos 29 y 92",
+     "En los artículos 77 y 92",
+     "No existe ese derecho"
+    ],
+    "correcta": 0,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Entre las funciones de atención al ciudadano que recoge el RD 208/1996, en su artículo 4 se encuentra:",
+    "opciones": [
+     "De asistencia a los ciudadanos en el ejercicio del derecho de petición",
+     "De recepción y acogida a los ciudadanos",
+     "De orientación e información",
+     "Todas son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 3.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cual es la finalidad de la función de orientación e información recogida en el RD 208/1996:",
+    "opciones": [
+     "Ofrecer las aclaraciones y ayudas de índole práctica que los ciudadanos requieren sobre procedimientos, trámites, requisitos y documentación para los proyectos, actuaciones o solicitudes que se propongan realizar, o para acceder al disfrute de un servicio público o beneficiarse de una prestación.",
+     "Facilitarles la orientación y ayuda que precise en el momento inicial de su visita, y, en particular, la relativa a la localización de dependencias y funcionarios.",
+     "La recepción de las iniciativas o sugerencias formuladas por los ciudadanos, o por los propios empleados públicos para mejorar la calidad de los servicios, incrementar el rendimiento o el ahorro del gasto público, simplificar trámites o suprimir los que sean innecesarios.",
+     "a) y b) son correctas. ccoo@us.es 954551151"
+    ],
+    "correcta": 0,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 4."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Que tipo de información es la relativa a la localización de organismos y unidades administrativas:",
+    "opciones": [
+     "Información particular",
+     "Información general",
+     "Información especializada",
+     "Información técnica"
+    ],
+    "correcta": 1,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 5."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Que tipo de información es la referida a los datos de carácter personal que afecten de alguna forma a la intimidad o privacidad de las personas físicas:",
+    "opciones": [
+     "Información restringida",
+     "Información general",
+     "Información particular",
+     "Información reservada"
+    ],
+    "correcta": 2,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 6."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "A quién se facilitará obligatoriamente la información general:",
+    "opciones": [
+     "Solo a los interesados en el procedimiento",
+     "A los interesados en el procedimiento y a sus representantes legales",
+     "A los ciudadanos sin exigir acreditación de legitimación alguna",
+     "A los ciudadanos exigiendo que se acrediten"
+    ],
+    "correcta": 2,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 7."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Cómo se denomina al cauce adecuado a través del cual los ciudadanos pueden acceder al conocimiento de sus derechos y obligaciones y a la utilización de los bienes públicos:",
+    "opciones": [
+     "Información especial",
+     "Información administrativa",
+     "Información especializada",
+     "Información restringida"
+    ],
+    "correcta": 1,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 8."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Qué tipo de información es la referente a la tramitación de procedimientos:",
+    "opciones": [
+     "Información restringida",
+     "Información especial",
+     "Información particular",
+     "Información general ccoo@us.es 954551151"
+    ],
+    "correcta": 3,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 9."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el artículo 2.3 del RD 208/1986 que regula los servicios de información administrativa y atención al ciudadano, la información de carácter general deberá ofrecerse a los grupos sociales o instituciones que estén interesados en su conocimiento cuando:",
+    "opciones": [
+     "Resulte conveniente una mayor difusión",
+     "Cuando sea necesario para resolver conflictos",
+     "Sea imprescindible para elaborar una norma",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 10.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano comprenderá las funciones siguientes:",
+    "opciones": [
+     "De recepción y acogida a los ciudadanos, de orientación, de recepción y sugerencias formuladas por los ciudadanos o por los empleados públicos.",
+     "De recepción y acogida a los ciudadanos, de orientación e información, de gestión, de recepción de las iniciativas o sugerencias formuladas por los ciudadanos o por los propios empleados públicos, de recepción de las quejas y reclamaciones y de asistencia a los ciudadanos en el ejercicio de petición.",
+     "De gestión, de recepción de las iniciativas o sugerencias formuladas por los ciudadanos o por los propios empleados públicos, de recogida de quejas y asistencia telefónica.",
+     "Ninguna es correcta"
+    ],
+    "correcta": 1,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 11.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Si tenemos que informar a una persona sobre dónde se localiza una dependencia en concreto, a qué función de atención al ciudadano nos estamos refiriendo:",
+    "opciones": [
+     "De información y acogida a los ciudadanos",
+     "De orientación y acogida a los ciudadanos",
+     "De recepción y acogida a los ciudadanos",
+     "De asistencia en el ejercicio del derecho de petición"
+    ],
+    "correcta": 2,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 12."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información que ofrecemos en la Conserjería debe ser:",
+    "opciones": [
+     "Particular y especializada",
+     "Particular",
+     "General y particular",
+     "General ccoo@us.es 954551151"
+    ],
+    "correcta": 3,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 13."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el R.D. 208/1996 ¿Qué es la información administrativa?",
+    "opciones": [
+     "Es un cauce adecuado a través del cual los ciudadanos pueden acceder al conocimiento de su derechos y obligaciones.",
+     "Es un cauce adecuado a través del cual los ciudadanos pueden acceder a la utilización de los bienes públicos.",
+     "Es un cauce adecuado a través del cual los ciudadanos pueden acceder a la utilización de los servicios públicos.",
+     "Todas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 14.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Qué es la Información General?",
+    "opciones": [
+     "Es la información administrativa relativa a la identificación, fines, competencia, estructura, funcionamiento y localización de organismos y unidades administrativas.",
+     "La referida a los requisitos jurídicos o técnicos que las disposiciones impongan a los proyectos, actuaciones o solicitudes que los ciudadanos se propongan realizar.",
+     "La referente a la tramitación de procedimientos, a los servicios públicos y prestaciones, así como a cualesquiera otros datos que aquellos tengan necesidad de conocer en sus relaciones con las Administraciones públicas, en su conjunto, o con alguno de sus ámbitos de actuación.",
+     "Todas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 15.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información general se facilitará a los ciudadanos:",
+    "opciones": [
+     "Obligatoriamente, sin exigir para ello la acreditación de legitimación alguna.",
+     "Obligatoriamente, exigiendo para ello una acreditación de legitimación.",
+     "Obligatoriamente, exigiendo para ello el pago de las tasas correspondientes.",
+     "Ninguna respuesta es la correcta."
+    ],
+    "correcta": 0,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 16.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Qué es la Información Particular?",
+    "opciones": [
+     "Es la información administrativa relativa a la identificación, fines, competencia, estructura, funcionamiento y localización de organismos y unidades administrativas.",
+     "Es la concerniente al estado o contenido de los procedimientos en tramitación, y a la identificación de las autoridades y personal al servicio de las Administración General del Estado y de las entidades de derecho público vinculadas o dependientes de la misma bajo cuya responsabilidad se tramiten aquellos procedimientos.",
+     "Es la información administrativa relativa a la identificación de las personas físicas en cualquier momento.",
+     "Es la información de los datos de carácter personal de una persona física a otra que lo solicite. ccoo@us.es 954551151"
+    ],
+    "correcta": 1,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 17."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano comprenderá las funciones siguientes:",
+    "opciones": [
+     "De recepción y acogida a los ciudadanos, al objeto de facilitarles la orientación y ayuda que precisen en el momento inicial de su visita, y, en particular, la relativa a la localización de dependencias y funcionarios.",
+     "De orientación e información, cuya finalidad es la de ofrecer las aclaraciones y ayudas de índole práctica que los ciudadanos requieren sobre procedimientos, trámites, requisitos y documentación para los proyectos, actuaciones o solicitudes que se propongan realizar, o para acceder al disfrute de un servicio público o beneficiarse de una prestación.",
+     "De gestión, en relación con los procedimientos administrativos, que comprenderá la recepción de la documentación inicial de un expediente cuando así se haya dispuesto reglamentariamente, así como las actuaciones de trámite y resolución de las cuestiones cuya urgencia y simplicidad demanden una respuesta inmediata.",
+     "Todas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 18.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información administrativa general es la relativa a:",
+    "opciones": [
+     "La identificación, fines, competencias, estructura, funcionamiento y localización de los organismos y unidades administrativas.",
+     "Las actuaciones o solicitudes que los ciudadanos se propongan realizar.",
+     "Los servicios públicos y prestaciones.",
+     "Todas las respuestas anteriores son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 19.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Entre las funciones de atención al ciudadano, aquélla que se refiere a la localización de dependencias y funcionarios, es la llamada:",
+    "opciones": [
+     "Función de orientación e información.",
+     "Función de recepción y acogida.",
+     "Función de Gestión.",
+     "Ninguna es correcta. ccoo@us.es 954551151"
+    ],
+    "correcta": 1,
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 20.",
+    "fijo": true
+   }
+  ],
+  "id": "56-rd208"
  }
 ];
