@@ -200,6 +200,7 @@
   .an-barra { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
   .an-barra > div { height: 100%; border-radius: 99px; }
   .hoy-com { font-size: .92rem; }
+  .hoy-h3 { font-size: .95rem; font-weight: 600; margin-top: 4px; }
   .an-fila small { color: var(--muted); font-size: .75rem; }
   .an-botones { display: grid; gap: 8px; }
   .an-botones a { text-align: center; font-size: .9rem; }
@@ -272,6 +273,8 @@
       <div id="hoy-chips" class="an-chips"></div>
       <p id="hoy-com" class="hoy-com"></p>
       <div id="hoy-temas" class="an-temas"></div>
+      <h3 class="hoy-h3">Mi análisis de hoy</h3>
+      <div id="hoy-analisis" class="an-com"></div>
     </div>
 
     <div id="panel-flojos" class="panel" hidden>
@@ -759,6 +762,37 @@
       if (p !== null) { var bar = document.createElement("div"); bar.className = "an-barra"; var fl = document.createElement("div"); fl.style.width = p + "%"; fl.style.background = p >= 80 ? "var(--fuerte)" : p >= 60 ? "var(--regular)" : "var(--debil)"; bar.appendChild(fl); fila.insertBefore(bar, sm); }
       tt.appendChild(fila);
     });
+    // análisis de Claude sobre la jornada
+    var com = [], conDatos = temas.filter(function (t) { return m[t].n >= 3; });
+    var porPct = conDatos.slice().sort(function (x, y) { return m[y].ok / m[y].n - m[x].ok / m[x].n; });
+    // media anterior (sin contar hoy)
+    var pn = 0, pok = 0;
+    historial.forEach(function (r) {
+      var d = new Date(r.fecha);
+      if (isNaN(d) || diaLocal(d) === hoy || !(r.total > 0)) return;
+      pn += r.total; pok += r.aciertos || 0;
+    });
+    var antes = pn >= 20 ? Math.round(pok / pn * 100) : null;
+    if (n >= 5 && antes !== null) {
+      com.push(["info", pct > antes + 3 ? "Hoy has rendido mejor que tu media de otros días: " + pct + "% frente a " + antes + "%." : pct < antes - 3 ? "Hoy has rendido por debajo de tu media habitual: " + pct + "% frente a " + antes + "%. Puede ser cansancio o que hoy has probado temas nuevos; no te preocupes por un día." : "Hoy vas en tu línea habitual: " + pct + "% (tu media anterior es " + antes + "%)."]);
+    }
+    if (porPct.length) {
+      var mejor = porPct[0], pm = Math.round(m[mejor].ok / m[mejor].n * 100);
+      if (pm >= 80) com.push(["fuerte", "Lo mejor de hoy: " + mejor + " (" + pm + "% en " + m[mejor].n + " preguntas)."]);
+      var peor = porPct[porPct.length - 1], pp = Math.round(m[peor].ok / m[peor].n * 100);
+      if (peor !== mejor && pp < 70) com.push(["debil", "Lo que más te ha costado hoy: " + peor + " (" + pp + "% en " + m[peor].n + " preguntas). Mañana empieza por un test corto de este tema."]);
+    }
+    if (n > 0 && n < 15) com.push(["info", "Hoy has practicado poco (" + n + " preguntas). Con unas 20-30 al día, repartidas en dos tandas, retienes bastante más."]);
+    else if (n >= 60) com.push(["fuerte", "Mucho trabajo hoy (" + n + " preguntas). Descansa y mañana repasa las falladas con la cabeza fresca."]);
+    var falladas = banco.filter(function (p) { return (prog[p.clave] || 0) < 0 && !prog["x_" + p.clave]; }).length;
+    var tocan = banco.filter(function (p) { return !prog["x_" + p.clave] && toca(p); }).length;
+    if (falladas) com.push(["debil", "Tienes " + falladas + (falladas === 1 ? " pregunta fallada" : " preguntas falladas") + " pendientes de dominar. Es lo que más rentabilidad te da: repítelas antes de seguir con preguntas nuevas."]);
+    if (tocan) com.push(["info", "Mañana te tocan " + tocan + (tocan === 1 ? " pregunta" : " preguntas") + " de repaso, de las que ya dominaste hace unos días."]);
+    if (domHoy >= 5) com.push(["fuerte", "Has dominado " + domHoy + " preguntas hoy: es un buen avance."]);
+    else if (n >= 10 && !domHoy) com.push(["info", "Hoy no has dominado ninguna nueva. Es normal si has hecho preguntas nuevas: para dominar una hay que acertarla dos veces seguidas, en dos tandas."]);
+    var ca = $("hoy-analisis"); ca.innerHTML = "";
+    com.forEach(function (c) { var p = document.createElement("p"); p.className = c[0]; p.textContent = c[1]; ca.appendChild(p); });
+    $("hoy-analisis").hidden = !com.length; document.querySelector(".hoy-h3").hidden = !com.length;
   }
   function pintarFlojos() {
     pintarHoy();
