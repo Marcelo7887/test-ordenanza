@@ -15187,5 +15187,139 @@ window.LOTES_BASE = [
    }
   ],
   "id": "57-fma-atencion-24"
+ },
+ {
+  "titulo": "Test máquinas de oficina (10) · sin solución",
+  "fecha": "2026-12-03",
+  "orden": 239,
+  "origen": "importado",
+  "preguntas": [
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál es la acción NO recomendada al encender una fotocopiadora?",
+    "opciones": [
+     "Encender el interruptor principal.",
+     "Esperar a que se caliente la máquina.",
+     "Seleccionar la función deseada.",
+     "Ajustar la configuración de impresión."
+    ],
+    "correcta": 3,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude. Pregunta ambigua, puede que no coincida con la clave original.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué medida NO ayuda a prevenir atascos de papel en un escáner?",
+    "opciones": [
+     "Usar papel de buena calidad y del gramaje adecuado.",
+     "Doblar o arrugar el papel antes de escanearlo.",
+     "Retirar los clips o grapas del papel.",
+     "Limpiar regularmente el rodillo de alimentación."
+    ],
+    "correcta": 1,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál es la frecuencia ideal para limpiar el cristal de la platina del escáner?",
+    "opciones": [
+     "Cada vez que se use el escáner.",
+     "Una vez al día.",
+     "Una vez a la semana.",
+     "Una vez al mes."
+    ],
+    "correcta": 2,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude. Pregunta ambigua, puede que no coincida con la clave original.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué es importante verificar antes de plastificar un documento?",
+    "opciones": [
+     "El tamaño del documento coincide con la bolsa de plastificar.",
+     "La plastificadora está a la temperatura adecuada.",
+     "El documento está libre de arrugas o pliegues.",
+     "Todas las opciones anteriores."
+    ],
+    "correcta": 3,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál es la acción NO recomendada al usar una destructora de papel?",
+    "opciones": [
+     "Introducir pequeñas cantidades de papel a la vez.",
+     "Destruir tarjetas de crédito o CDs.",
+     "Engrasar las cuchillas regularmente.",
+     "Vaciar la bolsa de residuos cuando esté llena."
+    ],
+    "correcta": 1,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude. Pregunta ambigua, puede que no coincida con la clave original.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál NO es un factor que afecta la vida útil de una fotocopiadora?",
+    "opciones": [
+     "La calidad del tóner utilizado.",
+     "La frecuencia de uso.",
+     "El tipo de papel utilizado.",
+     "El mantenimiento regular."
+    ],
+    "correcta": 2,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude. Pregunta ambigua, puede que no coincida con la clave original.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué es importante recordar al limpiar la impresora?",
+    "opciones": [
+     "Desenchufar la impresora antes de limpiarla.",
+     "Usar un paño suave y húmedo.",
+     "No usar limpiadores abrasivos o solventes.",
+     "Todas las opciones anteriores."
+    ],
+    "correcta": 3,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál NO es un problema común de las plastificadoras?",
+    "opciones": [
+     "Atascos de papel.",
+     "Burbujas en la plastificación.",
+     "Arrugas en el documento.",
+     "Desgaste de las cuchillas."
+    ],
+    "correcta": 3,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude. Pregunta ambigua, puede que no coincida con la clave original.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Qué es importante tener en cuenta al elegir una destructora de papel?",
+    "opciones": [
+     "El nivel de seguridad que ofrece.",
+     "La capacidad de destrucción de papel.",
+     "El tamaño y el ruido que genera.",
+     "Todas las opciones anteriores."
+    ],
+    "correcta": 3,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "¿Cuál es la mejor manera de mantener las máquinas de oficina en buen estado?",
+    "opciones": [
+     "Seguir las instrucciones del fabricante.",
+     "Realizar un mantenimiento regular.",
+     "Usar materiales de buena calidad.",
+     "Todas las opciones anteriores."
+    ],
+    "correcta": 3,
+    "explicacion": "Test pegado por el usuario sin plantilla de respuestas: la respuesta la ha deducido Claude."
+   }
+  ],
+  "id": "58-maquinas-10"
  }
 ];
