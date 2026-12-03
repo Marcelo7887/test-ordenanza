@@ -180,6 +180,8 @@
   .quitada button { padding: 6px 10px; font-size: .8rem; flex: none; }
   .fila-siguiente { display: flex; justify-content: flex-end; margin: 10px 0 4px; }
   .fila-siguiente #btn-siguiente { width: auto; padding: 10px 22px; font-size: .95rem; }
+  .fuente-tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 99px; font-size: .72rem; font-weight: 600; letter-spacing: .02em; text-transform: none; vertical-align: 1px; border: 1px solid var(--line); background: var(--accent-soft); color: var(--accent); }
+  .fuente-academia { background: transparent; color: var(--ink); }
   /* ---- análisis ---- */
   .an-chips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   .an-chip { background: var(--accent-soft); border-radius: 14px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
@@ -487,7 +489,8 @@
           auto: p.auto === true || d.x.origen === "auto",
           fijo: p.fijo === true,
           clave: hashTxt(norm(p.pregunta)),
-          dudosa: p.dudosa === true
+          dudosa: p.dudosa === true,
+          fuente: d.x.origen === "pdf" ? "Academia" : d.x.origen === "importado" ? "Importada" : "Claude"
         });
       });
     });
@@ -527,7 +530,8 @@
 
     if (banco.length > 0) {
       var f = fechaLegible(ultimaFecha);
-      $("resumen").textContent = banco.length + " preguntas en " + cats.length + " temas" + (f ? " · última ampliación " + f : "");
+      var nAc = banco.filter(function (p) { return p.fuente === "Academia"; }).length, nCl = banco.filter(function (p) { return p.fuente === "Claude"; }).length;
+      $("resumen").textContent = banco.length + " preguntas en " + cats.length + " temas (" + nAc + " de la academia, " + nCl + " de Claude" + (banco.length - nAc - nCl ? ", " + (banco.length - nAc - nCl) + " importadas" : "") + ")" + (f ? " · última ampliación " + f : "");
     } else if (cargaCompleta) {
       $("resumen").textContent = "Todavía no hay preguntas. Pídele a Claude que añada las primeras.";
     }
@@ -1203,13 +1207,26 @@
     test = lista.map(function (p) {
       var ops = p.opciones.map(function (t, i) { return { texto: t, ok: i === p.correcta }; });
       if (mezclar && !p.fijo) ops = barajar(ops);
-      return { pregunta: p.pregunta, explicacion: p.explicacion, categoria: p.categoria, auto: !!p.auto, fijo: !!p.fijo, clave: p.clave, dudosa: !!p.dudosa, opciones: ops };
+      return { pregunta: p.pregunta, explicacion: p.explicacion, categoria: p.categoria, auto: !!p.auto, fijo: !!p.fijo, clave: p.clave, dudosa: !!p.dudosa, fuente: p.fuente || "Claude", opciones: ops };
     });
     idx = 0; aciertos = 0; falladas = []; porTema = {};
     esSimulacro = simulacro;
     if (simulacro) arrancarReloj(); else pararReloj();
     mostrar("pantalla-test");
     pregunta();
+  }
+
+  function leerRecientes() {
+    var o = {};
+    try { (JSON.parse(localStorage.getItem("ordenanza_recientes") || "[]") || []).forEach(function (k) { o[k] = 1; }); } catch (e) {}
+    return o;
+  }
+  function guardarRecientes(lista) {
+    try {
+      var prev = JSON.parse(localStorage.getItem("ordenanza_recientes") || "[]") || [];
+      var nuevo = prev.concat(lista.map(function (p) { return p.clave; }));
+      localStorage.setItem("ordenanza_recientes", JSON.stringify(nuevo.slice(-60)));
+    } catch (e) {}
   }
 
   function empezarDesdeInicio() {
@@ -1222,12 +1239,30 @@
       estado("¡Has dominado todas las preguntas de este tema! Elige otro tema o pulsa «Empezar de cero».", false);
       return;
     }
-    // primero las falladas pendientes, luego el resto, sin las dominadas
+    // mezcla: falladas (máx. 30%), repasos (máx. 25%) y nuevas; sin repetir lo que salió en los últimos tests
+    var N = Number($("sel-cantidad").value);
     var malas = barajar(pend.filter(function (p) { return prog[p.clave] < 0; }));
     var repasos = barajar(pend.filter(toca));
     var nuevas = barajar(pend.filter(function (p) { return !(prog[p.clave] < 0) && !toca(p); }));
+    var lista;
+    if (N <= 0) { lista = barajar(malas.concat(repasos, nuevas)); }
+    else {
+      var rec = leerRecientes(), elegidas = [], usadas = {};
+      var noRec = function (p) { return !rec[p.clave]; };
+      var coger = function (arr, max) {
+        for (var i = 0; i < arr.length && max > 0 && elegidas.length < N; i++) {
+          if (!usadas[arr[i].clave]) { usadas[arr[i].clave] = 1; elegidas.push(arr[i]); max--; }
+        }
+      };
+      coger(malas.filter(noRec), Math.ceil(N * 0.3));
+      coger(repasos.filter(noRec), Math.ceil(N * 0.25));
+      coger(nuevas.filter(noRec), N);
+      coger(malas, N); coger(repasos, N); coger(nuevas, N);
+      lista = barajar(elegidas);
+    }
+    guardarRecientes(lista);
     estado("");
-    empezar(malas.concat(repasos, nuevas), Number($("sel-cantidad").value), false, true);
+    empezar(lista, N, false, true);
   }
 
   function pregunta() {
@@ -1237,6 +1272,10 @@
     $("barra").style.width = (idx / test.length) * 100 + "%";
     var chip = $("tema-actual");
     chip.textContent = p.categoria;
+    var fu = document.createElement("span");
+    fu.className = "fuente-tag fuente-" + (p.fuente || "Claude").toLowerCase();
+    fu.textContent = p.fuente || "Claude";
+    chip.appendChild(fu);
     if (p.dudosa) {
       var tag = document.createElement("span");
       tag.className = "auto-tag";
