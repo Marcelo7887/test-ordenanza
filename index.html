@@ -63,6 +63,15 @@
     padding-right: max(16px, env(safe-area-inset-right, 0px));
   }
   main { max-width: 680px; margin: 0 auto; display: grid; gap: 16px; }
+  #pantalla-inicio { grid-template-columns: minmax(0, 1fr); }
+  .inicio-cols, .col-izq, .col-der { display: grid; gap: 16px; min-width: 0; align-content: start; }
+  @media (min-width: 980px) {
+    main { max-width: 1120px; }
+    #pantalla-test, #pantalla-resultados { width: 100%; max-width: 720px; justify-self: center; }
+    .inicio-cols { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
+    .col-der { border-left: 1px solid var(--line); padding-left: 28px; }
+    .col-der .panel:first-child { border-top: 0; padding-top: 0; }
+  }
   h1, h2 { font-family: var(--font-head); text-wrap: balance; margin: 0; line-height: 1.2; }
   h1 { font-size: 1.9rem; font-weight: 700; }
   h2 { font-size: 1.25rem; font-weight: 500; line-height: 1.4; }
@@ -222,6 +231,8 @@
       <p id="resumen" class="muted">Preparando las preguntas…</p>
     </header>
 
+    <div class="inicio-cols">
+    <div class="col-izq">
     <p id="estado" class="estado">Cargando preguntas…</p>
 
     <label for="sel-tema">Tema
@@ -268,6 +279,8 @@
     <details id="quitadas" hidden><summary id="quitadas-t"></summary><div id="quitadas-lista"></div></details>
     <button id="btn-reset" class="secundario" type="button" hidden>Empezar de cero (olvidar lo dominado)</button>
 
+    </div>
+    <div class="col-der">
     <div id="panel-hoy" class="panel" hidden>
       <h2>Lo de hoy</h2>
       <div id="hoy-chips" class="an-chips"></div>
@@ -289,6 +302,9 @@
         <p id="an-msg" class="muted small"></p>
       </div>
       <ul id="lista-flojos" class="lista" hidden></ul>
+    </div>
+
+    </div>
     </div>
 
     <div id="generador" class="panel">
