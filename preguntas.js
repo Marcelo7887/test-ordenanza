@@ -16769,5 +16769,590 @@ window.LOTES_BASE = [
    }
   ],
   "id": "61-mas-seguridad-emergencias-edificios"
+ },
+ {
+  "titulo": "Test repaso Auxiliares Admtvos. Ayto. Córdoba (muestra 50) · Academia",
+  "fecha": "2026-12-07",
+  "orden": 241,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Cuántos artículos tiene la Constitución?:",
+    "opciones": [
+     "159",
+     "169",
+     "171",
+     "165"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 1."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Son ilegales las asociaciones:",
+    "opciones": [
+     "Que persigan fines tipificados como delito",
+     "Que utilicen medios tipificados como delito",
+     "Que persigan fines o utilicen medios tipificados como delito",
+     "Que persigan fines delictivos o utilicen medios peligrosos"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 2."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Cuántos miembros del Tribunal Constitucional propone el Rey?:",
+    "opciones": [
+     "Ninguno",
+     "Dos",
+     "Tres",
+     "Cuatro"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 3."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Respecto del Estado, el Rey es símbolo de su:",
+    "opciones": [
+     "Unidad e integridad",
+     "Unidad y permanencia",
+     "Independencia y soberanía",
+     "Integridad y soberanía"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 4."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Cuando el Rey fuera menor de edad, ¿quién entrará a ejercer la Regencia en defecto de quien tuviera que ejercerla en primer lugar, según el orden establecido en la Constitución?:",
+    "opciones": [
+     "El pariente mayor de edad más próximo a suceder en la Corona",
+     "El hermano mayor de edad",
+     "El padre o la madre del Rey",
+     "Quien determinen las Cortes Generales"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 5."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Las Cortes Generales representan:",
+    "opciones": [
+     "A España",
+     "Al pueblo español",
+     "A las Comunidades Autónomas",
+     "A todos los españoles mayores de edad"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 6."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Los miembros del Gobierno, ¿podrán ejercer otras funciones representativas?:",
+    "opciones": [
+     "Sí, las que le asignen sus partidos políticos",
+     "Sí, las que le asignen las Cortes Generales",
+     "No, salvo que obtengan autorización de compatibilidad",
+     "No, solamente ejercerán las propias del mandato parlamentario"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 7."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Cómo se organiza territorialmente el Estado?:",
+    "opciones": [
+     "En municipios y en provincias",
+     "En municipios, en partidos judiciales y en provincias",
+     "En municipios y en Comunidades Autónomas",
+     "En municipios, en provincias y en las Comunidades Autónomas que se constituyan"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 8."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "El Estado no tiene competencia exclusiva sobre:",
+    "opciones": [
+     "Bases de la ordenación del crédito",
+     "Bases de la ordenación de la banca",
+     "Bases de la ordenación de seguros",
+     "Promoción del deporte"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 9."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Los recursos de las Comunidades Autónomas no estarán constituidos por:",
+    "opciones": [
+     "Rendimientos procedentes de su patrimonio",
+     "Ingresos de derecho privado",
+     "El producto de las operaciones de débito",
+     "El producto de las operaciones de crédito"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 10."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "La Constitución garantiza la autonomía de:",
+    "opciones": [
+     "Los municipios",
+     "La provincia",
+     "Los partidos judiciales",
+     "Las comarcas"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 11."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Las Haciendas locales se nutrirán fundamentalmente de:",
+    "opciones": [
+     "Tributos propios",
+     "Participación en los tributos del Estado",
+     "Participación en los tributos de las Comunidades Autónomas",
+     "Todas las respuestas anteriores son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 12."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "No son Entidades locales territoriales:",
+    "opciones": [
+     "Los Municipios",
+     "Las Islas en los archipiélagos balear y canario",
+     "Las posesiones de ultramar",
+     "Las Provincias"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 13."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El territorio en que el ayuntamiento ejerce sus competencias es:",
+    "opciones": [
+     "El término municipal",
+     "La demarcación municipal",
+     "El partido judicial",
+     "La jurisdicción municipal"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 14."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La inscripción en el Padrón municipal no contendrá como obligatorio el dato de:",
+    "opciones": [
+     "Certificado o título escolar o académico que se posea",
+     "Edad",
+     "Sexo",
+     "Número de documento nacional de identidad"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 15."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El régimen de organización de los Municipios de Gran Población (MGP) será de aplicación:",
+    "opciones": [
+     "A los municipios cuya población supere los 200.000 habitantes",
+     "A los municipios capitales de provincia cuya población sea superior a los 150.000 habitantes",
+     "A los municipios que sean capitales de provincia, capitales autonómicas o sedes de las instituciones autonómicas",
+     "Todas las contestaciones anteriores son correctas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 16."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En los MGP las divisiones territoriales propias del municipio, dotadas de órganos de gestión desconcentrada, para impulsar y desarrollar la participación ciudadana en la gestión de los asuntos municipales y su mejora, son:",
+    "opciones": [
+     "Las Áreas Urbanas",
+     "Los Barrios",
+     "Los Distritos",
+     "Las Áreas Metropolitanas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 17."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Son empleados públicos:",
+    "opciones": [
+     "Quienes desempeñan funciones retribuidas en la Administración",
+     "Quienes desempeñan funciones retribuidas en las AA.PP",
+     "Quienes desempeñan funciones retribuidas en las AA.PP al servicio del Estado",
+     "Quienes desempeñan funciones retribuidas en las AA.PP al servicio de los intereses generales"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 18."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Quienes se encuentren en situación de servicios especiales:",
+    "opciones": [
+     "Percibirán las retribuciones del puesto o cargo que les correspondan como funcionarios de carrera y no las del que desempeñen",
+     "Percibirán las retribuciones del cargo que desempeñen y no las que les correspondan como funcionarios de carrera",
+     "Percibirán las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera",
+     "Tendrán derecho de opción entre las retribuciones del cargo que desempeñen y las que les correspondan como funcionarios de carrera"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 19."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "En los procedimientos disciplinarios, los hechos declarados probados por resoluciones judiciales firmes:",
+    "opciones": [
+     "Afectan a la Administración",
+     "Vinculan a la Administración",
+     "No se tendrán en cuenta por la Administración",
+     "Serán ejecutivos en vía administrativa"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 20."
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "Los procedimientos administrativos se iniciarán de oficio por acuerdo del órgano competente:",
+    "opciones": [
+     "Por propia iniciativa siempre",
+     "Como consecuencia de orden motivada siempre",
+     "Bien por propia iniciativa o como consecuencia de orden motivada",
+     "Bien por propia iniciativa o como consecuencia de orden superior"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 24. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "Las cuestiones incidentales que se susciten en el procedimiento, incluso las que se refieran a la nulidad de actuaciones:",
+    "opciones": [
+     "Suspenderán la tramitación del mismo, salvo la recusación",
+     "No suspenderán la tramitación del mismo, salvo la abstención",
+     "No suspenderán la tramitación del mismo, salvo la recusación",
+     "Suspenderán la tramitación del mismo, salvo la abstención"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 25. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "La Administración aceptará de plano:",
+    "opciones": [
+     "El desistimiento, pero no la renuncia",
+     "La renuncia, pero no el desistimiento",
+     "El desistimiento o la renuncia",
+     "Ninguna de las contestaciones anteriores es correcta"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 26. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "Podrán interponerse por los interesados los recursos de alzada y potestativo de reposición:",
+    "opciones": [
+     "Contra los actos de trámite, en todo caso",
+     "Contra las resoluciones",
+     "Contra las resoluciones y los actos de trámite, en todo caso",
+     "Contra las resoluciones y disposiciones generales"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 27. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "Respecto de la interposición de recursos administrativos, los vicios y defectos que hagan anulable un acto no podrán ser alegados:",
+    "opciones": [
+     "Por los particulares",
+     "Por la Administración",
+     "Por quienes los hubieren causado",
+     "Por quienes hubieran sufrido sus consecuencias"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 28. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El recurso de reposición en el ámbito local será potestativo en materia de:",
+    "opciones": [
+     "Presupuestos",
+     "Presupuestos y ordenación de tributos",
+     "Presupuestos, imposición y ordenación de tributos",
+     "Imposición y ordenación de tributos"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 29. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Todas las Entidades locales están obligadas a aprobar el presupuesto de un año:",
+    "opciones": [
+     "Durante el año anterior",
+     "En el último trimestre del año anterior",
+     "En el último mes del año anterior",
+     "En los dos últimos meses del año anterior"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 30."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La estructura de los presupuestos de las Entidades locales se establecerá teniendo en cuenta:",
+    "opciones": [
+     "La naturaleza funcional y económica de los ingresos y de los gastos",
+     "La naturaleza económica de los ingresos y de los gastos, y los objetivos que con estos últimos se propongan conseguir",
+     "La naturaleza económica de los ingresos y de los gastos, las finalidades u objetivos que con estos últimos se propongan conseguir",
+     "La naturaleza funcional y económica de los ingresos y de los gastos, así como las finalidades, metas u objetivos que con estos últimos se propongan conseguir"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 31."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La Hacienda de las entidades locales no estará constituida por:",
+    "opciones": [
+     "Las participaciones en los tributos del Estado, de las comunidades autónomas y demás entidades locales",
+     "Los ingresos percibidos en concepto de precios públicos",
+     "El producto de las multas y sanciones en el ámbito de sus competencias",
+     "Las demás prestaciones de derecho público"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 32."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "A efectos del IAE no tienen la consideración de actividades empresariales:",
+    "opciones": [
+     "Las actividades ganaderas, cuando tengan carácter independiente",
+     "Las actividades forestales",
+     "Las actividades mineras",
+     "Las actividades industriales"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 33."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Impuesto sobre Construcciones, Instalaciones y Obras (ICIO) es un tributo indirecto cuyo hecho imponible está constituido por la realización, dentro del término municipal, de cualquier construcción, instalación u obra para la que se exija obtención de la correspondiente licencia de obras o urbanística:",
+    "opciones": [
+     "Siempre que se haya obtenido dicha licencia",
+     "Se haya obtenido o no dicha licencia",
+     "Siempre que se haya solicitado dicha licencia",
+     "Siempre que se haya autorizado dicha licencia, aún cuando lo hubiera sido de forma verbal"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 34."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Al cauce adecuado a través del cual los ciudadanos pueden acceder al conocimiento de sus derechos y obligaciones, y a la utilización de los bienes y servicios públicos, se denomina:",
+    "opciones": [
+     "Información general",
+     "Información administrativa",
+     "Información genérica",
+     "Asesoramiento administrativo"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 35."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "A la capacidad de sumergirse en el mundo subjetivo de los demás, conectando con sus más íntimas experiencias, sensaciones y opiniones, se denomina:",
+    "opciones": [
+     "Simpatía",
+     "Empatía",
+     "Autenticidad",
+     "Altruismo"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 36."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El horario de atención telefónica del Servicio de Información del Ayuntamiento de Córdoba es:",
+    "opciones": [
+     "Lunes a sábado, de 08:00 a 18:00 h",
+     "Lunes a viernes, de 08:00 a 15:00 h",
+     "Lunes a viernes, de 08:30 a 15:00 h",
+     "Lunes a viernes, de 08:30 a 18:00 h"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 37."
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "Los órganos administrativos llevarán un registro general en el que se hará:",
+    "opciones": [
+     "El correspondiente asiento de todo escrito que sea presentado en cualquier unidad administrativa propia",
+     "El correspondiente asiento de toda comunicación que se reciba en cualquier unidad administrativa propia",
+     "El correspondiente asiento de todo escrito o comunicación que sea presentado en cualquier unidad administrativa propia",
+     "El correspondiente asiento de todo escrito o comunicación que sea presentado o que se reciba en cualquier unidad administrativa propia"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 38. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "Los registros electrónicos podrán admitir cualquier solicitud, escrito o comunicación dirigida:",
+    "opciones": [
+     "A cualquier órgano del ámbito de la administración titular del registro",
+     "A cualquier órgano o entidad del ámbito de la administración titular del registro",
+     "A cualquier órgano o entidad del ámbito de la administración titular del registro, o de otra Administración Pública",
+     "A cualquier órgano público"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 39. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Archivo y protección de datos",
+    "pregunta": "El conjunto orgánico de documentos producidos por los órganos rectores y de gobierno, y las personas físicas al servicio de la Administración en el desarrollo de su actividad administrativa, organizados y conservados para la gestión administrativa, se denomina:",
+    "opciones": [
+     "Serie documental",
+     "Documento administrativo",
+     "Archivo administrativo",
+     "Expediente administrativo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 40."
+   },
+   {
+    "categoria": "Archivo y protección de datos",
+    "pregunta": "El sistema de ordenación documental que toma como referente principal el apellido de una persona se denomina:",
+    "opciones": [
+     "Alfabética",
+     "Onomástica",
+     "Nominal",
+     "Verbal"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 41."
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "La solicitud para el ejercicio del derecho de acceso a la información podrá presentarse por cualquier medio que permita tener constancia de:",
+    "opciones": [
+     "Una dirección de contacto, que habrá de ser electrónica, a efectos de comunicaciones",
+     "En todo caso, la modalidad que se prefiera para acceder a la información solicitada",
+     "La información que se solicita",
+     "La identidad del solicitante, así como su edad y domicilio habitual"
+    ],
+    "correcta": 2,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 42. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "¿Quién garantizará a los trabajadores a su servicio la vigilancia periódica de su estado de salud en función de los riesgos inherentes al trabajo?:",
+    "opciones": [
+     "La Administración",
+     "El empresario",
+     "La Inspección de Trabajo",
+     "La Mutua de AT y EP, en todo caso"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 43."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "¿Cuántos Delegados de Prevención existirán en empresas de 501 a 1.000 trabajadores?:",
+    "opciones": [
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 44."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El Comité de Seguridad y Salud se reunirá:",
+    "opciones": [
+     "Mensualmente",
+     "Trimestralmente",
+     "Trimestralmente",
+     "Trimestralmente, y siempre que lo solicite alguna de las representaciones en el mismo"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 45."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas corresponde:",
+    "opciones": [
+     "A los poderes públicos",
+     "Al Gobierno",
+     "A las Cortes Generales",
+     "A los ciudadanos"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 46."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La Ley para la Promoción de la Igualdad de Género en Andalucía (LPIGA) es:",
+    "opciones": [
+     "La Ley 10/2007",
+     "La Ley 12/2007",
+     "La Ley 12/2009",
+     "La Ley 11/2008"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 47."
+   },
+   {
+    "categoria": "Archivo y protección de datos",
+    "pregunta": "La Ley Orgánica 15/1999, de Protección de Datos de Carácter Personal (en adelante LOPDCP) tiene por objeto garantizar y proteger, en lo que concierne al tratamiento de los datos personales:",
+    "opciones": [
+     "Las libertades públicas de las personas físicas",
+     "Los derechos fundamentales de las personas físicas y jurídicas",
+     "Las libertades públicas y los derechos fundamentales de las personas físicas y jurídicas",
+     "Las libertades públicas y los derechos fundamentales de las personas físicas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 48. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Archivo y protección de datos",
+    "pregunta": "A los efectos de la LOPDCP se entenderá por “Cesión o comunicación de datos”:",
+    "opciones": [
+     "Toda revelación de datos realizada a una persona distinta del interesado",
+     "Toda revelación de datos realizada mediante sistemas informáticos",
+     "Toda revelación de datos realizada a una persona distinta del interesado, con o su consentimiento",
+     "Toda revelación de datos realizada a terceras personas"
+    ],
+    "correcta": 0,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 49. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Procedimiento administrativo y registros",
+    "pregunta": "Los certificados electrónicos para la identificación y la autenticación del ejercicio de la competencia en la actuación administrativa automatizada incluirán:",
+    "opciones": [
+     "El número de identificación fiscal",
+     "El número de identificación fiscal y la denominación correspondiente",
+     "El número de identificación fiscal, el domicilio social y la denominación correspondiente",
+     "El número de identificación fiscal, el domicilio y objeto social, así como la denominación correspondiente"
+    ],
+    "correcta": 1,
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 50. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
+    "dudosa": true
+   }
+  ],
+  "id": "62-muestra-aux-admtvos"
  }
 ];
