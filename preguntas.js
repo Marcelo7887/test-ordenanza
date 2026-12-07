@@ -2429,7 +2429,7 @@ window.LOTES_BASE = [
   "orden": 13,
   "preguntas": [
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Centro, Sur, Sureste, Norte-Sierra, Levante, Noroeste, Poniente Norte, Poniente Sur, Periurbano Este-Campiña y Periurbano Oeste-Sierra.",
     "opciones": [
@@ -2441,7 +2441,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuántos distritos tiene Córdoba, incluidos los periurbanos?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "No existe el distrito Suroeste; sí existe el Sureste.",
     "opciones": [
@@ -2453,7 +2453,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál de estos NO es un distrito de Córdoba?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Periurbano Este-Campiña.",
     "opciones": [
@@ -2465,7 +2465,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Qué distrito incluye Cerro Muriano, Alcolea y Santa Cruz?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Periurbano Oeste-Sierra.",
     "opciones": [
@@ -2477,7 +2477,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Qué distrito incluye Villarrubia, El Higuerón y Trassierra?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Distrito Norte-Sierra.",
     "opciones": [
@@ -2489,7 +2489,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenece el barrio de Valdeolleros?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Distrito Sureste.",
     "opciones": [
@@ -2501,7 +2501,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenecen los barrios de Fuensanta, Cañero y Arenal?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Distrito Sur.",
     "opciones": [
@@ -2513,7 +2513,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenecen los barrios de Fray Albino y Campo de la Verdad-Miraflores?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Distrito Levante.",
     "opciones": [
@@ -4069,7 +4069,7 @@ window.LOTES_BASE = [
   "orden": 142,
   "preguntas": [
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Junto con Parque Azahara, Electromecánicas, Palmeras y San Rafael de la Albaida.",
     "opciones": [
@@ -4081,7 +4081,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenece el barrio de Miralbaida?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "También Parque Cruz Conde, Olivos Borrachos y Huerta de la Marquesa.",
     "opciones": [
@@ -4093,7 +4093,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenecen los barrios de Vista Alegre y Ciudad Jardín?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "También Las Margaritas, Arroyo del Moro y Parque Figueroa.",
     "opciones": [
@@ -4105,7 +4105,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenecen los barrios de Moreras, Arruzafilla y Huerta de la Reina?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "También Valdeolleros, Asomadilla y El Tablero.",
     "opciones": [
@@ -4117,7 +4117,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenecen El Brillante, El Naranjo y Santa Rosa?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "También La Catedral, San Basilio y El Carmen.",
     "opciones": [
@@ -4129,7 +4129,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenecen los barrios de Santiago, San Pedro y La Magdalena?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Distrito de los centros cívicos Vallehermoso y La Foggara.",
     "opciones": [
@@ -4141,7 +4141,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenecen los barrios Palmeras y Electromecánicas?"
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "También Viñuela-Rescatado, Fuensantilla-Edisol, Sagunto y Fátima.",
     "opciones": [
@@ -16612,7 +16612,7 @@ window.LOTES_BASE = [
     "explicacion": "Dato del directorio municipal de servicios sociales."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece la zona de Cerro Muriano?",
     "opciones": [
      "Poniente Norte",
@@ -16624,7 +16624,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Campo de la Verdad-Miraflores?",
     "opciones": [
      "Sur",
@@ -16636,7 +16636,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece la zona de Alcolea?",
     "opciones": [
      "Periurbano Este-Campiña",
@@ -16648,7 +16648,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Fátima?",
     "opciones": [
      "Levante",
@@ -16660,7 +16660,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Cañero?",
     "opciones": [
      "Centro",
@@ -16672,7 +16672,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece la zona de Villarrubia?",
     "opciones": [
      "Poniente Sur",
@@ -16684,7 +16684,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Vista Alegre?",
     "opciones": [
      "Poniente Sur",
@@ -16696,7 +16696,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Electromecánicas?",
     "opciones": [
      "Poniente Norte",
@@ -16708,7 +16708,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de El Brillante?",
     "opciones": [
      "Levante",
@@ -16720,7 +16720,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Zumbacón-Gavilán?",
     "opciones": [
      "Levante",
@@ -16732,7 +16732,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Santiago?",
     "opciones": [
      "Levante",
@@ -16744,7 +16744,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Arruzafilla?",
     "opciones": [
      "Norte-Sierra",
@@ -16756,7 +16756,7 @@ window.LOTES_BASE = [
     "explicacion": "Distritos municipales de Córdoba."
    },
    {
-    "categoria": "Distritos de Córdoba",
+    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Palmeras?",
     "opciones": [
      "Poniente Norte",
