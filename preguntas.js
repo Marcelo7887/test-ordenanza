@@ -1829,7 +1829,7 @@ window.LOTES_BASE = [
   "orden": 10,
   "preguntas": [
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "El Centro Cívico Centro está en la Plaza de la Corredera.",
     "opciones": [
@@ -1841,7 +1841,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué plaza se encuentra el Centro Cívico Centro?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Calle Arquitecto Sáenz de Santamaría.",
     "opciones": [
@@ -1853,7 +1853,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro Cívico Fuensanta?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Avenida Cruz de Juárez.",
     "opciones": [
@@ -1865,7 +1865,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué avenida se encuentra el Centro Cívico Norte?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Plaza Mahatma Gandhi.",
     "opciones": [
@@ -1877,7 +1877,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué plaza está el Centro Cívico Levante?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Ronda del Marrubial, donde también están la Casa Ciudadana y la Biblioteca Central.",
     "opciones": [
@@ -1889,7 +1889,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué vía está el Centro Cívico Lepanto?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Pasaje Candelaria Heredia.",
     "opciones": [
@@ -1901,7 +1901,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué vía está el Centro Cívico Vallehermoso?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Calle Santo Domingo de Guzmán.",
     "opciones": [
@@ -1913,7 +1913,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle se encuentra el Centro Cívico Arrabal del Sur?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Calle Camino Viejo de Almodóvar.",
     "opciones": [
@@ -1925,7 +1925,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro Cívico Poniente Sur?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Centro Cívico Chari Navarro, en Alcolea.",
     "opciones": [
@@ -1937,7 +1937,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Qué centro cívico está en la Plaza de la Cerería, en Alcolea?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Plaza de la Aljarilla, nº 15.",
     "opciones": [
@@ -1949,7 +1949,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Centro Cívico Villarrubia?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Centro Cívico Santa Cruz, en la Plaza de Andalucía.",
     "opciones": [
@@ -1961,7 +1961,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Qué centro cívico se encuentra en la Plaza de Andalucía?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Carretera de Trassierra.",
     "opciones": [
@@ -1973,7 +1973,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué vía está el Centro Cívico Trassierra?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Calle Padre Rogelio Benítez.",
     "opciones": [
@@ -1985,7 +1985,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro Cívico Cerro Muriano?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "El Higuerón, en la Avenida Principal.",
     "opciones": [
@@ -1997,7 +1997,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué núcleo periurbano está el Centro Cívico Rafael Villar?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Son edificios de barrio donde los vecinos se reúnen y trabajan en sus problemas; algunos acogen oficinas de atención al ciudadano, servicios sociales o bibliotecas.",
     "opciones": [
@@ -2009,7 +2009,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es una finalidad de los centros cívicos según el Ayuntamiento?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Ronda del Marrubial, s/n (14007).",
     "opciones": [
@@ -2021,7 +2021,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está la Casa Ciudadana, sede de la Delegación de Participación Ciudadana?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Distrito Levante.",
     "opciones": [
@@ -2033,7 +2033,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenece el Centro Cívico Lepanto?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Distrito Noroeste.",
     "opciones": [
@@ -2045,7 +2045,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenece el Centro Cívico Moreras?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Distrito Norte Sierra.",
     "opciones": [
@@ -2065,7 +2065,7 @@ window.LOTES_BASE = [
   "orden": 11,
   "preguntas": [
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Avenida Carlos III, 53 bis (14014).",
     "opciones": [
@@ -2077,7 +2077,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Centro de Servicios Sociales Comunitarios Levante?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Calle Mucho Trigo, 36.",
     "opciones": [
@@ -2089,7 +2089,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Servicios Sociales Comunitarios La Ribera (distrito Centro)?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Calle Motril s/n (14013).",
     "opciones": [
@@ -2101,7 +2101,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Servicios Sociales Comunitarios Sur?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Calle Arquitecto Sáenz de Santamaría, 14.",
     "opciones": [
@@ -2113,7 +2113,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Centro de Servicios Sociales Comunitarios Fuensanta?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Calle Ingeniero Antonio Carbonell s/n.",
     "opciones": [
@@ -2125,7 +2125,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Servicios Sociales Comunitarios Poniente Norte - La Foggara?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Los de la periferia son Alcolea, Villarrubia, Santa Cruz, Cerro Muriano, El Higuerón y Trassierra.",
     "opciones": [
@@ -2137,7 +2137,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál de estos Centros de Servicios Sociales Comunitarios es de la periferia?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "El directorio del Ayuntamiento recoge 15 centros de mayores.",
     "opciones": [
@@ -2149,7 +2149,7 @@ window.LOTES_BASE = [
     "pregunta": "Según el directorio municipal, ¿cuántos centros municipales de mayores hay en Córdoba?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Calle Puerta de Sevilla, 5.",
     "opciones": [
@@ -2161,7 +2161,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Mayores Alcázar Viejo?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Calle Duque de la Victoria, 4.",
     "opciones": [
@@ -2173,7 +2173,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Centro de Mayores Centro - Duque de la Victoria?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Calle Osario Romano s/n.",
     "opciones": [
@@ -2185,7 +2185,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Mayores Sur - Osario Romano?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Plaza de Vistalegre, 10.",
     "opciones": [
@@ -2197,7 +2197,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Centro de Mayores Ciudad Jardín?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Calle Los Chopos s/n.",
     "opciones": [
@@ -2209,7 +2209,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Mayores Norte - Antonio Pareja?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Centro de Mayores Santacruz.",
     "opciones": [
@@ -2221,7 +2221,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Qué centro de mayores está en la Avenida de las Flores s/n?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Calle Herrería, 1 (Barriada Los Ángeles). El Centro de Mayores Alcolea está en la calle Haza del Demonio, 2.",
     "opciones": [
@@ -2241,7 +2241,7 @@ window.LOTES_BASE = [
   "orden": 12,
   "preguntas": [
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Biblioteca Central «Antonio Gala».",
     "opciones": [
@@ -2253,7 +2253,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cómo se llama la Biblioteca Central de la Red Municipal de Bibliotecas?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Ronda del Marrubial, s/n (14007).",
     "opciones": [
@@ -2265,7 +2265,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está la Biblioteca Central?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Calle Francisco de Toledo, s/n (14011).",
     "opciones": [
@@ -2277,7 +2277,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está la Biblioteca Moreras?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Calle Priego de Córdoba.",
     "opciones": [
@@ -2289,7 +2289,7 @@ window.LOTES_BASE = [
     "pregunta": "La Biblioteca Arrabal del Sur está en el Centro de Producción e Iniciativas, antigua Escuela Normal de Magisterio. ¿En qué calle?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Está junto a la Plaza de Toros.",
     "opciones": [
@@ -2301,7 +2301,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Junto a qué edificio está la Biblioteca Poniente Sur (C/ Camino Viejo de Almodóvar)?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Calle Pintor Álvarez Ortega, 1.",
     "opciones": [
@@ -2313,7 +2313,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección de la Biblioteca El Higuerón?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Plaza del Potro, 1.",
     "opciones": [
@@ -2325,7 +2325,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Museo Julio Romero de Torres?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Plaza Maimónides, 1, en la antigua casa de las Bulas, un edificio del siglo XVI.",
     "opciones": [
@@ -2337,7 +2337,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está el Museo Taurino?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Calle de las Caballerizas Reales, s/n. Fue residencia de los Reyes Católicos.",
     "opciones": [
@@ -2349,7 +2349,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está el Alcázar de los Reyes Cristianos?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Plaza Campo de los Santos Mártires.",
     "opciones": [
@@ -2361,7 +2361,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde se encuentran los Baños del Alcázar Califal?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Es la empresa que gestiona los servicios funerarios municipales y su capital pertenece al 100 % al Ayuntamiento.",
     "opciones": [
@@ -2373,7 +2373,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Qué significa CECOSAM?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Avenida de Libia, nº 2 (14010).",
     "opciones": [
@@ -2385,7 +2385,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Cementerio San Rafael?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Avenida de los Custodios, s/n (14004).",
     "opciones": [
@@ -2397,7 +2397,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuál es la dirección del Cementerio de Nuestra Señora de la Salud?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Carretera N-IV Córdoba-Madrid, km 394 (14014).",
     "opciones": [
@@ -2409,7 +2409,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está el Cementerio de Nuestra Señora de la Fuensanta, que también alberga la sede social y el tanatorio?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Fuensanta, San Rafael, Nuestra Señora de la Salud y Santa Cruz.",
     "opciones": [
@@ -3769,7 +3769,7 @@ window.LOTES_BASE = [
   "orden": 139,
   "preguntas": [
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Está en el Pasaje Candelaria Heredia.",
     "opciones": [
@@ -3781,7 +3781,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenece el Centro Cívico Vallehermoso?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Está en la calle Santo Domingo de Guzmán.",
     "opciones": [
@@ -3793,7 +3793,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenece el Centro Cívico Arrabal del Sur?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Está en la calle Arquitecto Sáenz de Santamaría.",
     "opciones": [
@@ -3805,7 +3805,7 @@ window.LOTES_BASE = [
     "pregunta": "¿A qué distrito pertenece el Centro Cívico Fuensanta?"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Es el segundo centro cívico de este distrito, junto al de Poniente Sur.",
     "opciones": [
@@ -3817,7 +3817,7 @@ window.LOTES_BASE = [
     "pregunta": "El Centro Cívico Sebastián Cuevas pertenece al distrito:"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Está en la red de centros y equipamientos del Ayuntamiento.",
     "opciones": [
@@ -3829,7 +3829,7 @@ window.LOTES_BASE = [
     "pregunta": "El Centro de Iniciativas Culturales Osio se encuentra en el distrito:"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Está en el mismo distrito que el Centro Cívico Moreras.",
     "opciones": [
@@ -3841,7 +3841,7 @@ window.LOTES_BASE = [
     "pregunta": "El Centro Sociocultural El Parque pertenece al distrito:"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Junto con los de Alcolea y Santa Cruz.",
     "opciones": [
@@ -3853,7 +3853,7 @@ window.LOTES_BASE = [
     "pregunta": "El Centro Cívico Cerro Muriano pertenece al distrito:"
    },
    {
-    "categoria": "Edificios: centros cívicos",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Ronda del Marrubial, s/n.",
     "opciones": [
@@ -3873,7 +3873,7 @@ window.LOTES_BASE = [
   "orden": 140,
   "preguntas": [
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Distrito Poniente Sur.",
     "opciones": [
@@ -3885,7 +3885,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Servicios Sociales Comunitarios Poniente Sur?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Distrito Noroeste.",
     "opciones": [
@@ -3897,7 +3897,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está el Centro de Servicios Sociales Comunitarios Moreras?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Distrito Norte-Sierra.",
     "opciones": [
@@ -3909,7 +3909,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué avenida está el Centro de Servicios Sociales Comunitarios Norte?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Distrito Periurbano Este.",
     "opciones": [
@@ -3921,7 +3921,7 @@ window.LOTES_BASE = [
     "pregunta": "El Centro de Servicios Sociales Comunitarios de Alcolea está en:"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Código postal 14011.",
     "opciones": [
@@ -3933,7 +3933,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué calle está el Centro de Mayores Huerta de la Reina / El Tablero?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Código postal 14005.",
     "opciones": [
@@ -3945,7 +3945,7 @@ window.LOTES_BASE = [
     "pregunta": "El Centro de Mayores Complementario Miralbaida se encuentra en:"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Código postal 14710.",
     "opciones": [
@@ -3957,7 +3957,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está el Centro de Mayores Veredón de los Frailes?"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Código postal 14710.",
     "opciones": [
@@ -3969,7 +3969,7 @@ window.LOTES_BASE = [
     "pregunta": "El Centro de Mayores de Villarrubia está en:"
    },
    {
-    "categoria": "Edificios: servicios sociales y mayores",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "El de Alcolea - Los Ángeles está en la calle Herrería, 1.",
     "opciones": [
@@ -3989,7 +3989,7 @@ window.LOTES_BASE = [
   "orden": 141,
   "preguntas": [
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "Código postal 14002.",
     "opciones": [
@@ -4001,7 +4001,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está la Biblioteca Corredera?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Código postal 14014.",
     "opciones": [
@@ -4013,7 +4013,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Dónde está la Biblioteca Levante?"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 3,
     "explicacion": "Código postal 14005.",
     "opciones": [
@@ -4025,7 +4025,7 @@ window.LOTES_BASE = [
     "pregunta": "La Biblioteca Vallehermoso está en:"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 1,
     "explicacion": "Código postal 14710.",
     "opciones": [
@@ -4037,7 +4037,7 @@ window.LOTES_BASE = [
     "pregunta": "La Biblioteca de Villarrubia se encuentra en:"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 2,
     "explicacion": "Gestionado por CECOSAM.",
     "opciones": [
@@ -4049,7 +4049,7 @@ window.LOTES_BASE = [
     "pregunta": "El Cementerio Santa Cruz está en:"
    },
    {
-    "categoria": "Edificios: bibliotecas, museos y cementerios",
+    "categoria": "Edificios",
     "correcta": 0,
     "explicacion": "El Ayuntamiento gestiona el Museo Julio Romero de Torres, el Museo Taurino, el Alcázar de los Reyes Cristianos y los Baños del Alcázar Califal.",
     "opciones": [
