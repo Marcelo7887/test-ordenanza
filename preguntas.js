@@ -17017,71 +17017,6 @@ window.LOTES_BASE = [
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 20."
    },
    {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "Los procedimientos administrativos se iniciarán de oficio por acuerdo del órgano competente:",
-    "opciones": [
-     "Por propia iniciativa siempre",
-     "Como consecuencia de orden motivada siempre",
-     "Bien por propia iniciativa o como consecuencia de orden motivada",
-     "Bien por propia iniciativa o como consecuencia de orden superior"
-    ],
-    "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 24. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "Las cuestiones incidentales que se susciten en el procedimiento, incluso las que se refieran a la nulidad de actuaciones:",
-    "opciones": [
-     "Suspenderán la tramitación del mismo, salvo la recusación",
-     "No suspenderán la tramitación del mismo, salvo la abstención",
-     "No suspenderán la tramitación del mismo, salvo la recusación",
-     "Suspenderán la tramitación del mismo, salvo la abstención"
-    ],
-    "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 25. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "La Administración aceptará de plano:",
-    "opciones": [
-     "El desistimiento, pero no la renuncia",
-     "La renuncia, pero no el desistimiento",
-     "El desistimiento o la renuncia",
-     "Ninguna de las contestaciones anteriores es correcta"
-    ],
-    "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 26. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "Podrán interponerse por los interesados los recursos de alzada y potestativo de reposición:",
-    "opciones": [
-     "Contra los actos de trámite, en todo caso",
-     "Contra las resoluciones",
-     "Contra las resoluciones y los actos de trámite, en todo caso",
-     "Contra las resoluciones y disposiciones generales"
-    ],
-    "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 27. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "Respecto de la interposición de recursos administrativos, los vicios y defectos que hagan anulable un acto no podrán ser alegados:",
-    "opciones": [
-     "Por los particulares",
-     "Por la Administración",
-     "Por quienes los hubieren causado",
-     "Por quienes hubieran sufrido sus consecuencias"
-    ],
-    "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 28. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
     "categoria": "Administración Local",
     "pregunta": "El recurso de reposición en el ámbito local será potestativo en materia de:",
     "opciones": [
@@ -17191,69 +17126,6 @@ window.LOTES_BASE = [
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 37."
    },
    {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "Los órganos administrativos llevarán un registro general en el que se hará:",
-    "opciones": [
-     "El correspondiente asiento de todo escrito que sea presentado en cualquier unidad administrativa propia",
-     "El correspondiente asiento de toda comunicación que se reciba en cualquier unidad administrativa propia",
-     "El correspondiente asiento de todo escrito o comunicación que sea presentado en cualquier unidad administrativa propia",
-     "El correspondiente asiento de todo escrito o comunicación que sea presentado o que se reciba en cualquier unidad administrativa propia"
-    ],
-    "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 38. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "Los registros electrónicos podrán admitir cualquier solicitud, escrito o comunicación dirigida:",
-    "opciones": [
-     "A cualquier órgano del ámbito de la administración titular del registro",
-     "A cualquier órgano o entidad del ámbito de la administración titular del registro",
-     "A cualquier órgano o entidad del ámbito de la administración titular del registro, o de otra Administración Pública",
-     "A cualquier órgano público"
-    ],
-    "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 39. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Archivo y protección de datos",
-    "pregunta": "El conjunto orgánico de documentos producidos por los órganos rectores y de gobierno, y las personas físicas al servicio de la Administración en el desarrollo de su actividad administrativa, organizados y conservados para la gestión administrativa, se denomina:",
-    "opciones": [
-     "Serie documental",
-     "Documento administrativo",
-     "Archivo administrativo",
-     "Expediente administrativo"
-    ],
-    "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 40."
-   },
-   {
-    "categoria": "Archivo y protección de datos",
-    "pregunta": "El sistema de ordenación documental que toma como referente principal el apellido de una persona se denomina:",
-    "opciones": [
-     "Alfabética",
-     "Onomástica",
-     "Nominal",
-     "Verbal"
-    ],
-    "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 41."
-   },
-   {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "La solicitud para el ejercicio del derecho de acceso a la información podrá presentarse por cualquier medio que permita tener constancia de:",
-    "opciones": [
-     "Una dirección de contacto, que habrá de ser electrónica, a efectos de comunicaciones",
-     "En todo caso, la modalidad que se prefiera para acceder a la información solicitada",
-     "La información que se solicita",
-     "La identidad del solicitante, así como su edad y domicilio habitual"
-    ],
-    "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 42. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
     "categoria": "Prevención de riesgos laborales",
     "pregunta": "¿Quién garantizará a los trabajadores a su servicio la vigilancia periódica de su estado de salud en función de los riesgos inherentes al trabajo?:",
     "opciones": [
@@ -17312,45 +17184,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 47."
-   },
-   {
-    "categoria": "Archivo y protección de datos",
-    "pregunta": "La Ley Orgánica 15/1999, de Protección de Datos de Carácter Personal (en adelante LOPDCP) tiene por objeto garantizar y proteger, en lo que concierne al tratamiento de los datos personales:",
-    "opciones": [
-     "Las libertades públicas de las personas físicas",
-     "Los derechos fundamentales de las personas físicas y jurídicas",
-     "Las libertades públicas y los derechos fundamentales de las personas físicas y jurídicas",
-     "Las libertades públicas y los derechos fundamentales de las personas físicas"
-    ],
-    "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 48. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Archivo y protección de datos",
-    "pregunta": "A los efectos de la LOPDCP se entenderá por “Cesión o comunicación de datos”:",
-    "opciones": [
-     "Toda revelación de datos realizada a una persona distinta del interesado",
-     "Toda revelación de datos realizada mediante sistemas informáticos",
-     "Toda revelación de datos realizada a una persona distinta del interesado, con o su consentimiento",
-     "Toda revelación de datos realizada a terceras personas"
-    ],
-    "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 49. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
-   },
-   {
-    "categoria": "Procedimiento administrativo y registros",
-    "pregunta": "Los certificados electrónicos para la identificación y la autenticación del ejercicio de la competencia en la actuación administrativa automatizada incluirán:",
-    "opciones": [
-     "El número de identificación fiscal",
-     "El número de identificación fiscal y la denominación correspondiente",
-     "El número de identificación fiscal, el domicilio social y la denominación correspondiente",
-     "El número de identificación fiscal, el domicilio y objeto social, así como la denominación correspondiente"
-    ],
-    "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 50. Puede estar desactualizada por cambios de normativa posteriores a 2015.",
-    "dudosa": true
    }
   ],
   "id": "62-muestra-aux-admtvos"
