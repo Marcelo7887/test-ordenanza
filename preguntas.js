@@ -15321,5 +15321,1453 @@ window.LOTES_BASE = [
    }
   ],
   "id": "58-maquinas-10"
+ },
+ {
+  "titulo": "Más de seguridad, emergencias y edificios",
+  "fecha": "2026-12-07",
+  "orden": 240,
+  "preguntas": [
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Qué Real Decreto establece las disposiciones mínimas en materia de señalización de seguridad y salud en el trabajo?",
+    "opciones": [
+     "Real Decreto 486/1997",
+     "Real Decreto 485/1997",
+     "Real Decreto 487/1997",
+     "Real Decreto 773/1997"
+    ],
+    "correcta": 1,
+    "explicacion": "El RD 485/1997, de 14 de abril, regula la señalización; el 486/1997 regula los lugares de trabajo."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 485/1997, el color rojo se utiliza en señales de:",
+    "opciones": [
+     "Advertencia de riesgos",
+     "Prohibición, peligro-alarma y material y equipos de lucha contra incendios",
+     "Salvamento y primeros auxilios",
+     "Obligación de un comportamiento determinado"
+    ],
+    "correcta": 1,
+    "explicacion": "Rojo: prohibición, peligro-alarma y lucha contra incendios."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El color amarillo (o amarillo anaranjado) en la señalización de seguridad indica:",
+    "opciones": [
+     "Prohibición",
+     "Advertencia de peligro",
+     "Situación de seguridad",
+     "Obligación"
+    ],
+    "correcta": 1,
+    "explicacion": "Amarillo: señales de advertencia."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El color azul en la señalización de seguridad indica:",
+    "opciones": [
+     "Obligación de un comportamiento o acción específica",
+     "Salida de socorro o primeros auxilios",
+     "Advertencia de un peligro",
+     "Prohibición de un comportamiento peligroso"
+    ],
+    "correcta": 0,
+    "explicacion": "Azul: señales de obligación (y de indicación)."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las señales relativas a los equipos de lucha contra incendios tienen forma:",
+    "opciones": [
+     "Triangular, con pictograma negro sobre fondo amarillo",
+     "Rectangular, con pictograma blanco sobre fondo verde",
+     "Rectangular o cuadrada, con pictograma blanco sobre fondo rojo",
+     "Circular, con pictograma blanco sobre fondo azul"
+    ],
+    "correcta": 2,
+    "explicacion": "Las de lucha contra incendios son rectangulares o cuadradas, pictograma blanco sobre fondo rojo."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En una señal de prohibición, la banda transversal que cruza el pictograma tiene una inclinación de:",
+    "opciones": [
+     "45° descendente de izquierda a derecha",
+     "30° descendente de izquierda a derecha",
+     "45° ascendente de izquierda a derecha",
+     "90°, es decir, vertical"
+    ],
+    "correcta": 0,
+    "explicacion": "La banda es descendente de izquierda a derecha, a 45° con la horizontal."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "La señal que indica dónde está colocado un extintor es una señal de:",
+    "opciones": [
+     "Advertencia",
+     "Salvamento o socorro",
+     "Prohibición",
+     "Lucha contra incendios"
+    ],
+    "correcta": 3,
+    "explicacion": "Extintores, bocas de incendio y pulsadores son señales de lucha contra incendios (rojas)."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Un panel verde con el pictograma blanco de una persona corriendo hacia una puerta es una señal de:",
+    "opciones": [
+     "Obligación",
+     "Advertencia",
+     "Salvamento o socorro (salida de emergencia)",
+     "Prohibición"
+    ],
+    "correcta": 2,
+    "explicacion": "El verde indica salvamento o socorro y situación de seguridad."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Para señalizar obstáculos, lugares peligrosos y marcar vías de circulación se usan franjas alternas de colores:",
+    "opciones": [
+     "Amarillo y negro, o rojo y blanco",
+     "Amarillo y verde",
+     "Verde y blanco",
+     "Azul y blanco"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 485/1997: franjas amarillas y negras o rojas y blancas, inclinadas unos 45°."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "La señal «Materias inflamables» es una señal de:",
+    "opciones": [
+     "Prohibición",
+     "Obligación",
+     "Lucha contra incendios",
+     "Advertencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Es triangular, pictograma negro sobre fondo amarillo."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "La señal «Protección obligatoria del oído» es una señal de:",
+    "opciones": [
+     "Obligación",
+     "Prohibición",
+     "Advertencia",
+     "Salvamento"
+    ],
+    "correcta": 0,
+    "explicacion": "Es circular, pictograma blanco sobre fondo azul."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "La señal «Prohibido apagar con agua» es una señal de:",
+    "opciones": [
+     "Advertencia",
+     "Prohibición",
+     "Salvamento",
+     "Obligación"
+    ],
+    "correcta": 1,
+    "explicacion": "Es circular, borde y banda rojos, pictograma negro sobre fondo blanco."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las señales de seguridad deben retirarse cuando:",
+    "opciones": [
+     "Lo decida el trabajador que las ve cada día",
+     "Se haya cambiado la pintura del local",
+     "Hayan pasado seis meses desde su colocación",
+     "Deje de existir la situación que las justifica"
+    ],
+    "correcta": 3,
+    "explicacion": "La señalización se mantiene mientras exista el riesgo que señala."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El nivel mínimo de iluminación en zonas con bajas exigencias visuales es de:",
+    "opciones": [
+     "50 lux",
+     "200 lux",
+     "500 lux",
+     "100 lux"
+    ],
+    "correcta": 3,
+    "explicacion": "RD 486/1997: bajas 100, moderadas 200, altas 500 y muy altas 1.000 lux."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El nivel mínimo de iluminación en zonas con exigencias visuales altas es de:",
+    "opciones": [
+     "500 lux",
+     "100 lux",
+     "1.000 lux",
+     "200 lux"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 486/1997: altas exigencias visuales, 500 lux."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El nivel mínimo de iluminación en zonas con exigencias visuales muy altas es de:",
+    "opciones": [
+     "500 lux",
+     "2.000 lux",
+     "1.000 lux",
+     "750 lux"
+    ],
+    "correcta": 2,
+    "explicacion": "RD 486/1997: muy altas exigencias visuales, 1.000 lux."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El nivel mínimo de iluminación en áreas o locales de uso habitual es de:",
+    "opciones": [
+     "50 lux",
+     "200 lux",
+     "25 lux",
+     "100 lux"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 486/1997: uso ocasional 25 lux y uso habitual 50 lux."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El nivel mínimo de iluminación en áreas o locales de uso ocasional es de:",
+    "opciones": [
+     "25 lux",
+     "50 lux",
+     "100 lux",
+     "10 lux"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 486/1997: uso ocasional, 25 lux."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En trabajos ligeros no sedentarios, la temperatura de los locales cerrados debe estar entre:",
+    "opciones": [
+     "14 y 25 °C",
+     "17 y 27 °C",
+     "10 y 20 °C",
+     "20 y 30 °C"
+    ],
+    "correcta": 0,
+    "explicacion": "Sedentarios: 17-27 °C; ligeros no sedentarios: 14-25 °C."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las corrientes de aire en trabajos sedentarios en ambientes no calurosos no deben exceder de:",
+    "opciones": [
+     "1 m/s",
+     "0,5 m/s",
+     "0,75 m/s",
+     "0,25 m/s"
+    ],
+    "correcta": 3,
+    "explicacion": "RD 486/1997: 0,25 m/s en sedentarios en ambientes no calurosos."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Los lugares de trabajo de más de 50 trabajadores deben disponer de:",
+    "opciones": [
+     "Un comedor propio",
+     "Un local destinado a primeros auxilios",
+     "Una enfermería con médico permanente",
+     "Un servicio de prevención propio"
+    ],
+    "correcta": 1,
+    "explicacion": "RD 486/1997: local de primeros auxilios a partir de 50 trabajadores."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las puertas transparentes de los lugares de trabajo deben tener:",
+    "opciones": [
+     "Una señalización a la altura de la vista",
+     "Apertura solo hacia el interior",
+     "Cierre automático con llave",
+     "Marco de color rojo"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 486/1997: señalización a la altura de la vista."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las vías y salidas de evacuación deben:",
+    "opciones": [
+     "Permanecer libres de obstáculos y desembocar lo más directamente posible al exterior o a una zona de seguridad",
+     "Estar cerradas con llave fuera del horario de atención",
+     "Tener siempre escaleras mecánicas",
+     "Usarse también como almacén de material"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 486/1997: libres de obstáculos y con salida directa al exterior o zona segura."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Pueden las puertas de salida de emergencia estar cerradas con llave mientras haya trabajadores en el edificio?",
+    "opciones": [
+     "Sí, si existe otra salida cercana",
+     "Sí, durante la noche aunque haya trabajadores",
+     "Sí, si el responsable guarda la llave",
+     "No: deben poder abrirse fácil e inmediatamente desde el interior"
+    ],
+    "correcta": 3,
+    "explicacion": "No pueden estar cerradas de forma que impidan su apertura inmediata desde dentro."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 773/1997, un equipo de protección individual (EPI) es:",
+    "opciones": [
+     "Un sistema de ventilación del local",
+     "Un manual de normas de seguridad",
+     "Un equipo instalado en la pared que protege a todo el personal",
+     "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para protegerlo de uno o varios riesgos"
+    ],
+    "correcta": 3,
+    "explicacion": "Definición del RD 773/1997."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 773/1997, los EPI deben utilizarse cuando:",
+    "opciones": [
+     "Únicamente en trabajos al aire libre",
+     "Siempre, antes de cualquier medida colectiva",
+     "Solo cuando el trabajador lo pida",
+     "Los riesgos no puedan evitarse o limitarse suficientemente con protección colectiva o medidas de organización del trabajo"
+    ],
+    "correcta": 3,
+    "explicacion": "El EPI es el último recurso tras las medidas colectivas y organizativas."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según los principios de la acción preventiva de la LPRL, se debe:",
+    "opciones": [
+     "Adoptar medidas que antepongan la protección colectiva a la individual",
+     "Tratar el riesgo solo cuando ya ha causado un accidente",
+     "Anteponer siempre la protección individual a la colectiva",
+     "Dejar la prevención en manos de cada trabajador"
+    ],
+    "correcta": 0,
+    "explicacion": "Art. 15 de la Ley 31/1995."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Qué regula el Real Decreto 773/1997?",
+    "opciones": [
+     "La utilización por los trabajadores de equipos de protección individual",
+     "La manipulación manual de cargas",
+     "Los lugares de trabajo",
+     "La señalización de seguridad"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 773/1997, de 30 de mayo."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Qué regula el Real Decreto 487/1997?",
+    "opciones": [
+     "Los equipos con pantallas de visualización",
+     "La señalización de seguridad",
+     "Los lugares de trabajo",
+     "La manipulación manual de cargas que entrañe riesgos, en particular dorsolumbares"
+    ],
+    "correcta": 3,
+    "explicacion": "RD 487/1997, de 14 de abril."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Con carácter general, el peso máximo recomendado de una carga en condiciones ideales de manipulación es de:",
+    "opciones": [
+     "50 kg",
+     "15 kg",
+     "10 kg",
+     "25 kg"
+    ],
+    "correcta": 3,
+    "explicacion": "Guía técnica del RD 487/1997: 25 kg con carácter general (15 kg para mujeres, jóvenes y mayores)."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Para levantar una carga del suelo correctamente conviene:",
+    "opciones": [
+     "Doblar las rodillas, mantener la espalda recta y la carga pegada al cuerpo",
+     "Girar el tronco mientras se levanta la carga",
+     "Doblar la espalda con las piernas rectas",
+     "Mantener la carga alejada del cuerpo"
+    ],
+    "correcta": 0,
+    "explicacion": "Se trabaja con las piernas, no con la espalda."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Qué regula el Real Decreto 488/1997?",
+    "opciones": [
+     "Los equipos de protección individual",
+     "El trabajo con equipos que incluyen pantallas de visualización",
+     "La señalización de seguridad",
+     "La manipulación manual de cargas"
+    ],
+    "correcta": 1,
+    "explicacion": "RD 488/1997, de 14 de abril."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En un puesto con pantalla de ordenador, el borde superior de la pantalla debe quedar:",
+    "opciones": [
+     "A la altura de los ojos o ligeramente por debajo",
+     "Pegado a una ventana",
+     "Muy por encima de los ojos",
+     "Por debajo del nivel del teclado"
+    ],
+    "correcta": 0,
+    "explicacion": "Recomendación ergonómica para evitar tensión en el cuello."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una escalera de mano se coloca, en general, formando con la horizontal un ángulo aproximado de:",
+    "opciones": [
+     "90°",
+     "75°",
+     "45°",
+     "60°"
+    ],
+    "correcta": 1,
+    "explicacion": "RD 2177/2004: unos 75° con la horizontal."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las escaleras de mano usadas para acceder a un nivel superior deben sobresalir del punto de apoyo superior al menos:",
+    "opciones": [
+     "25 centímetros",
+     "2 metros",
+     "50 centímetros",
+     "1 metro"
+    ],
+    "correcta": 3,
+    "explicacion": "Deben sobresalir 1 m del punto de apoyo."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una escalera de mano se sube y se baja:",
+    "opciones": [
+     "De espaldas, para ver mejor",
+     "De frente a ella, con tres puntos de apoyo",
+     "De lado, sin agarrarse",
+     "De frente, con las manos ocupadas"
+    ],
+    "correcta": 1,
+    "explicacion": "Siempre de cara a la escalera y con tres puntos de apoyo."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En las estanterías, los objetos más pesados deben colocarse:",
+    "opciones": [
+     "Indistintamente en cualquier estante",
+     "En los estantes superiores",
+     "En los estantes inferiores",
+     "Siempre a la altura de la cabeza"
+    ],
+    "correcta": 2,
+    "explicacion": "Reduce el riesgo de caída de objetos y de sobreesfuerzos."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Los suelos de los lugares de trabajo deben ser:",
+    "opciones": [
+     "Fijos, estables y no resbaladizos, sin irregularidades ni pendientes peligrosas",
+     "De madera en todos los casos",
+     "Pulidos para facilitar la limpieza",
+     "Siempre de moqueta"
+    ],
+    "correcta": 0,
+    "explicacion": "RD 486/1997, anexo I."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "La altura mínima de las barandillas que protegen contra caídas en los lugares de trabajo es de:",
+    "opciones": [
+     "75 centímetros",
+     "60 centímetros",
+     "1,20 metros",
+     "90 centímetros"
+    ],
+    "correcta": 3,
+    "explicacion": "RD 486/1997: barandillas rígidas de al menos 90 cm."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Qué regula el Real Decreto 1215/1997?",
+    "opciones": [
+     "Los equipos de protección individual",
+     "La utilización por los trabajadores de los equipos de trabajo",
+     "La manipulación manual de cargas",
+     "Los lugares de trabajo"
+    ],
+    "correcta": 1,
+    "explicacion": "RD 1215/1997, de 18 de julio."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En la reanimación cardiopulmonar (RCP) de un adulto, la frecuencia de las compresiones torácicas es de:",
+    "opciones": [
+     "60-80 por minuto",
+     "80-100 por minuto",
+     "100-120 por minuto",
+     "140-160 por minuto"
+    ],
+    "correcta": 2,
+    "explicacion": "Recomendaciones del Consejo Europeo de Resucitación (ERC)."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En la RCP de un adulto, las compresiones deben hundir el tórax aproximadamente:",
+    "opciones": [
+     "1-2 centímetros",
+     "5-6 centímetros",
+     "8-10 centímetros",
+     "3-4 centímetros"
+    ],
+    "correcta": 1,
+    "explicacion": "Profundidad de 5 a 6 cm sin superar los 6 cm."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Dónde se colocan las manos para realizar las compresiones torácicas a un adulto?",
+    "opciones": [
+     "En el lado izquierdo del tórax",
+     "En el centro del pecho, en la mitad inferior del esternón",
+     "En el abdomen, sobre el estómago",
+     "En la parte alta del esternón, junto al cuello"
+    ],
+    "correcta": 1,
+    "explicacion": "Talón de la mano en el centro del pecho."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Entre compresiones torácicas, hay que:",
+    "opciones": [
+     "Apoyarse sobre el tórax para no perder fuerza",
+     "Retirar las manos entre compresiones",
+     "Detenerse cinco segundos entre cada una",
+     "Permitir que el tórax se expanda por completo sin perder el contacto de las manos"
+    ],
+    "correcta": 3,
+    "explicacion": "Hay que dejar que el tórax vuelva a su posición para que el corazón se llene."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una persona inconsciente que no respira con normalidad, tras avisar al 112 hay que:",
+    "opciones": [
+     "Esperar a que lleguen los servicios de emergencia",
+     "Iniciar las compresiones torácicas y usar un DEA en cuanto esté disponible",
+     "Colocarla sentada con la cabeza hacia delante",
+     "Darle de beber agua"
+    ],
+    "correcta": 1,
+    "explicacion": "RCP precoz y desfibrilación precoz."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Para comprobar si una persona inconsciente respira, se abre la vía aérea y se observa durante un máximo de:",
+    "opciones": [
+     "1 minuto",
+     "10 segundos",
+     "2 segundos",
+     "30 segundos"
+    ],
+    "correcta": 1,
+    "explicacion": "Mirar, oír y sentir durante no más de 10 segundos."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuáles son los eslabones de la cadena de supervivencia?",
+    "opciones": [
+     "Llamada, traslado en coche, ingreso y alta",
+     "Reconocimiento y llamada, RCP precoz, desfibrilación precoz y cuidados posteriores",
+     "Ayuda de un vecino, traslado y observación",
+     "Reconocimiento, alimentación, reposo y alta"
+    ],
+    "correcta": 1,
+    "explicacion": "Cadena de supervivencia del ERC."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al usar un DEA, los parches se colocan:",
+    "opciones": [
+     "Sobre el tórax desnudo del paciente, siguiendo el dibujo de los parches",
+     "En la espalda, entre los omóplatos",
+     "Sobre la ropa, para no perder tiempo",
+     "En los brazos y las piernas"
+    ],
+    "correcta": 0,
+    "explicacion": "Un parche bajo la clavícula derecha y otro en el costado izquierdo, sobre piel desnuda y seca."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Mientras el DEA analiza el ritmo del corazón, hay que:",
+    "opciones": [
+     "No tocar al paciente",
+     "Mover al paciente para que respire mejor",
+     "Seguir con las compresiones",
+     "Hablar con el paciente"
+    ],
+    "correcta": 0,
+    "explicacion": "El análisis requiere que nadie toque a la víctima."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una persona que sufre una descarga eléctrica, lo primero es:",
+    "opciones": [
+     "Cortar la corriente antes de tocarla",
+     "Darle de beber",
+     "Tocarla para apartarla con la mano",
+     "Echarle agua"
+    ],
+    "correcta": 0,
+    "explicacion": "Si no, el socorrista puede electrocutarse."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una quemadura, ¿qué NO se debe hacer?",
+    "opciones": [
+     "Quitar anillos o pulseras de la zona",
+     "Cubrirla con un apósito limpio",
+     "Enfriar la zona con agua",
+     "Reventar las ampollas"
+    ],
+    "correcta": 3,
+    "explicacion": "No se revientan las ampollas, no se aplican cremas ni hielo directo."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una quemadura, ¿qué NO se debe aplicar sobre la zona?",
+    "opciones": [
+     "Una gasa estéril húmeda",
+     "Un apósito limpio",
+     "Pomadas, aceite o pasta de dientes",
+     "Agua fría abundante"
+    ],
+    "correcta": 2,
+    "explicacion": "Las sustancias caseras empeoran la lesión y aumentan el riesgo de infección."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Una herida pequeña se limpia con:",
+    "opciones": [
+     "Algodón, empujando hacia dentro",
+     "Agua y jabón, y se cubre con una gasa",
+     "Alcohol puro dentro de la herida",
+     "Tierra o polvos para cerrarla"
+    ],
+    "correcta": 1,
+    "explicacion": "Lavar con agua y jabón, desinfectar y cubrir."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una hemorragia nasal, se debe:",
+    "opciones": [
+     "Dar un golpe en la nuca",
+     "Echar la cabeza hacia atrás",
+     "Taponar con algodón profundo sin presionar",
+     "Inclinar la cabeza hacia delante y presionar la aleta nasal unos 10 minutos"
+    ],
+    "correcta": 3,
+    "explicacion": "Cabeza hacia delante para no tragar sangre y compresión sostenida."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Un torniquete en una hemorragia de una extremidad se utiliza:",
+    "opciones": [
+     "Como último recurso si la presión directa no controla una hemorragia grave",
+     "Siempre que haya una herida pequeña",
+     "Solo en el cuello",
+     "Antes de intentar la presión directa"
+    ],
+    "correcta": 0,
+    "explicacion": "Primero la presión directa; torniquete solo si no funciona."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si entra un cuerpo extraño en un ojo, hay que:",
+    "opciones": [
+     "Intentar sacarlo con unas pinzas",
+     "Taparlo con las manos sin lavarlo",
+     "Lavarlo con agua abundante sin frotar",
+     "Frotarlo con fuerza"
+    ],
+    "correcta": 2,
+    "explicacion": "No frotar, que puede dañar la córnea."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué teléfono ofrece información sobre intoxicaciones a toda España (Instituto Nacional de Toxicología)?",
+    "opciones": [
+     "112",
+     "091",
+     "900 20 20 20",
+     "91 562 04 20"
+    ],
+    "correcta": 3,
+    "explicacion": "Servicio de Información Toxicológica: 91 562 04 20."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una persona con convulsiones, lo adecuado es:",
+    "opciones": [
+     "Sujetarla con fuerza para que no se mueva",
+     "Darle agua",
+     "Meterle un objeto en la boca para que no se muerda la lengua",
+     "Protegerla de golpes y no introducirle nada en la boca"
+    ],
+    "correcta": 3,
+    "explicacion": "No hay que sujetarla ni meterle nada en la boca."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "A una persona con diabetes que está consciente y tiene sensación de mareo por una bajada de azúcar, se le da:",
+    "opciones": [
+     "Insulina",
+     "Azúcar o una bebida azucarada",
+     "Alcohol",
+     "Nada hasta que lleguen los servicios de emergencia"
+    ],
+    "correcta": 1,
+    "explicacion": "En hipoglucemia leve se dan azúcares de absorción rápida."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué señales de ictus se evalúan en la regla FAST (Face, Arm, Speech, Time)?",
+    "opciones": [
+     "Vómitos, diarrea y mareo",
+     "Dolor en la espalda y calambres",
+     "Fiebre, tos y dolor de cabeza",
+     "Asimetría de la cara, debilidad de un brazo y dificultad para hablar"
+    ],
+    "correcta": 3,
+    "explicacion": "Ante cualquiera de estas señales hay que llamar al 112 de inmediato."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un posible infarto (dolor opresivo en el pecho), lo adecuado es:",
+    "opciones": [
+     "Llamar al 112 y mantener a la persona en reposo",
+     "Esperar una hora a ver si mejora",
+     "Darle un baño de agua fría",
+     "Pedirle que siga con su actividad"
+    ],
+    "correcta": 0,
+    "explicacion": "Hay que activar la emergencia cuanto antes."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un golpe de calor, lo adecuado es:",
+    "opciones": [
+     "Obligarla a hacer ejercicio",
+     "Llevar a la persona a un lugar fresco y enfriarla",
+     "Darle bebidas alcohólicas",
+     "Abrigarla con mantas"
+    ],
+    "correcta": 1,
+    "explicacion": "Se enfría la temperatura corporal y se avisa a los servicios de emergencia."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un esguince de tobillo, la pauta inicial es:",
+    "opciones": [
+     "Calor local y masajes fuertes",
+     "Caminar para que el tobillo se mueva",
+     "Reposo, hielo, compresión y elevación",
+     "Dejar la zona colgando"
+    ],
+    "correcta": 2,
+    "explicacion": "Pauta RICE: reposo, hielo, compresión y elevación."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un traumatismo en la columna, la persona accidentada:",
+    "opciones": [
+     "Debe doblar el cuello hacia delante",
+     "Debe ponerse en pie para comprobar si puede andar",
+     "No debe moverse, salvo peligro inminente",
+     "Debe sentarse enseguida"
+    ],
+    "correcta": 2,
+    "explicacion": "Hay que evitar movimientos que agraven una lesión medular."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En un incendio, los fuegos de clase A son los de:",
+    "opciones": [
+     "Gases inflamables",
+     "Líquidos inflamables",
+     "Sólidos que dejan brasas, como madera, papel y tejidos",
+     "Metales"
+    ],
+    "correcta": 2,
+    "explicacion": "Clase A: sólidos; B: líquidos; C: gases; D: metales; F: aceites y grasas de cocina."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los fuegos de clase C son los de:",
+    "opciones": [
+     "Metales",
+     "Líquidos inflamables",
+     "Gases inflamables",
+     "Sólidos"
+    ],
+    "correcta": 2,
+    "explicacion": "Clase C: gases (por ejemplo, butano o propano)."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los fuegos de clase D son los de:",
+    "opciones": [
+     "Aceites de cocina",
+     "Gases",
+     "Madera y papel",
+     "Metales combustibles"
+    ],
+    "correcta": 3,
+    "explicacion": "Clase D: metales como el magnesio o el sodio."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los fuegos de clase F son los de:",
+    "opciones": [
+     "Metales",
+     "Gases",
+     "Aceites y grasas de cocina",
+     "Sólidos con brasas"
+    ],
+    "correcta": 2,
+    "explicacion": "Clase F: aceites y grasas de cocina."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El agua pulverizada es un agente extintor adecuado para fuegos de clase:",
+    "opciones": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ],
+    "correcta": 0,
+    "explicacion": "El agua es eficaz con combustibles sólidos; no debe usarse con electricidad."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Una ventaja del extintor de CO2 es que:",
+    "opciones": [
+     "No necesita revisión",
+     "Puede usarse en cualquier fuego sin riesgo",
+     "Es el más eficaz con los metales",
+     "No deja residuos y no conduce la electricidad"
+    ],
+    "correcta": 3,
+    "explicacion": "Por eso es útil con equipos eléctricos y electrónicos."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Según el RD 513/2017, la comprobación de los extintores por el personal del titular se hace:",
+    "opciones": [
+     "Cada tres meses",
+     "Cada semana",
+     "Cada diez años",
+     "Cada seis años"
+    ],
+    "correcta": 0,
+    "explicacion": "Trimestral por personal del titular; anual por empresa mantenedora; retimbrado cada cinco años."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Un extintor se retimbra, según el RD 513/2017, cada:",
+    "opciones": [
+     "20 años",
+     "10 años",
+     "1 año",
+     "5 años"
+    ],
+    "correcta": 3,
+    "explicacion": "Retimbrado a los cinco años de la fabricación y cada cinco años hasta los veinte."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En un recinto con humo, para evacuar conviene:",
+    "opciones": [
+     "Ir de pie y corriendo",
+     "Abrir todas las ventanas y esperar",
+     "Utilizar el ascensor para salir antes",
+     "Desplazarse agachado y cubrirse la nariz y la boca con un pañuelo húmedo"
+    ],
+    "correcta": 3,
+    "explicacion": "El aire limpio y fresco queda cerca del suelo."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si al evacuar una puerta está caliente, hay que:",
+    "opciones": [
+     "Abrirla de golpe",
+     "Derribarla",
+     "Abrirla y cruzar corriendo",
+     "No abrirla y buscar otra salida"
+    ],
+    "correcta": 3,
+    "explicacion": "Detrás puede haber fuego."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si se prende la ropa de una persona, lo adecuado es:",
+    "opciones": [
+     "Quitarse la ropa de forma brusca sin parar",
+     "Echarse alcohol",
+     "Correr para apagarlas",
+     "Pararse, tirarse al suelo y rodar o sofocar las llamas con una manta"
+    ],
+    "correcta": 3,
+    "explicacion": "Correr aviva las llamas."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una evacuación, el punto de reunión sirve para:",
+    "opciones": [
+     "Dispersarse sin avisar a nadie",
+     "Volver a por objetos personales",
+     "Esperar dentro del edificio",
+     "Comprobar que todo el mundo ha salido del edificio"
+    ],
+    "correcta": 3,
+    "explicacion": "Permite recuento de personas y evitar búsquedas innecesarias."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En un plan de emergencia, el equipo que combate el conato de emergencia se llama:",
+    "opciones": [
+     "Equipo de emergencia general",
+     "Equipo de segunda intervención",
+     "Equipo de primera intervención",
+     "Equipo de alarma y evacuación"
+    ],
+    "correcta": 2,
+    "explicacion": "EPI: primera intervención, actúa ante conatos con medios disponibles."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En un plan de emergencia, el equipo de alarma y evacuación (EAE):",
+    "opciones": [
+     "Sustituye al servicio de bomberos",
+     "Dirige todas las acciones del edificio",
+     "Combate el fuego con medios pesados",
+     "Se encarga de dirigir la evacuación y comprobar que no queda nadie"
+    ],
+    "correcta": 3,
+    "explicacion": "EAE: alarma, evacuación y confinamiento."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué ley regula el Sistema Nacional de Protección Civil?",
+    "opciones": [
+     "Ley 17/2015, de 9 de julio",
+     "Ley 31/1995, de 8 de noviembre",
+     "Ley 39/2015, de 1 de octubre",
+     "Ley 7/1985, de 2 de abril"
+    ],
+    "correcta": 0,
+    "explicacion": "Ley 17/2015 del Sistema Nacional de Protección Civil."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué teléfono corresponde a las emergencias sanitarias en Andalucía?",
+    "opciones": [
+     "092",
+     "061",
+     "062",
+     "091"
+    ],
+    "correcta": 1,
+    "explicacion": "061 es el teléfono de emergencias sanitarias; 112 es el número europeo de emergencias."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué teléfono corresponde a la Guardia Civil?",
+    "opciones": [
+     "092",
+     "062",
+     "061",
+     "091"
+    ],
+    "correcta": 1,
+    "explicacion": "062 Guardia Civil; 091 Policía Nacional; 092 Policía Local."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro de mayores está en C/ Puerta de Sevilla, 5?",
+    "opciones": [
+     "Sur - Osario Romano",
+     "Alcázar Viejo",
+     "Ciudad Jardín",
+     "Santacruz"
+    ],
+    "correcta": 1,
+    "explicacion": "Dato del directorio municipal de centros de mayores."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué biblioteca municipal se encuentra en Pasaje Candelaria, s/n?",
+    "opciones": [
+     "Moreras",
+     "Levante",
+     "Vallehermoso",
+     "Villarrubia"
+    ],
+    "correcta": 2,
+    "explicacion": "Dato de la Red Municipal de Bibliotecas."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Calle Arquitecto Sáenz de Santamaría?",
+    "opciones": [
+     "Levante",
+     "Santa Cruz",
+     "Rafael Villar",
+     "Fuensanta"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué biblioteca municipal se encuentra en C/ Pintor Álvarez Ortega, 1?",
+    "opciones": [
+     "Moreras",
+     "El Higuerón",
+     "Levante",
+     "Corredera"
+    ],
+    "correcta": 1,
+    "explicacion": "Dato de la Red Municipal de Bibliotecas."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Plaza Mahatma Gandhi?",
+    "opciones": [
+     "Poniente Sur",
+     "Trassierra",
+     "Levante",
+     "Rafael Villar"
+    ],
+    "correcta": 2,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Pasaje Candelaria Heredia?",
+    "opciones": [
+     "Vallehermoso",
+     "El Naranjo",
+     "Sebastián Cuevas",
+     "Fuensanta"
+    ],
+    "correcta": 0,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué cementerio está en Avenida de Libia, 2?",
+    "opciones": [
+     "Cementerio San Rafael",
+     "Cementerio de Nuestra Señora de la Salud",
+     "Cementerio Santa Cruz",
+     "Cementerio de Nuestra Señora de la Fuensanta"
+    ],
+    "correcta": 0,
+    "explicacion": "Dato de CECOSAM."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué biblioteca municipal se encuentra en Plaza de la Corredera, s/n?",
+    "opciones": [
+     "Villarrubia",
+     "Poniente Sur",
+     "Corredera",
+     "Levante"
+    ],
+    "correcta": 2,
+    "explicacion": "Dato de la Red Municipal de Bibliotecas."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Plaza de Andalucía?",
+    "opciones": [
+     "Santa Cruz",
+     "Fuensanta",
+     "Moreras",
+     "Poniente Sur"
+    ],
+    "correcta": 0,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Carretera de Trassierra?",
+    "opciones": [
+     "Lepanto",
+     "Cerro Muriano",
+     "Vallehermoso",
+     "Trassierra"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro de mayores está en C/ Herrería, 1?",
+    "opciones": [
+     "Alcázar Viejo",
+     "Ciudad Jardín",
+     "Alcolea - Los Ángeles",
+     "Huerta de la Reina / El Tablero"
+    ],
+    "correcta": 2,
+    "explicacion": "Dato del directorio municipal de centros de mayores."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro de mayores está en Avenida de las Flores s/n?",
+    "opciones": [
+     "Santacruz",
+     "Alcolea - Los Ángeles",
+     "Huerta de la Reina / El Tablero",
+     "Centro - Duque de la Victoria"
+    ],
+    "correcta": 0,
+    "explicacion": "Dato del directorio municipal de centros de mayores."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Plaza de la Aljarilla?",
+    "opciones": [
+     "Chari Navarro",
+     "Vallehermoso",
+     "Santa Cruz",
+     "Villarrubia"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué Centro de Servicios Sociales Comunitarios está en Glorieta Rafael Bernier Soldevilla s/n?",
+    "opciones": [
+     "Fuensanta",
+     "Moreras",
+     "Sur",
+     "Levante"
+    ],
+    "correcta": 1,
+    "explicacion": "Dato del directorio municipal de servicios sociales."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué Centro de Servicios Sociales Comunitarios está en Calle Motril s/n?",
+    "opciones": [
+     "Villarrubia",
+     "Sur",
+     "Norte",
+     "Poniente Sur"
+    ],
+    "correcta": 1,
+    "explicacion": "Dato del directorio municipal de servicios sociales."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Avenida Cruz de Juárez?",
+    "opciones": [
+     "Arrabal del Sur",
+     "Moreras",
+     "El Naranjo",
+     "Norte"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué cementerio está en Avenida de los Custodios, s/n?",
+    "opciones": [
+     "Cementerio Santa Cruz",
+     "Cementerio de Nuestra Señora de la Salud",
+     "Cementerio San Rafael",
+     "Cementerio de Nuestra Señora de la Fuensanta"
+    ],
+    "correcta": 1,
+    "explicacion": "Dato de CECOSAM."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué cementerio está en Ctra. N-IV Córdoba-Madrid, km 394?",
+    "opciones": [
+     "Cementerio Santa Cruz",
+     "Cementerio de Nuestra Señora de la Salud",
+     "Cementerio San Rafael",
+     "Cementerio de Nuestra Señora de la Fuensanta"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato de CECOSAM."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué biblioteca municipal se encuentra en Plaza de la Aljarilla, 15?",
+    "opciones": [
+     "Vallehermoso",
+     "Levante",
+     "Villarrubia",
+     "Corredera"
+    ],
+    "correcta": 2,
+    "explicacion": "Dato de la Red Municipal de Bibliotecas."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro de mayores está en Carretera del Veredón, 262?",
+    "opciones": [
+     "Santacruz",
+     "Sur - Osario Romano",
+     "Veredón de los Frailes",
+     "Centro - Duque de la Victoria"
+    ],
+    "correcta": 2,
+    "explicacion": "Dato del directorio municipal de centros de mayores."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Calle Camino Viejo de Almodóvar?",
+    "opciones": [
+     "Levante",
+     "Villarrubia",
+     "Rafael Villar",
+     "Poniente Sur"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué monumento o museo está en Plaza Maimónides, 1?",
+    "opciones": [
+     "Museo Taurino",
+     "Museo Julio Romero de Torres",
+     "Baños del Alcázar Califal",
+     "Museo Arqueológico y Etnológico"
+    ],
+    "correcta": 0,
+    "explicacion": "Dato del directorio municipal de museos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro de mayores está en C/ Músico Cristóbal de Morales, 2?",
+    "opciones": [
+     "Sur - Osario Romano",
+     "Norte - Antonio Pareja",
+     "Villarrubia",
+     "Huerta de la Reina / El Tablero"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del directorio municipal de centros de mayores."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico se encuentra en Calle Padre Rogelio Benítez?",
+    "opciones": [
+     "Rafael Villar",
+     "Trassierra",
+     "Moreras",
+     "Cerro Muriano"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del directorio municipal de centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué biblioteca municipal se encuentra en C/ Francisco de Toledo, s/n?",
+    "opciones": [
+     "Corredera",
+     "Vallehermoso",
+     "Arrabal del Sur",
+     "Moreras"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato de la Red Municipal de Bibliotecas."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué Centro de Servicios Sociales Comunitarios está en Avenida Cruz de Juárez s/n?",
+    "opciones": [
+     "Moreras",
+     "La Ribera",
+     "Norte",
+     "Levante"
+    ],
+    "correcta": 2,
+    "explicacion": "Dato del directorio municipal de servicios sociales."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece la zona de Cerro Muriano?",
+    "opciones": [
+     "Poniente Norte",
+     "Periurbano Este-Campiña",
+     "Periurbano Oeste-Sierra",
+     "Sureste"
+    ],
+    "correcta": 1,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Campo de la Verdad-Miraflores?",
+    "opciones": [
+     "Sur",
+     "Noroeste",
+     "Poniente Sur",
+     "Sureste"
+    ],
+    "correcta": 0,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece la zona de Alcolea?",
+    "opciones": [
+     "Periurbano Este-Campiña",
+     "Sur",
+     "Poniente Sur",
+     "Centro"
+    ],
+    "correcta": 0,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Fátima?",
+    "opciones": [
+     "Levante",
+     "Periurbano Oeste-Sierra",
+     "Noroeste",
+     "Poniente Norte"
+    ],
+    "correcta": 0,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Cañero?",
+    "opciones": [
+     "Centro",
+     "Levante",
+     "Norte-Sierra",
+     "Sureste"
+    ],
+    "correcta": 3,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece la zona de Villarrubia?",
+    "opciones": [
+     "Poniente Sur",
+     "Periurbano Oeste-Sierra",
+     "Noroeste",
+     "Poniente Norte"
+    ],
+    "correcta": 1,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Vista Alegre?",
+    "opciones": [
+     "Poniente Sur",
+     "Periurbano Oeste-Sierra",
+     "Sur",
+     "Noroeste"
+    ],
+    "correcta": 0,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Electromecánicas?",
+    "opciones": [
+     "Poniente Norte",
+     "Centro",
+     "Levante",
+     "Norte-Sierra"
+    ],
+    "correcta": 0,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de El Brillante?",
+    "opciones": [
+     "Levante",
+     "Poniente Norte",
+     "Norte-Sierra",
+     "Sur"
+    ],
+    "correcta": 2,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Zumbacón-Gavilán?",
+    "opciones": [
+     "Levante",
+     "Centro",
+     "Periurbano Oeste-Sierra",
+     "Periurbano Este-Campiña"
+    ],
+    "correcta": 0,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Santiago?",
+    "opciones": [
+     "Levante",
+     "Centro",
+     "Periurbano Oeste-Sierra",
+     "Noroeste"
+    ],
+    "correcta": 1,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Arruzafilla?",
+    "opciones": [
+     "Norte-Sierra",
+     "Noroeste",
+     "Sur",
+     "Periurbano Oeste-Sierra"
+    ],
+    "correcta": 1,
+    "explicacion": "Distritos municipales de Córdoba."
+   },
+   {
+    "categoria": "Distritos de Córdoba",
+    "pregunta": "¿A qué distrito pertenece el barrio de Palmeras?",
+    "opciones": [
+     "Poniente Norte",
+     "Poniente Sur",
+     "Periurbano Este-Campiña",
+     "Periurbano Oeste-Sierra"
+    ],
+    "correcta": 0,
+    "explicacion": "Distritos municipales de Córdoba."
+   }
+  ],
+  "id": "61-mas-seguridad-emergencias-edificios"
  }
 ];
