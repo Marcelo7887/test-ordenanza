@@ -17187,5 +17187,1456 @@ window.LOTES_BASE = [
    }
   ],
   "id": "62-muestra-aux-admtvos"
+ },
+ {
+  "titulo": "Tests Tema 8 y Tema 11 (equipos, autoprotección, emergencias) · Academia",
+  "fecha": "2026-12-08",
+  "orden": 242,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 1215/1997, “equipo de trabajo” es:",
+    "opciones": [
+     "Cualquier máquina, aparato, instrumento o instalación utilizado en el trabajo",
+     "Cualquier herramienta manual, aunque no se use en el trabajo",
+     "Cualquier instalación del edificio, aunque no se utilice laboralmente",
+     "Cualquier máquina destinada a producción industrial exclusivamente"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-1, pregunta 1."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "“Utilización de un equipo de trabajo” incluye:",
+    "opciones": [
+     "Solo el empleo durante la jornada ordinaria",
+     "Puesta en marcha o detención, empleo, transporte, reparación, transformación, mantenimiento y conservación, incluida la limpieza",
+     "Solo el mantenimiento, conservación y reparación, excluida la limpieza",
+     "Puesta en marcha, empleo y detención, excluyendo transporte y transformación"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-1, pregunta 2."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "“Zona peligrosa” es:",
+    "opciones": [
+     "Un área señalizada en rojo alrededor de maquinaria",
+     "La zona interior del equipo, nunca su entorno",
+     "Cualquier zona en el interior o alrededor del equipo donde la presencia de un trabajador expuesto entrañe riesgo para su seguridad o salud",
+     "El área de trabajo habitual, aunque no exista riesgo identificado"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 3."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "“Operador del equipo” es:",
+    "opciones": [
+     "Personal responsable de PRL del edificio",
+     "El trabajador que autoriza el uso del equipo",
+     "Personal de mantenimiento que revisa el equipo periódicamente",
+     "El trabajador encargado de la utilización de un equipo de trabajo"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-1, pregunta 4."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Obligación general del empresario respecto a equipos:",
+    "opciones": [
+     "Que sean adecuados al trabajo y garanticen la seguridad y salud de los trabajadores al utilizarlos",
+     "Que sean los más modernos del mercado y con mayor rendimiento",
+     "Que sean nuevos y se sustituyan antes de su desgaste",
+     "Que sean idénticos en todos los puestos para evitar diferencias"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-1, pregunta 5."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Si no puede garantizarse totalmente la seguridad con el equipo, el empresario debe:",
+    "opciones": [
+     "Limitar el uso únicamente a personal externo",
+     "Prohibir el uso hasta nueva compra del equipo",
+     "Reducir los riesgos al mínimo mediante medidas adecuadas",
+     "Trasladar el riesgo al trabajador mediante instrucciones escritas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 6."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En todo caso, se utilizarán equipos que:",
+    "opciones": [
+     "Cumplan solo criterios internos del centro",
+     "Satisfagan disposiciones legales y cumplan condiciones mínimas del Anexo I",
+     "Se ajusten a la experiencia del trabajador, aunque no cumplan el Anexo I",
+     "Cumplan recomendaciones del fabricante, aunque no exista norma aplicable"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-1, pregunta 7."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En la elección del equipo, el empresario debe considerar:",
+    "opciones": [
+     "Solo la potencia y el número de usuarios",
+     "Solo el coste y la disponibilidad del proveedor",
+     "Solo el tipo de tarea, sin considerar el entorno",
+     "Condiciones de trabajo, riesgos del puesto/lugar y riesgos derivados o agravados por el equipo, incluidas adaptaciones si procede"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-1, pregunta 8."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En la aplicación de disposiciones mínimas, se atenderán especialmente:",
+    "opciones": [
+     "La estética del puesto y uniformidad del mobiliario",
+     "La ventilación general del edificio y temperatura media",
+     "Principios ergonómicos: diseño del puesto y posición de los trabajadores al usar el equipo",
+     "La señalización del edificio con independencia del equipo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 9."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Si el uso requiere conocimiento particular, el empresario debe:",
+    "opciones": [
+     "Permitir el uso a quien lo solicite y firme responsabilidad",
+     "Formar a todos y permitir uso generalizado sin restricciones",
+     "Reservar su utilización a trabajadores designados para ello",
+     "Exigir únicamente experiencia previa, sin designación formal"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 10."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Operaciones con riesgo específico solo se encomiendan a:",
+    "opciones": [
+     "Cualquier trabajador con antigüedad suficiente",
+     "Personal especialmente capacitado",
+     "El operador habitual aunque no tenga formación específica",
+     "Personal de conserjería por conocimiento del edificio"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-1, pregunta 11."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Equipos cuya seguridad dependa de instalación deben someterse:",
+    "opciones": [
+     "Revisión anual por defecto",
+     "Comprobación solo tras accidente",
+     "Comprobación inicial tras instalación y antes de la primera puesta en marcha, y nueva tras cada montaje en nuevo lugar",
+     "Comprobación únicamente cuando cambie el operador"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 12."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Equipos sometidos a influencias que produzcan deterioros peligrosos deben:",
+    "opciones": [
+     "Revisarse solo cuando haya quejas de usuarios",
+     "Revisarse al final de su vida útil",
+     "Someterse a comprobaciones y pruebas periódicas para remediar deterioros a tiempo",
+     "Revisarse solo tras modificaciones técnicas del fabricante"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 13."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "“Comprobaciones adicionales” se hacen tras:",
+    "opciones": [
+     "Cambios de turno o de responsable del equipo",
+     "Limpieza ordinaria del equipo",
+     "Acontecimientos excepcionales: transformaciones, accidentes, fenómenos naturales o falta prolongada de uso",
+     "Cualquier parada breve del equipo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 14."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las comprobaciones deben realizarlas:",
+    "opciones": [
+     "El operador con más experiencia del equipo",
+     "El servicio de limpieza del edificio",
+     "Personal de la empresa fabricante obligatoriamente",
+     "Personal competente"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-1, pregunta 15."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Los resultados de comprobaciones deben:",
+    "opciones": [
+     "Guardarse solo un año y luego eliminarse",
+     "Guardarse solo si hay incidencia",
+     "Documentarse y conservarse durante toda la vida útil del equipo; a disposición de la autoridad laboral",
+     "Comunicarse solo verbalmente a los trabajadores"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 16."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Si equipos se emplean fuera de la empresa, deben ir acompañados de:",
+    "opciones": [
+     "Manual del usuario y garantía comercial",
+     "Certificado de compra del equipo",
+     "Prueba material de la realización de la última comprobación",
+     "Declaración responsable del operador"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 17."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Formación e información: el empresario debe garantizar:",
+    "opciones": [
+     "Información solo en el momento de la contratación",
+     "Formación solo si se cambia de puesto",
+     "Formación e información adecuadas sobre riesgos y medidas de prevención y protección",
+     "Formación exclusiva a responsables y mandos"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 18."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "La información preferentemente escrita debe incluir, como mínimo:",
+    "opciones": [
+     "Solo instrucciones de encendido/apagado y averías",
+     "Solo normas de conducta y prohibiciones",
+     "Solo ficha técnica del fabricante",
+     "Condiciones y forma correcta de uso, usos anormales peligrosos previsibles, conclusiones de experiencia y otra información preventiva útil"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-1, pregunta 19."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Además, se informará sobre:",
+    "opciones": [
+     "Únicamente riesgos de equipos del propio puesto",
+     "Riesgos solo si el trabajador manipula el equipo",
+     "Riesgos de equipos en el entorno inmediato o modificaciones, aunque no se utilicen directamente",
+     "Riesgos únicamente cuando lo pida el trabajador"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 20."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Manipulación manual: para levantar una carga, el primer criterio postural es:",
+    "opciones": [
+     "Aproximarse y situar el centro de gravedad del cuerpo lo más próximo posible y por encima del de la carga",
+     "Separarse para ganar impulso y elevar con brazos",
+     "Colocar el centro de gravedad del cuerpo por debajo del de la carga",
+     "Mantener distancia del tronco para mejorar visibilidad"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-1, pregunta 21."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La forma correcta de coger una carga es:",
+    "opciones": [
+     "Usar el dorso de la mano para “enganchar”",
+     "Pinzar con dedos para mayor precisión",
+     "Con la palma y la base de los dedos",
+     "Sujetar solo con una mano y la otra libre"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 22."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Al levantar una carga, la columna debe:",
+    "opciones": [
+     "Curvarse ligeramente para acompañar el peso",
+     "Inclinarse hacia delante para equilibrar",
+     "Mantenerse recta y alineada",
+     "Rotar levemente para evitar tensión en piernas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-1, pregunta 23."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El primer impulso al levantar la carga debe hacerse:",
+    "opciones": [
+     "Con la espalda extendida y brazos flexionados",
+     "Con los brazos y hombros para estabilizar",
+     "Con el tronco en torsión para ayudar al giro",
+     "Con músculos de piernas, flexionando rodillas sin sentarse en los talones"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-1, pregunta 24."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "“Tracción simple” de brazos significa:",
+    "opciones": [
+     "Brazos estirados, trabajando a tracción",
+     "Brazos flexionados, trabajando a compresión",
+     "Brazos en torsión del antebrazo para fijar agarre",
+     "Brazos por encima del hombro para descargar la espalda"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-1, pregunta 25."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Al desplazar carros móviles, los brazos deben:",
+    "opciones": [
+     "Ir flexionados para empujar con fuerza",
+     "Ir semiflexionados para corregir dirección",
+     "Estar extendidos y bloqueados para transmitir el peso íntegro al carro",
+     "Ir sueltos para amortiguar vibraciones"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 1."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Sobre cargas pesadas, la pauta correcta es:",
+    "opciones": [
+     "Levantarlas rápido para reducir tiempo de exposición",
+     "Transportarlas siempre en solitario si se está entrenado",
+     "Repartir el peso inclinando el tronco hacia atrás",
+     "Usar medios mecánicos; si no es posible, entre varias personas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 2."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Escaleras de tijera deben disponer de:",
+    "opciones": [
+     "Refuerzo superior rígido sin tensores",
+     "Ganchos laterales de sujeción al muro",
+     "Peldaños pintados para visibilidad",
+     "Elementos de seguridad (tensores) que impidan su apertura al ser utilizadas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 3."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Está prohibido usar escaleras de mano:",
+    "opciones": [
+     "Sin guantes",
+     "Metálicas en interiores",
+     "De madera barnizada",
+     "De construcción improvisada"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 4."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "No utilizar escaleras de mano de más de:",
+    "opciones": [
+     "4 m",
+     "5 m",
+     "6 m",
+     "7 m"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-2, pregunta 5."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Antes de usar una escalera de mano:",
+    "opciones": [
+     "Se comprueba solo el estado visual de peldaños",
+     "Se apoya preferentemente sobre superficies móviles para ajustar altura",
+     "Se coloca con base poco asentada para facilitar movimiento",
+     "Se asegura su estabilidad y base sólidamente asentada"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 6."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Ascenso y descenso en escaleras:",
+    "opciones": [
+     "De lado para usar una mano libre",
+     "De espaldas para ver el punto de apoyo",
+     "De frente a la escalera",
+     "Con el cuerpo fuera de los largueros para ganar alcance"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 7."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "“No pintar escaleras” se justifica porque:",
+    "opciones": [
+     "La pintura hace resbalar los peldaños necesariamente",
+     "La pintura aumenta el peso y reduce estabilidad",
+     "La pintura dificulta detectar defectos",
+     "La pintura anula la resistencia del material"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 8."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las escaleras de mano no se utilizarán:",
+    "opciones": [
+     "En pasillos con tránsito",
+     "Cerca de ventanas",
+     "Por dos o más personas simultáneamente",
+     "En interiores con iluminación artificial"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 9."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Recomendación postural al trabajar en escalera:",
+    "opciones": [
+     "Sacar el cuerpo fuera del larguero para llegar más",
+     "Subir con carga voluminosa en una mano",
+     "Girar el tronco repetidamente para alcanzar laterales",
+     "Mantener el cuerpo dentro de los largueros"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 10."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Para evitar cortes al manipular papel, la mano debe:",
+    "opciones": [
+     "Deslizarse por el borde con presión constante",
+     "Ir paralela al borde para mejorar control",
+     "Sujetar el papel apretándolo contra el canto",
+     "Ir perpendicular a los laterales sin deslizar sobre ellos"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 11."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Al hacer fotocopias, la cubierta:",
+    "opciones": [
+     "Se deja abierta si el original es grande",
+     "Se mantiene entreabierta para vigilar el proceso",
+     "Debe estar puesta sobre el documento",
+     "Se retira si hay muchas copias para ventilar"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 12."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Ubicación recomendable de fotocopiadoras:",
+    "opciones": [
+     "En espacios cerrados para evitar polvo",
+     "En almacenes con poca ventilación para reducir ruido",
+     "Cerca de ventanas abiertas para expulsar calor",
+     "En lugares ventilados"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 13."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Derrames de tóner: limpieza recomendada:",
+    "opciones": [
+     "Barrido en seco para retirar rápido",
+     "Aire comprimido para despegar el polvo",
+     "Aspiración o medios húmedos",
+     "Disolvente para eliminar manchas"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 14."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Para transportar documentación entre centros se aconseja:",
+    "opciones": [
+     "Llevarla suelta para repartir en ruta",
+     "Cajas sin asas por seguridad",
+     "Mochilas grandes para repartir peso, siempre",
+     "Carteras asibles a mano o tipo bandolera"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 15."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Guillotinas de papel: los trabajos deben realizarlos:",
+    "opciones": [
+     "Un solo trabajador",
+     "Dos trabajadores para sujetar papel y cortar",
+     "Cualquier trabajador si conoce el equipo",
+     "Un trabajador y un supervisor a la vez"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-2, pregunta 16."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En guillotinas, la zona de corte debe:",
+    "opciones": [
+     "Permanecer libre de protecciones para ver el corte",
+     "Señalizarse únicamente con color llamativo",
+     "Estar protegida para impedir introducir la mano",
+     "Protegerse solo cuando se use papel grueso"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 17."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Cuando no se use la guillotina, la cuchilla:",
+    "opciones": [
+     "Debe quedar arriba para que no se oxide",
+     "Se deja a media altura para comprobar visibilidad",
+     "Se retira del equipo tras cada uso",
+     "Debe quedar protegida por su defensa o en la posición más baja"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 18."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Encuadernado de documentos: los trabajos se efectúan por:",
+    "opciones": [
+     "Dos personas para acelerar el proceso",
+     "Personal externo por seguridad",
+     "Un operario y un ayudante siempre",
+     "Una sola persona"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 19."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Al cortar el gusanillo con tenazas, se debe:",
+    "opciones": [
+     "Cortar hacia el cuerpo para controlar el esfuerzo",
+     "Cortar sin gafas porque no hay riesgo de proyección",
+     "Evitar que el elemento desprendido se proyecte sobre la cara",
+     "Cortar por encima de la cabeza para mejor ángulo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 20."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las tenazas para gusanillo:",
+    "opciones": [
+     "Pueden usarse también para otros cortes metálicos",
+     "Se recomiendan para abrir embalajes",
+     "Deben compartirse para optimizar recursos",
+     "Se utilizarán únicamente para este tipo de trabajos"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 21."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Cúter: cuando no se use, la hoja:",
+    "opciones": [
+     "Se deja extendida para no atascar el mecanismo",
+     "Se guarda sin protección para no perderla",
+     "Debe estar protegida",
+     "Se rompe la punta para evitar accidentes"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 22."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La forma correcta de realizar un corte con cúter:",
+    "opciones": [
+     "Hacia el cuerpo para mayor precisión",
+     "En diagonal hacia el tronco para estabilizar",
+     "Con giros bruscos para avanzar rápido",
+     "Alejando el utensilio del cuerpo"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 23."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Trituradoras de papel: medida clave:",
+    "opciones": [
+     "Quitar protecciones para evitar atascos",
+     "Mantener la tapa abierta para vigilar el papel",
+     "Respetar protecciones que impidan el acceso a cuchillas",
+     "Usar guantes sueltos para proteger manos"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-2, pregunta 24."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Trituradoras: recomendación de vestimenta:",
+    "opciones": [
+     "Bufandas y cordones largos bien sujetos al cuello",
+     "Corbata suelta para comodidad",
+     "Mangas largas holgadas sin ajustar",
+     "Evitar ropa suelta; especial cuidado con corbatas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-2, pregunta 25."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Si se manipula dentro de la trituradora:",
+    "opciones": [
+     "La máquina estará siempre parada",
+     "Se activa el modo inverso y se limpia con papel",
+     "Se deja en automático para que “acompañe” el atasco",
+     "Se limpia con la máquina encendida a baja velocidad"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-3, pregunta 1."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Autoprotección es:",
+    "opciones": [
+     "Un protocolo exclusivo del servicio de bomberos",
+     "Participación de titulares con servicios de protección civil: prevención e intervención inmediata ante emergencias",
+     "Un sistema de señalización de salidas",
+     "Un conjunto de sanciones por incumplimientos"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-3, pregunta 2."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Plan de Emergencia: su objeto es:",
+    "opciones": [
+     "Establecer sanciones internas y responsables disciplinarios",
+     "Definir compras de equipos de extinción",
+     "Definir acciones para control inicial: qué, quién, cuándo, cómo y dónde",
+     "Determinar únicamente los puntos de reunión del edificio"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 3."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Centro de Control (C.C.) es:",
+    "opciones": [
+     "Lugar donde se guardan EPIs y extintores",
+     "Sala de primeros auxilios",
+     "Punto de reunión de evacuados",
+     "Lugar de enlace de comunicaciones durante la emergencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-3, pregunta 4."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Comité de Emergencia (C.E.) es:",
+    "opciones": [
+     "Miembros del Comité de Autoprotección para relación con medios de comunicación en caso de accidente",
+     "Equipo que evacua el edificio por sectores",
+     "Equipo que apaga conatos con medios del edificio",
+     "Equipo sanitario que atiende lesionados"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-3, pregunta 5."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Consigna es:",
+    "opciones": [
+     "Señal acústica de evacuación",
+     "Mensaje del 112 con instrucciones obligatorias",
+     "Conjunto de órdenes emitidas/publicadas para facilitar integridad de ocupantes y edificios",
+     "Protocolo médico de primeros auxilios"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 6."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Director es:",
+    "opciones": [
+     "Responsable de coordinar equipos en la emergencia en tiempo real",
+     "Responsable de llamar al 112 y avisar a TEDAX",
+     "Responsable de la implantación del Plan de Autoprotección",
+     "Responsable de comprobar extintores semanalmente"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 7."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "E.A.E. es:",
+    "opciones": [
+     "Equipo que ataca el fuego con medios existentes",
+     "Equipo que asegura evacuación total y ordenada de su zona y garantiza que se ha dado la alarma",
+     "Equipo que apoya a servicios exteriores cuando E.P.I. no controla",
+     "Equipo que mantiene comunicaciones con la prensa"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-3, pregunta 8."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "E.P.A. es:",
+    "opciones": [
+     "Equipo que coordina evacuaciones por sectores",
+     "Equipo que actúa cuando el incendio se generaliza",
+     "Equipo que presta atención sanitaria primaria hasta llegada del personal sanitario",
+     "Equipo que decide la clasificación de la emergencia"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 9."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "E.P.I. es:",
+    "opciones": [
+     "Equipo que comunica con medios de comunicación",
+     "Equipo que evacua y comprueba zonas vacías",
+     "Equipo que forma retén tras extinción por bomberos",
+     "Equipo que acude al lugar para controlar la emergencia con medios existentes en el edificio"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-3, pregunta 10."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "E.S.I. actúa cuando:",
+    "opciones": [
+     "Hay un conato ya extinguido y se repone material",
+     "La evacuación ha finalizado y se vuelve al edificio",
+     "La emergencia no ha podido ser controlada por E.P.I.; apoya y, si es necesario, a servicios exteriores",
+     "Se trata de una amenaza telefónica sin confirmar"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 11."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Jefe de Emergencia (J.E.) es:",
+    "opciones": [
+     "Encargado por Dirección de resolver emergencias: envía ayudas internas y recaba externas necesarias",
+     "Responsable de formación en PRL del edificio y documentación de equipos",
+     "Encargado de comunicaciones con medios por parte del comité",
+     "Operador del equipo que detecta el incendio"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-3, pregunta 12."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Jefe de Intervención (J.I.) es:",
+    "opciones": [
+     "Responsable de implantar el Plan de Autoprotección",
+     "Responsable de declarar fin de conato directamente",
+     "Persona con formación PRL que valora la emergencia y dirige y coordina equipos intervinientes",
+     "Persona que decide consignas de prensa en el C.E."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 13."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Punto de Reunión es:",
+    "opciones": [
+     "Zona donde se encuentran extintores y BIEs",
+     "Zona de confinamiento interior del edificio",
+     "Espacio seguro donde se agrupan y esperan ocupantes evacuados",
+     "Zona alrededor del equipo donde hay riesgo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 14."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "“Sector de incendio” es:",
+    "opciones": [
+     "Parte del edificio que siempre se evacua primero",
+     "Zona donde se encuentra el C.C.",
+     "Punto señalizado de evacuación",
+     "Conjunto de espacios capaces de confinar la emergencia durante un tiempo determinado"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-3, pregunta 15."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Factores causantes de emergencia incluyen:",
+    "opciones": [
+     "Fallos humanos y técnicos, pero no externos",
+     "Catástrofes naturales únicamente",
+     "Fallos humanos, fallos técnicos, defectos de diseño/vicios ocultos, catástrofes naturales y origen externo",
+     "Solo defectos de diseño y vicios ocultos"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 16."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Conato de emergencia es:",
+    "opciones": [
+     "Emergencia que precisa ayuda exterior siempre",
+     "Emergencia que obliga a evacuar todo el edificio",
+     "Incidente controlable de forma sencilla y rápida por personal y medios del lugar",
+     "Incidente que afecta a sectores colindantes"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 17."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Emergencia parcial es:",
+    "opciones": [
+     "Incidente que requiere todos los equipos y ayuda exterior",
+     "Incidente de nula intervención técnica",
+     "Incidente que requiere equipos especiales y limita efectos a un sector sin afectar colindantes ni terceras personas",
+     "Incidente que se gestiona solo con comunicación y sin intervención"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 18."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Emergencia general es:",
+    "opciones": [
+     "Incidente con efectos limitados al sector de origen",
+     "Incidente controlable por E.P.I. exclusivamente",
+     "Incidente que no requiere evacuación",
+     "Incidente que precisa todos los equipos y ayuda exterior; comporta evacuación por sectores o general"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-3, pregunta 19."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Según disponibilidad de medios humanos, emergencias se clasifican en:",
+    "opciones": [
+     "Turno 1, 2 y 3",
+     "Diurna, vespertina y nocturna",
+     "Mañana, Tarde y Nocturna/Festiva",
+     "Laborable, sábado y domingo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 20."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Detección automática de incendio: el aviso se canaliza:",
+    "opciones": [
+     "Por megafonía directamente a ocupantes",
+     "A través de central de alarmas al C.C.",
+     "Al Punto de Reunión directamente",
+     "A la prensa a través del C.E."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-3, pregunta 21."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si no hay detección automática y alguien detecta fuego, debe:",
+    "opciones": [
+     "Acudir al Punto de Reunión sin avisar",
+     "Activar ascensores para desalojar rápido",
+     "Comunicarlo lo antes posible a Conserjería o al C.C. por teléfono o personalmente",
+     "Esperar confirmación del J.E. antes de informar"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 22."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Quien recibe la comunicación debe:",
+    "opciones": [
+     "Ordenar evacuación total inmediata siempre",
+     "Abrir puertas y ventanas para ventilar",
+     "Hacer preguntas escuetas y de fácil respuesta para obtener información fiable y valoración inicial",
+     "Activar únicamente señal luminosa intermitente"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 23."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La señal de alarma (orden de evacuación parcial o total) puede transmitirse:",
+    "opciones": [
+     "Solo por teléfono interno",
+     "Solo por el Director del Plan",
+     "Por medios técnicos (sirenas) o por E.A.E. mediante consignas",
+     "Solo por señales acústicas intermitentes"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 24."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Aviso a ayudas exteriores:",
+    "opciones": [
+     "Lo hace cualquier ocupante que vea humo",
+     "Lo hace siempre E.P.I.",
+     "Lo realiza J.I., por orden de J.E.",
+     "Lo realiza el C.E. por protocolo informativo"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-3, pregunta 25."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La evacuación solo se realizará:",
+    "opciones": [
+     "A criterio del primer interviniente.",
+     "Siempre que exista humo, sin excepción.",
+     "Cuando J.E. así lo indique.",
+     "Solo cuando llegue bomberos."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 1."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si no puede evacuarse a algunos ocupantes, deben:",
+    "opciones": [
+     "Usar ascensor para bajar rápido.",
+     "Salir por ventanas al exterior.",
+     "Confinarse, impedir entrada de humo y esperar rescate exterior.",
+     "Quedarse en pasillos para ser visibles."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 2."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En evacuación, se circulará:",
+    "opciones": [
+     "Por el centro de los recorridos para evitar golpes.",
+     "Por los laterales del recorrido indicado.",
+     "En sentido contrario al flujo para recoger objetos.",
+     "Por zonas no señalizadas para evitar aglomeración."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-4, pregunta 3."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si falta alguien en Punto de Reunión:",
+    "opciones": [
+     "Vuelve un voluntario a buscarlo.",
+     "Se espera 10 minutos y se revalida la lista.",
+     "Se comunica a J.I., que informa a ayudas exteriores.",
+     "Se da por supuesto que salió por otra puerta."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 4."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Norma clave en evacuación:",
+    "opciones": [
+     "Abrir todas las ventanas para ventilar el humo.",
+     "Cerrar con llave todas las puertas antes de salir.",
+     "Llevar mochilas siempre para documentación.",
+     "No utilizar ascensores."
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-4, pregunta 5."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Antes de evacuar, se indica:",
+    "opciones": [
+     "Terminar la tarea para dejarlo todo ordenado.",
+     "Parar y desconectar máquinas en uso.",
+     "Guardar objetos personales en taquillas.",
+     "Cerrar con llave despachos y archivar papeles."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-4, pregunta 6."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Sobre mochilas:",
+    "opciones": [
+     "Se recomienda llevarlas para repartir peso.",
+     "Se exige llevarlas con documentación del puesto.",
+     "No llevar mochilas o similares (salvo indicación específica en caso de bomba, según la nota del propio manual).",
+     "Se prohíben solo en conatos, no en generales."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 7."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "E.P.I. deben actuar:",
+    "opciones": [
+     "Siempre por parejas.",
+     "Siempre individualmente para rapidez.",
+     "Únicamente tras llegada de bomberos.",
+     "Solo si la emergencia es general."
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-4, pregunta 8."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "E.S.I.:",
+    "opciones": [
+     "Puede actuar individualmente si está entrenado.",
+     "No debe actuar individualmente; auxilia a E.P.I. y actúa hasta llegada de externos.",
+     "Solo actúa cuando la emergencia ya está extinguida.",
+     "Solo realiza recuento en Punto de Reunión."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-4, pregunta 9."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "E.A.E. al evacuar:",
+    "opciones": [
+     "Se limita a guiar a su grupo y se marcha.",
+     "Solo realiza consignas por megafonía.",
+     "Despeja dependencias, comprueba que están vacías y deja señal visible (hoja en puertas o pomos).",
+     "Se centra en cortar el suministro eléctrico del edificio."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 10."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Tras desalojar, E.A.E.:",
+    "opciones": [
+     "Mantiene todas las salidas abiertas para accesos múltiples.",
+     "Cierra solo la puerta principal del edificio.",
+     "Se dirige al C.C. para relevar al J.I.",
+     "Cierra todas las salidas menos las que dictamine J.E. y permanece en las autorizadas."
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-4, pregunta 11."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En emergencia parcial, el procedimiento indica que J.I. ordena al C.C.:",
+    "opciones": [
+     "Emitir consignas al comité de medios.",
+     "Llamar al 112 y avisar a E.S.I. y E.A.E.",
+     "Declarar fin de emergencia sin intervención.",
+     "Activar el retorno inmediato de ocupantes al edificio."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-4, pregunta 12."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En amenaza de bomba, si se confirma la amenaza:",
+    "opciones": [
+     "Se mantiene al personal en el edificio y se sectoriza.",
+     "Se evacúa el edificio y se avisa a TEDAX.",
+     "Se llama solo a bomberos y no se evacua.",
+     "Se activa exclusivamente el E.P.A."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-4, pregunta 13."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Señales de medios de protección contra incendios:",
+    "opciones": [
+     "Círculo azul con pictograma blanco.",
+     "Triángulo amarillo con pictograma negro.",
+     "Rectangular o cuadrada, pictograma blanco sobre fondo rojo (rojo mínimo 50%).",
+     "Rectangular verde con pictograma blanco."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 14."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Señales de evacuación/salvamento/socorro:",
+    "opciones": [
+     "Rectangular rojo con pictograma blanco.",
+     "Triangular verde con pictograma blanco.",
+     "Círculo verde con pictograma negro.",
+     "Rectangular o cuadrada, pictograma blanco sobre fondo verde (verde mínimo 50%)."
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-4, pregunta 15."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Señal luminosa intermitente indica:",
+    "opciones": [
+     "Mayor grado de peligro o urgencia que la continua.",
+     "Fin de emergencia y retorno.",
+     "Mantenimiento programado del sistema.",
+     "Evacuación sin urgencia."
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-4, pregunta 16."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Señal acústica: requisito funcional:",
+    "opciones": [
+     "Debe ser inferior al ruido ambiental para no molestar.",
+     "Debe ser igual al ruido ambiental para integrarse.",
+     "Debe ser superior al ruido ambiental, audible sin ser excesivamente molesta.",
+     "Debe ser inaudible y acompañarse siempre de luz."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 17."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Sobre señales acústicas:",
+    "opciones": [
+     "Se permite utilizar varias a la vez para reforzar.",
+     "No deben utilizarse dos señales acústicas simultáneamente.",
+     "Se deben usar dos señales para diferenciar conato y parcial.",
+     "Se recomienda simultaneidad si hay público."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-4, pregunta 18."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En señal acústica, tono/intensidad continuos significan:",
+    "opciones": [
+     "Confinamiento inmediato.",
+     "Evacuación.",
+     "Retorno seguro al edificio.",
+     "Amenaza externa confirmada."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 8-4, pregunta 19."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En señal acústica, tono/intensidad variables o intermitentes significan:",
+    "opciones": [
+     "Fin de evacuación.",
+     "Evacuación sin riesgo.",
+     "Evacuación con mayor grado de peligro o urgencia.",
+     "Prueba técnica del sistema."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 20."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Primeros auxilios: definición ajustada al tema:",
+    "opciones": [
+     "Actuación inicial hasta llegada de los servicios sanitarios, evitando el empeoramiento y manteniendo con vida a la víctima.",
+     "Sustitución completa del personal sanitario en el lugar.",
+     "Tratamiento farmacológico avanzado en el edificio.",
+     "Intervención médica especializada inmediata."
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 8-4, pregunta 21."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Maniobra P.A.S.: orden correcto:",
+    "opciones": [
+     "Proteger, Socorrer, Avisar.",
+     "Avisar, Proteger, Socorrer.",
+     "Socorrer, Avisar, Proteger.",
+     "Proteger, Avisar, Socorrer."
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-4, pregunta 22."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el paso «Avisar» al 112, una pauta correcta es:",
+    "opciones": [
+     "Colgar en cuanto se diga la dirección para liberar la línea.",
+     "No aportar detalles para no confundir al operador.",
+     "Finalizar la llamada solo cuando el operador del servicio lo indique.",
+     "Pedir autorización al J.E. antes de llamar."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 23."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En relación con «trabajador expuesto», el RD lo entiende como:",
+    "opciones": [
+     "Todo trabajador que use el equipo, aunque no esté cerca.",
+     "Todo trabajador que esté en el edificio durante la jornada.",
+     "Cualquier trabajador que se encuentre total o parcialmente en una zona peligrosa.",
+     "Todo trabajador que haya recibido formación específica."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 8-4, pregunta 24."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Si un equipo requiere operaciones de mantenimiento con riesgo específico, el criterio del RD implica que:",
+    "opciones": [
+     "Las haga siempre el operador habitual por conocimiento del equipo.",
+     "Se deleguen en quien tenga más fuerza física.",
+     "Se hagan fuera de horario sin necesidad de capacitación.",
+     "Se encomienden a personal especialmente capacitado."
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 8-4, pregunta 25."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El aviso o señal por la que se informa a las personas para que sigan instrucciones específicas ante una situación de emergencia, es:",
+    "opciones": [
+     "Alerta",
+     "Detección",
+     "Alarma",
+     "Auxilio"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 11 II parte, pregunta 1."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una situación de emergencia el trabajador debe:",
+    "opciones": [
+     "Seguir trabajando mientras pueda",
+     "Dirigirse, ya en el exterior, a un punto de reunión",
+     "Quedarse en los lavabos o lugares cerrados",
+     "Confiar en su instinto"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 II parte, pregunta 2."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Aquella situación que se evidencia que el riesgo es inminente:",
+    "opciones": [
+     "Preemergencia",
+     "Conato",
+     "Emergencia parcial",
+     "Emergencia primaria"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 11 II parte, pregunta 3. La clave del test da «Preemergencia»; es una respuesta discutible.",
+    "dudosa": true
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En un plan de autoprotección a que se denomina EPI:",
+    "opciones": [
+     "Son los que organizan en primer lugar la evacuación del edificio a la espera de las instrucciones del jefe de emergencia",
+     "Son los que acuden al lugar donde se haya producido la emergencia para intentar su control y poner en funcionamiento el sistema de alarma",
+     "A y b son correctas",
+     "Son las brigadas contraincendios que actúan cuando la emergencia se considera grave."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 II parte, pregunta 4."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Su misión es asegurar una evacuación total y ordenar su sector y establecimiento y garantizar que se ha dado la alarma:",
+    "opciones": [
+     "EPA",
+     "ESI",
+     "EPI",
+     "EAE"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Tema 11 II parte, pregunta 5."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Asume la dirección y coordinación de los equipos de emergencia en el lugar del accidente:",
+    "opciones": [
+     "Jefe de intervención",
+     "Director del plan de actuación",
+     "Responsable de los servicios públicos de extinción de incendios y salvamento",
+     "Director del plan de autoprotección"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 11 II parte, pregunta 6."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Deben disponerse señales indicativas de dirección de los recorridos, visibles desde todo origen de evacuación desde el que no se perciban directamente las salidas o sus señales indicativas, y en particular, frente a toda salida de un recinto, que accede lateralmente a un pasillo, y que tenga una ocupación mayor de:",
+    "opciones": [
+     "50 personas",
+     "100",
+     "140",
+     "200"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 II parte, pregunta 7."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El lugar físico desde donde el director del plan de actuación en emergencias dirige la resolución de la misma, es:",
+    "opciones": [
+     "El centro de control",
+     "El lugar de la reunión",
+     "El centro directivo",
+     "La zona de refugio"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 11 II parte, pregunta 8."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los pulsadores de alarma se situarán de modo que la distancia máxima a recorrer, desde cualquier punto hasta alcanzar un pulsador, no supere:",
+    "opciones": [
+     "15 metros",
+     "25",
+     "40",
+     "60"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 II parte, pregunta 9."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "A quién corresponde establecer la situación de emergencia en función del nivel de gravedad:",
+    "opciones": [
+     "Al jefe de intervención",
+     "Al director del plan de actuación",
+     "Al responsable de los servicios públicos de extinción de incendios y salvamento",
+     "Al director del plan de autoprotección"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 II parte, pregunta 10."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "De acuerdo con la conducta P.A.S., la actuación en una situación de Primeros Auxilios debe ser por este orden:",
+    "opciones": [
+     "Socorrer, avisar y proteger.",
+     "Avisar, proteger y socorrer.",
+     "Proteger, avisar y socorrer."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 11 I parte, pregunta 1."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El equipo de emergencia en un Plan de Autoprotección es:",
+    "opciones": [
+     "El equipo de personas que acudirán al lugar donde se ha producido la emergencia.",
+     "El conjunto de personas organizadas, formadas y adiestradas que garantizan rapidez y eficacia en las acciones a emprender para el control de las emergencias.",
+     "El equipo de personas que actuarán cuando la emergencia, debido a su gravedad, no ha podido ser controlada."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 I parte, pregunta 2."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Cuando hay que reponer productos para el botiquín de primeros auxilios, el procedimiento se realiza.",
+    "opciones": [
+     "a través de la web del Servicio de contratación y adquisiciones.",
+     "a través de la web del Servicio de prevención de riesgos.",
+     "a través de la web del Servicio central de suministros."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 I parte, pregunta 3."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En caso de conato de emergencia el procedimiento es:",
+    "opciones": [
+     "Una vez identificada por Jefe de Emergencia, indica a Equipo de Primera Intervención que acuda al lugar de emergencia.",
+     "Una vez identificada por Equipo de Primera Intervención se comunica a Jefe de Intervención para que acuda al lugar de emergencia.",
+     "Una vez identificada por Jefe de Emergencia, Jefe de Intervención indica a Equipo de Primera Intervención que acuda al lugar de emergencia."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 11 I parte, pregunta 4."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las señales de medios de protección contra incendios deben ser:",
+    "opciones": [
+     "Duraderas, rectangulares, pictograma blanco sobre fondo rojo.",
+     "Duraderas, rectangulares, pictograma blanco sobre fondo verde.",
+     "Duraderas, rectangulares, pictograma blanco sobre fondo amarillo"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 11 I parte, pregunta 5."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Factores relacionados con el ambiente de las Conserjerías:",
+    "opciones": [
+     "Limpieza, accesibilidad, iluminación.",
+     "Orden, funcionalidad, climatización.",
+     "Mobiliario, limpieza, iluminación."
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 11 I parte, pregunta 6."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Dentro de las actuaciones según la maniobra P.A.S., en el tercer paso, y para reconocer los signos vitales de la víctima, por este orden se procederá a observar:",
+    "opciones": [
+     "Primero si tiene o no consciencia y segundo si respira.",
+     "Primero si respira y segundo si tiene o no consciencia.",
+     "Primero si respira y segundo si tiene pulso."
+    ],
+    "correcta": 0,
+    "explicacion": "Test Tema 11 I parte, pregunta 7."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si se comprueba que el paciente respira y no se aprecia traumatismo, y para evitar las posibles consecuencias de un vómito espontáneo, se debe:",
+    "opciones": [
+     "Inmovilizar al paciente.",
+     "Colocar al paciente en posición lateral de seguridad.",
+     "Colocar al paciente en una posición lateral de seguridad e inmovilizarlo."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 I parte, pregunta 8."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Las emergencias tienen una clasificación según el tipo de riesgo, la gravedad y la disponibilidad de medios humanos. En función de su gravedad, cuando hablamos de un “Incidente que puede ser controlado y dominado de forma sencilla y rápida por el personal y medios de protección del lugar donde se produce”, ¿qué clase de emergencia se habrá producido?:",
+    "opciones": [
+     "Emergencia parcial.",
+     "Conato de emergencia.",
+     "Emergencia general."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Tema 11 I parte, pregunta 9."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los Técnicos Auxiliares de Conserjería forman parte de los equipos previstos en el Plan de Autoprotección de los Centros. Concretamente cuando definimos al “Equipo de personas que acudirán al lugar donde se ha producido la emergencia al objeto de controlarla con los medios existentes en el edificio”, ¿a qué clase de Equipo nos estamos refiriendo?:",
+    "opciones": [
+     "Equipo de Emergencia.",
+     "Equipo de Alarma y Evacuación.",
+     "Equipo de Primera Intervención."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 11 I parte, pregunta 10."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el contexto de los primeros auxilios, cuando se produce una quemadura por efecto de la electricidad, ¿qué tipo de causas de las lesiones pueden existir?:",
+    "opciones": [
+     "Exclusivamente por contacto directo.",
+     "En ningún caso por contacto directo.",
+     "En ocasiones por contacto indirecto."
+    ],
+    "correcta": 2,
+    "explicacion": "Test Tema 11 I parte, pregunta 11."
+   }
+  ],
+  "id": "63-tema8-tema11"
  }
 ];
