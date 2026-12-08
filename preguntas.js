@@ -18638,5 +18638,974 @@ window.LOTES_BASE = [
    }
   ],
   "id": "63-tema8-tema11"
+ },
+ {
+  "titulo": "AvA Oposiciones (Temas 1-10) y test gratuito Subalterno · Academia",
+  "fecha": "2026-12-08",
+  "orden": 243,
+  "origen": "pdf",
+  "preguntas": [
+   {
+    "categoria": "Constitución",
+    "pregunta": "Entre los principios que la Constitución garantiza en su artículo 9.3, no se encuentra el de:",
+    "opciones": [
+     "Legalidad.",
+     "Seguridad jurídica.",
+     "Retroactividad de las disposiciones sancionadoras no favorables.",
+     "Jerarquía normativa."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 1."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "El número de artículos de la Constitución española es de:",
+    "opciones": [
+     "169.",
+     "179.",
+     "159.",
+     "189."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 2."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿En qué parte de la Constitución se enuncian los valores superiores del ordenamiento jurídico y los principios generales constitucionales?:",
+    "opciones": [
+     "Título Preliminar.",
+     "Preámbulo.",
+     "Título I.",
+     "Las respuestas a) y b) son correctas."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 3."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Señale la respuesta incorrecta en relación con la estructura de la Constitución:",
+    "opciones": [
+     "Contiene 169 artículos insertados en diez Títulos.",
+     "Dispone de un Preámbulo sin articulado.",
+     "Incluye cuatro Disposiciones adicionales y una derogatoria.",
+     "El Título I versa sobre los derechos y deberes fundamentales."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 4."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Según lo establecido en el artículo 1 del Título Preliminar de la Constitución, los valores superiores del ordenamiento jurídico del Estado español son:",
+    "opciones": [
+     "Legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, seguridad jurídica, responsabilidad, y la interdicción de la arbitrariedad de los poderes públicos.",
+     "Libertad, justicia, igualdad y pluralismo político.",
+     "Las respuestas a) y b) son correctas.",
+     "Ninguna respuesta es correcta, pues los valores superiores del ordenamiento jurídico no se enuncian en el Título Preliminar de la Constitución."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 5."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El artículo 127 del Real Decreto Legislativo 781/1986, de 18 de abril, por el que se aprueba el texto refundido de las disposiciones legales vigentes en materia de Régimen Local, señala que una vez aprobada la Relación de Puestos de Trabajo se remitirá copia a la Administración del Estado y, en su caso, a la de la Comunidad Autónoma respectiva, dentro del plazo de:",
+    "opciones": [
+     "Quince días.",
+     "Treinta días.",
+     "Diez días.",
+     "Un mes."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 141."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El órgano competente para aprobar la Relación de Puestos de Trabajo en los municipios de gran población, de acuerdo con lo preceptuado en el artículo 127.1) de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, es el/la:",
+    "opciones": [
+     "Alcalde.",
+     "Junta de Gobierno Local.",
+     "Pleno.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 142."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En relación con lo dispuesto en el artículo 101 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, en cuanto a la provisión de puestos de trabajo vacantes en las Entidades locales, señale la respuesta correcta:",
+    "opciones": [
+     "Los puestos de trabajo vacantes que en cada Entidad local deban ser cubiertos por los funcionarios propios y con habilitación de carácter nacional se proveerán en convocatoria pública por los procedimientos de concurso de méritos o de libre designación, de acuerdo con las normas que regulen estos procedimientos en todas las Administraciones públicas.",
+     "Los puestos de trabajo vacantes o no vacantes que en cada Entidad local deban ser cubiertos por los funcionarios sin habilitación de carácter nacional se proveerán en convocatoria pública por los procedimientos de concurso de méritos o de libre designación, de acuerdo con las normas que regulen estos procedimientos en todas las Administraciones públicas.",
+     "Los puestos de trabajo vacantes que en cada Entidad local deban ser cubiertos por los funcionarios sin habilitación de carácter nacional se proveerán en convocatoria pública por los procedimientos de concurso de méritos o de libre designación, de acuerdo con las normas que regulen estos procedimientos en todas las Administraciones públicas.",
+     "Los puestos de trabajo vacantes que en cada Entidad local deban ser cubiertos por los funcionarios sin habilitación de carácter nacional se proveerán en convocatoria pública por los procedimientos de concurso de méritos, concurso-oposición libre, o libre designación, de acuerdo con las normas que regulen estos procedimientos en todas las Administraciones públicas."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 143."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "En las convocatorias de provisión de puestos de trabajo para ser cubiertos por funcionarios sin habilitación de carácter nacional, según lo señalado en el artículo 101 de la Ley 7/1985, de 2 de abril, reguladora de las Bases de Régimen Local, podrán participar:",
+    "opciones": [
+     "Los funcionarios propios de la Entidad local convocante.",
+     "Los funcionarios de la Administración del Estado.",
+     "Los funcionarios de las Comunidades Autónomas.",
+     "Todas las respuestas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 144."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La convocatoria y resolución motivada de los concursos para la provisión de puestos de trabajo de los funcionarios sin habilitación de carácter nacional en los municipios de gran población, conforme a lo dispuesto en el artículo 127.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, es competencia del/de la:",
+    "opciones": [
+     "Administración General del Estado.",
+     "Alcalde.",
+     "Pleno.",
+     "Junta de Gobierno Local."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 145."
+   },
+   {
+    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "pregunta": "El título de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, que se ocupa del personal al servicio de las Entidades locales, es el:",
+    "opciones": [
+     "VII.",
+     "VI.",
+     "V.",
+     "VIII."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 1."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Determina el artículo 3.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, que el personal funcionario de las entidades locales se rige por:",
+    "opciones": [
+     "La legislación estatal que resulte de aplicación.",
+     "La legislación de las comunidades autónomas.",
+     "La legislación estatal, de las comunidades autónomas, y de cada Entidad local.",
+     "Las respuestas a) y b) son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 2."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El artículo 1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, establece que esta norma tiene por objeto:",
+    "opciones": [
+     "Establecer las bases del régimen estatutario de los funcionarios públicos y del personal laboral al servicio de las Administraciones Públicas.",
+     "Determinar las normas aplicables a los funcionarios públicos y al personal laboral al servicio de las Administraciones Públicas.",
+     "Establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación y determinar las normas aplicables al personal laboral al servicio de las Administraciones Públicas.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 3."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "En relación con los fundamentos de actuación recogidos en el artículo 1.3 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale el que no sea correcto:",
+    "opciones": [
+     "Servicio a los ciudadanos y a los intereses generales",
+     "Igualdad, mérito y capacidad en el acceso y en la promoción profesional.",
+     "Sometimiento pleno a la ley y al Derecho.",
+     "Subjetividad, profesionalidad e imparcialidad en el servicio garantizadas con la inamovilidad en la condición de funcionario de carrera."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 4."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "En virtud de lo preceptuado en el artículo 22 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, con el fin de avanzar hacia un reparto equitativo de los tiempos entre mujeres y hombres, las corporaciones locales podrán establecer:",
+    "opciones": [
+     "Planes Municipales de organización del tiempo de la ciudad.",
+     "Ediciones de publicaciones sobre el derecho a la igualdad.",
+     "Cursos de formación mixtos sobre el derecho a la igualdad.",
+     "Períodos de descansos alternativos en la jornada laboral de mujeres y hombres."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 17."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Determina el artículo 23 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, que el sistema educativo incluirá, dentro de sus principios de calidad:",
+    "opciones": [
+     "La eliminación de los obstáculos que dificultan la igualdad efectiva entre mujeres y hombres.",
+     "El fomento de la igualdad plena entre mujeres y hombres.",
+     "La no discriminación positiva de la mujer.",
+     "Las respuestas a) y b) son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 18."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Señala el artículo 24 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, que las Administraciones educativas, en el ámbito de sus respectivas competencias, desarrollarán actuaciones para garantizar un igual derecho a la educación de mujeres y hombres. Entre dichas actuaciones, no figura:",
+    "opciones": [
+     "La atención especial en los currículos y en todas las etapas educativas al principio de igualdad entre mujeres y hombres.",
+     "La eliminación y el rechazo de los comportamientos y contenidos sexistas y estereotipos que supongan discriminación entre mujeres y hombres, con especial consideración a ello en los libros de texto y materiales educativos.",
+     "La promoción de la presencia equilibrada de mujeres y hombres en los órganos de control y de gobierno de los centros docentes.",
+     "El establecimiento de medidas educativas destinadas al reconocimiento y enseñanza del papel de los hombres en la Historia."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 19."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "De conformidad con lo establecido en el artículo 25 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, en el ámbito de la educación superior, las Administraciones Públicas en el ejercicio de sus respetivas competencias, promoverán:",
+    "opciones": [
+     "La exclusión, en los planes de estudio en que proceda, de enseñanzas en materia de igualdad entre mujeres y hombres.",
+     "La creación de postgrados no específicos sobre la igualdad entre mujeres y hombres.",
+     "La realización de estudios e investigaciones no especializadas sobre la igualdad entre mujeres y hombres.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 20."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "De conformidad con lo establecido en el artículo 28.5 de la Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales, en las relaciones de trabajo a través de empresas de trabajo temporal, será responsable de las condiciones de ejecución del trabajo en todo lo relacionado con la protección de la seguridad y la salud de los trabajadores:",
+    "opciones": [
+     "La empresa usuaria.",
+     "La empresa proveedora.",
+     "Tanto la empresa usuaria como la empresa proveedora.",
+     "La empresa usuaria y, subsidiariamente, la empresa proveedora."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 78."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Entre las obligaciones de los trabajadores en materia de prevención de riesgos, previstas en el artículo 29.2 de la Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales, no es correcta:",
+    "opciones": [
+     "Utilizar correctamente los medios y equipos de protección facilitados por el empresario, de acuerdo con las instrucciones recibidas de éste.",
+     "Poner fuera de funcionamiento y no utilizar correctamente los dispositivos de seguridad existentes o que se instalen en los medios relacionados con su actividad o en los lugares de trabajo en los que ésta tenga lugar.",
+     "Informar de inmediato a su superior jerárquico directo, y a los trabajadores designados para realizar actividades de protección y de prevención o, en su caso, al servicio de prevención, acerca de cualquier situación que, a su juicio, entrañe, por motivos razonables, un riesgo para la seguridad y la salud de los trabajadores.",
+     "Contribuir al cumplimiento de las obligaciones establecidas por la autoridad competente con el fin de proteger la seguridad y la salud de los trabajadores en el trabajo."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 79."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según lo dispuesto en el artículo 29.3 de la Ley 31/1995, de 8 de noviembre, de prevención de Riesgos Laborales, el incumplimiento por los trabajadores de las obligaciones en materia de prevención de riesgos previstas en el apartado 2 de este artículo, tendrán la consideración de:",
+    "opciones": [
+     "Incumplimiento laboral a los efectos previstos en el artículo 58.1 del Estatuto de los Trabajadores.",
+     "De falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario de los funcionarios públicos.",
+     "De falta, en su caso, conforme a lo establecido en la correspondiente normativa sobre régimen disciplinario del personal estatutario al servicio de las Administraciones públicas.",
+     "Todas las respuestas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 80."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El artículo de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, que regula los derechos de las personas en sus relaciones con las Administraciones Públicas, es el:",
+    "opciones": [
+     "53.",
+     "14.",
+     "15.",
+     "13."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 1."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas regula los derechos del interesado en el procedimiento administrativo, en su artículo:",
+    "opciones": [
+     "53.",
+     "14.",
+     "15.",
+     "13."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 2."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Entre los derechos enumerados en el artículo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, no figura el de:",
+    "opciones": [
+     "Identificar a las autoridades y al personal al servicio de las Administraciones Públicas bajo cuya responsabilidad se tramiten los procedimientos.",
+     "Utilizar las lenguas oficiales en el territorio de su Comunidad Autónoma, de acuerdo con lo previsto en esta Ley y en el resto del ordenamiento jurídico.",
+     "Acceso a la información pública, archivos y registros, de acuerdo con lo previsto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno y el resto del Ordenamiento Jurídico.",
+     "Ser asistidos en el uso de medios electrónicos en sus relaciones con las Administraciones Públicas."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 3."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "No es un derecho enumerado en el artículo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el de:",
+    "opciones": [
+     "Exigir las responsabilidades de las Administraciones Públicas y autoridades, cuando así corresponda legalmente.",
+     "La obtención y utilización de los medios de identificación y firma electrónica contemplados en esta Ley.",
+     "La protección de datos de carácter personal, y en particular a la seguridad y confidencialidad de los datos que figuren en los ficheros, sistemas y aplicaciones de las Administraciones Públicas.",
+     "Obtener información y orientación acerca de los requisitos jurídicos o técnicos que las disposiciones vigentes impongan a los proyectos, actuaciones o solicitudes que se propongan realizar."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 4."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Señale la respuesta correcta en relación con el proceso de fotocopiado:",
+    "opciones": [
+     "El original impreso o fotográfico que se quiere copiar se ilumina mediante un flash u otra fuente luminosa intensa. La imagen reflejada se enfoca con ayuda de un objetivo en un fotorreceptor sensible a la luz y cargado eléctricamente, que pierde la carga eléctrica en los puntos en que recibe la luz, siendo la distribución de esta carga en el receptor igual que en el original.",
+     "La copia impresa o fotográfica que se quiere copiar se ilumina mediante un flash u otra fuente luminosa intensa. La imagen reflejada se enfoca con ayuda de un objetivo en un fotorreceptor sensible a la luz y cargado eléctricamente, que pierde la carga eléctrica en los puntos en que recibe la luz, siendo la distribución de esta carga en el receptor igual que en el original.",
+     "El original impreso o fotográfico que se quiere copiar se ilumina mediante un flash u otra fuente luminosa intensa. La imagen reflejada se enfoca con ayuda de un objetivo en un fotorreceptor sensible a la luz y cargado eléctricamente, que pierde la carga eléctrica en los puntos en que no recibe la luz, siendo la distribución de esta carga en el receptor igual que en el original.",
+     "El original impreso o fotográfico que se quiere copiar se ilumina mediante un flash u otra fuente luminosa intensa. La imagen reflejada se desenfoca con ayuda de un objetivo en un fotorreceptor sensible a la luz y cargado eléctricamente, que pierde la carga eléctrica en los puntos en que recibe la luz, siendo la distribución de esta carga en el receptor igual que en el original."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 1."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En el proceso del fotocopiado, la mayoría de las máquinas aplican presión y calor a la imagen de tóner sobre papel durante el proceso de fusión, siendo el calor originado por:",
+    "opciones": [
+     "El cartucho del tóner.",
+     "El rodillo fusor.",
+     "El espejo fusor.",
+     "El cartucho fusor."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 2."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las fotocopiadoras a color funcionan con el sistema de impresión de cuatro colores denominado:",
+    "opciones": [
+     "MYKC.",
+     "MCYK.",
+     "CMYK.",
+     "YCMK."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 3."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La reprografía es: (otra versión)",
+    "opciones": [
+     "La tarea de reproducir una o más copias de un documento o imágen.",
+     "El conjunto de técnicas empleadas para la reproducción de documentos e imágenes.",
+     "El conjunto de medios empleados para la reproducción de documentos e imágenes.",
+     "Todas las respuestas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 4."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Qué norma UNE ISO define al palet, palé o paleta como la plataforma horizontal rígida, cuya altura está reducida al mínimo compatible con su manejo mediante carretillas elevadoras, transpaletas o cualquier otro mecanismo elevador adecuado, utilizado como base para agrupar, apilar, almacenar, manipular y transportar mercancías y cargas en general?:",
+    "opciones": [
+     "Norma UNE ISO 445.",
+     "Norma UNE ISO 350.",
+     "Norma UNE ISO 225.",
+     "Norma UNE ISO 550."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 94."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La medida más corriente para la plataforma del palet para todos los productos de gran consumo es de:",
+    "opciones": [
+     "900 mm. x 1300 mm.",
+     "800 mm x 1200 mm.",
+     "700 mm x 1100 mm.",
+     "850 mm x 125 mm."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 95."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La elección de un tipo o tamaño de paleta de entre todos los disponibles, se hará en función de:",
+    "opciones": [
+     "Las dimensiones de la unidad de carga.",
+     "El método de manejo y almacenamiento escogido.",
+     "El sistema de transporte empleado.",
+     "Todas las respuestas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 96."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La norma europea más significativa sobre las paletas es la denominada:",
+    "opciones": [
+     "PaletEurope.",
+     "Europalet.",
+     "Europallet.",
+     "PalEurope."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 97."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Las paletas que permiten la introducción en sus esquinas de los pilares de una armadura metálica, que sirve de soporte a la paleta superior, se denominan:",
+    "opciones": [
+     "Paletas convertibles.",
+     "Paletas esquinadas.",
+     "Paletas de armadura.",
+     "Paletas de soporte."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 98."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los medios que se mueven y trasladan dentro del almacén son los denominados medios:",
+    "opciones": [
+     "Movibles.",
+     "Mecánicos.",
+     "Trasladables.",
+     "No mecánicos."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 99."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Son tipos de medios mecánicos que pueden existir en un almacén:",
+    "opciones": [
+     "Los manuales.",
+     "Los autopropulsados.",
+     "Los no manuales.",
+     "Las respuestas a) y b) son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 100."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Los medios mecánicos que no poseen movimiento autónomo propio y que, por lo tanto, necesitan de la fuerza del hombre para realizarlo, se denominan:",
+    "opciones": [
+     "Medios móviles propulsados.",
+     "Medios móviles autopropulsados.",
+     "Medios móviles manuales.",
+     "Medios móviles no manuales."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 101."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Según su función, los medios mecánicos manuales se pueden clasificar en:",
+    "opciones": [
+     "Equipos de transporte.",
+     "Equipos de elevación y descenso.",
+     "Equipos de suspensión de cargas.",
+     "Todas las respuestas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 102."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Entre los equipos mecánicos de control manual que pueden emplearse como ayuda a la manipulación de distintos tipos de cargas, según lo dispuesto en la Guía para la selección de ayudas a la manipulación de cargas editada por el Instituto Nacional de Seguridad y Salud en el Trabajo y el Centro Nacional de Nuevas Tecnologías, no figuran:",
+    "opciones": [
+     "Las cajas y estanterías fijas.",
+     "Los carros de plataforma elevadora.",
+     "Las transpaletas.",
+     "Los apiladores manuales."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 103."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Entre los equipos mecánicos de control manual que pueden emplearse como ayuda a la manipulación de distintos tipos de cargas, según lo dispuesto en la Guía para la selección de ayudas a la manipulación de cargas editada por el Instituto Nacional de Seguridad y Salud en el Trabajo y el Centro Nacional de Nuevas Tecnologías, no figuran: (otra versión)",
+    "opciones": [
+     "Los volteadores.",
+     "Los sistemas basados en poleas.",
+     "El Torno o cabrestante.",
+     "Las bandas y cintas transportadoras a cremallera."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 104."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Este tipo de caja o estantería rodante , se denomina:",
+    "opciones": [
+     "Plataforma universal.",
+     "Plataforma rodante con varias niveles de carga.",
+     "Carro de paquetería con estantes/cajones.",
+     "Carro rodante con paredes de rejilla."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 105."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El método de extinción de un incendio consistente en el aislamiento de lo que está ardiendo, se denomina:",
+    "opciones": [
+     "Sofocación.",
+     "Enfriamiento.",
+     "Inhibición.",
+     "Eliminación del combustible."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 101."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Señale los medios o las distintas combinaciones entre ellos por los que el fuego pueda propagarse:",
+    "opciones": [
+     "Radiación, convección y conducción.",
+     "Convección y conducción.",
+     "Radiación y conducción.",
+     "Conducción, radiación, convección y fusión."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 102."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La forma de propagación del fuego mediante el desplazamiento de los gases y aires caldeados, se denomina:",
+    "opciones": [
+     "Radiación.",
+     "Convección.",
+     "Conducción.",
+     "Fusión."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 103."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La forma de propagación del fuego mediante el desplazamiento de ondas de calor, partiendo de un fuego, a una materia próxima, se denomina:",
+    "opciones": [
+     "Radiación.",
+     "Convección.",
+     "Conducción.",
+     "Fusión."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 104."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La forma de propagación del fuego mediante el avance del calor a través de una sustancia, se denomina:",
+    "opciones": [
+     "Radiación.",
+     "Convección.",
+     "Conducción.",
+     "Fusión."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 105."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Las instalaciones de protección contra incendios pueden dividirse según su cometido en:",
+    "opciones": [
+     "Detección, alarma, evacuación y extinción.",
+     "Alarma y extinción.",
+     "Protección, alarma y extinción.",
+     "Detección, alarma y extinción."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 106."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Entre los detectores automáticos, como elementos de las instalaciones de detección que reaccionan ante alguna o ante varias de las circunstancias características de un incendio, no figuran:",
+    "opciones": [
+     "Los térmicos.",
+     "Los Iónicos.",
+     "Los ópticos.",
+     "Los covalentes."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 107."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los detectores automáticos que detectan gases y humos, se denominan:",
+    "opciones": [
+     "Térmicos.",
+     "Iónicos.",
+     "Ópticos.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 108."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El sistema de comunicación de alarma como instalación de protección contra incendios, dispondrá de dos fuentes de alimentación, y la distancia a recorrer desde cualquier punto hasta un pulsador no superará los:",
+    "opciones": [
+     "50 metros.",
+     "30 metros.",
+     "25 metros.",
+     "20 metros."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 109."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Entre las instalaciones de extinción de incendios fijas y manuales no figuran:",
+    "opciones": [
+     "Los rociadores de agua.",
+     "La boca de incendio equipada.",
+     "La hidrante.",
+     "La columna seca."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 110."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El vigente Reglamento de instalaciones de protección contra incendios fue aprobado por el:",
+    "opciones": [
+     "Real Decreto 1215/1997, de 18 de julio.",
+     "Real Decreto 513/2017, de 22 de mayo.",
+     "Real Decreto 393/2007, de 23 de marzo.",
+     "Ninguna respuesta es correcta."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 111."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Dispone el punto 1º, del apartado 5, del Anexo VII. Disposiciones mínimas relativas a diversas señalizaciones, del Real decreto 485/1997, de 14 de abril, sobre disposiciones mínimas en materia de señalización de seguridad y salud en el trabajo, que los equipos de protección contra incendios deberán ser de color:",
+    "opciones": [
+     "Verde.",
+     "Amarillo o amarillo anaranjado.",
+     "Rojo o predominantemente rojo.",
+     "Ninguna de las respuestas anteriores es correcta."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 127."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Señala el punto 2º, del apartado 5, del Anexo VII. Disposiciones mínimas relativas a diversas señalizaciones, del Real decreto 485/1997, de 14 de abril, sobre disposiciones mínimas en materia de señalización de seguridad y salud en el trabajo, que el emplazamiento de los equipos de protección contra incendios se señalizará mediante:",
+    "opciones": [
+     "El color rojo.",
+     "Una señal en la forma de panel de las indicadas en el apartado 3.4.º del anexo III (forma rectangular o cuadrada. Pictograma blanco sobre fondo rojo (el rojo deberá cubrir como mínimo el 50 por 100 de la superficie de la señal).",
+     "El color rojo o predominantemente rojo.",
+     "Las respuestas a) y b) son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 128."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Conforme a lo establecido en el apartado 7, del Anexo VII. Disposiciones mínimas relativas a diversas señalizaciones, del Real decreto 485/1997, de 14 de abril, sobre disposiciones mínimas en materia de señalización de seguridad y salud en el trabajo, la señalización dirigida a alertar a los trabajadores o a terceros de la aparición de una situación de peligro y de la consiguiente y urgente necesidad de actuar de una forma determinada o de evacuar la zona de peligro, se realizará, con carácter general, mediante:",
+    "opciones": [
+     "Una señal luminosa o acústica.",
+     "Una señal luminosa, una señal acústica o una comunicación verbal.",
+     "Una señal acústica o comunicación verbal.",
+     "Una señal luminosa o una comunicación verbal."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 129."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En virtud de lo preceptuado en el apartado 8, del Anexo VII. Disposiciones mínimas relativas a diversas señalizaciones, del Real decreto 485/1997, de 14 de abril, sobre disposiciones mínimas en materia de señalización de seguridad y salud en el trabajo, la señalización que tenga por objeto orientar o guiar a los trabajadores durante la realización de maniobras peligrosas que supongan un riesgo para ellos mismos o para terceros se realizará mediante:",
+    "opciones": [
+     "Señales gestuales o comunicaciones verbales.",
+     "Señales luminosas o acústicas.",
+     "Señales acústicas o comunicaciones verbales.",
+     "Señales luminosas o comunicaciones verbales."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 130."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "El número de distritos en los que se organiza territorialmente el Ayuntamiento de Córdoba, para impulsar y desarrollar la participación ciudadana en la gestión de los asuntos municipales y su mejora, es de:",
+    "opciones": [
+     "10.",
+     "8.",
+     "9.",
+     "11."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 1."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "El Alcázar de los Reyes Cristianos se encuentra localizado en:",
+    "opciones": [
+     "El Paseo de la Ribera.",
+     "La Calle Caballerizas Reales.",
+     "La Avenida del Alcázar.",
+     "El Pasaje Santa Teresa Jornet."
+    ],
+    "correcta": 1,
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 2."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "El uso y servicios del Alcázar de los Reyes Cristianos, es el de:",
+    "opciones": [
+     "Visitas culturales.",
+     "Museo.",
+     "Museo y visitas culturales.",
+     "Actividades recreativas."
+    ],
+    "correcta": 2,
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 3."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "Entre las características básicas del Alcázar de los Reyes Cristianos, no figura que:",
+    "opciones": [
+     "Disponga de una estancia denominada el Salón de los Mosaicos.",
+     "Se trate de una fortaleza y palacio.",
+     "Contenga en su interior una gran parte de la evolución arquitectónica de Córdoba",
+     "Disponga de una estancia denominada el Salón de las Flores."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 4."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "El Archivo Municipal se encuentra localizado en:",
+    "opciones": [
+     "El Paseo de la Ribera.",
+     "La Calle Caballerizas Reales.",
+     "La Avenida del Alcázar.",
+     "La Calle Sánchez de Feria."
+    ],
+    "correcta": 3,
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 5."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "El uso y servicios del Archivo Municipal es el de:",
+    "opciones": [
+     "Archivo Central.",
+     "Archivo Periférico.",
+     "Archivo Gestión.",
+     "Archivo de Transición."
+    ],
+    "correcta": 0,
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 6."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Según el artículo 45 de la Constitución, ¿cuál es el deber de todos los ciudadanos respecto al medio ambiente?",
+    "opciones": [
+     "Abstenerse de actividades que puedan contaminar",
+     "Conservarlo, junto al derecho a disfrutarlo",
+     "Contribuir a su preservación mediante impuestos ambientales",
+     "Respetar exclusivamente las normas medioambientales locales"
+    ],
+    "correcta": 1,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 1."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Cuáles son los derechos que pueden suspenderse durante el estado de excepción según el artículo 55.1?",
+    "opciones": [
+     "Arts. 15, 16, 17, 18, 19, 20 y 21 en su totalidad",
+     "Arts. 14 al 29 de forma completa, sin excepciones",
+     "Solo arts. 17 y 18, en todos sus apartados",
+     "Arts. 17 (salvo 17.3), 18.2 y 3, 19, 20.1 a) y d) y 20.5, 21, 28.2 y 37.2"
+    ],
+    "correcta": 3,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 2."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Cuál de las siguientes afirmaciones es correcta respecto al recurso de amparo ante el Tribunal Constitucional?",
+    "opciones": [
+     "Puede interponerlo cualquier ciudadano sin necesidad de invocar un interés legítimo.",
+     "Tutela el art. 14, la Sección 1.ª del Capítulo II y la objeción de conciencia.",
+     "Su interposición corresponde exclusivamente al Defensor del Pueblo.",
+     "Protege todos los derechos del Título I de la Constitución."
+    ],
+    "correcta": 1,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 3."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Conforme al artículo 54 de la Constitución Española, el Defensor del Pueblo es:",
+    "opciones": [
+     "El alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en el Título I.",
+     "Un órgano auxiliar del Gobierno para la defensa de los derechos ciudadanos.",
+     "El alto comisionado del Gobierno designado por el Congreso.",
+     "Un órgano del poder judicial designado por el Tribunal Supremo."
+    ],
+    "correcta": 0,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 4."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Según el artículo 1.2 de la Constitución Española, ¿en quién reside la soberanía nacional?",
+    "opciones": [
+     "En las Cortes Generales, como representantes del pueblo",
+     "En la Corona, que la ejerce a través del Rey",
+     "En el Gobierno, que es el órgano ejecutivo del Estado",
+     "En el pueblo español, del que emanan los poderes del Estado"
+    ],
+    "correcta": 3,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 5."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 3 de la Ley Orgánica 3/2007, el principio de igualdad de trato supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo y, especialmente, las derivadas de:",
+    "opciones": [
+     "La raza, la religión y el origen nacional.",
+     "La edad, discapacidad y orientación sexual.",
+     "La jornada laboral y las condiciones de trabajo.",
+     "La maternidad, la asunción de obligaciones familiares y el estado civil."
+    ],
+    "correcta": 3,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 6."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "De conformidad con la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, ¿qué se entiende por discriminación indirecta por razón de sexo? [Examen 2017] [ Medio] ★ ◑",
+    "opciones": [
+     "La situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro.",
+     "Cualquier comportamiento verbal o físico de naturaleza sexual que tenga el propósito de atentar contra la dignidad de una persona.",
+     "Cualquier comportamiento realizado en función del sexo de una persona con el propósito de atentar contra su dignidad y crear un entorno intimidatorio u ofensivo.",
+     "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+    ],
+    "correcta": 0,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 7."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "De acuerdo con el artículo 8 de la Ley Orgánica 3/2007, la discriminación por embarazo o maternidad constituye: [· Fácil]",
+    "opciones": [
+     "Una discriminación directa por razón de sexo.",
+     "Una infracción laboral leve.",
+     "Una conducta no regulada expresamente en la LOI.",
+     "Una forma de discriminación indirecta por razón de sexo."
+    ],
+    "correcta": 0,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 8."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el art. 14 de la Ley 31/1995, los trabajadores tienen derecho a:",
+    "opciones": [
+     "La revisión anual de su salario",
+     "Una protección eficaz en materia de seguridad y salud en el trabajo",
+     "Elegir libremente sus condiciones de trabajo",
+     "Un seguro privado obligatorio a cargo del Estado"
+    ],
+    "correcta": 1,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 9."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Conforme al art. 15 de la Ley 31/1995, es un principio de la acción preventiva:",
+    "opciones": [
+     "Asegurar los riesgos mediante una póliza como medida principal",
+     "Trasladar el riesgo al trabajador",
+     "Evitar los riesgos y evaluar los que no se puedan evitar",
+     "Priorizar la producción sobre la seguridad"
+    ],
+    "correcta": 2,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 10."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el art. 16 de la Ley 31/1995, la prevención de riesgos laborales deberá integrarse:",
+    "opciones": [
+     "En el servicio de prevención ajeno que contrate la empresa, mediante un contrato anual de asesoramiento técnico",
+     "En el sistema general de gestión sólo de las empresas de más de cincuenta trabajadores",
+     "En el departamento de recursos humanos de la empresa, mediante un manual de seguridad laboral",
+     "En el sistema general de gestión de la empresa, mediante un plan de prevención de riesgos laborales"
+    ],
+    "correcta": 3,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 11."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Qué ley regula los derechos de los interesados en sus relaciones con las Administraciones Públicas (incluidos los recogidos en su Art. 13)?",
+    "opciones": [
+     "Real Decreto 203/2021 de actuación por medios electrónicos",
+     "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público",
+     "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (LPAC)",
+     "Ley Orgánica 3/2018 de Protección de Datos Personales"
+    ],
+    "correcta": 2,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 12."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El artículo 16 de la LPAC regula los registros electrónicos. ¿Qué Administraciones están obligadas a disponer de un registro electrónico general?",
+    "opciones": [
+     "Sólo la Administración General del Estado y sus organismos.",
+     "Sólo las entidades locales de más de veinte mil habitantes.",
+     "Sólo las Comunidades Autónomas y su sector público institucional.",
+     "Cada Administración dispondrá de un Registro Electrónico General."
+    ],
+    "correcta": 3,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 13."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Frente a la comunicación escrita, la comunicación oral se caracteriza por ser:",
+    "opciones": [
+     "Más precisa jurídicamente que la escrita en todo caso",
+     "Equivalente a la escrita a efectos de constancia en el expediente",
+     "Inmediata, bidireccional y efímera, lo que permite comprobar en el acto si el mensaje se ha entendido",
+     "Diferida, unidireccional y permanente"
+    ],
+    "correcta": 2,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 14."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El deber de asistencia en el uso de medios electrónicos a quienes no están obligados a relacionarse electrónicamente está reconocido en:",
+    "opciones": [
+     "El artículo 9 del RD 951/2005",
+     "El artículo 4 del RD 208/1996",
+     "El artículo 12 de la Ley 39/2015",
+     "El artículo 53 de la Ley 40/2015"
+    ],
+    "correcta": 2,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 15."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Cuándo surte efectos una notificación publicada mediante EDICTO en el BOE por ser el interesado desconocido o ilocalizable?",
+    "opciones": [
+     "A los 5 días hábiles de su publicación en el BOE",
+     "A los 20 días hábiles de su publicación en el BOE",
+     "En la fecha de su publicación en el BOE",
+     "Al mes natural de su publicación en el BOE"
+    ],
+    "correcta": 2,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 16."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El artículo 40.2 de la LPAC regula el contenido de las notificaciones. ¿Qué información mínima deben contener?",
+    "opciones": [
+     "Solo el texto íntegro del acto administrativo con la firma electrónica del funcionario responsable",
+     "El acto con la firma del órgano competente, el plazo para recurrirlo y la indicación de la oficina de registro donde presentar el recurso",
+     "Solo el texto íntegro del acto y la indicación de si pone fin o no a la vía administrativa, sin mencionar recursos",
+     "El texto íntegro de la resolución, si pone fin a la vía administrativa, los recursos que procedan, el órgano ante el que presentarlos y el plazo"
+    ],
+    "correcta": 3,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 17."
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El artículo 43 de la LPAC regula la práctica de la notificación mediante medios electrónicos. ¿Cuándo se entiende practicada la notificación?",
+    "opciones": [
+     "Se entiende practicada cuando el interesado confirma su recepción mediante firma electrónica en el plazo de 5 días hábiles desde la puesta a disposición",
+     "En el momento en que la Administración envía la notificación al buzón electrónico del interesado",
+     "Cuando se accede a su contenido; si es obligatoria o elegida por el interesado, se entiende rechazada a los diez días naturales de su puesta a disposición sin acceso",
+     "La notificación se entiende practicada a los 15 días de su envío electrónico, independientemente de si el interesado ha accedido o no"
+    ],
+    "correcta": 2,
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 18."
+   }
+  ],
+  "id": "64-ava-temas-y-subalterno"
  }
 ];
