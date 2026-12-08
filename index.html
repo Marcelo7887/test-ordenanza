@@ -798,8 +798,14 @@
       var peor = porPct[porPct.length - 1], pp = Math.round(m[peor].ok / m[peor].n * 100);
       if (peor !== mejor && pp < 70) com.push(["debil", "Lo que más te ha costado hoy: " + peor + " (" + pp + "% en " + m[peor].n + " preguntas). Mañana empieza por un test corto de este tema."]);
     }
-    if (n > 0 && n < 15) com.push(["info", "Hoy has practicado poco (" + n + " preguntas). Con unas 20-30 al día, repartidas en dos tandas, retienes bastante más."]);
-    else if (n >= 60) com.push(["fuerte", "Mucho trabajo hoy (" + n + " preguntas). Descansa y mañana repasa las falladas con la cabeza fresca."]);
+    // ¿has hecho suficiente? Referencia: práctica espaciada, sesiones de 25-50 min con descansos;
+    // entre 40 y 100 preguntas al día bien repasadas se considera suficiente; por encima, rinde menos.
+    if (n > 0) {
+      if (n < 20) com.push(["info", "¿Suficiente por hoy? Todavía no: llevas " + n + " preguntas y lo recomendable es llegar al menos a unas 40 (unos 45 minutos de práctica)."]);
+      else if (n < 40) com.push(["info", "¿Suficiente por hoy? Casi: llevas " + n + " preguntas. Con " + (40 - n) + " más llegas a las 40 que se recomiendan como mínimo del día."]);
+      else if (n <= 100) com.push(["fuerte", "¿Suficiente por hoy? Sí: con " + n + " preguntas ya has cumplido. Los expertos en aprendizaje recomiendan práctica repartida (sesiones de 25-50 minutos con descansos) y entre 40 y 100 preguntas bien repasadas al día. Lo que más suma ahora es repasar las que has fallado."]);
+      else com.push(["fuerte", "¿Suficiente por hoy? Más que suficiente: " + n + " preguntas. Por encima de unas 100 al día el cansancio hace que se aprenda menos; lo mejor ahora es descansar y repasar las falladas mañana."]);
+    }
     var falladas = banco.filter(function (p) { return (prog[p.clave] || 0) < 0 && !prog["x_" + p.clave]; }).length;
     var tocan = banco.filter(function (p) { return !prog["x_" + p.clave] && toca(p); }).length;
     if (falladas) com.push(["debil", "Tienes " + falladas + (falladas === 1 ? " pregunta fallada" : " preguntas falladas") + " pendientes de dominar. Es lo que más rentabilidad te da: repítelas antes de seguir con preguntas nuevas."]);
