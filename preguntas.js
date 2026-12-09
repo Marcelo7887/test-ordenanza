@@ -14889,6 +14889,7 @@ window.LOTES_BASE = [
     "fijo": true
    }
   ],
+  "academia": "Antonio Carmona Ponce",
   "id": "56-rd208"
  },
  {
@@ -15186,6 +15187,7 @@ window.LOTES_BASE = [
     "explicacion": "Test I de Atención al público (Florencio Madrid Agüera), pregunta 24."
    }
   ],
+  "academia": "FMA",
   "id": "57-fma-atencion-24"
  },
  {
@@ -17186,6 +17188,7 @@ window.LOTES_BASE = [
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 47."
    }
   ],
+  "academia": "Tema Digital",
   "id": "62-muestra-aux-admtvos"
  },
  {
@@ -18655,7 +18658,8 @@ window.LOTES_BASE = [
      "Jerarquía normativa."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 1."
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 1.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Constitución",
@@ -18667,7 +18671,8 @@ window.LOTES_BASE = [
      "189."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 2."
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 2.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Constitución",
@@ -18679,7 +18684,8 @@ window.LOTES_BASE = [
      "Las respuestas a) y b) son correctas."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 3."
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 3.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Constitución",
@@ -18691,7 +18697,8 @@ window.LOTES_BASE = [
      "El Título I versa sobre los derechos y deberes fundamentales."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 4."
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 4.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Constitución",
@@ -18703,7 +18710,8 @@ window.LOTES_BASE = [
      "Ninguna respuesta es correcta, pues los valores superiores del ordenamiento jurídico no se enuncian en el Título Preliminar de la Constitución."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 5."
+    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 5.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Administración Local",
@@ -18715,7 +18723,8 @@ window.LOTES_BASE = [
      "Un mes."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 141."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 141.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Administración Local",
@@ -18727,7 +18736,8 @@ window.LOTES_BASE = [
      "Ninguna respuesta es correcta."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 142."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 142.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Administración Local",
@@ -18739,7 +18749,8 @@ window.LOTES_BASE = [
      "Los puestos de trabajo vacantes que en cada Entidad local deban ser cubiertos por los funcionarios sin habilitación de carácter nacional se proveerán en convocatoria pública por los procedimientos de concurso de méritos, concurso-oposición libre, o libre designación, de acuerdo con las normas que regulen estos procedimientos en todas las Administraciones públicas."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 143."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 143.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Administración Local",
@@ -18751,7 +18762,8 @@ window.LOTES_BASE = [
      "Todas las respuestas son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 144."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 144.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Administración Local",
@@ -18763,7 +18775,8 @@ window.LOTES_BASE = [
      "Junta de Gobierno Local."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 145."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 145.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -18775,7 +18788,8 @@ window.LOTES_BASE = [
      "VIII."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 1."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 1.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -18787,7 +18801,8 @@ window.LOTES_BASE = [
      "Las respuestas a) y b) son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 2."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 2.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -18799,7 +18814,8 @@ window.LOTES_BASE = [
      "Ninguna respuesta es correcta."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 3."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 3.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -18811,7 +18827,8 @@ window.LOTES_BASE = [
      "Subjetividad, profesionalidad e imparcialidad en el servicio garantizadas con la inamovilidad en la condición de funcionario de carrera."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 4."
+    "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 4.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18823,7 +18840,8 @@ window.LOTES_BASE = [
      "Períodos de descansos alternativos en la jornada laboral de mujeres y hombres."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 17."
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 17.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18835,7 +18853,8 @@ window.LOTES_BASE = [
      "Las respuestas a) y b) son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 18."
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 18.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18847,7 +18866,8 @@ window.LOTES_BASE = [
      "El establecimiento de medidas educativas destinadas al reconocimiento y enseñanza del papel de los hombres en la Historia."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 19."
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 19.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18859,7 +18879,8 @@ window.LOTES_BASE = [
      "Ninguna respuesta es correcta."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 20."
+    "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 20.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -18871,7 +18892,8 @@ window.LOTES_BASE = [
      "La empresa usuaria y, subsidiariamente, la empresa proveedora."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 78."
+    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 78.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -18883,7 +18905,8 @@ window.LOTES_BASE = [
      "Contribuir al cumplimiento de las obligaciones establecidas por la autoridad competente con el fin de proteger la seguridad y la salud de los trabajadores en el trabajo."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 79."
+    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 79.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -18895,7 +18918,8 @@ window.LOTES_BASE = [
      "Todas las respuestas son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 80."
+    "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 80.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -18907,7 +18931,8 @@ window.LOTES_BASE = [
      "13."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 1."
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 1.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -18919,7 +18944,8 @@ window.LOTES_BASE = [
      "13."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 2."
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 2.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -18931,7 +18957,8 @@ window.LOTES_BASE = [
      "Ser asistidos en el uso de medios electrónicos en sus relaciones con las Administraciones Públicas."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 3."
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 3.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -18943,7 +18970,8 @@ window.LOTES_BASE = [
      "Obtener información y orientación acerca de los requisitos jurídicos o técnicos que las disposiciones vigentes impongan a los proyectos, actuaciones o solicitudes que se propongan realizar."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 4."
+    "explicacion": "AvA Oposiciones, Test Tema 5, pregunta 4.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Máquinas y material de oficina",
@@ -18955,7 +18983,8 @@ window.LOTES_BASE = [
      "El original impreso o fotográfico que se quiere copiar se ilumina mediante un flash u otra fuente luminosa intensa. La imagen reflejada se desenfoca con ayuda de un objetivo en un fotorreceptor sensible a la luz y cargado eléctricamente, que pierde la carga eléctrica en los puntos en que recibe la luz, siendo la distribución de esta carga en el receptor igual que en el original."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 1."
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 1.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Máquinas y material de oficina",
@@ -18967,7 +18996,8 @@ window.LOTES_BASE = [
      "El cartucho fusor."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 2."
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 2.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Máquinas y material de oficina",
@@ -18979,7 +19009,8 @@ window.LOTES_BASE = [
      "YCMK."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 3."
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 3.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Máquinas y material de oficina",
@@ -18991,7 +19022,8 @@ window.LOTES_BASE = [
      "Todas las respuestas son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 4."
+    "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 4.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19003,7 +19035,8 @@ window.LOTES_BASE = [
      "Norma UNE ISO 550."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 94."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 94.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19015,7 +19048,8 @@ window.LOTES_BASE = [
      "850 mm x 125 mm."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 95."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 95.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19027,7 +19061,8 @@ window.LOTES_BASE = [
      "Todas las respuestas son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 96."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 96.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19039,7 +19074,8 @@ window.LOTES_BASE = [
      "PalEurope."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 97."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 97.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19051,7 +19087,8 @@ window.LOTES_BASE = [
      "Paletas de soporte."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 98."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 98.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19063,7 +19100,8 @@ window.LOTES_BASE = [
      "No mecánicos."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 99."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 99.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19075,7 +19113,8 @@ window.LOTES_BASE = [
      "Las respuestas a) y b) son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 100."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 100.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19087,7 +19126,8 @@ window.LOTES_BASE = [
      "Medios móviles no manuales."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 101."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 101.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19099,7 +19139,8 @@ window.LOTES_BASE = [
      "Todas las respuestas son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 102."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 102.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19111,7 +19152,8 @@ window.LOTES_BASE = [
      "Los apiladores manuales."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 103."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 103.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19123,7 +19165,8 @@ window.LOTES_BASE = [
      "Las bandas y cintas transportadoras a cremallera."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 104."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 104.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19135,7 +19178,8 @@ window.LOTES_BASE = [
      "Carro rodante con paredes de rejilla."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 105."
+    "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 105.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19147,7 +19191,8 @@ window.LOTES_BASE = [
      "Eliminación del combustible."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 101."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 101.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19159,7 +19204,8 @@ window.LOTES_BASE = [
      "Conducción, radiación, convección y fusión."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 102."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 102.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19171,7 +19217,8 @@ window.LOTES_BASE = [
      "Fusión."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 103."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 103.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19183,7 +19230,8 @@ window.LOTES_BASE = [
      "Fusión."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 104."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 104.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19195,7 +19243,8 @@ window.LOTES_BASE = [
      "Fusión."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 105."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 1), pregunta 105.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19207,7 +19256,8 @@ window.LOTES_BASE = [
      "Detección, alarma y extinción."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 106."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 106.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19219,7 +19269,8 @@ window.LOTES_BASE = [
      "Los covalentes."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 107."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 107.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19231,7 +19282,8 @@ window.LOTES_BASE = [
      "Ninguna respuesta es correcta."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 108."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 108.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19243,7 +19295,8 @@ window.LOTES_BASE = [
      "20 metros."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 109."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 109.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19255,7 +19308,8 @@ window.LOTES_BASE = [
      "La columna seca."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 110."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 110.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19267,7 +19321,8 @@ window.LOTES_BASE = [
      "Ninguna respuesta es correcta."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 111."
+    "explicacion": "AvA Oposiciones, Test Tema 8 (parte 2), pregunta 111.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Seguridad en el trabajo y señalización",
@@ -19279,7 +19334,8 @@ window.LOTES_BASE = [
      "Ninguna de las respuestas anteriores es correcta."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 127."
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 127.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Seguridad en el trabajo y señalización",
@@ -19291,7 +19347,8 @@ window.LOTES_BASE = [
      "Las respuestas a) y b) son correctas."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 128."
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 128.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Seguridad en el trabajo y señalización",
@@ -19303,7 +19360,8 @@ window.LOTES_BASE = [
      "Una señal luminosa o una comunicación verbal."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 129."
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 129.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Seguridad en el trabajo y señalización",
@@ -19315,7 +19373,8 @@ window.LOTES_BASE = [
      "Señales luminosas o comunicaciones verbales."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 130."
+    "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 130.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Edificios",
@@ -19327,7 +19386,8 @@ window.LOTES_BASE = [
      "11."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 1."
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 1.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Edificios",
@@ -19339,7 +19399,8 @@ window.LOTES_BASE = [
      "El Pasaje Santa Teresa Jornet."
     ],
     "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 2."
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 2.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Edificios",
@@ -19351,7 +19412,8 @@ window.LOTES_BASE = [
      "Actividades recreativas."
     ],
     "correcta": 2,
-    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 3."
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 3.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Edificios",
@@ -19363,7 +19425,8 @@ window.LOTES_BASE = [
      "Disponga de una estancia denominada el Salón de las Flores."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 4."
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 4.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Edificios",
@@ -19375,7 +19438,8 @@ window.LOTES_BASE = [
      "La Calle Sánchez de Feria."
     ],
     "correcta": 3,
-    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 5."
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 5.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Edificios",
@@ -19387,7 +19451,8 @@ window.LOTES_BASE = [
      "Archivo de Transición."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 6."
+    "explicacion": "AvA Oposiciones, Test Tema 10, pregunta 6.",
+    "academia": "AvA Oposiciones"
    },
    {
     "categoria": "Constitución",
@@ -19399,7 +19464,8 @@ window.LOTES_BASE = [
      "Respetar exclusivamente las normas medioambientales locales"
     ],
     "correcta": 1,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 1."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 1.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Constitución",
@@ -19411,7 +19477,8 @@ window.LOTES_BASE = [
      "Arts. 17 (salvo 17.3), 18.2 y 3, 19, 20.1 a) y d) y 20.5, 21, 28.2 y 37.2"
     ],
     "correcta": 3,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 2."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 2.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Constitución",
@@ -19423,7 +19490,8 @@ window.LOTES_BASE = [
      "Protege todos los derechos del Título I de la Constitución."
     ],
     "correcta": 1,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 3."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 3.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Constitución",
@@ -19435,7 +19503,8 @@ window.LOTES_BASE = [
      "Un órgano del poder judicial designado por el Tribunal Supremo."
     ],
     "correcta": 0,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 4."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 4.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Constitución",
@@ -19447,7 +19516,8 @@ window.LOTES_BASE = [
      "En el pueblo español, del que emanan los poderes del Estado"
     ],
     "correcta": 3,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 5."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 5.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19459,7 +19529,8 @@ window.LOTES_BASE = [
      "La maternidad, la asunción de obligaciones familiares y el estado civil."
     ],
     "correcta": 3,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 6."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 6.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19471,7 +19542,8 @@ window.LOTES_BASE = [
      "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
     ],
     "correcta": 0,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 7."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 7.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19483,7 +19555,8 @@ window.LOTES_BASE = [
      "Una forma de discriminación indirecta por razón de sexo."
     ],
     "correcta": 0,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 8."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 8.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19495,7 +19568,8 @@ window.LOTES_BASE = [
      "Un seguro privado obligatorio a cargo del Estado"
     ],
     "correcta": 1,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 9."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 9.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19507,7 +19581,8 @@ window.LOTES_BASE = [
      "Priorizar la producción sobre la seguridad"
     ],
     "correcta": 2,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 10."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 10.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19519,7 +19594,8 @@ window.LOTES_BASE = [
      "En el sistema general de gestión de la empresa, mediante un plan de prevención de riesgos laborales"
     ],
     "correcta": 3,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 11."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 11.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -19531,7 +19607,8 @@ window.LOTES_BASE = [
      "Ley Orgánica 3/2018 de Protección de Datos Personales"
     ],
     "correcta": 2,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 12."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 12.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -19543,7 +19620,8 @@ window.LOTES_BASE = [
      "Cada Administración dispondrá de un Registro Electrónico General."
     ],
     "correcta": 3,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 13."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 13.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -19555,7 +19633,8 @@ window.LOTES_BASE = [
      "Diferida, unidireccional y permanente"
     ],
     "correcta": 2,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 14."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 14.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -19567,7 +19646,8 @@ window.LOTES_BASE = [
      "El artículo 53 de la Ley 40/2015"
     ],
     "correcta": 2,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 15."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 15.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19579,7 +19659,8 @@ window.LOTES_BASE = [
      "Al mes natural de su publicación en el BOE"
     ],
     "correcta": 2,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 16."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 16.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19591,7 +19672,8 @@ window.LOTES_BASE = [
      "El texto íntegro de la resolución, si pone fin a la vía administrativa, los recursos que procedan, el órgano ante el que presentarlos y el plazo"
     ],
     "correcta": 3,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 17."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 17.",
+    "academia": "temarioapp.com"
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19603,9 +19685,500 @@ window.LOTES_BASE = [
      "La notificación se entiende practicada a los 15 días de su envío electrónico, independientemente de si el interesado ha accedido o no"
     ],
     "correcta": 2,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 18."
+    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 18.",
+    "academia": "temarioapp.com"
    }
   ],
   "id": "64-ava-temas-y-subalterno"
+ },
+ {
+  "titulo": "Test 45 Portero/a Ayto. de Córdoba 2013 · Tema Digital",
+  "fecha": "2026-12-09",
+  "orden": 244,
+  "origen": "pdf",
+  "academia": "Tema Digital",
+  "preguntas": [
+   {
+    "categoria": "Constitución",
+    "pregunta": "El Título VIII de la Constitución se denomina:",
+    "opciones": [
+     "Del poder judicial",
+     "Economía y Hacienda",
+     "De la organización territorial del Estado",
+     "De las relaciones entre el Gobierno y las Cortes Generales"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 1."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Ninguna confesión tendrá carácter:",
+    "opciones": [
+     "Estatal",
+     "Religioso",
+     "Confesional",
+     "Obligatorio"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 2."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Los españoles tienen derecho:",
+    "opciones": [
+     "A elegir libremente su residencia",
+     "A elegir libremente su residencia y a circular por el territorio nacional",
+     "A circular por territorio extranjero",
+     "A elegir libremente su residencia y a circular por el territorio nacional y extranjero"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 3."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Qué derecho no comprende la libertad sindical?:",
+    "opciones": [
+     "El de fundar sindicatos",
+     "El de afiliarse al sindicato de su elección",
+     "El derecho de los sindicatos a formar confederaciones y a fundar organizaciones sindicales internacionales",
+     "Comprende todos los derechos anteriores"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 4."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Se reconoce la libertad de empresa en el marco de:",
+    "opciones": [
+     "La economía de mercado",
+     "La economía capitalista",
+     "La economía occidental",
+     "La productividad nacional"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 5."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Cómo se organiza territorialmente el Estado?:",
+    "opciones": [
+     "En municipios y en provincias",
+     "En municipios, en partidos judiciales y en provincias",
+     "En municipios y en Comunidades Autónomas",
+     "En municipios, en provincias y en las Comunidades Autónomas que se constituyan"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 6."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "Las Comunidades Autónomas podrán asumir competencias sobre:",
+    "opciones": [
+     "Bases del régimen minero y energético",
+     "Régimen de producción, comercio, tenencia y uso de armas y explosivos",
+     "Las alteraciones de los términos municipales comprendidos en su territorio",
+     "Normas básicas del régimen de prensa, radio y televisión"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 7."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "¿Tienen las Comunidades Autónomas alguna competencia sobre museos, bibliotecas y archivos?:",
+    "opciones": [
+     "No, es una competencia estatal",
+     "Sí, es una competencia compartida con el Estado",
+     "Sí, tienen competencias de gestión",
+     "No, salvo que sean asumidas por los respectivos Estatutos"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 9."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "No forma parte de la organización institucional autonómica:",
+    "opciones": [
+     "El Consejo de Gobierno",
+     "La Asamblea Legislativa",
+     "El Presidente de la Comunidad Autónoma",
+     "La Asamblea deliberante"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 10."
+   },
+   {
+    "categoria": "Constitución",
+    "pregunta": "La Asamblea Legislativa de las Comunidades Autónomas es elegida:",
+    "opciones": [
+     "Mediante sufragio restringido",
+     "Mediante sufragio universal",
+     "Mediante sufragio censitario",
+     "Mediante referéndum"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 11."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "¿Tiene personalidad jurídica el Municipio?:",
+    "opciones": [
+     "No, la tiene la Provincia",
+     "Sí, y plena capacidad para el cumplimiento de sus fines",
+     "Sí, pero no plena capacidad para el cumplimiento de sus fines",
+     "Sí, siempre que se la otorgue la Provincia"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 12."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "La alteración del nombre y capitalidad de los Municipios podrá llevarse a efecto:",
+    "opciones": [
+     "Por el Consejo de Gobierno de la Comunidad Autónoma",
+     "Previo acuerdo del Ayuntamiento",
+     "Previo informe de la Diputación Provincial respectiva",
+     "Cumplidos todos los trámites anteriores"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 13."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Municipio no ejercerá competencias sobre",
+    "opciones": [
+     "Prestación de los servicios sociales y de promoción y reinserción social",
+     "Cementerios y servicios funerarios",
+     "Actividades o instalaciones culturales y deportivas",
+     "Transporte público y discrecional de viajeros"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 14."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "El Gobierno y la administración municipal corresponden:",
+    "opciones": [
+     "Al Alcalde",
+     "Al Ayuntamiento, en todo caso",
+     "Al Ayuntamiento, salvo en aquellos municiriosenpdf.es pios que legalmente funcionen en régimen de Concejo Abierto",
+     "Al Alcalde y a los Concejales"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 15."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Existe en todos los municipios.",
+    "opciones": [
+     "La Comisión Especial de Cuentas",
+     "La Comisión Municipal de Cuentas",
+     "La Comisión General de Contabilidad",
+     "La Comisión Especial de Cuentas y Tesorería"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 16."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Quien resulte proclamado Alcalde tomará posesión:",
+    "opciones": [
+     "Ante los Concejales que lo votaron",
+     "Ante el Pleno de la Corporación",
+     "Ante la asamblea de vecinos",
+     "Ante el Presidente de la Diputación"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 17."
+   },
+   {
+    "categoria": "Administración Local",
+    "pregunta": "Los Tenientes de Alcalde serán libremente nombrados y cesados por el Alcalde:",
+    "opciones": [
+     "De entre los vecinos del municipio",
+     "De entre los miembros de la Comisión de Gobierno, en todo caso",
+     "De entre los Concejales, en todo caso",
+     "De entre los miembros de la Comisión de Gobierno y, donde ésta no exista, de entre los Concejales"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 18."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El EBEP no refleja el siguiente fundamento de actuación:",
+    "opciones": [
+     "Sometimiento pleno a la ley y al Derecho",
+     "Funcionarización de toda la Función Pública",
+     "Igualdad de trato entre mujeres y hombres",
+     "Eficacia en la planificación y gestión de los recursos humanos"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 19."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "En el EBEP la inamovilidad en la condición de funcionario de carrera garantiza:",
+    "opciones": [
+     "La objetividad en el servicio",
+     "La objetividad e imparcialidad en el servicio",
+     "La objetividad, profesionalidad e imparcialidad en el servicio",
+     "La objetividad, profesionalidad, especialiA DIGITAL Página 8 www.temar dad e imparcialidad en el servicio"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 20."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El EBEP se aplica al personal funcionario y en lo que proceda al personal laboral al servicio de las siguientes Administraciones Públicas:",
+    "opciones": [
+     "Las Universidades Públicas",
+     "La Administración General del Estado",
+     "Las Administraciones de las Entidades Locales",
+     "Todas las contestaciones anteriores son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 21."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Son funcionarios interinos los que son nombrados como tales por razones:",
+    "opciones": [
+     "De necesidad",
+     "De necesidad y urgencia",
+     "Expresamente justificadas de necesidad y urgencia",
+     "Expresamente motivadas por necesidad y urgencia"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 23."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Es personal laboral el que presta servicios en las AA.PP.:",
+    "opciones": [
+     "En virtud de nombramiento",
+     "En virtud de contrato de trabajo",
+     "En virtud de contrato de trabajo formalizado por escrito",
+     "En virtud de contrato de trabajo formalizado verbalmente o por escrito"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 24."
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El personal directivo no estará sujeto a evaluación con arreglo a los criterios de:",
+    "opciones": [
+     "Eficacia riosenpdf.es",
+     "Economía",
+     "Eficiencia",
+     "Responsabilidad por su gestión"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 25."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las cuestiones relacionadas con la prevención de riesgos en el trabajo, los trabajadores tienen derecho:",
+    "opciones": [
+     "A ser consultados individualmente y por escrito",
+     "A colaborar con la empresa ocasionalmente",
+     "A participar en la empresa",
+     "Ninguna de las contestaciones anteriores es correcta"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 26."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El empresario deberá consultar a los trabajadores la adopción de las decisiones relativas a seguridad y salud laboral que se especifican en la LPRL:",
+    "opciones": [
+     "Cuando lo estime conveniente",
+     "Con la debida antelación",
+     "Al menos tres meses antes de ponerlas en práctica",
+     "Cuando así se convenga con los sindicatos y representantes de los trabajadores"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 27."
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Como norma general, el Comité de Seguridad y Salud se reunirá:",
+    "opciones": [
+     "Mensualmente",
+     "Cada dos meses",
+     "Trimestralmente",
+     "Semestralmente"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 28."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El Manual para situaciones de emergencia en edificios municipales del Ayuntamiento de Córdoba fue aprobado:",
+    "opciones": [
+     "En 2002",
+     "En 2003 A DIGITAL Página 9 www.temar",
+     "En 2004",
+     "En 2005"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 30."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El Manual para situaciones de emergencia en edificios municipales del Ayuntamiento de Córdoba no incluye como medida preventiva:",
+    "opciones": [
+     "Si Vd. presencia el inicio de un incendio, grite ¡FUEGO! para que acelerar las labores de extinción",
+     "Mantenga libres los accesos y cercanías de los extintores y bocas de incendios",
+     "No deje en los pasillos ningún objeto que dificulte el normal tránsito",
+     "Respete la visibilidad de los extintores, de las bocas de incendios y de las salidas de emergencia"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 31."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Entre las instrucciones para una evacuación de emergencia no figura:",
+    "opciones": [
+     "Todos los movimientos se realizarán con celeridad pero sin atropellamientos, carreras o empujones",
+     "En ningún caso ninguna persona podrá volver atrás para buscar objetos personales, salvo a familiares o compañeros",
+     "Aquellas personas a las que el Agente de evacuación les hubiera encomendado alguna función concreta las llevará a cabo y colaborará en el mantenimiento del orden del grupo",
+     "No se recogerán los objetos personales pesados, con el fin de evitar obstáculos y demoras"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 32."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En caso de amenaza de bomba en un edificio municipal del Ayuntamiento de Córdoba, ¿quién será el encargado de poner en marcha el dispositivo de evacuación del edificio afectado?:",
+    "opciones": [
+     "El cargo político o administrativo de mayor rango que se encuentre en el edificio",
+     "El Jefe de Emergencia",
+     "Quien reciba la comunicación de amenaza",
+     "El Presidente del Comité de Seguridad y Salud"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 33."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Según el Reglamento de Personal Subalterno de Colegios Públicos del Ayuntamiento de Córdoba, el personal destinado a los centros de Preescolar y E.G.B. se clasifica a los meros efectos de delimitación de sus funciones en:",
+    "opciones": [
+     "Porteros fijos y discontinuos",
+     "Porteros en disfrute de vivienda y sin disfrute de vivienda",
+     "Porteros diurnos y nocturnos",
+     "Porteros con y sin dedicación exclusiva"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 35."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "Según el Reglamento de Personal Subalterno de Colegios Públicos del Ayuntamiento de Córdoba, son obligaciones específicas del personal de portería dentro del horario de trabajo establecido:",
+    "opciones": [
+     "Traslado del material y mobiliario que fuese necesario dentro de las dependencias y siempre que éste suponga una sobrecarga de peso",
+     "Manejo de máquinas fotocopiadoras y análogas, en todo caso",
+     "Apertura y cierre del Centro, diez minutos antes del comienzo de la Jornada Escolar y diez minutos después de finalización de la misma",
+     "Ninguna de las contestaciones anteriores es correcta"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 36."
+   },
+   {
+    "categoria": "Ordenanza / Portero",
+    "pregunta": "El Personal Subalterno de Colegios Públicos del Ayuntamiento de Córdoba estará sometido a cuantos cambios y traslados se estimen oportunos por parte del Excmo. Ayuntamiento:",
+    "opciones": [
+     "En todo caso y sin ningún tipo de limitación",
+     "Siempre que los mismos no supongan un cambio ilegal de su categoría profesional",
+     "Aunque los mismos supongan un cambio A DIGITAL Página 10 www.temar inferior o superior de su categoría profesional",
+     "Ninguna de las contestaciones anteriores es correcta"
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 37."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En sus relaciones con las AA.PP., los ciudadanos tienen derecho:",
+    "opciones": [
+     "A obtener copia sellada de los documentos que presenten, salvo cuando los originales deban obrar en el procedimiento",
+     "A la devolución de los originales que presenten, en todo caso",
+     "A obtener copia sellada de los documentos que presenten, aportándola junto con los originales",
+     "Ninguna de las contestaciones anteriores es correcta"
+    ],
+    "correcta": 2,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 38."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En los términos previstos en la Constitución y en las Leyes, los ciudadanos tienen derecho al acceso a:",
+    "opciones": [
+     "Los registros de las AA.PP.",
+     "Los registros y archivos de las AA.PP.",
+     "Los registros, archivos y fondos documentales de las AA.PP.",
+     "Los fondos documentales de las AA.PP."
+    ],
+    "correcta": 1,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 39."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Los ciudadanos tienen derecho a ser tratados con respeto y deferencia por:",
+    "opciones": [
+     "Las autoridades",
+     "Los funcionarios",
+     "Las autoridades y el personal",
+     "Las autoridades y funcionarios"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 40."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano no comprende la función:",
+    "opciones": [
+     "De orientación e información",
+     "De recepción y acogida a los ciudadanos",
+     "De recepción de las iniciativas o sugerencias formuladas por los ciudadanos",
+     "Comprende todas las funciones anteriores"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 41."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Se considera discriminación indirecta por razón de sexo la situación en que:",
+    "opciones": [
+     "Una disposición aparentemente neutra pone a personas de un sexo en una desventaja evidente",
+     "Una disposición o práctica aparentemente neutros pone a personas de un sexo en desventaja evidente",
+     "Una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja evidente",
+     "Una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
+    ],
+    "correcta": 3,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 43."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La situación que garantice la presencia de mujeres y hombres de forma que, en el conjunto de personas a que se refiera, cada sexo ni supere el sesenta por ciento ni sea menos del cuarenta por ciento es:",
+    "opciones": [
+     "Representación equilibrada",
+     "Representación proporcional",
+     "Representación justa",
+     "Participación igualitaria"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 44."
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La violencia que incluye toda conducta, verbal o no verbal, que produzca en la mujer desvalorización o sufrimiento, a través de amenazas, humillaciones o vejaciones, etc., es:",
+    "opciones": [
+     "Violencia psicológica",
+     "Violencia física",
+     "Violencia genérica",
+     "Violencia social"
+    ],
+    "correcta": 0,
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 45."
+   }
+  ],
+  "id": "65-porteros-tema-digital-45"
  }
 ];

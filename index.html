@@ -517,7 +517,8 @@
           fijo: p.fijo === true,
           clave: hashTxt(norm(p.pregunta)),
           dudosa: p.dudosa === true,
-          fuente: d.x.origen === "pdf" ? "Academia" : d.x.origen === "importado" ? "Importada" : "Claude"
+          fuente: d.x.origen === "pdf" ? "Academia" : d.x.origen === "importado" ? "Importada" : "Claude",
+          academia: p.academia || d.x.academia || (d.x.origen === "pdf" ? "Test aportado" : "")
         });
       });
     });
@@ -1327,7 +1328,7 @@
     test = lista.map(function (p) {
       var ops = p.opciones.map(function (t, i) { return { texto: t, ok: i === p.correcta }; });
       if (mezclar && !p.fijo) ops = barajar(ops);
-      return { pregunta: p.pregunta, explicacion: p.explicacion, categoria: p.categoria, auto: !!p.auto, fijo: !!p.fijo, clave: p.clave, dudosa: !!p.dudosa, fuente: p.fuente || "Claude", opciones: ops };
+      return { pregunta: p.pregunta, explicacion: p.explicacion, categoria: p.categoria, auto: !!p.auto, fijo: !!p.fijo, clave: p.clave, dudosa: !!p.dudosa, fuente: p.fuente || "Claude", academia: p.academia || "", opciones: ops };
     });
     idx = 0; aciertos = 0; falladas = []; porTema = {};
     esSimulacro = simulacro;
@@ -1394,7 +1395,7 @@
     chip.textContent = p.categoria;
     var fu = document.createElement("span");
     fu.className = "fuente-tag fuente-" + (p.fuente || "Claude").toLowerCase();
-    fu.textContent = p.fuente || "Claude";
+    fu.textContent = p.academia || p.fuente || "Claude";
     chip.appendChild(fu);
     if (p.dudosa) {
       var tag = document.createElement("span");
