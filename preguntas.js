@@ -21243,5 +21243,157 @@ window.LOTES_BASE = [
    }
   ],
   "id": "66-mas-edificios-seguridad-emergencias"
+ },
+ {
+  "titulo": "Centros cívicos municipales (Cordobapedia)",
+  "fecha": "2026-12-10",
+  "orden": 246,
+  "preguntas": [
+   {
+    "categoria": "Edificios",
+    "pregunta": "Según Cordobapedia, ¿cuántos Centros Cívicos y otros equipamientos de proximidad dependen de las Juntas Municipales de Distrito del Ayuntamiento de Córdoba?",
+    "opciones": [
+     "12",
+     "15",
+     "25",
+     "19"
+    ],
+    "correcta": 3,
+    "explicacion": "Incluye centros cívicos, centros complementarios, de iniciativas culturales y socioculturales."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuándo aprobó el Pleno el Reglamento de Funcionamiento de los Centros Cívicos Municipales de Córdoba?",
+    "opciones": [
+     "El 4 de mayo del año 2000",
+     "El 28 de diciembre de 2004",
+     "El 4 de mayo de 1990",
+     "El 4 de mayo de 2010"
+    ],
+    "correcta": 0,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "Los Centros Cívicos de Córdoba capital se rigen por:",
+    "opciones": [
+     "El Reglamento de Funcionamiento de los Centros Cívicos Municipales",
+     "La Ley de Bases del Régimen Local únicamente",
+     "El Reglamento de Personal Subalterno",
+     "El Convenio Único"
+    ],
+    "correcta": 0,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿De quién dependen los Centros Cívicos municipales?",
+    "opciones": [
+     "De la Diputación Provincial",
+     "De las Juntas Municipales de Distrito",
+     "De la Delegación de Hacienda",
+     "De la Gerencia de Urbanismo"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes departamentos municipales presta servicios en los centros cívicos?",
+    "opciones": [
+     "Hacienda, Urbanismo y Gerencia de Obras",
+     "Participación Ciudadana, Servicios Sociales, Biblioteca, Igualdad y Oficina de Atención Ciudadana",
+     "Cementerios, Mataderos y Mercados",
+     "Policía Local, Bomberos y Tráfico"
+    ],
+    "correcta": 1,
+    "explicacion": "Son departamentos municipales territorializados."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "Un fin de los Centros Cívicos es:",
+    "opciones": [
+     "Gestionar el padrón de habitantes de toda la ciudad",
+     "Desarrollar una actividad de promoción social y cultural y luchar contra la desigualdad",
+     "Conceder licencias de apertura",
+     "Recaudar tributos municipales"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "Según Cordobapedia, los Centros Cívicos son un eje del proceso de:",
+    "opciones": [
+     "Privatización de servicios",
+     "Reducción de plantilla",
+     "Centralización administrativa",
+     "Desconcentración administrativa y de gestión"
+    ],
+    "correcta": 3,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "Los Centros Cívicos apoyan a las organizaciones ciudadanas:",
+    "opciones": [
+     "Cobrándoles por el uso de salas",
+     "Facilitando recursos y asesorando técnica y administrativamente",
+     "Concediéndoles subvenciones económicas fijas",
+     "Sustituyéndolas en sus actividades"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes es un Centro Cívico Complementario?",
+    "opciones": [
+     "Fuensanta",
+     "El Naranjo",
+     "Norte",
+     "Levante"
+    ],
+    "correcta": 1,
+    "explicacion": "En la lista de Cordobapedia figuran como complementarios El Naranjo y Lepanto."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes es un Centro Cívico Complementario?",
+    "opciones": [
+     "Arrabal del Sur",
+     "Lepanto",
+     "Poniente Sur",
+     "Vallehermoso"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "El Centro de Iniciativas Culturales Osio y el Centro Sebastián Cuevas forman parte:",
+    "opciones": [
+     "De CECOSAM",
+     "De los equipamientos de proximidad de las Juntas Municipales de Distrito",
+     "De los museos municipales",
+     "De la Red Municipal de Bibliotecas"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes es un Centro Sociocultural?",
+    "opciones": [
+     "Moreras",
+     "El Parque",
+     "Villarrubia",
+     "Cerro Muriano"
+    ],
+    "correcta": 1,
+    "explicacion": "Fuente: Cordobapedia, «Centros Cívicos Municipales»."
+   }
+  ],
+  "id": "67-centros-civicos-cordobapedia"
  }
 ];
