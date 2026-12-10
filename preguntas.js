@@ -19899,18 +19899,6 @@ window.LOTES_BASE = [
   "preguntas": [
    {
     "categoria": "Edificios",
-    "pregunta": "¿Cuántos centros cívicos municipales tiene el Ayuntamiento de Córdoba según el documento de lectura fácil de Participación Ciudadana?",
-    "opciones": [
-     "13",
-     "12",
-     "10",
-     "15"
-    ],
-    "correcta": 3,
-    "explicacion": "Fuensanta, Centro, Arrabal del Sur, Norte, Levante, Lepanto, Moreras, Vallehermoso, Poniente Sur, Chari Navarro, Cerro Muriano, Santa Cruz, Rafael Villar, Villarrubia y Trassierra."
-   },
-   {
-    "categoria": "Edificios",
     "pregunta": "¿Quién organiza los centros cívicos de los barrios de cada zona?",
     "opciones": [
      "La Junta Municipal de Distrito",
