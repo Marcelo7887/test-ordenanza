@@ -384,7 +384,7 @@
 </main>
 
 
-<script src="preguntas.js?v=202612101012"></script>
+<script src="preguntas.js?v=202612101024"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -1376,7 +1376,13 @@
     if (N <= 0) { lista = barajar(malas.concat(repasos, nuevas)); }
     else {
       var rec = leerRecientes(), elegidas = [], usadas = {};
-      var noRec = function (p) { return !rec[p.clave]; };
+      // descanso: acertada una vez -> no vuelve hasta pasados 3 días; fallada -> no vuelve el mismo día (solo si no quedan otras)
+      var descansa = function (p) {
+        var v = prog[p.clave] || 0, d = prog["d_" + p.clave];
+        if (!d) return false;
+        return v === 1 ? hoyDia() - d < 3 : v < 0 ? hoyDia() - d < 1 : false;
+      };
+      var noRec = function (p) { return !rec[p.clave] && !descansa(p); };
       var coger = function (arr, max) {
         for (var i = 0; i < arr.length && max > 0 && elegidas.length < N; i++) {
           if (!usadas[arr[i].clave]) { usadas[arr[i].clave] = 1; elegidas.push(arr[i]); max--; }
@@ -1385,6 +1391,8 @@
       coger(malas.filter(noRec), Math.ceil(N * 0.3));
       coger(repasos.filter(noRec), Math.ceil(N * 0.25));
       coger(nuevas.filter(noRec), N);
+      var libre = function (p) { return !descansa(p); };
+      coger(malas.filter(libre), N); coger(repasos.filter(libre), N); coger(nuevas.filter(libre), N);
       coger(malas, N); coger(repasos, N); coger(nuevas, N);
       lista = barajar(elegidas);
     }
@@ -1890,6 +1898,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 10/12/2026 10:12</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 10/12/2026 10:24</p>
 </body>
 </html>
