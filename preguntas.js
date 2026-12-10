@@ -19891,5 +19891,1369 @@ window.LOTES_BASE = [
    }
   ],
   "id": "65-porteros-tema-digital-45"
+ },
+ {
+  "titulo": "Más de edificios, seguridad y emergencias (manual del Ayuntamiento)",
+  "fecha": "2026-12-10",
+  "orden": 245,
+  "preguntas": [
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuántos centros cívicos municipales tiene el Ayuntamiento de Córdoba según el documento de lectura fácil de Participación Ciudadana?",
+    "opciones": [
+     "13",
+     "12",
+     "10",
+     "15"
+    ],
+    "correcta": 3,
+    "explicacion": "Fuensanta, Centro, Arrabal del Sur, Norte, Levante, Lepanto, Moreras, Vallehermoso, Poniente Sur, Chari Navarro, Cerro Muriano, Santa Cruz, Rafael Villar, Villarrubia y Trassierra."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Quién organiza los centros cívicos de los barrios de cada zona?",
+    "opciones": [
+     "La Junta Municipal de Distrito",
+     "El Consejo del Movimiento Ciudadano",
+     "La Gerencia de Urbanismo",
+     "La Delegación de Cultura"
+    ],
+    "correcta": 0,
+    "explicacion": "Cada Junta Municipal de Distrito organiza los centros cívicos de los barrios de su zona."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "Los centros cívicos de la ciudad suelen abrir:",
+    "opciones": [
+     "De 7:00 a 15:00",
+     "De 8:30 de la mañana a 9 de la noche",
+     "De 9:00 a 23:00",
+     "De 10:00 a 14:00 y de 17:00 a 21:00"
+    ],
+    "correcta": 1,
+    "explicacion": "Suelen abrir desde las 8 y media de la mañana hasta las 9 de la noche."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "Los centros cívicos suelen permanecer cerrados:",
+    "opciones": [
+     "Solo los lunes",
+     "Solo los domingos",
+     "Sábados, domingos y festivos",
+     "Solo en agosto"
+    ],
+    "correcta": 2,
+    "explicacion": "No abren sábados, domingos ni días festivos, aunque a veces pueden abrir en otros días y horas."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes servicios municipales se ofrece en algunos centros cívicos?",
+    "opciones": [
+     "Oficinas de Hacienda estatal",
+     "Oficinas de atención ciudadana, servicios sociales o bibliotecas",
+     "Juzgados de paz",
+     "Registro de la Propiedad"
+    ],
+    "correcta": 1,
+    "explicacion": "El Ayuntamiento ofrece algunos de sus servicios en los centros cívicos: atención ciudadana, servicios sociales o bibliotecas."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál es una de las funciones de los centros cívicos?",
+    "opciones": [
+     "Cobrar los impuestos municipales",
+     "Ayudar a las asociaciones del barrio con materiales y equipos de trabajo",
+     "Tramitar licencias de obra mayor",
+     "Expedir el DNI"
+    ],
+    "correcta": 1,
+    "explicacion": "Entre sus funciones está ayudar a las asociaciones del barrio, dándoles materiales y ofreciéndoles sus equipos de trabajo."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué es un distrito para el Ayuntamiento de Córdoba?",
+    "opciones": [
+     "Una de las zonas en las que se divide la ciudad, con uno o varios barrios",
+     "Un barrio concreto de la ciudad",
+     "Una de las delegaciones del Ayuntamiento",
+     "Un conjunto de varios municipios"
+    ],
+    "correcta": 0,
+    "explicacion": "En cada distrito hay uno o varios barrios."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿En qué calle está el Centro Cívico Moreras?",
+    "opciones": [
+     "Calle Francisco de Toledo",
+     "Calle Santo Domingo de Guzmán",
+     "Calle Camino Viejo de Almodóvar",
+     "Calle Músico Tomás Luis de Victoria"
+    ],
+    "correcta": 3,
+    "explicacion": "Dato del documento de Participación Ciudadana sobre los centros cívicos."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Dónde está el Centro Cívico Rafael Villar?",
+    "opciones": [
+     "Carretera de Trassierra",
+     "Plaza de la Cerería, en Alcolea",
+     "Avenida Principal, en El Higuerón",
+     "Plaza de Andalucía, en Santa Cruz"
+    ],
+    "correcta": 2,
+    "explicacion": "Rafael Villar es el centro cívico de El Higuerón."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico está en la Plaza de la Corredera?",
+    "opciones": [
+     "Norte",
+     "Lepanto",
+     "Levante",
+     "Centro"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro cívico está en la calle Santo Domingo de Guzmán?",
+    "opciones": [
+     "Fuensanta",
+     "Arrabal del Sur",
+     "Moreras",
+     "Poniente Sur"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "El Centro Cívico Chari Navarro está en:",
+    "opciones": [
+     "Alcolea",
+     "Cerro Muriano",
+     "Santa Cruz",
+     "Villarrubia"
+    ],
+    "correcta": 0,
+    "explicacion": "Está en la Plaza de la Cerería, en Alcolea."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes centros cívicos NO está en un núcleo periurbano?",
+    "opciones": [
+     "Rafael Villar",
+     "Trassierra",
+     "Lepanto",
+     "Cerro Muriano"
+    ],
+    "correcta": 2,
+    "explicacion": "Lepanto está en la ciudad, en la Ronda del Marrubial."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes edificios NO está en la Ronda del Marrubial?",
+    "opciones": [
+     "Casa Ciudadana",
+     "Centro Cívico Lepanto",
+     "Biblioteca Central Antonio Gala",
+     "Museo Julio Romero de Torres"
+    ],
+    "correcta": 3,
+    "explicacion": "El Museo Julio Romero de Torres está en la Plaza del Potro, 1."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué dos instalaciones municipales comparten la Plaza Mahatma Gandhi?",
+    "opciones": [
+     "Centro Cívico Centro y Biblioteca Corredera",
+     "Centro Cívico Levante y Biblioteca Levante",
+     "Centro Cívico Norte y Biblioteca Norte",
+     "Centro Cívico Lepanto y Biblioteca Central"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "En la Plaza de la Corredera están:",
+    "opciones": [
+     "El Centro Cívico Norte y el Museo Taurino",
+     "El Centro Cívico Levante y la Biblioteca Levante",
+     "El Centro Cívico Centro y la Biblioteca Corredera",
+     "La Casa Ciudadana y la Biblioteca Central"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "En la Plaza de la Aljarilla, de Villarrubia, se encuentran:",
+    "opciones": [
+     "El Centro Cívico y el Cementerio de Villarrubia",
+     "El Centro de Servicios Sociales y el Museo Taurino",
+     "El Centro Cívico y la Biblioteca de Villarrubia",
+     "La Biblioteca de El Higuerón y el Centro de Mayores"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué instalaciones municipales están en la Avenida Cruz de Juárez?",
+    "opciones": [
+     "Centro Cívico Norte y Centro de Servicios Sociales Comunitarios Norte",
+     "Centro de Mayores Norte y Cementerio San Rafael",
+     "Centro Cívico Sur y Biblioteca Sur",
+     "Biblioteca Central y Casa Ciudadana"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué dos instalaciones municipales están en la Avenida de las Flores s/n, en Santa Cruz?",
+    "opciones": [
+     "El Centro de Servicios Sociales y el Cementerio San Rafael",
+     "La Biblioteca y el Centro Cívico de Santa Cruz",
+     "El Museo Taurino y el Centro de Mayores",
+     "El Centro de Mayores y el Cementerio de Santa Cruz"
+    ],
+    "correcta": 3,
+    "explicacion": "El Centro Cívico Santa Cruz está en la Plaza de Andalucía."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué biblioteca municipal está junto a la Plaza de Toros?",
+    "opciones": [
+     "Vallehermoso",
+     "Moreras",
+     "Levante",
+     "Poniente Sur"
+    ],
+    "correcta": 3,
+    "explicacion": "Camino Viejo de Almodóvar."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué biblioteca está en el Centro de Producción e Iniciativas, antigua Escuela Normal, de la calle Priego de Córdoba?",
+    "opciones": [
+     "Arrabal del Sur",
+     "Villarrubia",
+     "Corredera",
+     "El Higuerón"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué museo municipal está en la Plaza del Potro?",
+    "opciones": [
+     "Museo Taurino",
+     "Museo Julio Romero de Torres",
+     "Baños del Alcázar Califal",
+     "Alcázar de los Reyes Cristianos"
+    ],
+    "correcta": 1,
+    "explicacion": "Plaza del Potro, 1."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué espacio está en la Plaza Campo de los Santos Mártires?",
+    "opciones": [
+     "Museo Julio Romero de Torres",
+     "Archivo Municipal",
+     "Baños del Alcázar Califal",
+     "Museo Taurino"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué edificio municipal está en la calle Sánchez de Feria?",
+    "opciones": [
+     "El Museo Taurino",
+     "El Alcázar de los Reyes Cristianos",
+     "El Archivo Municipal",
+     "La Casa Ciudadana"
+    ],
+    "correcta": 2,
+    "explicacion": "Es el Archivo Central."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué calle ocupa el Alcázar de los Reyes Cristianos?",
+    "opciones": [
+     "Caballerizas Reales",
+     "Puerta de Sevilla",
+     "Sánchez de Feria",
+     "Duque de la Victoria"
+    ],
+    "correcta": 0,
+    "explicacion": "Se usa como museo y para visitas culturales."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué cementerio alberga la sede social de CECOSAM?",
+    "opciones": [
+     "San Rafael",
+     "Nuestra Señora de la Salud",
+     "Nuestra Señora de la Fuensanta",
+     "Santa Cruz"
+    ],
+    "correcta": 2,
+    "explicacion": "Está en la Ctra. N-IV Córdoba-Madrid, km 394."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "CECOSAM gestiona un total de:",
+    "opciones": [
+     "6 cementerios",
+     "4 cementerios",
+     "2 cementerios",
+     "3 cementerios"
+    ],
+    "correcta": 1,
+    "explicacion": "San Rafael, Nuestra Señora de la Salud, Nuestra Señora de la Fuensanta y Santa Cruz."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes NO es un centro de mayores?",
+    "opciones": [
+     "Veredón de los Frailes",
+     "Alcázar Viejo",
+     "Chari Navarro",
+     "Ciudad Jardín"
+    ],
+    "correcta": 2,
+    "explicacion": "Chari Navarro es el Centro Cívico de Alcolea."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes NO es una biblioteca de la Red Municipal?",
+    "opciones": [
+     "Moreras",
+     "Corredera",
+     "Vallehermoso",
+     "Alcázar Viejo"
+    ],
+    "correcta": 3,
+    "explicacion": "Alcázar Viejo es un centro de mayores (C/ Puerta de Sevilla, 5)."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué Centro de Mayores está en la Plaza de Vistalegre, 10?",
+    "opciones": [
+     "Alcázar Viejo",
+     "Sur - Osario Romano",
+     "Santacruz",
+     "Ciudad Jardín"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué Centro de Mayores está en la C/ Osario Romano s/n?",
+    "opciones": [
+     "Alcázar Viejo",
+     "Sur - Osario Romano",
+     "Ciudad Jardín",
+     "Norte - Antonio Pareja"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué Centro de Servicios Sociales Comunitarios está en la Avda. Carlos III, 53 bis?",
+    "opciones": [
+     "Sur",
+     "Fuensanta",
+     "Levante",
+     "Moreras"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Cuál de los siguientes es un distrito periurbano de Córdoba?",
+    "opciones": [
+     "Periurbano Oeste-Sierra",
+     "Norte-Sierra",
+     "Noroeste",
+     "Poniente Sur"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué barrio pertenece al distrito Centro?",
+    "opciones": [
+     "Fátima",
+     "Cañero",
+     "Santiago",
+     "Palmeras"
+    ],
+    "correcta": 2,
+    "explicacion": "También San Pedro y La Magdalena."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué barrio pertenece al distrito Noroeste?",
+    "opciones": [
+     "Miralbaida",
+     "Moreras",
+     "Vista Alegre",
+     "Zumbacón-Gavilán"
+    ],
+    "correcta": 1,
+    "explicacion": "También Arruzafilla y Huerta de la Reina."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué barrio pertenece al distrito Sur?",
+    "opciones": [
+     "Fray Albino",
+     "Arruzafilla",
+     "Santa Rosa",
+     "Fátima"
+    ],
+    "correcta": 0,
+    "explicacion": "También Campo de la Verdad-Miraflores."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué barrio pertenece al distrito Poniente Sur?",
+    "opciones": [
+     "Palmeras",
+     "Sagunto",
+     "Ciudad Jardín",
+     "Valdeolleros"
+    ],
+    "correcta": 2,
+    "explicacion": "También Vista Alegre."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué barrio pertenece al distrito Poniente Norte?",
+    "opciones": [
+     "Fray Albino",
+     "Electromecánicas",
+     "Ciudad Jardín",
+     "Cañero"
+    ],
+    "correcta": 1,
+    "explicacion": "También Palmeras y Miralbaida."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué barrio pertenece al distrito Levante?",
+    "opciones": [
+     "Santiago",
+     "Sagunto",
+     "Arenal",
+     "El Naranjo"
+    ],
+    "correcta": 1,
+    "explicacion": "También Fátima y Zumbacón-Gavilán."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿A qué distrito pertenece el Centro Cívico Trassierra?",
+    "opciones": [
+     "Norte-Sierra",
+     "Periurbano Este-Campiña",
+     "Periurbano Oeste-Sierra",
+     "Noroeste"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Edificios",
+    "pregunta": "¿Qué centro pertenece al distrito Noroeste?",
+    "opciones": [
+     "Centro Cívico Levante",
+     "Centro Sociocultural El Parque",
+     "Centro Cívico Arrabal del Sur",
+     "Centro Cívico Lepanto"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 485/1997, el color amarillo se utiliza en señales de:",
+    "opciones": [
+     "Salvamento",
+     "Advertencia",
+     "Obligación",
+     "Prohibición"
+    ],
+    "correcta": 1,
+    "explicacion": "Amarillo o amarillo anaranjado: advertencia de un peligro."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 485/1997, el color azul se utiliza en señales de:",
+    "opciones": [
+     "Prohibición",
+     "Advertencia",
+     "Información de salvamento",
+     "Obligación"
+    ],
+    "correcta": 3,
+    "explicacion": "El azul indica una conducta o acción específica (obligación) o da una indicación."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una señal de salvamento o socorro tiene forma:",
+    "opciones": [
+     "Triangular, con pictograma negro sobre fondo amarillo",
+     "Redonda, con pictograma blanco sobre fondo azul",
+     "Rectangular o cuadrada, con pictograma blanco sobre fondo verde",
+     "Redonda, con bordes y banda rojos"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una señal con un triángulo amarillo de bordes negros indica:",
+    "opciones": [
+     "Advertencia de un peligro",
+     "Prohibición",
+     "Ubicación de una salida de emergencia",
+     "Obligación de usar un EPI"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una señal circular azul con un casco blanco indica:",
+    "opciones": [
+     "Prohibido el paso con casco",
+     "Peligro de caída de objetos",
+     "Protección obligatoria de la cabeza",
+     "Zona de obras"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una señal verde rectangular con una flecha y una figura corriendo indica:",
+    "opciones": [
+     "Dirección de una salida de emergencia",
+     "Obligación de evacuar el edificio por las escaleras",
+     "Prohibido correr",
+     "Peligro de incendio"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una señal circular blanca con bordes rojos y una cigarrillo tachada indica:",
+    "opciones": [
+     "Zona de fumadores",
+     "Prohibido fumar",
+     "Peligro de incendio",
+     "Obligación de apagar cigarrillos"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Qué señal ha de usarse para indicar la ubicación de un extintor?",
+    "opciones": [
+     "Rectangular verde",
+     "Redonda azul",
+     "Triangular amarilla",
+     "Rectangular o cuadrada, con pictograma blanco sobre fondo rojo"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las señales de seguridad deben colocarse:",
+    "opciones": [
+     "Siempre a más de 3 metros de altura",
+     "En lugar bien iluminado, accesible y visible, a una altura y posición adecuadas",
+     "Siempre en el suelo",
+     "Solo en la entrada del edificio"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "En un fuego de clase A intervienen:",
+    "opciones": [
+     "Metales",
+     "Gases inflamables",
+     "Materiales sólidos, como madera, papel o tejidos",
+     "Líquidos inflamables"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Un fuego de clase B es el que se produce en:",
+    "opciones": [
+     "Líquidos inflamables o sólidos licuables",
+     "Sólidos como madera o papel",
+     "Gases",
+     "Metales"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Un fuego de clase C es el que se produce en:",
+    "opciones": [
+     "Líquidos inflamables",
+     "Gases inflamables",
+     "Aceites de cocina",
+     "Sólidos como madera y papel"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Un fuego de clase D es el que se produce en:",
+    "opciones": [
+     "Gases",
+     "Líquidos inflamables",
+     "Metales combustibles",
+     "Equipos eléctricos"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Un fuego de clase F es el que se produce en:",
+    "opciones": [
+     "Gases",
+     "Metales",
+     "Aceites y grasas de cocina",
+     "Papel y cartón"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Cuál es el orden correcto de uso de un extintor?",
+    "opciones": [
+     "Apuntar a las llamas altas y soltar el pasador",
+     "Quitar el pasador, apuntar a la base de las llamas y apretar la palanca",
+     "Apretar la palanca, quitar el pasador y apuntar",
+     "Agitarlo, apretar la palanca y acercarse a menos de 20 cm"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Al usar un extintor se debe dirigir el chorro:",
+    "opciones": [
+     "Al techo",
+     "A la base de las llamas",
+     "Al humo",
+     "A la parte superior de las llamas"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Los medios de protección contra incendios deben estar:",
+    "opciones": [
+     "Guardados bajo llave",
+     "Señalizados, accesibles y sometidos a revisiones periódicas",
+     "Solo accesibles al personal de mantenimiento",
+     "Ocultos tras mamparas"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las vías de evacuación deben permanecer:",
+    "opciones": [
+     "Cerradas fuera del horario de trabajo con el edificio ocupado",
+     "Cerradas con llave por seguridad",
+     "Libres de obstáculos",
+     "Con cajas almacenadas junto a la pared"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Las puertas de las salidas de emergencia deben abrirse:",
+    "opciones": [
+     "Mediante tarjeta de acceso exclusivamente",
+     "Hacia el interior",
+     "Hacia el exterior, sin llaves ni dispositivos que dificulten su apertura",
+     "Solo con llave del encargado"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 486/1997 de lugares de trabajo, ¿cuál es la altura mínima del suelo al techo en locales de trabajo?",
+    "opciones": [
+     "3 metros (2,5 en oficinas y servicios)",
+     "2,2 metros",
+     "2 metros en todos los casos",
+     "4 metros"
+    ],
+    "correcta": 0,
+    "explicacion": "En oficinas y servicios la altura mínima es de 2,5 m."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 486/1997, la superficie libre mínima por trabajador es de:",
+    "opciones": [
+     "2 metros cuadrados",
+     "1 metro cuadrado",
+     "5 metros cuadrados",
+     "10 metros cuadrados"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según el RD 486/1997, el volumen mínimo no ocupado por trabajador es de:",
+    "opciones": [
+     "2 metros cúbicos",
+     "20 metros cúbicos",
+     "5 metros cúbicos",
+     "10 metros cúbicos"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Para subir a una escalera de mano se debe:",
+    "opciones": [
+     "Mirar a la escalera y mantener tres puntos de apoyo",
+     "Subir con otra persona a la vez",
+     "Subir con las manos ocupadas",
+     "Subir de espaldas"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Una escalera de mano debe apoyarse con una inclinación aproximada de:",
+    "opciones": [
+     "45 grados",
+     "60 grados",
+     "90 grados",
+     "75 grados con la horizontal"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "La carga máxima recomendada en condiciones ideales para la población general trabajadora es de:",
+    "opciones": [
+     "25 kg",
+     "40 kg",
+     "50 kg",
+     "10 kg"
+    ],
+    "correcta": 0,
+    "explicacion": "Es la recomendación de la Guía técnica del INSST."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Al levantar una carga manualmente se debe:",
+    "opciones": [
+     "Levantarla a tirones para hacerlo más rápido",
+     "Doblar las rodillas, mantener la espalda recta y la carga pegada al cuerpo",
+     "Doblar la espalda y mantener las piernas rectas",
+     "Girar la cintura con la carga en brazos"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Entre los riesgos de la pantalla de visualización de datos están:",
+    "opciones": [
+     "Radiación ionizante",
+     "Fatiga visual, trastornos musculoesqueléticos y fatiga mental",
+     "Solo problemas oculares",
+     "Riesgo de explosión"
+    ],
+    "correcta": 1,
+    "explicacion": "Se regula en el RD 488/1997."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Cuál de los siguientes NO es un equipo de protección individual (EPI)?",
+    "opciones": [
+     "Unos guantes",
+     "Un casco",
+     "Una barandilla",
+     "Unas gafas de seguridad"
+    ],
+    "correcta": 2,
+    "explicacion": "La barandilla es protección colectiva."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Cuál de las siguientes medidas es protección colectiva?",
+    "opciones": [
+     "Una barandilla",
+     "Una mascarilla",
+     "Unos guantes",
+     "Un casco"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Ante un cable eléctrico pelado, lo correcto es:",
+    "opciones": [
+     "Taparlo con cinta aislante",
+     "Tocarlo con guantes de goma",
+     "Dejarlo sin avisar",
+     "No tocarlo, señalizar la zona y avisar al responsable o al servicio de mantenimiento"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El color del cable de toma de tierra es:",
+    "opciones": [
+     "Rojo",
+     "Azul",
+     "Marrón",
+     "Amarillo y verde"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Cuál de las siguientes acciones es correcta con un enchufe sobrecargado?",
+    "opciones": [
+     "Conectar regletas en cadena",
+     "Evitar conectar demasiados aparatos al mismo enchufe",
+     "Usar ladrones múltiples sin límite",
+     "Tapar los enchufes calientes con papel"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Los productos químicos de limpieza deben:",
+    "opciones": [
+     "Guardarse en botellas de agua",
+     "Almacenarse junto a fuentes de calor",
+     "Mezclarse para que limpien mejor",
+     "Conservarse en su envase original, etiquetados y fuera del alcance de personas no autorizadas"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿Qué indica una etiqueta con un símbolo de calavera y tibias cruzadas?",
+    "opciones": [
+     "Toxicidad aguda",
+     "Producto inflamable",
+     "Producto comburente",
+     "Producto corrosivo"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Ante un derrame de líquido en el suelo, lo correcto es:",
+    "opciones": [
+     "Señalizarlo y limpiarlo cuanto antes",
+     "Esperar a que se seque",
+     "Taparlo con papel",
+     "Ignorarlo si no hay nadie"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "El orden y la limpieza en el puesto de trabajo:",
+    "opciones": [
+     "Solo afectan a la imagen",
+     "Son responsabilidad solo del personal de limpieza",
+     "Reducen el riesgo de caídas y de incendios",
+     "No influyen en la seguridad"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el Manual para situaciones de emergencia en edificios municipales del Ayuntamiento de Córdoba, ¿a quién corresponde poner en marcha el dispositivo ante una amenaza de bomba?",
+    "opciones": [
+     "Al Jefe de Emergencia",
+     "Al Jefe de Intervención",
+     "Al Alcalde",
+     "Al personal de Conserjería"
+    ],
+    "correcta": 0,
+    "explicacion": "En el manual es el Jefe de Emergencia quien activa el dispositivo."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si se confirma una amenaza de bomba en un edificio municipal, se evacúa el edificio y se avisa a:",
+    "opciones": [
+     "El Servicio de Prevención",
+     "Los TEDAX",
+     "La Policía Local únicamente",
+     "Los Bomberos únicamente"
+    ],
+    "correcta": 1,
+    "explicacion": "Los TEDAX son los especialistas en desactivación de explosivos."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué significan las siglas TEDAX?",
+    "opciones": [
+     "Equipo de desalojo y apoyo extraordinario",
+     "Técnicos de edificios y de activación de alarmas",
+     "Técnicos especialistas en desactivación de explosivos",
+     "Técnicos de emergencias y defensa de áreas extremas"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Cuando una persona recibe una llamada con una amenaza de bomba, lo recomendable es:",
+    "opciones": [
+     "Responder con amenazas",
+     "Mantener la calma, prolongar la conversación y anotar todos los datos posibles",
+     "Gritar para avisar a los demás mientras habla",
+     "Colgar inmediatamente"
+    ],
+    "correcta": 1,
+    "explicacion": "Es una recomendación general de actuación ante avisos de bomba."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una llamada de amenaza de bomba conviene anotar:",
+    "opciones": [
+     "Solo el número de teléfono",
+     "Nada, para no ponerse nervioso",
+     "Voz, acento, ruidos de fondo, hora y palabras exactas del comunicante",
+     "Solo la hora de la llamada"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una amenaza de bomba, ¿qué debe hacerse con un paquete u objeto sospechoso?",
+    "opciones": [
+     "Abrirlo para comprobar su contenido",
+     "No tocarlo ni moverlo y avisar",
+     "Meterlo en un cajón",
+     "Sacarlo del edificio"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una amenaza de bomba, ¿conviene usar teléfonos móviles o radios cerca de un objeto sospechoso?",
+    "opciones": [
+     "No, pueden activar un artefacto",
+     "Sí, siempre",
+     "Solo si es un móvil antiguo",
+     "Sí, para avisar más rápido"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el Manual de emergencias de edificios municipales de Córdoba, la evacuación solo se realiza:",
+    "opciones": [
+     "Cuando el Jefe de Intervención se ausente",
+     "Cuando lo decida cualquier empleado",
+     "Cuando suene el timbre de cualquier planta",
+     "Cuando lo indique el Jefe de Emergencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién realiza el aviso a las ayudas exteriores según el Manual?",
+    "opciones": [
+     "El Equipo de Alarma y Evacuación",
+     "El Equipo de Primeros Auxilios",
+     "El Jefe de Intervención, por orden del Jefe de Emergencia",
+     "Cualquier ocupante del edificio"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Antes de evacuar, según el Manual, se debe:",
+    "opciones": [
+     "Abrir todas las ventanas",
+     "Apagar solo las luces de emergencia",
+     "Recoger todos los objetos personales",
+     "Parar y desconectar las máquinas en uso"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al evacuar un edificio, ¿por dónde se debe circular?",
+    "opciones": [
+     "Por los laterales del recorrido indicado",
+     "Por el centro del pasillo",
+     "Contra el flujo de personas",
+     "Por cualquier recorrido que se prefiera"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué equipo debe actuar siempre por parejas?",
+    "opciones": [
+     "El Equipo de Primeros Auxilios (E.P.A.)",
+     "El Equipo de Primera Intervención (E.P.I.)",
+     "El Equipo de Alarma y Evacuación (E.A.E.)",
+     "El Comité de Emergencia"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al evacuar una dependencia, el E.A.E. deja como señal visible:",
+    "opciones": [
+     "La puerta abierta",
+     "Una luz encendida",
+     "Una llave en la cerradura",
+     "Una hoja en las puertas o pomos"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué equipo comprueba que las dependencias están vacías y garantiza que se ha dado la alarma?",
+    "opciones": [
+     "El Equipo de Alarma y Evacuación (E.A.E.)",
+     "El Comité de Emergencia",
+     "El Equipo de Segunda Intervención (E.S.I.)",
+     "El Equipo de Primeros Auxilios (E.P.A.)"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué equipo presta atención sanitaria primaria hasta la llegada del personal sanitario?",
+    "opciones": [
+     "El Equipo de Primeros Auxilios (E.P.A.)",
+     "El Equipo de Alarma y Evacuación (E.A.E.)",
+     "El Jefe de Emergencia",
+     "El Equipo de Primera Intervención (E.P.I.)"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué equipo actúa cuando la emergencia no ha podido ser controlada por el E.P.I.?",
+    "opciones": [
+     "El Equipo de Primeros Auxilios",
+     "El Comité de Emergencia",
+     "El Equipo de Segunda Intervención (E.S.I.)",
+     "El Equipo de Alarma y Evacuación"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El Jefe de Intervención se encarga de:",
+    "opciones": [
+     "Realizar solo la evacuación",
+     "Valorar la emergencia y dirigir y coordinar los equipos que intervienen",
+     "Atender a los medios de comunicación",
+     "Abrir y cerrar el edificio"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién se encarga de resolver las emergencias, enviar ayudas internas y recabar las externas necesarias?",
+    "opciones": [
+     "El Comité de Emergencia",
+     "El E.P.I.",
+     "El Equipo de Primeros Auxilios",
+     "El Jefe de Emergencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Un incidente controlable de forma sencilla y rápida por el personal y los medios del lugar es:",
+    "opciones": [
+     "Una emergencia general",
+     "Una emergencia parcial",
+     "Una emergencia exterior",
+     "Un conato de emergencia"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Una emergencia que requiere equipos especiales pero limita sus efectos a un sector es:",
+    "opciones": [
+     "Una emergencia general",
+     "Un conato",
+     "Una emergencia parcial",
+     "Una consigna"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Una emergencia que precisa todos los equipos y ayuda exterior, con evacuación por sectores o general, es:",
+    "opciones": [
+     "Una preemergencia",
+     "Un conato",
+     "Una emergencia parcial",
+     "Una emergencia general"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si no hay detección automática y alguien ve fuego, debe comunicarlo lo antes posible a:",
+    "opciones": [
+     "Su compañero de al lado",
+     "Cualquier visitante del edificio",
+     "Solo a la Policía Local",
+     "Conserjería o al Centro de Control"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La persona que recibe el aviso de una emergencia debe:",
+    "opciones": [
+     "Colgar rápidamente",
+     "Interrumpir al comunicante",
+     "Dar por hecho los datos que no le dicen",
+     "Hacer preguntas escuetas y fáciles de responder para obtener información fiable"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al comprobar los signos vitales de una víctima, se observa primero:",
+    "opciones": [
+     "La temperatura corporal",
+     "Si respira y después si está consciente",
+     "Si está consciente y después si respira",
+     "El color de la piel"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si la víctima está inconsciente pero respira y no hay sospecha de traumatismo, se la coloca en:",
+    "opciones": [
+     "Boca arriba con las piernas elevadas",
+     "De pie apoyada en una pared",
+     "Posición lateral de seguridad",
+     "Sentada"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Las compresiones torácicas se realizan sobre:",
+    "opciones": [
+     "El lado izquierdo del pecho",
+     "El abdomen",
+     "El centro del pecho, en la mitad inferior del esternón",
+     "La parte alta del cuello"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué hace un desfibrilador externo automático (DEA)?",
+    "opciones": [
+     "Analiza el ritmo del corazón y, si procede, administra una descarga",
+     "Sustituye a las compresiones torácicas",
+     "Mide la tensión arterial",
+     "Se usa solo en personas conscientes"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una hemorragia externa, lo primero es:",
+    "opciones": [
+     "Poner un torniquete siempre",
+     "Lavar la herida con alcohol",
+     "Presionar directamente sobre la herida con una gasa o paño limpio",
+     "Retirar los objetos clavados"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si una persona se atraganta y tose con fuerza, se debe:",
+    "opciones": [
+     "Darle agua",
+     "Tumbarla boca arriba",
+     "Darle golpes en la espalda inmediatamente",
+     "Animarla a seguir tosiendo y vigilarla"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una quemadura leve, se debe enfriar la zona con agua durante:",
+    "opciones": [
+     "1 minuto",
+     "30 segundos",
+     "Al menos 10 minutos",
+     "Hasta que se seque"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una persona electrocutada, lo primero que se debe hacer es:",
+    "opciones": [
+     "Cortar la corriente antes de tocarla",
+     "Tocarla para apartarla",
+     "Echarle agua",
+     "Moverla sin proteger la zona"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una persona con sospecha de fractura, se debe:",
+    "opciones": [
+     "Aplicar calor intenso",
+     "Intentar recolocar el hueso",
+     "Hacerla caminar",
+     "Inmovilizar la zona y no moverla innecesariamente"
+    ],
+    "correcta": 3,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una persona que se desmaya y recupera la consciencia, lo correcto es:",
+    "opciones": [
+     "Darle de comer inmediatamente",
+     "Tumbarla y elevarle las piernas",
+     "Dejarla sola",
+     "Sentarla de golpe"
+    ],
+    "correcta": 1,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una persona con una convulsión, se debe:",
+    "opciones": [
+     "Proteger la cabeza y retirar objetos peligrosos, sin sujetarla ni meterle nada en la boca",
+     "Sujetarla con fuerza",
+     "Introducirle un objeto en la boca",
+     "Darle agua"
+    ],
+    "correcta": 0,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué significa «Alarma» en una situación de emergencia?",
+    "opciones": [
+     "El fin de la emergencia",
+     "El simulacro anual",
+     "El aviso o señal para que se sigan instrucciones específicas",
+     "El control de la emergencia"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El Centro de Control es:",
+    "opciones": [
+     "El almacén de material",
+     "La enfermería del edificio",
+     "El lugar desde donde el director del plan de actuación dirige la resolución de la emergencia",
+     "El punto de reunión"
+    ],
+    "correcta": 2,
+    "explicacion": "Pregunta de ampliación (Claude), a partir del manual y de los datos municipales del temario."
+   }
+  ],
+  "id": "66-mas-edificios-seguridad-emergencias"
  }
 ];
