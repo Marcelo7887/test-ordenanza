@@ -286,6 +286,9 @@
     <p id="dominadas" class="muted small"></p>
     <button id="btn-repaso" class="principal" type="button" hidden>Repasar lo que toca hoy</button>
     <details id="quitadas" hidden><summary id="quitadas-t"></summary><div id="quitadas-lista"></div></details>
+    <details id="avisos-det" hidden><summary id="avisos-t"></summary><div id="avisos-lista"></div>
+      <button id="avisos-copiar" type="button" class="secundario">Copiar avisos para Claude</button>
+      <p id="avisos-msg" class="muted small"></p></details>
     <button id="btn-reset" class="secundario" type="button" hidden>Empezar de cero (olvidar lo dominado)</button>
 
     </div>
@@ -368,6 +371,14 @@
         <p id="duda-msg" class="muted small"></p>
       </div>
     </div>
+    <div id="aviso-box" class="duda-box" hidden>
+      <button id="btn-aviso" type="button" class="secundario">Avisar: esta pregunta está mal</button>
+      <div id="aviso-form" hidden>
+        <textarea id="aviso-texto" rows="3" placeholder="¿Qué falla? Por ejemplo: la correcta creo que es la C, o está repetida, o no entra en el temario"></textarea>
+        <div class="duda-botones"><button id="aviso-enviar" type="button" class="principal">Enviar aviso</button></div>
+      </div>
+      <p id="aviso-msg" class="muted small"></p>
+    </div>
     <div id="quitar-box" class="duda-box" hidden>
       <button id="btn-quitar" type="button" class="secundario">Quitar esta pregunta (no entra en mi temario)</button>
       <p id="quitar-msg" class="muted small"></p>
@@ -386,7 +397,7 @@
 </main>
 
 
-<script src="preguntas.js?v=202612101033"></script>
+<script src="preguntas.js?v=202612101043"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -1414,6 +1425,12 @@
     fu.className = "fuente-tag fuente-" + (p.fuente || "Claude").toLowerCase();
     fu.textContent = p.academia || p.fuente || "Claude";
     chip.appendChild(fu);
+    if (avisoDe(p.clave)) {
+      var tav = document.createElement("span");
+      tav.className = "auto-tag";
+      tav.textContent = " · avisada";
+      chip.appendChild(tav);
+    }
     if (p.dudosa) {
       var tag = document.createElement("span");
       tag.className = "auto-tag";
@@ -1424,6 +1441,7 @@
     $("explicacion").hidden = true;
     $("quitar-box").hidden = true; $("btn-quitar").disabled = false; $("quitar-msg").textContent = "";
     $("duda-box").hidden = true; $("duda-form").hidden = true; $("duda-texto").value = ""; $("duda-msg").textContent = "";
+    $("aviso-box").hidden = true; $("aviso-form").hidden = true; $("aviso-texto").value = ""; $("aviso-msg").textContent = ""; $("btn-aviso").disabled = false;
     $("btn-siguiente").hidden = true;
     var cont = $("opciones");
     cont.innerHTML = "";
@@ -1475,9 +1493,54 @@
     $("explicacion").hidden = false;
     $("duda-box").hidden = false;
     $("quitar-box").hidden = false;
+    $("aviso-box").hidden = false;
+    if (avisoDe(p.clave)) { $("btn-aviso").disabled = true; $("aviso-msg").textContent = "Ya avisaste de esta pregunta."; }
     $("btn-siguiente").textContent = idx + 1 < test.length ? "Siguiente" : "Ver resultados";
     $("btn-siguiente").hidden = false;
   }
+
+  // ---------- avisos de preguntas mal ----------
+  var avisosLoc = [];
+  try { avisosLoc = JSON.parse(localStorage.getItem("ordenanza_avisos") || "[]") || []; } catch (e) { avisosLoc = []; }
+  function guardarAvisos() { try { localStorage.setItem("ordenanza_avisos", JSON.stringify(avisosLoc)); } catch (e) {} }
+  function avisoDe(clave) { return avisosLoc.some(function (a) { return a.clave === clave; }); }
+  function textoAviso(a) {
+    return "[" + a.categoria + "] " + a.pregunta + "\nOpciones: " + a.opciones.map(function (t, k) { return String.fromCharCode(65 + k) + ") " + t; }).join("  ") + "\nMarcada como correcta: " + a.marcada + (a.comentario ? "\nMi comentario: " + a.comentario : "") + (a.academia ? "\nFuente: " + a.academia : "");
+  }
+  function pintarAvisos() {
+    var det = $("avisos-det");
+    det.hidden = avisosLoc.length === 0;
+    $("avisos-t").textContent = "Avisos enviados (" + avisosLoc.length + ")";
+    var l = $("avisos-lista"); l.innerHTML = "";
+    avisosLoc.forEach(function (a, i) {
+      var d = document.createElement("div"); d.className = "quitada";
+      var t = document.createElement("span"); t.textContent = a.pregunta + (a.comentario ? " — " + a.comentario : "");
+      var b = document.createElement("button"); b.type = "button"; b.className = "secundario"; b.textContent = "Quitar aviso";
+      b.addEventListener("click", function () { avisosLoc.splice(i, 1); guardarAvisos(); pintarAvisos(); });
+      d.appendChild(t); d.appendChild(b); l.appendChild(d);
+    });
+  }
+  $("btn-aviso").addEventListener("click", function () { $("aviso-form").hidden = !$("aviso-form").hidden; });
+  $("aviso-enviar").addEventListener("click", function () {
+    var p = test[idx];
+    var a = {
+      fecha: new Date().toISOString().slice(0, 10), clave: p.clave, categoria: p.categoria, pregunta: p.pregunta,
+      opciones: p.opciones.map(function (o) { return o.texto; }),
+      marcada: p.opciones.filter(function (o) { return o.ok; })[0].texto,
+      comentario: $("aviso-texto").value.trim(), academia: p.academia || p.fuente || ""
+    };
+    avisosLoc.push(a); guardarAvisos();
+    if (!window.__ordenanzaDb && dbRef) { try { dbRef.collection("avisos").add(a); } catch (e) {} }
+    $("aviso-form").hidden = true; $("btn-aviso").disabled = true;
+    $("aviso-msg").textContent = "Aviso enviado. Dile a Claude que revise tus avisos y lo corrige.";
+    pintarAvisos();
+  });
+  $("avisos-copiar").addEventListener("click", function () {
+    var t = "Revisa estas preguntas del test de Ordenanza de Córdoba que creo que están mal. Dime si la respuesta marcada es correcta y corrígelas o quítalas:\n\n" + avisosLoc.map(textoAviso).join("\n\n");
+    var m = $("avisos-msg");
+    try { navigator.clipboard.writeText(t).then(function () { m.textContent = "Copiado. Pégalo en el chat con Claude."; }, function () { m.textContent = "No se pudo copiar."; }); } catch (e) { m.textContent = "No se pudo copiar."; }
+  });
+  pintarAvisos();
 
   // ---------- dudas para Claude ----------
   function textoDuda() {
@@ -1900,6 +1963,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 10/12/2026 10:33</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 10/12/2026 10:43</p>
 </body>
 </html>
