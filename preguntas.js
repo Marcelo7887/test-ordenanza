@@ -4365,18 +4365,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Igualdad y violencia de género",
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 6).",
-    "opciones": [
-     "quienes sean sus cónyuges o de quienes estén ligados a ellas por relaciones similares de afectividad, siempre que tengan relación de convivencia",
-     "quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, siempre que tengan relación de convivencia",
-     "quienes sean sus cónyuges o de quienes estén ligados a ellas por relaciones similares de afectividad, aun sin convivencia",
-     "quienes sean o hayan sido sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia"
-    ],
-    "pregunta": "La Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género tiene por objeto actuar contra la violencia que, como manifestación de la discriminación, la situación de desigualdad y las relaciones de poder de los hombres sobre las mujeres, se ejerce sobre éstas por parte de:"
-   },
-   {
-    "categoria": "Igualdad y violencia de género",
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 7).",
     "opciones": [
@@ -5689,18 +5677,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Prevención de riesgos laborales",
-    "pregunta": "El Comité de Seguridad y Salud se constituye en todas las empresas o centros de trabajo que cuenten con:",
-    "opciones": [
-     "50 o más trabajadores",
-     "100 o más trabajadores",
-     "150 o más trabajadores",
-     "250 o más trabajadores"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 24)."
-   },
-   {
-    "categoria": "Prevención de riesgos laborales",
     "pregunta": "El Comité de Seguridad y Salud en el Trabajo es:",
     "opciones": [
      "el órgano paritario y colegiado de participación destinado a la consulta regular y periódica de las actuaciones de la empresa en materia de prevención de riesgos",
@@ -6370,18 +6346,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Prevención de riesgos laborales",
-    "pregunta": "Los trabajadores tendrán derecho a efectuar propuestas dirigidas a la mejora de los niveles de protección de la seguridad y la salud en la empresa:",
-    "opciones": [
-     "al empresario y a los órganos de participación y representación",
-     "a los sindicatos",
-     "a los Delegados de Prevención",
-     "al empresario"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 13)."
-   },
-   {
-    "categoria": "Prevención de riesgos laborales",
     "pregunta": "Deben tener la formación necesaria, ser suficiente en número y disponer del material adecuado:",
     "opciones": [
      "los Delegados de Prevención",
@@ -6727,19 +6691,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 4)."
-   },
-   {
-    "categoria": "Administración Local",
-    "pregunta": "La condición de vecino se adquiere:",
-    "opciones": [
-     "Desde la fecha de nacimiento de la persona",
-     "Al cumplir los dieciocho años de edad",
-     "En el momento de su inscripción en el Padrón",
-     "Ninguna respuesta es correcta"
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 5).",
-    "fijo": true
    },
    {
     "categoria": "Administración Local",
@@ -7197,18 +7148,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Administración Local",
-    "pregunta": "¿Quienes forman la población de un municipio?:",
-    "opciones": [
-     "Los inscritos en el Padrón municipal",
-     "Los inscritos y los no inscritos en el Padrón municipal, siempre que residan en la localidad",
-     "Los inscritos y los no inscritos en el Padrón municipal, siempre que la razón de ello sea por emigración",
-     "Los domiciliados y los transeúntes"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 22)."
-   },
-   {
-    "categoria": "Administración Local",
     "pregunta": "Cada término municipal constituye una circunscripción en la que elige el número de concejales que resulte de la aplicación de la siguiente escala:",
     "opciones": [
      "Hasta 250 residentes…......... 7 concejales",
@@ -7466,18 +7405,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "En todo caso, el Pleno contará con un:",
-    "opciones": [
-     "Coordinador General",
-     "Interventor General",
-     "Secretario General",
-     "Síndico General"
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 5)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
     "pregunta": "La aprobación y modificación de los reglamentos de naturaleza orgánica. Tendrán en todo caso naturaleza orgánica…",
     "opciones": [
      "La regulación del Pleno",
@@ -7568,18 +7495,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "En los Municipios de gran población, los titulares de órganos directivos serán, por regla general: (otra versión)",
-    "opciones": [
-     "Funcionarios con titulación superior.",
-     "Funcionarios de Administración Local con habilitación de carácter nacional que pertenezcan a cuerpos o escalas clasificados en el subgrupo A1",
-     "Titulados Superiores.",
-     "Licenciados en Derecho."
-    ],
-    "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 3)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
     "pregunta": "En los Municipios de gran población, ¿puede el Alcalde delegar la convocatoria y presidencia del Pleno y la decisión de los empates con su voto de calidad?",
     "opciones": [
      "No, en ningún caso.",
@@ -7617,18 +7532,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "En un Municipio de gran población, ¿a quién compete el asesoramiento legal al Pleno y a sus Comisiones? (otra versión)",
-    "opciones": [
-     "A un funcionario del Grupo A.",
-     "A un funcionario de Administración Local con habilitación de carácter nacional, que actuará como Secretario General del Pleno.",
-     "A un funcionario de Administración Local del Grupo A.",
-     "A un Concejal miembro de la Junta de Gobierno Local, nombrado por el Alcalde."
-    ],
-    "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 7)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
     "pregunta": "La aprobación de los Reglamentos de naturaleza orgánica de la Corporación municipal es una atribución:",
     "opciones": [
      "Del Pleno y, además, indelegable.",
@@ -7638,18 +7541,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 8)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "Los Tenientes de Alcalde de los Municipios de gran población tienen tratamiento de: (otra versión)",
-    "opciones": [
-     "Señoría.",
-     "Señoría Ilustrísima.",
-     "Ilustrísima.",
-     "Excelencia."
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 9)."
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7715,18 +7606,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "¿Qué tratamiento tienen los Alcalde de los municipios de gran población?",
-    "opciones": [
-     "Señoría.",
-     "Señoría Ilustrísima.",
-     "Ilustrísima.",
-     "Excelencia."
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 16)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
     "pregunta": "¿Quién ejerce la Asesoría Jurídica en el Ayuntamiento de un Municipio de gran población, dando por sentado que posee la licenciatura en derecho?",
     "opciones": [
      "El secretario general del Pleno.",
@@ -7748,18 +7627,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 18)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "¿Quién integra la Junta de Gobierno Local en un Ayuntamiento de gran población? (otra versión)",
-    "opciones": [
-     "Como máximo, la tercera parte del número legal de componentes del Pleno.",
-     "Como máximo, la mitad más uno del número legal de componentes del Pleno.",
-     "En todo caso, la tercera parte del número legal de componentes del Pleno.",
-     "En todo caso, no podrá exceder de un tercio del número legal de miembros del Pleno, además del Alcalde"
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 19)."
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7797,19 +7664,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 22)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "¿Y uno de 57.000? (otra versión)",
-    "opciones": [
-     "Sólo que sea capital de provincia.",
-     "Que sea capital de provincia o de Comunidad Autónoma.",
-     "Que sea capital de provincia, de Comunidad Autónoma o sede de institucionesautonómicas, o que presente circunstancias económicas, sociales, históricas oculturales especiales.",
-     "Ninguna de las respuestas anteriores es correcta."
-    ],
-    "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 23).",
-    "fijo": true
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8264,18 +8118,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 37)."
-   },
-   {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
-    "pregunta": "¿Quién designa a los miembros de las Comisiones del Pleno de un municipio de gran población?",
-    "opciones": [
-     "Los Grupos políticos",
-     "El Pleno",
-     "La Junta de Gobierno Local",
-     "El Alcalde"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 38)."
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -10948,17 +10790,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Atención al ciudadano",
-    "pregunta": "Un bloqueo en la comunicación se produce cuando la comunicación es totalmente interrumpida. Esta interrupción se puede producir por muy diversos motivos, entre otros: (otra versión)",
-    "opciones": [
-     "El receptor envía respuesta al emisor.",
-     "Cuando el canal de comunicación no es la voz.",
-     "El contexto es inadecuado."
-    ],
-    "correcta": 2,
-    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 2."
-   },
-   {
-    "categoria": "Atención al ciudadano",
     "pregunta": "Identifica cuáles son las barreras de la comunicación:",
     "opciones": [
      "Bloqueos y pantallas.",
@@ -12200,17 +12031,6 @@ window.LOTES_BASE = [
      "60 cm, excepto el Postal exprés que puede llegar a 100 cm.",
      "En ningún caso se pueden superar los 90 cm.",
      "20 cm. En todos los casos."
-    ],
-    "correcta": 0,
-    "explicacion": "Test de reprografía y ordenanza/portero."
-   },
-   {
-    "categoria": "Ordenanza / Portero",
-    "pregunta": "En los municipios de gran población, los Tenientes de Alcalde tendrán el tratamiento de,",
-    "opciones": [
-     "Ilustrísima.",
-     "Señor Don.",
-     "Excelencia."
     ],
     "correcta": 0,
     "explicacion": "Test de reprografía y ordenanza/portero."
@@ -15679,18 +15499,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Seguridad en el trabajo y señalización",
-    "pregunta": "Con carácter general, el peso máximo recomendado de una carga en condiciones ideales de manipulación es de:",
-    "opciones": [
-     "50 kg",
-     "15 kg",
-     "10 kg",
-     "25 kg"
-    ],
-    "correcta": 3,
-    "explicacion": "Guía técnica del RD 487/1997: 25 kg con carácter general (15 kg para mujeres, jóvenes y mayores)."
-   },
-   {
-    "categoria": "Seguridad en el trabajo y señalización",
     "pregunta": "Para levantar una carga del suelo correctamente conviene:",
     "opciones": [
      "Doblar las rodillas, mantener la espalda recta y la carga pegada al cuerpo",
@@ -15940,18 +15748,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "No se revientan las ampollas, no se aplican cremas ni hielo directo."
-   },
-   {
-    "categoria": "Emergencias y primeros auxilios",
-    "pregunta": "Ante una quemadura, ¿qué NO se debe aplicar sobre la zona?",
-    "opciones": [
-     "Una gasa estéril húmeda",
-     "Un apósito limpio",
-     "Pomadas, aceite o pasta de dientes",
-     "Agua fría abundante"
-    ],
-    "correcta": 2,
-    "explicacion": "Las sustancias caseras empeoran la lesión y aumentan el riesgo de infección."
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -16399,18 +16195,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Edificios",
-    "pregunta": "¿Qué centro cívico se encuentra en Plaza de Andalucía?",
-    "opciones": [
-     "Santa Cruz",
-     "Fuensanta",
-     "Moreras",
-     "Poniente Sur"
-    ],
-    "correcta": 0,
-    "explicacion": "Dato del directorio municipal de centros cívicos."
-   },
-   {
-    "categoria": "Edificios",
     "pregunta": "¿Qué centro cívico se encuentra en Carretera de Trassierra?",
     "opciones": [
      "Lepanto",
@@ -16431,18 +16215,6 @@ window.LOTES_BASE = [
      "Huerta de la Reina / El Tablero"
     ],
     "correcta": 2,
-    "explicacion": "Dato del directorio municipal de centros de mayores."
-   },
-   {
-    "categoria": "Edificios",
-    "pregunta": "¿Qué centro de mayores está en Avenida de las Flores s/n?",
-    "opciones": [
-     "Santacruz",
-     "Alcolea - Los Ángeles",
-     "Huerta de la Reina / El Tablero",
-     "Centro - Duque de la Victoria"
-    ],
-    "correcta": 0,
     "explicacion": "Dato del directorio municipal de centros de mayores."
    },
    {
@@ -16723,18 +16495,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Edificios",
-    "pregunta": "¿A qué distrito pertenece el barrio de Zumbacón-Gavilán?",
-    "opciones": [
-     "Levante",
-     "Centro",
-     "Periurbano Oeste-Sierra",
-     "Periurbano Este-Campiña"
-    ],
-    "correcta": 0,
-    "explicacion": "Distritos municipales de Córdoba."
-   },
-   {
-    "categoria": "Edificios",
     "pregunta": "¿A qué distrito pertenece el barrio de Santiago?",
     "opciones": [
      "Levante",
@@ -16861,18 +16621,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 7."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "¿Cómo se organiza territorialmente el Estado?:",
-    "opciones": [
-     "En municipios y en provincias",
-     "En municipios, en partidos judiciales y en provincias",
-     "En municipios y en Comunidades Autónomas",
-     "En municipios, en provincias y en las Comunidades Autónomas que se constituyan"
-    ],
-    "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 8."
    },
    {
     "categoria": "Constitución",
@@ -17090,18 +16838,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 34."
-   },
-   {
-    "categoria": "Atención al ciudadano",
-    "pregunta": "Al cauce adecuado a través del cual los ciudadanos pueden acceder al conocimiento de sus derechos y obligaciones, y a la utilización de los bienes y servicios públicos, se denomina:",
-    "opciones": [
-     "Información general",
-     "Información administrativa",
-     "Información genérica",
-     "Asesoramiento administrativo"
-    ],
-    "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 35."
    },
    {
     "categoria": "Atención al ciudadano",
@@ -18663,19 +18399,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "El número de artículos de la Constitución española es de:",
-    "opciones": [
-     "169.",
-     "179.",
-     "159.",
-     "189."
-    ],
-    "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 2.",
-    "academia": "AvA Oposiciones"
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "¿En qué parte de la Constitución se enuncian los valores superiores del ordenamiento jurídico y los principios generales constitucionales?:",
     "opciones": [
      "Título Preliminar.",
@@ -19757,18 +19480,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 5."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "¿Cómo se organiza territorialmente el Estado?:",
-    "opciones": [
-     "En municipios y en provincias",
-     "En municipios, en partidos judiciales y en provincias",
-     "En municipios y en Comunidades Autónomas",
-     "En municipios, en provincias y en las Comunidades Autónomas que se constituyan"
-    ],
-    "correcta": 3,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 6."
    },
    {
     "categoria": "Constitución",
