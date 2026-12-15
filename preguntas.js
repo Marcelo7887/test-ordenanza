@@ -764,7 +764,7 @@ window.LOTES_BASE = [
   "orden": 2.3,
   "preguntas": [
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 0,
     "explicacion": "Es la Ley Reguladora de las Bases del Régimen Local (LBRL).",
     "opciones": [
@@ -777,7 +777,7 @@ window.LOTES_BASE = [
     "articulo": "Ley 7/1985, de 2 de abril (LBRL)"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 2,
     "explicacion": "Ley de Racionalización y Sostenibilidad de la Administración Local (LRSAL). La Ley 19/2013 es la de transparencia.",
     "opciones": [
@@ -790,7 +790,7 @@ window.LOTES_BASE = [
     "articulo": "Ley 27/2013, de 27 de diciembre (LRSAL)"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 3,
     "explicacion": "Las comarcas, áreas metropolitanas y mancomunidades también son entidades locales, pero no territoriales.",
     "opciones": [
@@ -803,7 +803,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 3.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 1,
     "explicacion": "También tienen la potestad de investigación, deslinde y recuperación de oficio de sus bienes, y la de revisión de oficio.",
     "opciones": [
@@ -816,7 +816,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 4.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 2,
     "explicacion": "Art. 7.1 LBRL.",
     "opciones": [
@@ -829,7 +829,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 7.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 0,
     "explicacion": "Entre otras: urbanismo, medio ambiente urbano, seguridad en lugares públicos, tráfico, protección civil, servicios sociales y ferias.",
     "opciones": [
@@ -842,7 +842,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 25.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 1,
     "explicacion": "Art. 16.1 LBRL.",
     "opciones": [
@@ -855,7 +855,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 16.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 3,
     "explicacion": "Entre otros: ser elector y elegible, participar en la gestión municipal, utilizar los servicios públicos, ser informado y solicitar la prestación de un servicio.",
     "opciones": [
@@ -868,7 +868,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 18.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 0,
     "explicacion": "Sirven para facilitar la participación ciudadana y mejorar la gestión municipal, sin perjuicio de la unidad de gobierno del municipio.",
     "opciones": [
@@ -881,7 +881,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 24 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 2,
     "explicacion": "Art. 128 LBRL.",
     "opciones": [
@@ -894,7 +894,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 128.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 3,
     "explicacion": "Art. 21.1.h LBRL, y acuerda su nombramiento y sanciones, dando cuenta al Pleno.",
     "opciones": [
@@ -907,7 +907,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 21.1.h LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 1,
     "explicacion": "Art. 22.2.d LBRL. El Pleno está integrado por todos los concejales y lo preside el Alcalde.",
     "opciones": [
@@ -920,7 +920,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 22.2.d LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 2,
     "explicacion": "Art. 23.2 LBRL.",
     "opciones": [
@@ -933,7 +933,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 23.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 0,
     "explicacion": "Art. 23.3 LBRL, y sustituyen al Alcalde por orden de nombramiento.",
     "opciones": [
@@ -946,7 +946,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 23.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 1,
     "explicacion": "Art. 46.2.a LBRL: cada tres meses hasta 5.000 habitantes, cada dos meses entre 5.001 y 20.000, y cada mes por encima.",
     "opciones": [
@@ -959,7 +959,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 46.2.a LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 3,
     "explicacion": "Art. 46.2.a LBRL.",
     "opciones": [
@@ -972,7 +972,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 46.2.a LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 0,
     "explicacion": "Art. 47 LBRL. La mayoría simple exige más votos afirmativos que negativos.",
     "opciones": [
@@ -985,7 +985,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 47 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 2,
     "explicacion": "Art. 70.1 LBRL. Las del Pleno sí son públicas.",
     "opciones": [
@@ -998,7 +998,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 70.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 3,
     "explicacion": "Aprobación inicial por el Pleno, información pública para reclamaciones y sugerencias, y aprobación definitiva por el Pleno.",
     "opciones": [
@@ -1011,7 +1011,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 49 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 1,
     "explicacion": "Art. 90.1 LBRL: comprende los puestos reservados a funcionarios, personal laboral y eventual.",
     "opciones": [
@@ -1024,7 +1024,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 90.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 2,
     "explicacion": "Art. 104 LBRL. Solo se pueden modificar al aprobar los Presupuestos anuales.",
     "opciones": [
@@ -1037,7 +1037,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 104 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "correcta": 0,
     "explicacion": "Art. 121 LBRL. Con carácter general, los de más de 250.000 habitantes.",
     "opciones": [
@@ -7681,7 +7681,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 121.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "El Alcalde puede delegar la presidencia del Pleno:",
     "opciones": [
      "Nunca Es una función indelegable",
@@ -7694,7 +7694,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "El asesoramiento legal al Pleno y a las comisiones NO será preceptivo:",
     "opciones": [
      "Cuando así lo ordene el Presidente o cuando lo solicite una quinta de sus miembros con antelación suficiente a la celebración de la sesión en que el asunto hubiere de tratarse",
@@ -7707,7 +7707,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.5 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "El Pleno se dotará de su propio reglamento, que tendrá la naturaleza de:",
     "opciones": [
      "Orgánico",
@@ -7721,7 +7721,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "La aprobación y modificación de los reglamentos de naturaleza orgánica. Tendrán en todo caso naturaleza orgánica…",
     "opciones": [
      "La regulación del Pleno",
@@ -7735,7 +7735,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 123.1.c) LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "Las Comisiones del Pleno estarán formadas por los miembros designador por:",
     "opciones": [
      "La Junta de Gobierno",
@@ -7748,7 +7748,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "No corresponde a las Comisiones del Pleno:",
     "opciones": [
      "El estudio, informe o consulta de los asuntos que hayan de ser sometidos a la decisión del Pleno",
@@ -7762,7 +7762,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "NO es competencia del Pleno",
     "opciones": [
      "Los acuerdos relativos a la delimitación y alteración del término municipal",
@@ -7777,7 +7777,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 123.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de los siguientes NO forma parte del Pleno de los municipios de gran población?:",
     "opciones": [
      "Alcalde",
@@ -7791,7 +7791,7 @@ window.LOTES_BASE = [
     "articulo": "Arts. 122.1 y 126.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "El órgano municipal encargado de resolver las reclamaciones económico-administrativas lo componen:",
     "opciones": [
      "Como mínimo, tres miembros.",
@@ -7804,7 +7804,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 137.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "En los Municipios de gran población, la aprobación y modificación de las ordenanzas y reglamentos municipales por parte del Pleno:",
     "opciones": [
      "Es indelegable.",
@@ -7818,7 +7818,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 123.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "En los Municipios de gran población, ¿puede el Alcalde delegar la convocatoria y presidencia del Pleno y la decisión de los empates con su voto de calidad?",
     "opciones": [
      "No, en ningún caso.",
@@ -7831,7 +7831,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "En los Municipios de gran población, ¿quién aprueba la Oferta de Empleo Público?",
     "opciones": [
      "El Pleno.",
@@ -7844,7 +7844,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 127.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "En los Municipios de gran población, ¿quién nombra al secretario general del Pleno?",
     "opciones": [
      "El propio Pleno.",
@@ -7857,7 +7857,7 @@ window.LOTES_BASE = [
     "dudosa": true
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "La aprobación de los Reglamentos de naturaleza orgánica de la Corporación municipal es una atribución:",
     "opciones": [
      "Del Pleno y, además, indelegable.",
@@ -7870,7 +7870,7 @@ window.LOTES_BASE = [
     "articulo": "Arts. 123.1.c) y 123.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "Salvo que la legislación sectorial la atribuya expresamente a otro órgano, en un Municipio de gran población las licencias las concede:",
     "opciones": [
      "El Pleno.",
@@ -7883,7 +7883,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 127.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuántas personas que no sean concejales pueden formar parte como máximo de la Junta de Gobierno Local de un municipio de gran población?",
     "opciones": [
      "La mitad de sus miembros, incluido el Alcalde.",
@@ -7898,7 +7898,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 126.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿De quién es la competencia de la separación del servicio de los funcionarios propios del Ayuntamiento de un Municipio de gran población?",
     "opciones": [
      "Del Alcalde.",
@@ -7911,7 +7911,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 127.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿En qué Municipios es necesaria la existencia de un órgano encargado de resolver las reclamaciones económico-administrativas?",
     "opciones": [
      "En todos.",
@@ -7924,7 +7924,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 137.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué función tiene el Consejo Social de la Ciudad?:",
     "opciones": [
      "La difusión de la cultura y costumbres de la ciudad.",
@@ -7937,7 +7937,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 131.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quién ejerce la Asesoría Jurídica en el Ayuntamiento de un Municipio de gran población, dando por sentado que posee la licenciatura en derecho?",
     "opciones": [
      "El secretario general del Pleno.",
@@ -7950,7 +7950,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 129.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quién ejerce la Secretaría de la Junta de Gobierno Local en un Municipio sujeto al régimen de gran población?",
     "opciones": [
      "Un funcionario de la Administración Local con habilitación de carácter nacional.",
@@ -7963,7 +7963,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 126.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quién nombra al Secretario de la Junta de Gobierno Local en un Municipio de gran población?",
     "opciones": [
      "El Alcalde.",
@@ -7976,7 +7976,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 126.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quiénes componen el Consejo Social de la Ciudad?",
     "opciones": [
      "Representantes de los grupos políticos en proporción al número de concejales que tengan en el Pleno.",
@@ -7990,7 +7990,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 131.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quiénes componen las Comisiones del Pleno en los Municipios de gran población?",
     "opciones": [
      "Miembros que designen los grupos políticos en proporción al número de Concejales que tengan en el Pleno.",
@@ -8003,7 +8003,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "Cuando un municipio alcance la población requerida para la aplicación del régimen de municipios de gran población, la nueva corporación dispondrá de un plazo para adaptar su organización, establecido en un máximo de:",
     "opciones": [
      "Doce meses",
@@ -8016,7 +8016,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 121.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "El Alcalde de un municipio de gran población ¿puede delegar la convocatoria y presidencia del Pleno?:",
     "opciones": [
      "Sí, cuando lo estime oportuno, en uno de los Concejales",
@@ -8029,7 +8029,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "El nombramiento de los coordinadores generales, y de los directores generales deberá efectuarse:",
     "opciones": [
      "En todo caso, entre funcionarios de carrera del Estado, de las Comunidades Autónomas, de las entidades locales o funcionarios de administración local con habilitación de carácter estatal, a los que se exija para su ingreso el título de doctor, licenciado, ingeniero, arquitecto o equivalente.",
@@ -8043,7 +8043,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 130.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "Indique cual de las siguientes afirmaciones no es correcta:",
     "opciones": [
      "La Secretaría de la Junta de Gobierno Local corresponderá a uno de sus miembros que reúna la condición de concejal",
@@ -8055,7 +8055,7 @@ window.LOTES_BASE = [
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 4)."
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "La Junta de Gobierno Local responde políticamente ante:",
     "opciones": [
      "El Alcalde",
@@ -8068,7 +8068,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 126.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "Los municipios a los que resulte de aplicación el régimen de gran población y cuya población se reduzca por debajo del límite necesario para que ese régimen le resulte de aplicación:",
     "opciones": [
      "Pasarán a adoptar su estructura al régimen común",
@@ -8082,7 +8082,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 121.3 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "Los titulares de los máximos órganos de dirección de los organismos autónomos y de las entidades públicas empresariales locales, tienen la consideración de órganos:",
     "opciones": [
      "Complementarios",
@@ -8095,7 +8095,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 130.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿A cual de los siguientes municipios no les resulta de aplicación el régimen de municipios de gran población?",
     "opciones": [
      "A los municipios capitales de provincia cuya población sea superior a los 125.000 habitantes",
@@ -8108,7 +8108,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 121.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿A qué órgano debe pertenecer un Concejal para poder ser nombrado Teniente de Alcalde, en los municipios de gran población?",
     "opciones": [
      "Al Pleno",
@@ -8122,7 +8122,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 125.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿A quién le corresponde acordar la incoación y la resolución del correspondiente expediente disciplinario contra miembros del órgano de reclamaciones económico-administrativas",
     "opciones": [
      "Al alcalde",
@@ -8134,7 +8134,7 @@ window.LOTES_BASE = [
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 10)."
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿A quién le corresponde determinar el número y régimen del personal eventual?",
     "opciones": [
      "Al alcalde",
@@ -8147,7 +8147,7 @@ window.LOTES_BASE = [
     "articulo": "Arts. 127.1 y 127.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿A quién le corresponde el despido del personal laboral?",
     "opciones": [
      "Al alcalde",
@@ -8160,7 +8160,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 127.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿A quién le corresponde el nombramiento del personal eventual?",
     "opciones": [
      "Al alcalde",
@@ -8174,7 +8174,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 127.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿A quien le corresponde, en un municipio de gran población, la expedición de las certificaciones de los actos que se acuerden en el Pleno?",
     "opciones": [
      "Al Alcalde",
@@ -8187,7 +8187,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.5 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de las siguientes competencias está atribuida a las Comisiones del Pleno de un municipio de gran población?",
     "opciones": [
      "El estudio, informe o consulta de los asuntos que hayan de ser sometidos a la decisión del Pleno",
@@ -8201,7 +8201,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de las siguientes competencias está atribuida al Alcalde de un municipio de gran población?",
     "opciones": [
      "La regulación del órgano para la resolución de las reclamaciones económico-administrativas",
@@ -8215,7 +8215,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 124.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de las siguientes competencias está atribuida al Pleno del Ayuntamiento, en el régimen de municipios de gran población?",
     "opciones": [
      "Ejercer la superior dirección del personal al servicio de la Administración municipal",
@@ -8228,7 +8228,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 123.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de las siguientes competencias no está atribuida a la Junta de Gobierno Local?",
     "opciones": [
      "La aprobación del presupuesto",
@@ -8241,7 +8241,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 123.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de las siguientes competencias no está atribuida al Pleno del Ayuntamiento, en el régimen de municipios de gran población?",
     "opciones": [
      "La determinación de los recursos propios de carácter tributario",
@@ -8254,7 +8254,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 124.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de las siguientes funciones no es realizada por el Secretario general del Pleno de un municipio de gran población?",
     "opciones": [
      "La redacción y custodia de las actas, la supervisión y autorización de las mismas, con el visto bueno del Presidente del Pleno",
@@ -8267,7 +8267,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.5 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de las siguientes regulaciones tiene naturaleza orgánica en los municipios de gran población?",
     "opciones": [
      "La regulación del Consejo Social de la ciudad",
@@ -8281,7 +8281,7 @@ window.LOTES_BASE = [
     "articulo": "Arts. 122.3 y 123.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de los siguientes no forma parte de la Conferencia de Ciudades?",
     "opciones": [
      "Las Diputaciones",
@@ -8294,7 +8294,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 138 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál de los siguientes órganos es superior en la organización del Ayuntamiento de un municipio de gran población?",
     "opciones": [
      "El titular de la asesoría jurídica",
@@ -8307,7 +8307,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 130.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál es el número máximo de Tenientes de Alcalde, en los municipios de gran población?",
     "opciones": [
      "No podrá exceder de un tercio del número legal de miembros del Pleno, además del Alcalde",
@@ -8321,7 +8321,7 @@ window.LOTES_BASE = [
     "articulo": "Arts. 125.1 y 126.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Cuál es el órgano de máxima representación política de los ciudadanos en el gobierno municipal de los municipios de gran población?",
     "opciones": [
      "El Alcalde",
@@ -8334,7 +8334,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿En cuál de los siguientes casos es preceptivo el asesoramiento legal del Secretario general del Pleno?",
     "opciones": [
      "Cuando, en el ejercicio de la función de control y fiscalización de los órganos de gobierno, lo solicite el Presidente o la cuarta parte, al menos, de los Concejales",
@@ -8347,7 +8347,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 122.5 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué carácter tienen las deliberaciones de la Junta de Gobierno Local?",
     "opciones": [
      "Secretas",
@@ -8360,7 +8360,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 126.5 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué órgano debe adoptar la iniciativa para que se aplique a un municipio, que es sede del Consejo de Gobierno, el régimen de municipios de gran población?",
     "opciones": [
      "El Parlamento autonómico",
@@ -8373,7 +8373,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 121.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué órgano debe autorizar que a un municipio, sede del Consejo de Gobierno autonómico, se le aplique el régimen de municipios de gran población?",
     "opciones": [
      "El Alcalde",
@@ -8386,7 +8386,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 121.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué órgano debe emitir informes en materia de desarrollo económico local en los municipios de gran población?",
     "opciones": [
      "Los Distritos",
@@ -8399,7 +8399,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 131.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué órgano debe nombrar al asesor jurídico del Alcalde?",
     "opciones": [
      "El Pleno",
@@ -8413,7 +8413,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 129.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué órgano puede crear distritos en un municipio de gran población?",
     "opciones": [
      "Los Tenientes de Alcalde",
@@ -8426,7 +8426,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 128.2 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Qué título de la Ley 7/1985, de 2 de abril, regula el régimen de organización de los municipios de gran población?",
     "opciones": [
      "El Título VI",
@@ -8439,7 +8439,7 @@ window.LOTES_BASE = [
     "articulo": "Título X LBRL (arts. 121 a 143)"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quedan sometidos al régimen de incompatibilidades establecido en la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del Personal al Servicio de las Administraciones públicas?",
     "opciones": [
      "Los funcionarios de las corporaciones locales",
@@ -8453,7 +8453,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 130.4 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quién aprueba la retribución de los miembros de la Junta de Gobierno Local?",
     "opciones": [
      "Al alcalde",
@@ -8466,7 +8466,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 123.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quién aprueba la retribución del secretario del Pleno?",
     "opciones": [
      "El alcalde",
@@ -8479,7 +8479,7 @@ window.LOTES_BASE = [
     "articulo": "Art. 123.1 LBRL"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "¿Quién debe presidir un distrito?",
     "opciones": [
      "Un vecino del distrito",
@@ -18960,7 +18960,7 @@ window.LOTES_BASE = [
     "academia": "AvA Oposiciones"
    },
    {
-    "categoria": "Tema 3: Ley de Bases del Régimen Local",
+    "categoria": "Administración Local",
     "pregunta": "El título de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, que se ocupa del personal al servicio de las Entidades locales, es el:",
     "opciones": [
      "VII.",
