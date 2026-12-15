@@ -18856,12 +18856,12 @@ window.LOTES_BASE = [
      "Título Preliminar.",
      "Preámbulo.",
      "Título I.",
-     "Las respuestas a) y b) son correctas."
+     "Título II."
     ],
     "correcta": 0,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 3.",
+    "explicacion": "Art. 1.1 CE: libertad, justicia, igualdad y pluralismo político son los valores superiores del ordenamiento; están en el Título Preliminar (arts. 1 a 9), junto con los principios generales. El Título I trata de los derechos y deberes fundamentales.",
     "academia": "AvA Oposiciones",
-    "articulo": "Título Preliminar CE (arts. 1 a 9)"
+    "articulo": "Art. 1.1 CE (Título Preliminar)"
    },
    {
     "categoria": "Constitución",
