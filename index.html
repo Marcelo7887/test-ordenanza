@@ -182,6 +182,7 @@
   .opcion.incorrecta .letra { background: var(--bad); color: var(--surface); }
   .progreso { height: 8px; }
   .explicacion { border-left: 4px solid var(--accent); }
+  .articulo { margin: 8px 0 0; padding: 8px 12px; border-radius: 10px; font-weight: 600; font-size: 0.92rem; border: 1px dashed var(--accent); color: var(--accent); }
   @media (max-width: 480px) { #pantalla-inicio > header.cabecera { margin: -18px -18px 4px; padding: 22px 18px 20px; } #pantalla-inicio > header.cabecera h1 { font-size: 1.9rem; } }
 
   .multi-temas { border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; margin: 4px 0 8px; display: grid; gap: 8px; }
@@ -360,6 +361,7 @@
     <div id="opciones" class="opciones"></div>
     <div class="fila-siguiente"><button id="btn-siguiente" class="principal" hidden>Siguiente</button></div>
     <p id="explicacion" class="explicacion" hidden></p>
+    <p id="articulo" class="articulo" hidden></p>
     <div id="duda-box" class="duda-box" hidden>
       <button id="btn-duda" type="button" class="secundario">¿Tienes una duda sobre esta pregunta?</button>
       <div id="duda-form" hidden>
@@ -397,7 +399,7 @@
 </main>
 
 
-<script src="preguntas.js?v=202612101048"></script>
+<script src="preguntas.js?v=202612151024"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -533,6 +535,7 @@
           opciones: p.opciones.map(function (o) { return o.trim(); }),
           correcta: p.correcta,
           explicacion: p.explicacion ? String(p.explicacion).trim() : "",
+          articulo: p.articulo ? String(p.articulo).trim() : "",
           auto: p.auto === true || d.x.origen === "auto",
           fijo: p.fijo === true,
           clave: hashTxt(norm(p.pregunta)),
@@ -1348,7 +1351,7 @@
     test = lista.map(function (p) {
       var ops = p.opciones.map(function (t, i) { return { texto: t, ok: i === p.correcta }; });
       if (mezclar && !p.fijo) ops = barajar(ops);
-      return { pregunta: p.pregunta, explicacion: p.explicacion, categoria: p.categoria, auto: !!p.auto, fijo: !!p.fijo, clave: p.clave, dudosa: !!p.dudosa, fuente: p.fuente || "Claude", academia: p.academia || "", opciones: ops };
+      return { pregunta: p.pregunta, explicacion: p.explicacion, articulo: p.articulo || "", categoria: p.categoria, auto: !!p.auto, fijo: !!p.fijo, clave: p.clave, dudosa: !!p.dudosa, fuente: p.fuente || "Claude", academia: p.academia || "", opciones: ops };
     });
     idx = 0; aciertos = 0; falladas = []; porTema = {};
     esSimulacro = simulacro;
@@ -1438,7 +1441,7 @@
       chip.appendChild(tag);
     }
     $("enunciado").textContent = p.pregunta;
-    $("explicacion").hidden = true;
+    $("explicacion").hidden = true; $("articulo").hidden = true;
     $("quitar-box").hidden = true; $("btn-quitar").disabled = false; $("quitar-msg").textContent = "";
     $("duda-box").hidden = true; $("duda-form").hidden = true; $("duda-texto").value = ""; $("duda-msg").textContent = "";
     $("aviso-box").hidden = true; $("aviso-form").hidden = true; $("aviso-texto").value = ""; $("aviso-msg").textContent = ""; $("btn-aviso").disabled = false;
@@ -1491,6 +1494,7 @@
     }
     $("explicacion").textContent = (acierto ? "Correcto. " : "Incorrecto. ") + (p.explicacion || "");
     $("explicacion").hidden = false;
+    $("articulo").textContent = p.articulo ? "📖 " + p.articulo : ""; $("articulo").hidden = !p.articulo;
     $("duda-box").hidden = false;
     $("quitar-box").hidden = false;
     $("aviso-box").hidden = false;
@@ -1963,6 +1967,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 10/12/2026 10:48</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 15/12/2026 10:24</p>
 </body>
 </html>

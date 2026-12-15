@@ -14,7 +14,8 @@ window.LOTES_BASE = [
      "179",
      "189"
     ],
-    "pregunta": "¿Cuántos artículos tiene la Constitución Española de 1978?"
+    "pregunta": "¿Cuántos artículos tiene la Constitución Española de 1978?",
+    "articulo": "Estructura de la CE: Preámbulo, Título Preliminar, 10 Títulos y 169 artículos"
    },
    {
     "categoria": "Constitución",
@@ -26,7 +27,8 @@ window.LOTES_BASE = [
      "Justicia, paz, igualdad y democracia",
      "Libertad, justicia, fraternidad y pluralismo político"
     ],
-    "pregunta": "Según el artículo 1.1, ¿cuáles son los valores superiores del ordenamiento jurídico español?"
+    "pregunta": "Según el artículo 1.1, ¿cuáles son los valores superiores del ordenamiento jurídico español?",
+    "articulo": "Art. 1.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -38,7 +40,8 @@ window.LOTES_BASE = [
      "Monarquía parlamentaria",
      "República federal"
     ],
-    "pregunta": "¿Cuál es la forma política del Estado español?"
+    "pregunta": "¿Cuál es la forma política del Estado español?",
+    "articulo": "Art. 1.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -50,7 +53,8 @@ window.LOTES_BASE = [
      "En el Gobierno",
      "En el pueblo español"
     ],
-    "pregunta": "Según el artículo 1.2, ¿en quién reside la soberanía nacional?"
+    "pregunta": "Según el artículo 1.2, ¿en quién reside la soberanía nacional?",
+    "articulo": "Art. 1.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -62,7 +66,8 @@ window.LOTES_BASE = [
      "Tres franjas horizontales: amarilla, roja y amarilla, con la roja de doble anchura",
      "Dos franjas horizontales: roja y amarilla"
     ],
-    "pregunta": "¿Cómo es la bandera de España según el artículo 4?"
+    "pregunta": "¿Cómo es la bandera de España según el artículo 4?",
+    "articulo": "Art. 4.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -74,7 +79,8 @@ window.LOTES_BASE = [
      "21 años",
      "25 años"
     ],
-    "pregunta": "¿A qué edad se alcanza la mayoría de edad según la Constitución (art. 12)?"
+    "pregunta": "¿A qué edad se alcanza la mayoría de edad según la Constitución (art. 12)?",
+    "articulo": "Art. 12 CE"
    },
    {
     "categoria": "Constitución",
@@ -86,7 +92,8 @@ window.LOTES_BASE = [
      "72 horas",
      "5 días"
     ],
-    "pregunta": "¿Cuál es el plazo máximo de la detención preventiva según el artículo 17?"
+    "pregunta": "¿Cuál es el plazo máximo de la detención preventiva según el artículo 17?",
+    "articulo": "Art. 17.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -98,7 +105,8 @@ window.LOTES_BASE = [
      "Cuando lo decida la policía",
      "Nunca, bajo ninguna circunstancia"
     ],
-    "pregunta": "Según el artículo 18, ¿cuándo se puede entrar en un domicilio sin consentimiento del titular?"
+    "pregunta": "Según el artículo 18, ¿cuándo se puede entrar en un domicilio sin consentimiento del titular?",
+    "articulo": "Art. 18.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -110,7 +118,8 @@ window.LOTES_BASE = [
      "Defensor del Pueblo",
      "Consejo de Estado"
     ],
-    "pregunta": "¿Ante qué órgano se puede interponer recurso de amparo por violación de los derechos de los artículos 14 a 29 y la objeción de conciencia?"
+    "pregunta": "¿Ante qué órgano se puede interponer recurso de amparo por violación de los derechos de los artículos 14 a 29 y la objeción de conciencia?",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -122,7 +131,8 @@ window.LOTES_BASE = [
      "Mínimo 350 y máximo 450",
      "Exactamente 350"
     ],
-    "pregunta": "¿Cuántos diputados componen como mínimo y como máximo el Congreso de los Diputados (art. 68)?"
+    "pregunta": "¿Cuántos diputados componen como mínimo y como máximo el Congreso de los Diputados (art. 68)?",
+    "articulo": "Art. 68.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -134,7 +144,8 @@ window.LOTES_BASE = [
      "Cinco años",
      "Seis años"
     ],
-    "pregunta": "¿Cuánto dura el mandato de los diputados y senadores?"
+    "pregunta": "¿Cuánto dura el mandato de los diputados y senadores?",
+    "articulo": "Arts. 68.4 y 69.6 CE"
    },
    {
     "categoria": "Constitución",
@@ -146,7 +157,8 @@ window.LOTES_BASE = [
      "Por el Pleno y la Junta de Gobierno Local",
      "Por el Alcalde y el Secretario"
     ],
-    "pregunta": "Según el artículo 140, ¿por quién están integrados los Ayuntamientos?"
+    "pregunta": "Según el artículo 140, ¿por quién están integrados los Ayuntamientos?",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -158,7 +170,8 @@ window.LOTES_BASE = [
      "Coordinación",
      "Confidencialidad"
     ],
-    "pregunta": "¿Cuál NO es un principio de actuación de la Administración Pública según el artículo 103.1?"
+    "pregunta": "¿Cuál NO es un principio de actuación de la Administración Pública según el artículo 103.1?",
+    "articulo": "Art. 103.1 CE"
    }
   ],
   "titulo": "Constitución",
@@ -178,7 +191,8 @@ window.LOTES_BASE = [
      "Órgano dependiente del Gobierno de la Nación",
      "Agrupación voluntaria de provincias"
     ],
-    "pregunta": "Según la Ley de Bases del Régimen Local, ¿qué es el municipio?"
+    "pregunta": "Según la Ley de Bases del Régimen Local, ¿qué es el municipio?",
+    "articulo": "Art. 1.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -190,7 +204,8 @@ window.LOTES_BASE = [
      "Población, presupuesto y organización",
      "Territorio, vecinos y servicios"
     ],
-    "pregunta": "¿Cuáles son los elementos del municipio?"
+    "pregunta": "¿Cuáles son los elementos del municipio?",
+    "articulo": "Art. 11.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -202,7 +217,8 @@ window.LOTES_BASE = [
      "Pleno, Junta de Gobierno Local y Comisiones",
      "Alcalde, Concejales delegados y Defensor del Vecino"
     ],
-    "pregunta": "¿Qué órganos existen necesariamente en todos los Ayuntamientos?"
+    "pregunta": "¿Qué órganos existen necesariamente en todos los Ayuntamientos?",
+    "articulo": "Art. 20.1.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -214,7 +230,8 @@ window.LOTES_BASE = [
      "En los de más de 50.000 habitantes",
      "Solo en las capitales de provincia"
     ],
-    "pregunta": "¿En qué municipios existe obligatoriamente Junta de Gobierno Local?"
+    "pregunta": "¿En qué municipios existe obligatoriamente Junta de Gobierno Local?",
+    "articulo": "Art. 20.1.b LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -226,7 +243,8 @@ window.LOTES_BASE = [
      "Más de 250.000 habitantes",
      "Más de 500.000 habitantes"
     ],
-    "pregunta": "Con carácter general, ¿qué población debe superar un municipio para regirse por el régimen de gran población (Título X LBRL)?"
+    "pregunta": "Con carácter general, ¿qué población debe superar un municipio para regirse por el régimen de gran población (Título X LBRL)?",
+    "articulo": "Art. 121.1.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -238,7 +256,8 @@ window.LOTES_BASE = [
      "Municipios de menos de 5.000 habitantes",
      "Régimen especial de capitales autonómicas"
     ],
-    "pregunta": "Córdoba, por su número de habitantes, se rige por el régimen de:"
+    "pregunta": "Córdoba, por su número de habitantes, se rige por el régimen de:",
+    "articulo": "Art. 121.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -250,7 +269,8 @@ window.LOTES_BASE = [
      "Un tercio del número legal de miembros del Pleno",
      "Todos los concejales"
     ],
-    "pregunta": "En un municipio de gran población, ¿qué límite tiene el número de miembros de la Junta de Gobierno Local (además del Alcalde)?"
+    "pregunta": "En un municipio de gran población, ¿qué límite tiene el número de miembros de la Junta de Gobierno Local (además del Alcalde)?",
+    "articulo": "Art. 126.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -262,7 +282,8 @@ window.LOTES_BASE = [
      "Parque público",
      "Instalaciones deportivas de uso público"
     ],
-    "pregunta": "¿Cuál de estos servicios deben prestar TODOS los municipios?"
+    "pregunta": "¿Cuál de estos servicios deben prestar TODOS los municipios?",
+    "articulo": "Art. 26.1.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -274,7 +295,8 @@ window.LOTES_BASE = [
      "20.000 habitantes",
      "50.000 habitantes"
     ],
-    "pregunta": "¿A partir de qué población deben prestar los municipios el servicio de biblioteca pública?"
+    "pregunta": "¿A partir de qué población deben prestar los municipios el servicio de biblioteca pública?",
+    "articulo": "Art. 26.1.b LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -286,7 +308,8 @@ window.LOTES_BASE = [
      "Protección civil",
      "Mercado"
     ],
-    "pregunta": "¿Qué servicio deben prestar, además de los anteriores, los municipios con población superior a 50.000 habitantes?"
+    "pregunta": "¿Qué servicio deben prestar, además de los anteriores, los municipios con población superior a 50.000 habitantes?",
+    "articulo": "Art. 26.1.d LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -298,7 +321,8 @@ window.LOTES_BASE = [
      "Quien cubre una vacante hasta que se provee por funcionario de carrera",
      "Quien trabaja por contrato mercantil para la Administración"
     ],
-    "pregunta": "¿Quién es personal eventual según el Estatuto Básico del Empleado Público?"
+    "pregunta": "¿Quién es personal eventual según el Estatuto Básico del Empleado Público?",
+    "articulo": "Art. 12 TREBEP"
    },
    {
     "categoria": "Administración Local",
@@ -330,7 +354,8 @@ window.LOTES_BASE = [
      "Real Decreto Legislativo 2/2015, de 23 de octubre",
      "Ley 7/1985, de 2 de abril"
     ],
-    "pregunta": "¿Qué norma aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)?"
+    "pregunta": "¿Qué norma aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (TREBEP)?",
+    "articulo": "RDL 5/2015, de 30 de octubre (TREBEP)"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -342,7 +367,8 @@ window.LOTES_BASE = [
      "Personal fijo, personal temporal y personal en prácticas",
      "Funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual"
     ],
-    "pregunta": "Según el TREBEP (art. 8), ¿cuáles son las clases de empleados públicos?"
+    "pregunta": "Según el TREBEP (art. 8), ¿cuáles son las clases de empleados públicos?",
+    "articulo": "Art. 8 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -354,7 +380,8 @@ window.LOTES_BASE = [
      "Mercantil, regulada por el Derecho Civil",
      "Temporal, regulada por un contrato de obra o servicio"
     ],
-    "pregunta": "Los funcionarios de carrera están vinculados a la Administración por una relación:"
+    "pregunta": "Los funcionarios de carrera están vinculados a la Administración por una relación:",
+    "articulo": "Art. 9 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -366,7 +393,8 @@ window.LOTES_BASE = [
      "Desempeñar funciones de confianza o asesoramiento especial",
      "La ejecución de programas de carácter temporal"
     ],
-    "pregunta": "¿Cuál NO es un supuesto de nombramiento de funcionarios interinos según el artículo 10 del TREBEP?"
+    "pregunta": "¿Cuál NO es un supuesto de nombramiento de funcionarios interinos según el artículo 10 del TREBEP?",
+    "articulo": "Art. 10 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -378,7 +406,8 @@ window.LOTES_BASE = [
      "Cinco años",
      "Tres años, ampliable doce meses más"
     ],
-    "pregunta": "La ejecución de programas de carácter temporal que justifica el nombramiento de un funcionario interino tiene una duración máxima de:"
+    "pregunta": "La ejecución de programas de carácter temporal que justifica el nombramiento de un funcionario interino tiene una duración máxima de:",
+    "articulo": "Art. 10.1.c TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -390,7 +419,8 @@ window.LOTES_BASE = [
      "Un año, dentro de un período de dos",
      "Dos años, sin límite dentro del año"
     ],
-    "pregunta": "El exceso o acumulación de tareas como causa de interinidad puede durar como máximo:"
+    "pregunta": "El exceso o acumulación de tareas como causa de interinidad puede durar como máximo:",
+    "articulo": "Art. 10.1.d TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -402,7 +432,8 @@ window.LOTES_BASE = [
      "Cesa la autoridad a la que presta su función de confianza o asesoramiento",
      "Se convoca el proceso selectivo de su plaza"
     ],
-    "pregunta": "El personal eventual cesa automáticamente cuando:"
+    "pregunta": "El personal eventual cesa automáticamente cuando:",
+    "articulo": "Art. 12 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -414,7 +445,8 @@ window.LOTES_BASE = [
      "Exclusivamente por el Código Civil",
      "Solo por lo que decida cada Ayuntamiento"
     ],
-    "pregunta": "El personal laboral al servicio de las Administraciones Públicas se rige por:"
+    "pregunta": "El personal laboral al servicio de las Administraciones Públicas se rige por:",
+    "articulo": "Art. 7 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -426,7 +458,8 @@ window.LOTES_BASE = [
      "Grupo A, grupo B, grupo C y grupo D",
      "Grupo A (A1, A2, A3) y grupo B"
     ],
-    "pregunta": "¿Cómo se clasifican los cuerpos y escalas de funcionarios de carrera según el artículo 76 del TREBEP?"
+    "pregunta": "¿Cómo se clasifican los cuerpos y escalas de funcionarios de carrera según el artículo 76 del TREBEP?",
+    "articulo": "Art. 76 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -438,7 +471,8 @@ window.LOTES_BASE = [
      "Grupo de apoyo",
      "Agrupaciones profesionales"
     ],
-    "pregunta": "¿Cómo se denominan los cuerpos y escalas para cuyo acceso no se exige titulación (disposición adicional sexta del TREBEP)?"
+    "pregunta": "¿Cómo se denominan los cuerpos y escalas para cuyo acceso no se exige titulación (disposición adicional sexta del TREBEP)?",
+    "articulo": "Disposición adicional sexta TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -450,7 +484,8 @@ window.LOTES_BASE = [
      "Grado universitario",
      "Técnico Superior"
     ],
-    "pregunta": "Para ingresar en los cuerpos del subgrupo C1 se exige el título de:"
+    "pregunta": "Para ingresar en los cuerpos del subgrupo C1 se exige el título de:",
+    "articulo": "Art. 76 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -462,7 +497,8 @@ window.LOTES_BASE = [
      "Graduado en Educación Secundaria Obligatoria",
      "Grado universitario"
     ],
-    "pregunta": "Para ingresar en los cuerpos del subgrupo C2 se exige el título de:"
+    "pregunta": "Para ingresar en los cuerpos del subgrupo C2 se exige el título de:",
+    "articulo": "Art. 76 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -474,7 +510,8 @@ window.LOTES_BASE = [
      "Percibir retribuciones fijadas solo por el propio empleado",
      "La inamovilidad en la condición de funcionario de carrera"
     ],
-    "pregunta": "Es un derecho individual de los empleados públicos, entre otros:"
+    "pregunta": "Es un derecho individual de los empleados públicos, entre otros:",
+    "articulo": "Art. 14.a TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -486,7 +523,8 @@ window.LOTES_BASE = [
      "Treinta días naturales",
      "Veinte días laborables sin posibilidad de ampliación"
     ],
-    "pregunta": "Las vacaciones anuales de los funcionarios, según el artículo 50 del TREBEP, son de:"
+    "pregunta": "Las vacaciones anuales de los funcionarios, según el artículo 50 del TREBEP, son de:",
+    "articulo": "Art. 50 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -498,7 +536,8 @@ window.LOTES_BASE = [
      "Dieciséis semanas, de las cuales las seis inmediatamente posteriores al parto son obligatorias",
      "Diez semanas, con tres obligatorias"
     ],
-    "pregunta": "El permiso por nacimiento para la madre biológica (art. 49 TREBEP) tiene una duración de:"
+    "pregunta": "El permiso por nacimiento para la madre biológica (art. 49 TREBEP) tiene una duración de:",
+    "articulo": "Art. 49.a TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -510,7 +549,8 @@ window.LOTES_BASE = [
      "Servicios especiales",
      "Excedencia"
     ],
-    "pregunta": "¿Cuál NO es una situación administrativa de los funcionarios de carrera (art. 85 TREBEP)?"
+    "pregunta": "¿Cuál NO es una situación administrativa de los funcionarios de carrera (art. 85 TREBEP)?",
+    "articulo": "Art. 85 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -522,7 +562,8 @@ window.LOTES_BASE = [
      "Un año",
      "Cinco años"
     ],
-    "pregunta": "Según el artículo 97 del TREBEP, las faltas disciplinarias muy graves prescriben a los:"
+    "pregunta": "Según el artículo 97 del TREBEP, las faltas disciplinarias muy graves prescriben a los:",
+    "articulo": "Art. 97 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -534,7 +575,8 @@ window.LOTES_BASE = [
      "Tres años",
      "Seis meses"
     ],
-    "pregunta": "Las faltas disciplinarias leves prescriben a los:"
+    "pregunta": "Las faltas disciplinarias leves prescriben a los:",
+    "articulo": "Art. 97 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -546,7 +588,8 @@ window.LOTES_BASE = [
      "Tres años",
      "Diez años"
     ],
-    "pregunta": "La sanción de suspensión firme de funciones no podrá exceder de:"
+    "pregunta": "La sanción de suspensión firme de funciones no podrá exceder de:",
+    "articulo": "Art. 96.1.b TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -558,7 +601,8 @@ window.LOTES_BASE = [
      "Objetividad, integridad, neutralidad e imparcialidad",
      "Autonomía total y beneficio propio"
     ],
-    "pregunta": "¿Cuál de estos es un principio de conducta de los empleados públicos recogido en el TREBEP?"
+    "pregunta": "¿Cuál de estos es un principio de conducta de los empleados públicos recogido en el TREBEP?",
+    "articulo": "Arts. 52 a 54 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -570,7 +614,8 @@ window.LOTES_BASE = [
      "Veintiún años cumplidos",
      "Dieciséis años cumplidos"
     ],
-    "pregunta": "La edad mínima para acceder al empleo público según los requisitos del artículo 56 del TREBEP es de:"
+    "pregunta": "La edad mínima para acceder al empleo público según los requisitos del artículo 56 del TREBEP es de:",
+    "articulo": "Art. 56.1.c TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -582,7 +627,8 @@ window.LOTES_BASE = [
      "Diez por ciento de las vacantes",
      "Quince por ciento de las vacantes"
     ],
-    "pregunta": "En las ofertas de empleo público se reserva un cupo mínimo para personas con discapacidad del:"
+    "pregunta": "En las ofertas de empleo público se reserva un cupo mínimo para personas con discapacidad del:",
+    "articulo": "Art. 59.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -594,7 +640,8 @@ window.LOTES_BASE = [
      "La oposición y el concurso-oposición",
      "El concurso de méritos exclusivamente"
     ],
-    "pregunta": "Los sistemas selectivos de los funcionarios de carrera son, con carácter general (art. 61 TREBEP):"
+    "pregunta": "Los sistemas selectivos de los funcionarios de carrera son, con carácter general (art. 61 TREBEP):",
+    "articulo": "Art. 61.6 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -606,7 +653,8 @@ window.LOTES_BASE = [
      "Ser nombrado por el órgano competente, con publicación en el diario oficial",
      "Tomar posesión en el plazo establecido"
     ],
-    "pregunta": "¿Cuál NO es requisito para adquirir la condición de funcionario de carrera (art. 62 TREBEP)?"
+    "pregunta": "¿Cuál NO es requisito para adquirir la condición de funcionario de carrera (art. 62 TREBEP)?",
+    "articulo": "Art. 62 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -618,7 +666,8 @@ window.LOTES_BASE = [
      "El pase a servicios especiales",
      "La suspensión de funciones"
     ],
-    "pregunta": "Es causa de pérdida de la condición de funcionario de carrera:"
+    "pregunta": "Es causa de pérdida de la condición de funcionario de carrera:",
+    "articulo": "Art. 63 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -630,7 +679,8 @@ window.LOTES_BASE = [
      "Sesenta y siete años",
      "Sesenta y cinco años"
     ],
-    "pregunta": "La jubilación forzosa de los funcionarios se declara de oficio al cumplir:"
+    "pregunta": "La jubilación forzosa de los funcionarios se declara de oficio al cumplir:",
+    "articulo": "Art. 67.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -642,7 +692,8 @@ window.LOTES_BASE = [
      "Más de cien funcionarios",
      "Cualquier número de funcionarios"
     ],
-    "pregunta": "Las Juntas de Personal se constituyen en unidades electorales que cuenten con:"
+    "pregunta": "Las Juntas de Personal se constituyen en unidades electorales que cuenten con:",
+    "articulo": "Art. 39.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -654,7 +705,8 @@ window.LOTES_BASE = [
      "Ley 5/2023, de 7 de junio, de la Función Pública de Andalucía",
      "Ley 13/2007, de 26 de noviembre"
     ],
-    "pregunta": "¿Qué ley regula la función pública de Andalucía?"
+    "pregunta": "¿Qué ley regula la función pública de Andalucía?",
+    "articulo": "Ley 5/2023, de 7 de junio, de la Función Pública de Andalucía"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -666,7 +718,8 @@ window.LOTES_BASE = [
      "Exclusivamente por la legislación autonómica",
      "La legislación estatal aplicable, de la que forma parte el TREBEP, y por la legislación de las Comunidades Autónomas, respetando la autonomía local"
     ],
-    "pregunta": "Según el artículo 3 del TREBEP, el personal funcionario de las entidades locales se rige por:"
+    "pregunta": "Según el artículo 3 del TREBEP, el personal funcionario de las entidades locales se rige por:",
+    "articulo": "Art. 3.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -678,7 +731,8 @@ window.LOTES_BASE = [
      "Oposición y sorteo",
      "Designación directa por el Alcalde"
     ],
-    "pregunta": "Según el artículo 78 del TREBEP, la provisión de puestos de trabajo se hace por los procedimientos de:"
+    "pregunta": "Según el artículo 78 del TREBEP, la provisión de puestos de trabajo se hace por los procedimientos de:",
+    "articulo": "Art. 78.1 TREBEP"
    }
   ],
   "titulo": "Tema 3: TREBEP",
@@ -698,7 +752,8 @@ window.LOTES_BASE = [
      "Veinte días"
     ],
     "correcta": 2,
-    "explicacion": "El TREBEP fija quince días por matrimonio o unión de hecho. Ojo: el convenio del personal laboral del Ayuntamiento de Córdoba 2026-2029 lo mejora a 20 días naturales (art. 49.1)."
+    "explicacion": "El TREBEP fija quince días por matrimonio o unión de hecho. Ojo: el convenio del personal laboral del Ayuntamiento de Córdoba 2026-2029 lo mejora a 20 días naturales (art. 49.1).",
+    "articulo": "Art. 48 TREBEP"
    }
   ],
   "titulo": "Tema 3: TREBEP (permiso por matrimonio)",
@@ -718,7 +773,8 @@ window.LOTES_BASE = [
      "Ley 40/2015, de 1 de octubre",
      "Ley 19/2013, de 9 de diciembre"
     ],
-    "pregunta": "¿Qué ley regula las Bases del Régimen Local?"
+    "pregunta": "¿Qué ley regula las Bases del Régimen Local?",
+    "articulo": "Ley 7/1985, de 2 de abril (LBRL)"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -730,7 +786,8 @@ window.LOTES_BASE = [
      "Ley 27/2013, de 27 de diciembre",
      "Ley 20/2021, de 28 de diciembre"
     ],
-    "pregunta": "¿Qué ley de 2013 reformó la LBRL para racionalizar y asegurar la sostenibilidad de la Administración Local?"
+    "pregunta": "¿Qué ley de 2013 reformó la LBRL para racionalizar y asegurar la sostenibilidad de la Administración Local?",
+    "articulo": "Ley 27/2013, de 27 de diciembre (LRSAL)"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -742,7 +799,8 @@ window.LOTES_BASE = [
      "La provincia, la comarca y la Comunidad Autónoma",
      "El municipio, la provincia y la isla en los archipiélagos balear y canario"
     ],
-    "pregunta": "Según el artículo 3 de la LBRL, son entidades locales territoriales:"
+    "pregunta": "Según el artículo 3 de la LBRL, son entidades locales territoriales:",
+    "articulo": "Art. 3.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -754,7 +812,8 @@ window.LOTES_BASE = [
      "La potestad tributaria y financiera",
      "La potestad expropiatoria"
     ],
-    "pregunta": "¿Cuál NO es una potestad de los municipios según el artículo 4 de la LBRL?"
+    "pregunta": "¿Cuál NO es una potestad de los municipios según el artículo 4 de la LBRL?",
+    "articulo": "Art. 4.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -766,7 +825,8 @@ window.LOTES_BASE = [
      "Propias, atribuidas por delegación y distintas de las propias y de las atribuidas por delegación",
      "Obligatorias, voluntarias y extraordinarias"
     ],
-    "pregunta": "Según el artículo 7 de la LBRL, las competencias de las entidades locales pueden ser:"
+    "pregunta": "Según el artículo 7 de la LBRL, las competencias de las entidades locales pueden ser:",
+    "articulo": "Art. 7.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -778,7 +838,8 @@ window.LOTES_BASE = [
      "La defensa nacional",
      "La administración de justicia"
     ],
-    "pregunta": "¿Cuál de las siguientes materias es competencia propia del municipio (art. 25.2 LBRL)?"
+    "pregunta": "¿Cuál de las siguientes materias es competencia propia del municipio (art. 25.2 LBRL)?",
+    "articulo": "Art. 25.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -790,7 +851,8 @@ window.LOTES_BASE = [
      "El libro de actas del Pleno",
      "El inventario de bienes municipales"
     ],
-    "pregunta": "¿Qué es el Padrón municipal?"
+    "pregunta": "¿Qué es el Padrón municipal?",
+    "articulo": "Art. 16.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -802,7 +864,8 @@ window.LOTES_BASE = [
      "Dictar ordenanzas",
      "Pedir la consulta popular en los términos de la ley"
     ],
-    "pregunta": "Es un derecho de los vecinos reconocido en el artículo 18 de la LBRL:"
+    "pregunta": "Es un derecho de los vecinos reconocido en el artículo 18 de la LBRL:",
+    "articulo": "Art. 18.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -814,7 +877,8 @@ window.LOTES_BASE = [
      "El artículo 31",
      "El artículo 47"
     ],
-    "pregunta": "¿Qué artículo de la LBRL prevé los órganos territoriales de gestión desconcentrada, como los distritos?"
+    "pregunta": "¿Qué artículo de la LBRL prevé los órganos territoriales de gestión desconcentrada, como los distritos?",
+    "articulo": "Art. 24 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -826,7 +890,8 @@ window.LOTES_BASE = [
      "Un concejal",
      "Un funcionario de habilitación nacional"
     ],
-    "pregunta": "En los municipios de gran población, la presidencia de los distritos corresponde a:"
+    "pregunta": "En los municipios de gran población, la presidencia de los distritos corresponde a:",
+    "articulo": "Art. 128.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -838,7 +903,8 @@ window.LOTES_BASE = [
      "Solo representa al Ayuntamiento ante la Comunidad Autónoma",
      "Ejerce la jefatura superior de todo el personal de la Corporación"
     ],
-    "pregunta": "Según el artículo 21 de la LBRL, el Alcalde:"
+    "pregunta": "Según el artículo 21 de la LBRL, el Alcalde:",
+    "articulo": "Art. 21.1.h LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -850,7 +916,8 @@ window.LOTES_BASE = [
      "La Junta de Gobierno Local",
      "El Secretario"
     ],
-    "pregunta": "¿Qué órgano aprueba las ordenanzas y reglamentos municipales?"
+    "pregunta": "¿Qué órgano aprueba las ordenanzas y reglamentos municipales?",
+    "articulo": "Art. 22.2.d LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -862,7 +929,8 @@ window.LOTES_BASE = [
      "La asistencia al Alcalde en el ejercicio de sus atribuciones y las que le deleguen el Alcalde o el Pleno",
      "Nombrar al Secretario de la Corporación"
     ],
-    "pregunta": "Las funciones de la Junta de Gobierno Local son:"
+    "pregunta": "Las funciones de la Junta de Gobierno Local son:",
+    "articulo": "Art. 23.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -874,7 +942,8 @@ window.LOTES_BASE = [
      "La Comunidad Autónoma",
      "Los vecinos en consulta popular"
     ],
-    "pregunta": "Los Tenientes de Alcalde son nombrados y cesados libremente por:"
+    "pregunta": "Los Tenientes de Alcalde son nombrados y cesados libremente por:",
+    "articulo": "Art. 23.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -886,7 +955,8 @@ window.LOTES_BASE = [
      "Cada seis meses",
      "Una vez al año"
     ],
-    "pregunta": "En municipios de más de 20.000 habitantes, el Pleno celebra sesión ordinaria como mínimo:"
+    "pregunta": "En municipios de más de 20.000 habitantes, el Pleno celebra sesión ordinaria como mínimo:",
+    "articulo": "Art. 46.2.a LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -898,7 +968,8 @@ window.LOTES_BASE = [
      "Una décima parte de los vecinos",
      "La cuarta parte, al menos, del número legal de miembros de la Corporación"
     ],
-    "pregunta": "Las sesiones extraordinarias del Pleno pueden convocarse a solicitud de:"
+    "pregunta": "Las sesiones extraordinarias del Pleno pueden convocarse a solicitud de:",
+    "articulo": "Art. 46.2.a LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -910,7 +981,8 @@ window.LOTES_BASE = [
      "Dos tercios de los presentes",
      "La mitad de los presentes"
     ],
-    "pregunta": "La mayoría absoluta del Pleno se alcanza con el voto favorable de:"
+    "pregunta": "La mayoría absoluta del Pleno se alcanza con el voto favorable de:",
+    "articulo": "Art. 47 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -922,7 +994,8 @@ window.LOTES_BASE = [
      "No son públicas",
      "Son públicas los días laborables"
     ],
-    "pregunta": "Las sesiones de la Junta de Gobierno Local:"
+    "pregunta": "Las sesiones de la Junta de Gobierno Local:",
+    "articulo": "Art. 70.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -934,7 +1007,8 @@ window.LOTES_BASE = [
      "Tres meses",
      "Treinta días"
     ],
-    "pregunta": "En el procedimiento de aprobación de ordenanzas locales (art. 49 LBRL), el plazo mínimo de información pública y audiencia a los interesados es de:"
+    "pregunta": "En el procedimiento de aprobación de ordenanzas locales (art. 49 LBRL), el plazo mínimo de información pública y audiencia a los interesados es de:",
+    "articulo": "Art. 49 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -946,7 +1020,8 @@ window.LOTES_BASE = [
      "Por el Tribunal de Cuentas",
      "En el Boletín Oficial del Estado"
     ],
-    "pregunta": "La plantilla de personal de las Corporaciones locales se aprueba anualmente:"
+    "pregunta": "La plantilla de personal de las Corporaciones locales se aprueba anualmente:",
+    "articulo": "Art. 90.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -958,7 +1033,8 @@ window.LOTES_BASE = [
      "El Pleno de cada Corporación, al comienzo de su mandato",
      "La Junta de Andalucía"
     ],
-    "pregunta": "El número, características y retribuciones del personal eventual local las determina:"
+    "pregunta": "El número, características y retribuciones del personal eventual local las determina:",
+    "articulo": "Art. 104 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -970,7 +1046,8 @@ window.LOTES_BASE = [
      "50.000 habitantes",
      "250.000 habitantes"
     ],
-    "pregunta": "Se consideran municipios de gran población, entre otros, las capitales de provincia con población superior a:"
+    "pregunta": "Se consideran municipios de gran población, entre otros, las capitales de provincia con población superior a:",
+    "articulo": "Art. 121 LBRL"
    }
   ],
   "titulo": "Tema 3: Ley de Bases del Régimen Local",
@@ -990,7 +1067,8 @@ window.LOTES_BASE = [
      "Ley 39/2015, de 1 de octubre",
      "Ley 31/1995, de 8 de noviembre"
     ],
-    "pregunta": "¿Cuál es la Ley Orgánica para la igualdad efectiva de mujeres y hombres?"
+    "pregunta": "¿Cuál es la Ley Orgánica para la igualdad efectiva de mujeres y hombres?",
+    "articulo": "Ley Orgánica 3/2007, de 22 de marzo"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -1002,7 +1080,8 @@ window.LOTES_BASE = [
      "No superen el 70 % ni sean menos del 30 %",
      "No superen el 80 % ni sean menos del 20 %"
     ],
-    "pregunta": "Según la LO 3/2007, se entiende por composición equilibrada la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo:"
+    "pregunta": "Según la LO 3/2007, se entiende por composición equilibrada la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo:",
+    "articulo": "Disposición adicional primera LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -1014,7 +1093,8 @@ window.LOTES_BASE = [
      "La discriminación salarial por razón de sexo",
      "El trato diferente por razón de edad"
     ],
-    "pregunta": "El acoso por razón de sexo consiste en:"
+    "pregunta": "El acoso por razón de sexo consiste en:",
+    "articulo": "Art. 7.2 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -1026,7 +1106,8 @@ window.LOTES_BASE = [
      "50",
      "250"
     ],
-    "pregunta": "¿A partir de cuántas personas trabajadoras están obligadas las empresas a elaborar un plan de igualdad?"
+    "pregunta": "¿A partir de cuántas personas trabajadoras están obligadas las empresas a elaborar un plan de igualdad?",
+    "articulo": "Art. 45 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -1038,7 +1119,8 @@ window.LOTES_BASE = [
      "De Prevención de Riesgos Laborales",
      "De Transparencia y Buen Gobierno"
     ],
-    "pregunta": "¿Cómo se titula la Ley Orgánica 1/2004, de 28 de diciembre?"
+    "pregunta": "¿Cómo se titula la Ley Orgánica 1/2004, de 28 de diciembre?",
+    "articulo": "Ley Orgánica 1/2004, de 28 de diciembre"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -1082,7 +1164,8 @@ window.LOTES_BASE = [
      "Ley 7/1985, de 2 de abril",
      "Ley 19/2013, de 9 de diciembre"
     ],
-    "pregunta": "¿Cuál es la ley de Prevención de Riesgos Laborales?"
+    "pregunta": "¿Cuál es la ley de Prevención de Riesgos Laborales?",
+    "articulo": "Ley 31/1995, de 8 de noviembre"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1094,7 +1177,8 @@ window.LOTES_BASE = [
      "Por la Inspección de Trabajo",
      "Por sorteo entre los trabajadores"
     ],
-    "pregunta": "Los Delegados de Prevención son designados:"
+    "pregunta": "Los Delegados de Prevención son designados:",
+    "articulo": "Art. 35 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1106,7 +1190,8 @@ window.LOTES_BASE = [
      "4",
      "5"
     ],
-    "pregunta": "En una empresa con 300 trabajadores, ¿cuántos Delegados de Prevención corresponden?"
+    "pregunta": "En una empresa con 300 trabajadores, ¿cuántos Delegados de Prevención corresponden?",
+    "articulo": "Art. 35 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1118,7 +1203,8 @@ window.LOTES_BASE = [
      "En los de 50 o más trabajadores",
      "En los de 100 o más trabajadores"
     ],
-    "pregunta": "¿En qué empresas o centros de trabajo se constituye el Comité de Seguridad y Salud?"
+    "pregunta": "¿En qué empresas o centros de trabajo se constituye el Comité de Seguridad y Salud?",
+    "articulo": "Art. 38 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1130,7 +1216,8 @@ window.LOTES_BASE = [
      "Solo después de un accidente grave",
      "Cada dos años"
     ],
-    "pregunta": "El Comité de Seguridad y Salud es un órgano paritario que se reúne:"
+    "pregunta": "El Comité de Seguridad y Salud es un órgano paritario que se reúne:",
+    "articulo": "Art. 38.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1142,7 +1229,8 @@ window.LOTES_BASE = [
      "Solicitar vacaciones inmediatas",
      "Reclamar una indemnización antes de actuar"
     ],
-    "pregunta": "Ante un riesgo grave e inminente para su salud, los trabajadores tienen derecho a:"
+    "pregunta": "Ante un riesgo grave e inminente para su salud, los trabajadores tienen derecho a:",
+    "articulo": "Art. 21 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1154,7 +1242,8 @@ window.LOTES_BASE = [
      "Únicamente las enfermedades profesionales",
      "Las pérdidas económicas de la empresa"
     ],
-    "pregunta": "¿Qué se entiende por «daños derivados del trabajo»?"
+    "pregunta": "¿Qué se entiende por «daños derivados del trabajo»?",
+    "articulo": "Art. 4.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1166,7 +1255,8 @@ window.LOTES_BASE = [
      "Resolverlo por su cuenta sin avisar",
      "Comunicarlo solo a la Inspección de Trabajo"
     ],
-    "pregunta": "Si un trabajador detecta una situación que, a su juicio, entraña un riesgo para la seguridad y la salud, debe:"
+    "pregunta": "Si un trabajador detecta una situación que, a su juicio, entraña un riesgo para la seguridad y la salud, debe:",
+    "articulo": "Art. 29.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -1178,7 +1268,8 @@ window.LOTES_BASE = [
      "Decidida libremente por el empresario",
      "Solo para mayores de 50 años"
     ],
-    "pregunta": "La vigilancia de la salud de los trabajadores es, por regla general:"
+    "pregunta": "La vigilancia de la salud de los trabajadores es, por regla general:",
+    "articulo": "Art. 22 LPRL (Ley 31/1995)"
    }
   ],
   "titulo": "Prevención de riesgos laborales",
@@ -1198,7 +1289,8 @@ window.LOTES_BASE = [
      "Ley 7/1985, de 2 de abril",
      "Ley 19/2013, de 9 de diciembre"
     ],
-    "pregunta": "¿Qué ley regula los derechos de las personas en sus relaciones con las Administraciones Públicas y el procedimiento administrativo común?"
+    "pregunta": "¿Qué ley regula los derechos de las personas en sus relaciones con las Administraciones Públicas y el procedimiento administrativo común?",
+    "articulo": "Ley 39/2015, de 1 de octubre"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -1210,7 +1302,8 @@ window.LOTES_BASE = [
      "A que la Administración no conserve ningún documento",
      "A cobrar por cada documento aportado"
     ],
-    "pregunta": "Según la Ley 39/2015, ¿qué derecho tienen las personas en el procedimiento administrativo respecto a los documentos?"
+    "pregunta": "Según la Ley 39/2015, ¿qué derecho tienen las personas en el procedimiento administrativo respecto a los documentos?",
+    "articulo": "Art. 53.1.d Ley 39/2015"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -2542,7 +2635,8 @@ window.LOTES_BASE = [
      "La analogía",
      "La prescripción automática"
     ],
-    "pregunta": "Según el artículo 9.3, ¿qué principio garantiza la Constitución respecto a las disposiciones sancionadoras no favorables?"
+    "pregunta": "Según el artículo 9.3, ¿qué principio garantiza la Constitución respecto a las disposiciones sancionadoras no favorables?",
+    "articulo": "Art. 9.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -2554,7 +2648,8 @@ window.LOTES_BASE = [
      "El pluralismo político y la economía de mercado",
      "La dignidad de la persona, los derechos inviolables, el libre desarrollo de la personalidad y el respeto a la ley y a los derechos de los demás"
     ],
-    "pregunta": "Según el artículo 10.1, son fundamento del orden político y de la paz social:"
+    "pregunta": "Según el artículo 10.1, son fundamento del orden político y de la paz social:",
+    "articulo": "Art. 10.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -2566,7 +2661,8 @@ window.LOTES_BASE = [
      "De los principios rectores",
      "De los derechos ciudadanos"
     ],
-    "pregunta": "¿Cómo se denomina el Título I de la Constitución?"
+    "pregunta": "¿Cómo se denomina el Título I de la Constitución?",
+    "articulo": "Título I CE (arts. 10 a 55)"
    },
    {
     "categoria": "Constitución",
@@ -2578,7 +2674,8 @@ window.LOTES_BASE = [
      "Del 15 al 29",
      "Del 39 al 52"
     ],
-    "pregunta": "¿Qué artículos componen la sección 1.ª del capítulo II del Título I, «De los derechos fundamentales y de las libertades públicas»?"
+    "pregunta": "¿Qué artículos componen la sección 1.ª del capítulo II del Título I, «De los derechos fundamentales y de las libertades públicas»?",
+    "articulo": "Título I, Capítulo II, Sección 1.ª CE (arts. 15 a 29)"
    },
    {
     "categoria": "Constitución",
@@ -2590,7 +2687,8 @@ window.LOTES_BASE = [
      "Se pierde al cumplir 65 años",
      "Ningún español de origen puede ser privado de su nacionalidad"
     ],
-    "pregunta": "Según el artículo 11, ¿qué ocurre con la nacionalidad de un español de origen?"
+    "pregunta": "Según el artículo 11, ¿qué ocurre con la nacionalidad de un español de origen?",
+    "articulo": "Art. 11.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -2602,7 +2700,8 @@ window.LOTES_BASE = [
      "La libertad de expresión",
      "El derecho a la educación"
     ],
-    "pregunta": "El artículo 14 de la Constitución reconoce:"
+    "pregunta": "El artículo 14 de la Constitución reconoce:",
+    "articulo": "Art. 14 CE"
    },
    {
     "categoria": "Constitución",
@@ -2614,7 +2713,8 @@ window.LOTES_BASE = [
      "El artículo 15",
      "El artículo 24"
     ],
-    "pregunta": "¿Qué artículo reconoce el derecho a la vida y a la integridad física y moral?"
+    "pregunta": "¿Qué artículo reconoce el derecho a la vida y a la integridad física y moral?",
+    "articulo": "Art. 15 CE"
    },
    {
     "categoria": "Constitución",
@@ -2626,7 +2726,8 @@ window.LOTES_BASE = [
      "Todas las confesiones son estatales",
      "El Estado elige una por cada legislatura"
     ],
-    "pregunta": "Según el artículo 16.3, ¿qué carácter tiene cualquier confesión religiosa en España?"
+    "pregunta": "Según el artículo 16.3, ¿qué carácter tiene cualquier confesión religiosa en España?",
+    "articulo": "Art. 16.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -2638,7 +2739,8 @@ window.LOTES_BASE = [
      "Petición de cualquier particular",
      "Decisión de la empresa de correos"
     ],
-    "pregunta": "El artículo 18.3 garantiza el secreto de las comunicaciones, salvo:"
+    "pregunta": "El artículo 18.3 garantiza el secreto de las comunicaciones, salvo:",
+    "articulo": "Art. 18.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -2650,7 +2752,8 @@ window.LOTES_BASE = [
      "Ninguna comunicación",
      "Comunicación previa a la autoridad"
     ],
-    "pregunta": "Según el artículo 21, el derecho de reunión pacífica y sin armas en lugares de tránsito público y manifestaciones requiere:"
+    "pregunta": "Según el artículo 21, el derecho de reunión pacífica y sin armas en lugares de tránsito público y manifestaciones requiere:",
+    "articulo": "Art. 21.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -2662,7 +2765,8 @@ window.LOTES_BASE = [
      "Acceder a la función pública sin pruebas",
      "Elegir al funcionario que los atienda"
     ],
-    "pregunta": "Según el artículo 23.2, los ciudadanos tienen derecho a:"
+    "pregunta": "Según el artículo 23.2, los ciudadanos tienen derecho a:",
+    "articulo": "Art. 23.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -2674,7 +2778,8 @@ window.LOTES_BASE = [
      "El derecho a la tutela judicial efectiva y a la presunción de inocencia",
      "La libertad de empresa"
     ],
-    "pregunta": "El artículo 24 de la Constitución reconoce:"
+    "pregunta": "El artículo 24 de la Constitución reconoce:",
+    "articulo": "Art. 24 CE"
    },
    {
     "categoria": "Constitución",
@@ -2686,7 +2791,8 @@ window.LOTES_BASE = [
      "34",
      "29"
     ],
-    "pregunta": "El derecho de petición individual y colectiva se recoge en el artículo:"
+    "pregunta": "El derecho de petición individual y colectiva se recoge en el artículo:",
+    "articulo": "Art. 29 CE"
    },
    {
     "categoria": "Constitución",
@@ -2698,7 +2804,8 @@ window.LOTES_BASE = [
      "Solo el deber de trabajar",
      "El derecho a elegir el empleador público"
     ],
-    "pregunta": "Según el artículo 35.1, los españoles tienen:"
+    "pregunta": "Según el artículo 35.1, los españoles tienen:",
+    "articulo": "Art. 35.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -2710,7 +2817,8 @@ window.LOTES_BASE = [
      "El capítulo III, arts. 39 a 52",
      "El capítulo V, art. 55"
     ],
-    "pregunta": "¿Qué capítulo del Título I recoge los principios rectores de la política social y económica?"
+    "pregunta": "¿Qué capítulo del Título I recoge los principios rectores de la política social y económica?",
+    "articulo": "Título I, Capítulo III CE (arts. 39 a 52)"
    },
    {
     "categoria": "Constitución",
@@ -2722,7 +2830,8 @@ window.LOTES_BASE = [
      "Solo a los jueces",
      "Solo a las Comunidades Autónomas"
     ],
-    "pregunta": "Según el artículo 53.1, los derechos y libertades del capítulo II vinculan:"
+    "pregunta": "Según el artículo 53.1, los derechos y libertades del capítulo II vinculan:",
+    "articulo": "Art. 53.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -2734,7 +2843,8 @@ window.LOTES_BASE = [
      "Un tribunal ordinario",
      "Un órgano del Gobierno local"
     ],
-    "pregunta": "El Defensor del Pueblo es, según el artículo 54:"
+    "pregunta": "El Defensor del Pueblo es, según el artículo 54:",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -2746,7 +2856,8 @@ window.LOTES_BASE = [
      "El Presidente del Tribunal Constitucional",
      "El Jefe del Estado, símbolo de su unidad y permanencia"
     ],
-    "pregunta": "Según el artículo 56, el Rey es:"
+    "pregunta": "Según el artículo 56, el Rey es:",
+    "articulo": "Art. 56.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -2758,7 +2869,8 @@ window.LOTES_BASE = [
      "Tres",
      "Cinco"
     ],
-    "pregunta": "Según el artículo 69, ¿cuántos senadores se eligen en cada provincia peninsular?"
+    "pregunta": "Según el artículo 69, ¿cuántos senadores se eligen en cada provincia peninsular?",
+    "articulo": "Art. 69.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -2770,7 +2882,8 @@ window.LOTES_BASE = [
      "Independientes, inamovibles, responsables y sometidos únicamente al imperio de la ley",
      "Elegidos por sorteo cada cuatro años"
     ],
-    "pregunta": "Según el artículo 117, los jueces y magistrados son:"
+    "pregunta": "Según el artículo 117, los jueces y magistrados son:",
+    "articulo": "Art. 117.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -2782,7 +2895,8 @@ window.LOTES_BASE = [
      "Veinte miembros",
      "Doce miembros nombrados por el Rey"
     ],
-    "pregunta": "El Tribunal Constitucional se compone de:"
+    "pregunta": "El Tribunal Constitucional se compone de:",
+    "articulo": "Art. 159.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -2794,7 +2908,8 @@ window.LOTES_BASE = [
      "Provincias y comarcas",
      "Comarcas y Comunidades Autónomas"
     ],
-    "pregunta": "Según el artículo 137, el Estado se organiza territorialmente en:"
+    "pregunta": "Según el artículo 137, el Estado se organiza territorialmente en:",
+    "articulo": "Art. 137 CE"
    },
    {
     "categoria": "Constitución",
@@ -2806,7 +2921,8 @@ window.LOTES_BASE = [
      "Personalidad jurídica plena",
      "Dependencia directa del Gobierno de la Nación"
     ],
-    "pregunta": "Según el artículo 140, los municipios gozan de:"
+    "pregunta": "Según el artículo 140, los municipios gozan de:",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -2818,7 +2934,8 @@ window.LOTES_BASE = [
      "El Gobierno de la Nación",
      "La Diputación Provincial"
     ],
-    "pregunta": "Los concejales son elegidos, según el artículo 140, por:"
+    "pregunta": "Los concejales son elegidos, según el artículo 140, por:",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -2830,7 +2947,8 @@ window.LOTES_BASE = [
      "Únicamente de multas",
      "Exclusivamente de la venta de bienes municipales"
     ],
-    "pregunta": "Las Haciendas locales, según el artículo 142, se nutren fundamentalmente de:"
+    "pregunta": "Las Haciendas locales, según el artículo 142, se nutren fundamentalmente de:",
+    "articulo": "Art. 142 CE"
    }
   ],
   "titulo": "Más de Constitución",
@@ -2850,7 +2968,8 @@ window.LOTES_BASE = [
      "Un distrito de la capital",
      "Una entidad local determinada por la agrupación de municipios, con personalidad jurídica propia"
     ],
-    "pregunta": "Según el artículo 31 de la LBRL, la provincia es:"
+    "pregunta": "Según el artículo 31 de la LBRL, la provincia es:",
+    "articulo": "Art. 31.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -2862,7 +2981,8 @@ window.LOTES_BASE = [
      "Ley 12/2007, de 26 de noviembre",
      "Ley 39/2015, de 1 de octubre"
     ],
-    "pregunta": "¿Qué ley regula la autonomía local de Andalucía?"
+    "pregunta": "¿Qué ley regula la autonomía local de Andalucía?",
+    "articulo": "Ley 5/2010, de 11 de junio (LAULA)"
    },
    {
     "categoria": "Administración Local",
@@ -2874,7 +2994,8 @@ window.LOTES_BASE = [
      "Una entidad local formada por la asociación de varios municipios para ejecutar en común obras y servicios",
      "Un órgano de la Diputación"
     ],
-    "pregunta": "¿Qué es una mancomunidad de municipios?"
+    "pregunta": "¿Qué es una mancomunidad de municipios?",
+    "articulo": "Art. 44 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -2886,7 +3007,8 @@ window.LOTES_BASE = [
      "31",
      "29"
     ],
-    "pregunta": "¿Cuántos concejales componen el Pleno del Ayuntamiento de Córdoba?"
+    "pregunta": "¿Cuántos concejales componen el Pleno del Ayuntamiento de Córdoba?",
+    "articulo": "Art. 179 LOREG"
    },
    {
     "categoria": "Administración Local",
@@ -2898,7 +3020,8 @@ window.LOTES_BASE = [
      "Por sorteo",
      "Por designación del Pleno en cada ocasión"
     ],
-    "pregunta": "Los Tenientes de Alcalde sustituyen al Alcalde:"
+    "pregunta": "Los Tenientes de Alcalde sustituyen al Alcalde:",
+    "articulo": "Art. 23.3 LBRL y art. 46 ROF"
    },
    {
     "categoria": "Administración Local",
@@ -2910,7 +3033,8 @@ window.LOTES_BASE = [
      "El Alcalde",
      "El Presidente de la Diputación"
     ],
-    "pregunta": "¿Quién es el Presidente de la Corporación?"
+    "pregunta": "¿Quién es el Presidente de la Corporación?",
+    "articulo": "Art. 21.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -2934,7 +3058,8 @@ window.LOTES_BASE = [
      "Una sentencia judicial",
      "Un acta de la Junta de Gobierno Local"
     ],
-    "pregunta": "¿Qué es un bando del Alcalde?"
+    "pregunta": "¿Qué es un bando del Alcalde?",
+    "articulo": "Art. 21.1.e LBRL"
    }
   ],
   "titulo": "Más de Administración Local",
@@ -2954,7 +3079,8 @@ window.LOTES_BASE = [
      "La prohibición de contratar a hombres",
      "La ausencia de toda discriminación, directa o indirecta, por razón de sexo"
     ],
-    "pregunta": "Según el artículo 3 de la LO 3/2007, el principio de igualdad de trato supone:"
+    "pregunta": "Según el artículo 3 de la LO 3/2007, el principio de igualdad de trato supone:",
+    "articulo": "Art. 3 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -2966,7 +3092,8 @@ window.LOTES_BASE = [
      "Una medida temporal a favor de las mujeres",
      "Cualquier distinción por edad"
     ],
-    "pregunta": "Según el artículo 6 de la LO 3/2007, la discriminación directa por razón de sexo es:"
+    "pregunta": "Según el artículo 6 de la LO 3/2007, la discriminación directa por razón de sexo es:",
+    "articulo": "Art. 6 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -2978,7 +3105,8 @@ window.LOTES_BASE = [
      "Todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad",
      "El permiso de lactancia"
     ],
-    "pregunta": "Constituye discriminación directa por razón de sexo, según el artículo 8:"
+    "pregunta": "Constituye discriminación directa por razón de sexo, según el artículo 8:",
+    "articulo": "Art. 8 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -2990,7 +3118,8 @@ window.LOTES_BASE = [
      "Solo aplicables en las empresas privadas",
      "Específicas a favor de las mujeres para corregir situaciones patentes de desigualdad, que deben ser razonables y proporcionadas y mantenerse mientras subsistan esas situaciones"
     ],
-    "pregunta": "Las acciones positivas del artículo 11 de la LO 3/2007 son medidas:"
+    "pregunta": "Las acciones positivas del artículo 11 de la LO 3/2007 son medidas:",
+    "articulo": "Art. 11 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -3002,7 +3131,8 @@ window.LOTES_BASE = [
      "Pierde el derecho a promoción",
      "Debe renunciar a su puesto"
     ],
-    "pregunta": "Según el artículo 9 de la LO 3/2007 (indemnidad frente a represalias), una persona que reclama por discriminación:"
+    "pregunta": "Según el artículo 9 de la LO 3/2007 (indemnidad frente a represalias), una persona que reclama por discriminación:",
+    "articulo": "Art. 9 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -3014,7 +3144,8 @@ window.LOTES_BASE = [
      "Se ejerce sobre las mujeres por parte de quienes sean o hayan sido sus cónyuges o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia",
      "Solo se produce con convivencia"
     ],
-    "pregunta": "Según la LO 1/2004, la violencia de género es la que:"
+    "pregunta": "Según la LO 1/2004, la violencia de género es la que:",
+    "articulo": "Art. 1 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -3038,7 +3169,8 @@ window.LOTES_BASE = [
      "La pérdida del puesto",
      "La prohibición de pedir excedencia"
     ],
-    "pregunta": "Entre los derechos laborales de las trabajadoras víctimas de violencia de género (art. 21 LO 1/2004) está:"
+    "pregunta": "Entre los derechos laborales de las trabajadoras víctimas de violencia de género (art. 21 LO 1/2004) está:",
+    "articulo": "Art. 21 LO 1/2004"
    }
   ],
   "titulo": "Más de Igualdad y violencia de género",
@@ -3058,7 +3190,8 @@ window.LOTES_BASE = [
      "El peligro de que la empresa tenga pérdidas",
      "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo"
     ],
-    "pregunta": "Según el artículo 4 de la Ley 31/1995, ¿qué es el «riesgo laboral»?"
+    "pregunta": "Según el artículo 4 de la Ley 31/1995, ¿qué es el «riesgo laboral»?",
+    "articulo": "Art. 4.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3070,7 +3203,8 @@ window.LOTES_BASE = [
      "Provoque un accidente mortal",
      "Sea denunciado por escrito a la Inspección"
     ],
-    "pregunta": "Se considera «riesgo laboral grave e inminente» aquel que:"
+    "pregunta": "Se considera «riesgo laboral grave e inminente» aquel que:",
+    "articulo": "Art. 4.4 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3082,7 +3216,8 @@ window.LOTES_BASE = [
      "Combatir los riesgos en su origen",
      "Dejar sin evaluar los riesgos pequeños"
     ],
-    "pregunta": "Entre los principios de la acción preventiva (art. 15 LPRL) está:"
+    "pregunta": "Entre los principios de la acción preventiva (art. 15 LPRL) está:",
+    "articulo": "Art. 15 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3094,7 +3229,8 @@ window.LOTES_BASE = [
      "Sustituyan los EPI por formación",
      "Antepongan la protección colectiva a la individual"
     ],
-    "pregunta": "El artículo 15 de la LPRL ordena adoptar medidas que:"
+    "pregunta": "El artículo 15 de la LPRL ordena adoptar medidas que:",
+    "articulo": "Art. 15.1.h LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3106,7 +3242,8 @@ window.LOTES_BASE = [
      "Una vez cada diez años",
      "Solo si el trabajador lo solicita"
     ],
-    "pregunta": "El empresario debe garantizar que cada trabajador reciba formación en materia preventiva:"
+    "pregunta": "El empresario debe garantizar que cada trabajador reciba formación en materia preventiva:",
+    "articulo": "Art. 19 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3118,7 +3255,8 @@ window.LOTES_BASE = [
      "La relación de los que hayan causado al trabajador una incapacidad laboral superior a un día de trabajo",
      "Los casos que se produzcan solo en periodos de vacaciones"
     ],
-    "pregunta": "¿Qué debe documentar el empresario sobre los accidentes y enfermedades profesionales (art. 23 LPRL)?"
+    "pregunta": "¿Qué debe documentar el empresario sobre los accidentes y enfermedades profesionales (art. 23 LPRL)?",
+    "articulo": "Art. 23 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3130,7 +3268,8 @@ window.LOTES_BASE = [
      "Real Decreto 773/1997",
      "Real Decreto 487/1997"
     ],
-    "pregunta": "¿Qué real decreto aprueba el Reglamento de los Servicios de Prevención?"
+    "pregunta": "¿Qué real decreto aprueba el Reglamento de los Servicios de Prevención?",
+    "articulo": "Real Decreto 39/1997 (Reglamento de los Servicios de Prevención)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3142,7 +3281,8 @@ window.LOTES_BASE = [
      "Aprobar el presupuesto de la empresa",
      "Contratar personal"
     ],
-    "pregunta": "Entre las competencias de los Delegados de Prevención (art. 36 LPRL) está:"
+    "pregunta": "Entre las competencias de los Delegados de Prevención (art. 36 LPRL) está:",
+    "articulo": "Art. 36 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -3154,7 +3294,8 @@ window.LOTES_BASE = [
      "Tiempo de vacaciones",
      "Tiempo de trabajo efectivo"
     ],
-    "pregunta": "El tiempo dedicado por los Delegados de Prevención a sus funciones se considera:"
+    "pregunta": "El tiempo dedicado por los Delegados de Prevención a sus funciones se considera:",
+    "articulo": "Art. 37 LPRL (Ley 31/1995)"
    }
   ],
   "titulo": "Más de Prevención de riesgos laborales",
@@ -3174,7 +3315,8 @@ window.LOTES_BASE = [
      "Distancia profesional",
      "Prioridad según su categoría profesional"
     ],
-    "pregunta": "Según el artículo 13 de la Ley 39/2015, las personas tienen derecho a ser tratadas por las autoridades y empleados públicos con:"
+    "pregunta": "Según el artículo 13 de la Ley 39/2015, las personas tienen derecho a ser tratadas por las autoridades y empleados públicos con:",
+    "articulo": "Art. 13 Ley 39/2015"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -3186,7 +3328,8 @@ window.LOTES_BASE = [
      "Las personas jurídicas y los empleados públicos",
      "Los jubilados"
     ],
-    "pregunta": "Según el artículo 14 de la Ley 39/2015, están obligados a relacionarse electrónicamente con la Administración, entre otros:"
+    "pregunta": "Según el artículo 14 de la Ley 39/2015, están obligados a relacionarse electrónicamente con la Administración, entre otros:",
+    "articulo": "Art. 14.2 Ley 39/2015"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -3198,7 +3341,8 @@ window.LOTES_BASE = [
      "Un año",
      "Tres meses"
     ],
-    "pregunta": "Cuando las normas reguladoras no fijen el plazo máximo para resolver, este es de:"
+    "pregunta": "Cuando las normas reguladoras no fijen el plazo máximo para resolver, este es de:",
+    "articulo": "Art. 21.3 Ley 39/2015"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -3210,7 +3354,8 @@ window.LOTES_BASE = [
      "Nulo",
      "Condicionado a recurso"
     ],
-    "pregunta": "Como regla general, el silencio administrativo en los procedimientos iniciados a solicitud del interesado tiene carácter:"
+    "pregunta": "Como regla general, el silencio administrativo en los procedimientos iniciados a solicitud del interesado tiene carácter:",
+    "articulo": "Art. 24.1 Ley 39/2015"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -3222,7 +3367,8 @@ window.LOTES_BASE = [
      "Hábiles, excluyéndose los sábados, domingos y festivos",
      "Naturales, excepto los domingos"
     ],
-    "pregunta": "Los plazos señalados por días en la Ley 39/2015 se entienden:"
+    "pregunta": "Los plazos señalados por días en la Ley 39/2015 se entienden:",
+    "articulo": "Art. 30.2 Ley 39/2015"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -4311,7 +4457,8 @@ window.LOTES_BASE = [
      "las relaciones de poder de los hombres sobre las mujeres",
      "todas son correctas"
     ],
-    "pregunta": "La Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género tiene por objeto actuar contra la violencia que se ejerce como manifestación de:"
+    "pregunta": "La Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género tiene por objeto actuar contra la violencia que se ejerce como manifestación de:",
+    "articulo": "Art. 1 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4349,7 +4496,8 @@ window.LOTES_BASE = [
      "actos de violencia física y psicológica",
      "ninguna es correcta"
     ],
-    "pregunta": "La violencia de género a que se refiere la Ley Orgánica 1/2004 comprende:"
+    "pregunta": "La violencia de género a que se refiere la Ley Orgánica 1/2004 comprende:",
+    "articulo": "Art. 1 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4361,7 +4509,8 @@ window.LOTES_BASE = [
      "las coacciones",
      "la privación legal de libertad"
     ],
-    "pregunta": "La violencia de género a que se refiere la Ley Orgánica 1/200 no incluye como violencia de género:"
+    "pregunta": "La violencia de género a que se refiere la Ley Orgánica 1/200 no incluye como violencia de género:",
+    "articulo": "Art. 1 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4460,7 +4609,8 @@ window.LOTES_BASE = [
      "tanto a hombres como a mujeres",
      "ninguna es correcta"
     ],
-    "pregunta": "El Plan Nacional de Sensibilización y Prevención de la Violencia de Género está dirigido:"
+    "pregunta": "El Plan Nacional de Sensibilización y Prevención de la Violencia de Género está dirigido:",
+    "articulo": "Art. 3 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4472,7 +4622,8 @@ window.LOTES_BASE = [
      "tres meses",
      "un año"
     ],
-    "pregunta": "El Plan Nacional de Sensibilización y Prevención de la Violencia de Género está dirigido está controlado por una Comisión de amplia participación, que se creará en un plazo máximo de:"
+    "pregunta": "El Plan Nacional de Sensibilización y Prevención de la Violencia de Género está dirigido está controlado por una Comisión de amplia participación, que se creará en un plazo máximo de:",
+    "articulo": "Art. 3 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4644,7 +4795,8 @@ window.LOTES_BASE = [
      "comercial",
      "todas son correctas"
     ],
-    "pregunta": "De acuerdo con lo establecido en la Ley 34/1988, de 11 de noviembre, General de Publicidad, se considerará ilícita la publicidad que utilice la imagen de la mujer con carácter:"
+    "pregunta": "De acuerdo con lo establecido en la Ley 34/1988, de 11 de noviembre, General de Publicidad, se considerará ilícita la publicidad que utilice la imagen de la mujer con carácter:",
+    "articulo": "Art. 10 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4706,7 +4858,8 @@ window.LOTES_BASE = [
      "los Servicios de Salud del Estado",
      "la Dirección General de Salud Pública"
     ],
-    "pregunta": "Las Administraciones sanitarias promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género en el seno de:"
+    "pregunta": "Las Administraciones sanitarias promoverán e impulsarán actuaciones de los profesionales sanitarios para la detección precoz de la violencia de género en el seno de:",
+    "articulo": "Art. 15 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4718,7 +4871,8 @@ window.LOTES_BASE = [
      "dos años desde la entrada en vigor de la presente Ley",
      "tres años desde la entrada en vigor de la presente Ley"
     ],
-    "pregunta": "En el seno del Consejo Interterritorial del Sistema Nacional de Salud se constituirá una Comisión contra la Violencia de Género que evalúe y proponga las medidas sanitarias necesarias para la aplicación del protocolo sanitario en el plazo de:"
+    "pregunta": "En el seno del Consejo Interterritorial del Sistema Nacional de Salud se constituirá una Comisión contra la Violencia de Género que evalúe y proponga las medidas sanitarias necesarias para la aplicación del protocolo sanitario en el plazo de:",
+    "articulo": "Art. 16 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4756,7 +4910,8 @@ window.LOTES_BASE = [
      "todas las mujeres víctimas de violencia de género, con independencia de su religión o cualquier otra condición o circunstancia personal o social",
      "ninguna es correcta"
     ],
-    "pregunta": "Tienen garantizados los derechos reconocidos en esta Ley:"
+    "pregunta": "Tienen garantizados los derechos reconocidos en esta Ley:",
+    "articulo": "Art. 17 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4781,7 +4936,8 @@ window.LOTES_BASE = [
      "el lugar de prestación de los servicios de atención, emergencia, apoyo y recuperación integral",
      "su ocio y tiempo libre"
     ],
-    "pregunta": "Las mujeres víctimas de violencia de género tienen derecho a recibir plena información y asesoramiento adecuado a su situación personal que comprenderá las medidas contempladas en esta Ley relativas a (señala la incorrecta):"
+    "pregunta": "Las mujeres víctimas de violencia de género tienen derecho a recibir plena información y asesoramiento adecuado a su situación personal que comprenderá las medidas contempladas en esta Ley relativas a (señala la incorrecta):",
+    "articulo": "Art. 18 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4794,7 +4950,8 @@ window.LOTES_BASE = [
      "recuperación integral",
      "todas son correctas"
     ],
-    "pregunta": "Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de:"
+    "pregunta": "Las mujeres víctimas de violencia de género tienen derecho a servicios sociales de:",
+    "articulo": "Art. 19 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4806,7 +4963,8 @@ window.LOTES_BASE = [
      "apoyo social",
      "atención médica"
     ],
-    "pregunta": "La atención multidisciplinar implicará especialmente (señala la incorrecta):"
+    "pregunta": "La atención multidisciplinar implicará especialmente (señala la incorrecta):",
+    "articulo": "Art. 19 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4842,7 +5000,8 @@ window.LOTES_BASE = [
      "en el momento inmediatamente posterior a la interposición de la denuncia",
      "en cualquier momento"
     ],
-    "pregunta": "Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito:"
+    "pregunta": "Las víctimas de violencia de género tienen derecho a recibir asesoramiento jurídico gratuito:",
+    "articulo": "Art. 20 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4855,7 +5014,8 @@ window.LOTES_BASE = [
      "siempre que acrediten insuficiencia de recursos para litigar",
      "ninguna es correcta"
     ],
-    "pregunta": "Las víctimas de violencia de género tienen derecho a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que:"
+    "pregunta": "Las víctimas de violencia de género tienen derecho a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que:",
+    "articulo": "Art. 20 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4867,7 +5027,8 @@ window.LOTES_BASE = [
      "la suspensión de la relación laboral sin reserva de puesto de trabajo",
      "la extinción del contrato de trabajo"
     ],
-    "pregunta": "La trabajadora víctima de violencia de género tendrá derecho, en los términos previstos en el Estatuto de los Trabajadores a (señala la incorrecta):"
+    "pregunta": "La trabajadora víctima de violencia de género tendrá derecho, en los términos previstos en el Estatuto de los Trabajadores a (señala la incorrecta):",
+    "articulo": "Art. 21 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4879,7 +5040,8 @@ window.LOTES_BASE = [
      "el tiempo de suspensión no se considerará como período de cotización efectiva a efectos de las prestaciones de Seguridad Social y de desempleo",
      "el tiempo de extinción se considerará como período de cotización efectiva a efectos de las prestaciones de Seguridad Social y de desempleo"
     ],
-    "pregunta": "Respecto a los derechos laborales y de Seguridad Social de las trabajadoras víctimas de violencia de género:"
+    "pregunta": "Respecto a los derechos laborales y de Seguridad Social de las trabajadoras víctimas de violencia de género:",
+    "articulo": "Art. 21 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4951,7 +5113,8 @@ window.LOTES_BASE = [
      "en el marco del Plan de Empleo del Reino de España",
      "en el marco del Plan de Empleo del Instituto de la Mujer"
     ],
-    "pregunta": "Se incluirá un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo:"
+    "pregunta": "Se incluirá un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo:",
+    "articulo": "Art. 22 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4964,7 +5127,8 @@ window.LOTES_BASE = [
      "la sentencia que proceda una vez que sea firme",
      "ninguna es correcta"
     ],
-    "pregunta": "Las situaciones de violencia que dan lugar al reconocimiento del Derecho a la información, a la asistencia social integral y a la asistencia jurídica gratuita se acreditarán con:"
+    "pregunta": "Las situaciones de violencia que dan lugar al reconocimiento del Derecho a la información, a la asistencia social integral y a la asistencia jurídica gratuita se acreditarán con:",
+    "articulo": "Art. 23 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4976,7 +5140,8 @@ window.LOTES_BASE = [
      "los servicios sociales",
      "el Instituto de la Mujer"
     ],
-    "pregunta": "Excepcionalmente, será título de acreditación de la situación de violencia hasta tanto se dicte la orden de protección, el informe que indique la existencia de indicios de que la demandante es víctima de violencia de género de:"
+    "pregunta": "Excepcionalmente, será título de acreditación de la situación de violencia hasta tanto se dicte la orden de protección, el informe que indique la existencia de indicios de que la demandante es víctima de violencia de género de:",
+    "articulo": "Art. 23 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -4989,7 +5154,8 @@ window.LOTES_BASE = [
      "la excedencia",
      "todas son correctas"
     ],
-    "pregunta": "La funcionaria víctima de violencia de género tendrá derecho en los términos que se determinen en su legislación específica a:"
+    "pregunta": "La funcionaria víctima de violencia de género tendrá derecho en los términos que se determinen en su legislación específica a:",
+    "articulo": "Art. 24 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -5001,7 +5167,8 @@ window.LOTES_BASE = [
      "el 75 por 100 del salario mínimo interprofesional, excluida la parte proporcional de dos pagas extraordinarias",
      "el 60 por 100 del salario mínimo interprofesional, excluida la parte proporcional de dos pagas extraordinarias"
     ],
-    "pregunta": "Las víctimas de violencia de género recibirán una ayuda de pago único, siempre que se presuma que debido a su edad, falta de preparación general o especializada y circunstancias sociales, la víctima tendrá especiales dificultades para obtener un empleo y por dicha circunstancia no participará en los programas de empleo establecidos para su inserción profesional cuando careciesen de rentas superiores, en cómputo mensual, a:"
+    "pregunta": "Las víctimas de violencia de género recibirán una ayuda de pago único, siempre que se presuma que debido a su edad, falta de preparación general o especializada y circunstancias sociales, la víctima tendrá especiales dificultades para obtener un empleo y por dicha circunstancia no participará en los programas de empleo establecidos para su inserción profesional cuando careciesen de rentas superiores, en cómputo mensual, a:",
+    "articulo": "Art. 27 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -5049,7 +5216,8 @@ window.LOTES_BASE = [
      "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, adscrito al Ministerio de Administraciones Públicas",
      "el Observatorio Estatal de Violencia sobre la Mujer, adscrito al Ministerio de Trabajo y Asuntos Sociales"
     ],
-    "pregunta": "Formulará las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno, y coordinará e impulsará cuantas acciones se realicen en dicha materia, trabajando en colaboración y coordinación con las Administraciones con competencia en la materia:"
+    "pregunta": "Formulará las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno, y coordinará e impulsará cuantas acciones se realicen en dicha materia, trabajando en colaboración y coordinación con las Administraciones con competencia en la materia:",
+    "articulo": "Art. 29 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -5085,7 +5253,8 @@ window.LOTES_BASE = [
      "el Observatorio Regional de la Violencia de Género",
      "las unidades especializadas en la prevención de la violencia de género de las Fuerzas y Cuerpos de Seguridad del Estado"
     ],
-    "pregunta": "Corresponderá el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género a:"
+    "pregunta": "Corresponderá el asesoramiento, evaluación, colaboración institucional, elaboración de informes y estudios, y propuestas de actuación en materia de violencia de género a:",
+    "articulo": "Art. 30 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -5269,7 +5438,8 @@ window.LOTES_BASE = [
      "a instancia del Ministerio Fiscal",
      "todas son correctas"
     ],
-    "pregunta": "En todos los procedimientos relacionados con la violencia de género, el Juez competente deberá pronunciarse sobre la pertinencia de la adopción de las medidas cautelares y de aseguramiento:"
+    "pregunta": "En todos los procedimientos relacionados con la violencia de género, el Juez competente deberá pronunciarse sobre la pertinencia de la adopción de las medidas cautelares y de aseguramiento:",
+    "articulo": "Art. 61 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -5282,7 +5452,8 @@ window.LOTES_BASE = [
      "los datos personales de cualquier persona que esté bajo su guarda o custodia",
      "todas son correctas"
     ],
-    "pregunta": "En las actuaciones y procedimientos relacionados con la violencia de género se protegerá la intimidad de las víctimas; en especial:"
+    "pregunta": "En las actuaciones y procedimientos relacionados con la violencia de género se protegerá la intimidad de las víctimas; en especial:",
+    "articulo": "Art. 63 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -5405,7 +5576,8 @@ window.LOTES_BASE = [
      "50 o más trabajadores"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 1)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 1).",
+    "articulo": "Art. 34.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5442,7 +5614,8 @@ window.LOTES_BASE = [
      "los Delegados de Prevención"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 4)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 4).",
+    "articulo": "Art. 35.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5454,7 +5627,8 @@ window.LOTES_BASE = [
      "5 Delegados de Prevención"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 5)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 5).",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5466,7 +5640,8 @@ window.LOTES_BASE = [
      "5 Delegados de Prevención"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 6)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 6).",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5478,7 +5653,8 @@ window.LOTES_BASE = [
      "8 Delegados de Prevención"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 7)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 7).",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5490,7 +5666,8 @@ window.LOTES_BASE = [
      "no habrá Delegados de Prevención"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 8)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 8).",
+    "articulo": "Art. 35.4 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5502,7 +5679,8 @@ window.LOTES_BASE = [
      "no habrá Delegados de Prevención"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 9)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 9).",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5526,7 +5704,8 @@ window.LOTES_BASE = [
      "a los Delegados de Prevención les será de aplicación lo dispuesto en el apartado 2 del artículo 65 del Estatuto de los Trabajadores en cuanto al sigilo profesional debido respecto de las informaciones a que tuviesen acceso como consecuencia de su actuación en la empresa"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 11)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 11).",
+    "articulo": "Art. 37 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5538,7 +5717,8 @@ window.LOTES_BASE = [
      "ejercer una labor de vigilancia y control sobre el cumplimiento de la normativa de prevención de riesgos laborales"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 12)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 12).",
+    "articulo": "Art. 36 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5551,7 +5731,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 13).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 40.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5564,7 +5745,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 14).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 40.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5624,7 +5806,8 @@ window.LOTES_BASE = [
      "sin voz pero con voto"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 19)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 19).",
+    "articulo": "Art. 38.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5661,7 +5844,8 @@ window.LOTES_BASE = [
      "anualmente"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 22)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 22).",
+    "articulo": "Art. 38.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5673,7 +5857,8 @@ window.LOTES_BASE = [
      "Comité Intercentros"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 23)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 23).",
+    "articulo": "Art. 38.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5685,7 +5870,8 @@ window.LOTES_BASE = [
      "el órgano de participación institucional en materia de seguridad y salud en el trabajo"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 25)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (PRL VI, pregunta 25).",
+    "articulo": "Art. 38.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5697,7 +5883,8 @@ window.LOTES_BASE = [
      "el coste de las medidas relativas a la seguridad y la salud en el trabajo podrá recaer sobre los trabajadores"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 1)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 1).",
+    "articulo": "Art. 14.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5709,7 +5896,8 @@ window.LOTES_BASE = [
      "evaluar los riesgos que no se puedan evitar"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 2)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 2).",
+    "articulo": "Art. 15.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5721,7 +5909,8 @@ window.LOTES_BASE = [
      "independientemente del resultado de la evaluación, el empresario realizará controles periódicos de las condiciones de trabajo y de la actividad de los trabajadores en la prestación de sus servicios, para detectar situaciones potencialmente peligrosas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 3)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 3).",
+    "articulo": "Art. 16.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5733,7 +5922,8 @@ window.LOTES_BASE = [
      "los Delegados de Personal o los representantes de los trabajadores"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 4)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 4).",
+    "articulo": "Art. 16.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5746,7 +5936,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 5).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 17.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5770,7 +5961,8 @@ window.LOTES_BASE = [
      "se podrá impartir por la empresa mediante medios propios o concertándola con servicios ajenos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 7)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 7).",
+    "articulo": "Art. 19 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5782,7 +5974,8 @@ window.LOTES_BASE = [
      "riesgo sanitario"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 8)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 8).",
+    "articulo": "Art. 20 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5795,7 +5988,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 9).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 21.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5807,7 +6001,8 @@ window.LOTES_BASE = [
      "lo considere oportuno el empresario previo aviso a los representantes legales de los trabajadores"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 10)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 10).",
+    "articulo": "Art. 22.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5819,7 +6014,8 @@ window.LOTES_BASE = [
      "se deberá optar por la realización de aquellos reconocimientos o pruebas que causen las menores molestias al trabajador y que sean proporcionales al riesgo"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 11)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 11).",
+    "articulo": "Art. 22.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5831,7 +6027,8 @@ window.LOTES_BASE = [
      "las medidas de vigilancia y control de la salud de los trabajadores se llevarán a cabo por personal sanitario con competencia técnica, formación y capacidad acreditada"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 12)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 12).",
+    "articulo": "Art. 22.4 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5843,7 +6040,8 @@ window.LOTES_BASE = [
      "estructura organizativa de la empresa"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 13)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 13).",
+    "articulo": "Art. 16.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5868,7 +6066,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 15).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 28.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5880,7 +6079,8 @@ window.LOTES_BASE = [
      "el trabajador"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 16)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 16).",
+    "articulo": "Art. 28.5 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5892,7 +6092,8 @@ window.LOTES_BASE = [
      "el trabajador"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 17)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 17).",
+    "articulo": "Art. 28.5 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5904,7 +6105,8 @@ window.LOTES_BASE = [
      "a su superior jerárquico directo, y a los trabajadores designados para realizar actividades de protección y de prevención o, en su caso, al servicio de prevención"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 18)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 18).",
+    "articulo": "Art. 29.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5916,7 +6118,8 @@ window.LOTES_BASE = [
      "5 días, anulará o ratificará la paralización acordada"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 19)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 19).",
+    "articulo": "Art. 21.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5928,7 +6131,8 @@ window.LOTES_BASE = [
      "adoptar medidas que antepongan la protección individual a la colectiva"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 20)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 20).",
+    "articulo": "Art. 15.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5940,7 +6144,8 @@ window.LOTES_BASE = [
      "cuatro días de trabajo"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 21)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 21).",
+    "articulo": "Art. 23.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5952,7 +6157,8 @@ window.LOTES_BASE = [
      "la Inspección de Trabajo y Seguridad Social"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 22)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte I, pregunta 22).",
+    "articulo": "Art. 16.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5964,7 +6170,8 @@ window.LOTES_BASE = [
      "relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral superior a dos días de trabajo"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 1)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 1).",
+    "articulo": "Art. 23.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5976,7 +6183,8 @@ window.LOTES_BASE = [
      "la autoridad laboral"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 2)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 2).",
+    "articulo": "Art. 27.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -5988,7 +6196,8 @@ window.LOTES_BASE = [
      "deberá realizar una evaluación final de los riesgos para la seguridad y salud de los trabajadores"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 3)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 3).",
+    "articulo": "Art. 16.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6001,7 +6210,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 4).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 17.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6013,7 +6223,8 @@ window.LOTES_BASE = [
      "el empresario, previa consulta con los representantes de los trabajadores"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 5)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 5).",
+    "articulo": "Art. 26.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6025,7 +6236,8 @@ window.LOTES_BASE = [
      "tendrá derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, cuando considere que dicha actividad entraña un riesgo grave e inminente para su vida o su salud"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 6)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 6).",
+    "articulo": "Art. 21.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6037,7 +6249,8 @@ window.LOTES_BASE = [
      "el tamaño de la empresa y el número de trabajadores"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 7)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 7).",
+    "articulo": "Art. 22.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6049,7 +6262,8 @@ window.LOTES_BASE = [
      "indemnizar a los trabajadores afectados por los daños que se produzcan"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 8)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 8).",
+    "articulo": "Art. 21.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6061,7 +6275,8 @@ window.LOTES_BASE = [
      "la autoridad laboral acordará el cierre del centro de trabajo"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 9)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 9).",
+    "articulo": "Art. 21.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6073,7 +6288,8 @@ window.LOTES_BASE = [
      "72 horas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 10)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 10).",
+    "articulo": "Art. 21.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6085,7 +6301,8 @@ window.LOTES_BASE = [
      "las autoridades sanitarias que lleven a cabo la vigilancia de la salud de los trabajadores"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 11)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 11).",
+    "articulo": "Art. 22.4 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6097,7 +6314,8 @@ window.LOTES_BASE = [
      "no implica ninguna consecuencia si no se producen daños"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 12)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 12).",
+    "articulo": "Art. 29.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6110,7 +6328,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 13).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 26.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6122,7 +6341,8 @@ window.LOTES_BASE = [
      "el empresario y los órganos de participación y representación"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 14)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 14).",
+    "articulo": "Art. 18.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6134,7 +6354,8 @@ window.LOTES_BASE = [
      "el Comité de Seguridad y Salud"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 15)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 15).",
+    "articulo": "Art. 20 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6146,7 +6367,8 @@ window.LOTES_BASE = [
      "podrá optar entre desempeñar un puesto de trabajo o función diferente y compatible con su estado o la suspensión de su contrato"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 16)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 16).",
+    "articulo": "Art. 26.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6158,7 +6380,8 @@ window.LOTES_BASE = [
      "de forma periódica en función de los riesgos inherentes"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 17)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 17).",
+    "articulo": "Art. 22.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6170,7 +6393,8 @@ window.LOTES_BASE = [
      "prohíbe el trabajo nocturno"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 18)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 18).",
+    "articulo": "Art. 26.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6182,7 +6406,8 @@ window.LOTES_BASE = [
      "no se pueda adaptar el trabajo de la trabajadora embarazada"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 19)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 19).",
+    "articulo": "Art. 26.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6195,7 +6420,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte II, pregunta 20).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 26.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6207,7 +6433,8 @@ window.LOTES_BASE = [
      "la confidencialidad de toda la información relacionada con el estado de salud del trabajador"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 1)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 1).",
+    "articulo": "Art. 22.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6220,7 +6447,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 2).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 29.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6232,7 +6460,8 @@ window.LOTES_BASE = [
      "hasta el momento de la reincorporación tras la maternidad que también es causa de suspensión del contrato"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 3)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 3).",
+    "articulo": "Art. 26.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6244,7 +6473,8 @@ window.LOTES_BASE = [
      "información, consulta, participación, formación, paralización, vigilancia y evaluación de riesgos"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 4)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 4).",
+    "articulo": "Art. 14.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6257,7 +6487,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 5).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 19.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6269,7 +6500,8 @@ window.LOTES_BASE = [
      "deberá ser aceptada previamente por los Delegados de Prevención"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 6)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 6).",
+    "articulo": "Art. 19.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6281,7 +6513,8 @@ window.LOTES_BASE = [
      "el empresario, representantes y trabajadores"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 7)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 7).",
+    "articulo": "Art. 22.4 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6293,7 +6526,8 @@ window.LOTES_BASE = [
      "las instrucciones recibidas por el empresario"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 8)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 8).",
+    "articulo": "Art. 29.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6305,7 +6539,8 @@ window.LOTES_BASE = [
      "previo acuerdo de los representantes de los trabajadores"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 9)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 9).",
+    "articulo": "Art. 22.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6317,7 +6552,8 @@ window.LOTES_BASE = [
      "debe poseer la formación necesaria, ser suficiente en número y disponer del material adecuado"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 10)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 10).",
+    "articulo": "Art. 20 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6330,7 +6566,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 11).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 23.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6354,7 +6591,8 @@ window.LOTES_BASE = [
      "los representantes de los trabajadores"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 14)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 14).",
+    "articulo": "Art. 20 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6366,7 +6604,8 @@ window.LOTES_BASE = [
      "personal ajeno a la empresa"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 15)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 15).",
+    "articulo": "Art. 22.6 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6379,7 +6618,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 16).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 16.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6391,7 +6631,8 @@ window.LOTES_BASE = [
      "es un derecho de los trabajadores y del empresario y un deber de las Administraciones Públicas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 17)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 17).",
+    "articulo": "Art. 14.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6403,7 +6644,8 @@ window.LOTES_BASE = [
      "no podrá acceder ningún trabajador"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 18)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 18).",
+    "articulo": "Art. 15.4 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6415,7 +6657,8 @@ window.LOTES_BASE = [
      "informar de inmediato a su superior jerárquico directo"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 19)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 19).",
+    "articulo": "Art. 29.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -6427,7 +6670,8 @@ window.LOTES_BASE = [
      "tendrán derecho a ausentarse del trabajo, con derecho a remuneración, para la realización de exámenes prenatales y técnicas de preparación al parto, previo aviso al servicio de prevención y justificación de la necesidad de su realización dentro de la jornada de trabajo"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 20)."
+    "explicacion": "Respuesta según el subrayado del test que aportaste (Tema 10 parte III, pregunta 20).",
+    "articulo": "Art. 26.4 LPRL (Ley 31/1995)"
    }
   ],
   "id": "51-prl-tests-pdf"
@@ -6449,7 +6693,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 1).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Administración Local",
@@ -6462,7 +6707,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 2).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 4.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6474,7 +6720,8 @@ window.LOTES_BASE = [
      "información mutua, colaboración, coordinación"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 3)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 3).",
+    "articulo": "Art. 55 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6486,7 +6733,8 @@ window.LOTES_BASE = [
      "143"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 4)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 4).",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Administración Local",
@@ -6498,7 +6746,8 @@ window.LOTES_BASE = [
      "2000"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 5)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 5).",
+    "articulo": "Art. 13.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6510,7 +6759,8 @@ window.LOTES_BASE = [
      "La región"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 6)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 6).",
+    "articulo": "Art. 1.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6522,7 +6772,8 @@ window.LOTES_BASE = [
      "Cada cinco años"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 7).",
+    "articulo": "Art. 16.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6534,7 +6785,8 @@ window.LOTES_BASE = [
      "Dependiente de su autonomía"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 8).",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Administración Local",
@@ -6546,7 +6798,8 @@ window.LOTES_BASE = [
      "eficiencia, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 9)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 9).",
+    "articulo": "Art. 6.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6558,7 +6811,8 @@ window.LOTES_BASE = [
      "A los miembros de la Comisión de Gobierno"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 10)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 10).",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Administración Local",
@@ -6570,7 +6824,8 @@ window.LOTES_BASE = [
      "El número de teléfono"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 11)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 11).",
+    "articulo": "Art. 16.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6582,7 +6837,8 @@ window.LOTES_BASE = [
      "La organización"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 12)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 12).",
+    "articulo": "Art. 11.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6594,7 +6850,8 @@ window.LOTES_BASE = [
      "No existe obligación de inscribirse en ninguno de ellos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 13)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 13).",
+    "articulo": "Art. 15.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6606,7 +6863,8 @@ window.LOTES_BASE = [
      "Con la residencia temporal o continuada"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 14)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 14).",
+    "articulo": "Art. 15 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6618,7 +6876,8 @@ window.LOTES_BASE = [
      "1993"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 15)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 15).",
+    "articulo": "Art. 13.2 CE"
    },
    {
     "categoria": "Administración Local",
@@ -6630,7 +6889,8 @@ window.LOTES_BASE = [
      "Todos los Concejales"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 16)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 16).",
+    "articulo": "Art. 21.1.b LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6642,7 +6902,8 @@ window.LOTES_BASE = [
      "Los domiciliados y los transeúntes"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 17)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio I, pregunta 17).",
+    "articulo": "Art. 15 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6654,7 +6915,8 @@ window.LOTES_BASE = [
      "20 por ciento"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 1)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 1).",
+    "articulo": "Art. 21.1.ñ LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6666,7 +6928,8 @@ window.LOTES_BASE = [
      "Aprueba ordenanzas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 2).",
+    "articulo": "Art. 21.1.e LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6690,7 +6953,8 @@ window.LOTES_BASE = [
      "Cada dos años"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 4)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 4).",
+    "articulo": "Art. 16.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6715,7 +6979,8 @@ window.LOTES_BASE = [
      "Al Jefe del Área municipal con competencias en la materia"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 7).",
+    "articulo": "Art. 21.1.h LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6727,7 +6992,8 @@ window.LOTES_BASE = [
      "El número de Concejales que él crea conveniente"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 8).",
+    "articulo": "Art. 23.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6739,7 +7005,8 @@ window.LOTES_BASE = [
      "Acceso a los núcleos de población"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 9)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 9).",
+    "articulo": "Art. 26.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6763,7 +7030,8 @@ window.LOTES_BASE = [
      "Autonomía para la gestión de los intereses generales"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 11)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 11).",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Administración Local",
@@ -6775,7 +7043,8 @@ window.LOTES_BASE = [
      "Las opciones a) y b) son incorrectas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 12)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 12).",
+    "articulo": "Art. 7.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6787,7 +7056,8 @@ window.LOTES_BASE = [
      "En todos los Ayuntamientos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 13)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 13).",
+    "articulo": "Art. 20.1.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6800,7 +7070,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 14).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 23.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6813,7 +7084,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 16).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 20.1.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6826,7 +7098,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 17).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 17.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6839,7 +7112,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 18).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 21.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6851,7 +7125,8 @@ window.LOTES_BASE = [
      "Al Ministerio de Administraciones Públicas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 19)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 19).",
+    "articulo": "Art. 22.2.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6863,7 +7138,8 @@ window.LOTES_BASE = [
      "Extinción de incendios"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 20)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 20).",
+    "articulo": "Art. 26.1.d LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6875,7 +7151,8 @@ window.LOTES_BASE = [
      "En todos los anteriores"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 21)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 21).",
+    "articulo": "Art. 20.1.b LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6887,7 +7164,8 @@ window.LOTES_BASE = [
      "Necesarios"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 22)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 22).",
+    "articulo": "Art. 20.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6899,7 +7177,8 @@ window.LOTES_BASE = [
      "Mayoría simple"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 1)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 1).",
+    "articulo": "Art. 197 LOREG y art. 22.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6911,7 +7190,8 @@ window.LOTES_BASE = [
      "Controlar y fiscalizar los órganos de gobierno"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 2).",
+    "articulo": "Art. 22.2.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6924,7 +7204,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 3).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 26.1.a LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6936,7 +7217,8 @@ window.LOTES_BASE = [
      "Territorio insular, archipiélagos e islas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 4)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 4).",
+    "articulo": "Art. 137 CE"
    },
    {
     "categoria": "Administración Local",
@@ -6948,7 +7230,8 @@ window.LOTES_BASE = [
      "Un equipo de gobierno"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 5)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 5).",
+    "articulo": "Art. 29 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6961,7 +7244,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 6).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Arts. 20.1.a y 23.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6973,7 +7257,8 @@ window.LOTES_BASE = [
      "Título VIII"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 7).",
+    "articulo": "Título X LBRL (arts. 121 a 143)"
    },
    {
     "categoria": "Administración Local",
@@ -6985,7 +7270,8 @@ window.LOTES_BASE = [
      "Un órgano no territorial de gestión desconcentrada"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 8).",
+    "articulo": "Art. 24.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -6997,7 +7283,8 @@ window.LOTES_BASE = [
      "El planteamiento de conflictos de competencias a otras entidades locales"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 9)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 9).",
+    "articulo": "Art. 21.1.e LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7010,7 +7297,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 10).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 43 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7022,7 +7310,8 @@ window.LOTES_BASE = [
      "Se inscriban en el registro estatal correspondiente y se publiquen en el Boletín Oficial de la Comunidad Autónoma respectiva"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 11)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 11).",
+    "articulo": "Art. 14.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7034,7 +7323,8 @@ window.LOTES_BASE = [
      "Dictar bandos"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 12)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 12).",
+    "articulo": "Art. 22.2.i LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7046,7 +7336,8 @@ window.LOTES_BASE = [
      "Un número de concejales no superior a la mitad del número legal de los mismos"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 13)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 13).",
+    "articulo": "Art. 23.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7058,7 +7349,8 @@ window.LOTES_BASE = [
      "A la Junta de Gobierno Local"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 14)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 14).",
+    "articulo": "Art. 116 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7070,7 +7362,8 @@ window.LOTES_BASE = [
      "Se procede a elegir Alcalde por sorteo"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 15)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 15).",
+    "articulo": "Art. 196 LOREG"
    },
    {
     "categoria": "Administración Local",
@@ -7082,7 +7375,8 @@ window.LOTES_BASE = [
      "En el que habite durante más tiempo al año"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 16)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 16).",
+    "articulo": "Art. 15.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7095,7 +7389,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 17).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 1.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7107,7 +7402,8 @@ window.LOTES_BASE = [
      "35"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 18)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 18).",
+    "articulo": "Art. 179 LOREG"
    },
    {
     "categoria": "Administración Local",
@@ -7144,7 +7440,8 @@ window.LOTES_BASE = [
      "El Alcalde"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 21)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iv, pregunta 21).",
+    "articulo": "Art. 21.1.b LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7157,7 +7454,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 1).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 179 LOREG"
    },
    {
     "categoria": "Administración Local",
@@ -7169,7 +7467,8 @@ window.LOTES_BASE = [
      "La mayoría simple del número legal de miembros de la Corporación"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 2).",
+    "articulo": "Art. 90 ROF"
    },
    {
     "categoria": "Administración Local",
@@ -7181,7 +7480,8 @@ window.LOTES_BASE = [
      "Los ciudadanos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 3)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 3).",
+    "articulo": "Art. 122.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7193,7 +7493,8 @@ window.LOTES_BASE = [
      "Licenciados en Derecho"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 4)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 4).",
+    "articulo": "Art. 130.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7206,7 +7507,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 5).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 124.4 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7218,7 +7520,8 @@ window.LOTES_BASE = [
      "El Observatorio Social"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 6)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 6).",
+    "articulo": "Art. 124.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7230,7 +7533,8 @@ window.LOTES_BASE = [
      "Síndico General"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 7).",
+    "articulo": "Art. 122.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7242,7 +7546,8 @@ window.LOTES_BASE = [
      "A un concejal miembro de la Junta de Gobierno Local, nombrado por el alcalde"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 8).",
+    "articulo": "Art. 122.5 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7254,7 +7559,8 @@ window.LOTES_BASE = [
      "La Junta de Gobierno Local"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 9)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 9).",
+    "articulo": "Art. 127.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7278,7 +7584,8 @@ window.LOTES_BASE = [
      "Excelencia"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 12)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 12).",
+    "articulo": "Art. 125.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7290,7 +7597,8 @@ window.LOTES_BASE = [
      "Los directores generales u órganos similares que culminen la organización administrativa dentro de cada una de las grandes áreas o concejalías"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 14)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 14).",
+    "articulo": "Art. 130.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7303,7 +7611,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 15).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 121.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7315,7 +7624,8 @@ window.LOTES_BASE = [
      "Control y fiscalización de los órganos de gobierno"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 16)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 16).",
+    "articulo": "Art. 124.4 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7327,7 +7637,8 @@ window.LOTES_BASE = [
      "Excelencia"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 17)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 17).",
+    "articulo": "Art. 124.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7339,7 +7650,8 @@ window.LOTES_BASE = [
      "Los grupos políticos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 18)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 18).",
+    "articulo": "Art. 122.3 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7351,7 +7663,8 @@ window.LOTES_BASE = [
      "En todo caso, no podrá exceder de un tercio del número legal de miembros del Pleno, además del alcalde"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 19)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 19).",
+    "articulo": "Art. 126.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -7364,7 +7677,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio V, pregunta 20).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 121.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7376,7 +7690,8 @@ window.LOTES_BASE = [
      "Cuando así lo solicite una quinta parte del número legal de miembros del Pleno"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 1)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 1).",
+    "articulo": "Art. 122.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7388,7 +7703,8 @@ window.LOTES_BASE = [
      "Cuando, en el ejercicio de la función de control y fiscalización de los órganos de gobierno, lo solicite el Presidente o la cuarta parte, al menos, de los Concejales"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 2).",
+    "articulo": "Art. 122.5 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7401,7 +7717,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 4).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 122.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7414,7 +7731,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 6).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 123.1.c) LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7426,7 +7744,8 @@ window.LOTES_BASE = [
      "El Alcalde y los concejales"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 7).",
+    "articulo": "Art. 122.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7439,7 +7758,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 8).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 122.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7453,7 +7773,8 @@ window.LOTES_BASE = [
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 9).",
     "fijo": true,
-    "dudosa": true
+    "dudosa": true,
+    "articulo": "Art. 123.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7466,7 +7787,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población I Parte, pregunta 10).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Arts. 122.1 y 126.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7478,7 +7800,8 @@ window.LOTES_BASE = [
      "Un número impar de miembros, con un mínimo de cinco."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 1)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 1).",
+    "articulo": "Art. 137.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7491,7 +7814,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 2).",
-    "dudosa": true
+    "dudosa": true,
+    "articulo": "Art. 123.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7503,7 +7827,8 @@ window.LOTES_BASE = [
      "Puede delegar la convocatoria, pero no la presidencia ni la decisión de los empates con el voto de calidad."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 4)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 4).",
+    "articulo": "Art. 122.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7515,7 +7840,8 @@ window.LOTES_BASE = [
      "El Pleno o el Alcalde."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 5)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 5).",
+    "articulo": "Art. 127.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7540,7 +7866,8 @@ window.LOTES_BASE = [
      "De la Junta de Gobierno Local."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 8).",
+    "articulo": "Arts. 123.1.c) y 123.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7552,7 +7879,8 @@ window.LOTES_BASE = [
      "El Alcalde o la Junta de Gobierno Local."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 10)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 10).",
+    "articulo": "Art. 127.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7566,7 +7894,8 @@ window.LOTES_BASE = [
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 12).",
     "fijo": true,
-    "dudosa": true
+    "dudosa": true,
+    "articulo": "Art. 126.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7578,7 +7907,8 @@ window.LOTES_BASE = [
      "De la Junta de Gobierno Local."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 13)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 13).",
+    "articulo": "Art. 127.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7590,7 +7920,8 @@ window.LOTES_BASE = [
      "En los de más de 5.000 habitantes o en aquellos otros en que así lo disponga el Reglamento Orgánico o lo apruebe el Pleno por mayoría absoluta."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 14)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 14).",
+    "articulo": "Art. 137.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7602,7 +7933,8 @@ window.LOTES_BASE = [
      "Para la coordinación de los órganos colegiados municipales."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 15)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 15).",
+    "articulo": "Art. 131.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7614,7 +7946,8 @@ window.LOTES_BASE = [
      "Estar en posesión del título de licenciado en derecho. Ostentar la condición de funcionario de administración local con habilitación de carácter nacional, o bien funcionario de carrera del Estado, de las comunidades autónomas o de las entidades locales, a los que se exija para su ingreso el título de doctor, licenciado, ingeniero, arquitecto o equivalente."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 17)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 17).",
+    "articulo": "Art. 129.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7626,7 +7959,8 @@ window.LOTES_BASE = [
      "Uno de sus miembros que reúna la condición de Concejal."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 18)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 18).",
+    "articulo": "Art. 126.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7638,7 +7972,8 @@ window.LOTES_BASE = [
      "La propia Junta de Gobierno Local, por mayoría absoluta."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 20)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 20).",
+    "articulo": "Art. 126.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7651,7 +7986,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 21).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 131.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7663,7 +7999,8 @@ window.LOTES_BASE = [
      "Miembros que designen los grupos políticos, de entre los que no formen parte de la Junta de Gobierno Local."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 22)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios De Gran Población Ii Parte, pregunta 22).",
+    "articulo": "Art. 122.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7675,7 +8012,8 @@ window.LOTES_BASE = [
      "Cuatro meses"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 1)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 1).",
+    "articulo": "Art. 121.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7687,7 +8025,8 @@ window.LOTES_BASE = [
      "Si, en cualquier miembro de la Corporación"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 2).",
+    "articulo": "Art. 122.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7700,7 +8039,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 3).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 130.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7724,7 +8064,8 @@ window.LOTES_BASE = [
      "El Pleno"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 5)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 5).",
+    "articulo": "Art. 126.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7737,7 +8078,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 6).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 121.3 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7749,7 +8091,8 @@ window.LOTES_BASE = [
      "Directivos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 7).",
+    "articulo": "Art. 130.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7761,7 +8104,8 @@ window.LOTES_BASE = [
      "A los municipios que sean capitales de provincia, capitales autonómicas o sedes de las instituciones autonómicas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 8).",
+    "articulo": "Art. 121.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7774,7 +8118,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 9).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 125.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7798,7 +8143,8 @@ window.LOTES_BASE = [
      "A la junta de Gobierno Local, con carácter indelegable"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 11)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 11).",
+    "articulo": "Arts. 127.1 y 127.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7810,7 +8156,8 @@ window.LOTES_BASE = [
      "A la junta de Gobierno Local, con carácter indelegable"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 12)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 12).",
+    "articulo": "Art. 127.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7823,7 +8170,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 13).",
-    "dudosa": true
+    "dudosa": true,
+    "articulo": "Art. 127.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7835,7 +8183,8 @@ window.LOTES_BASE = [
      "Al Concejal designado por el Alcalde"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 14)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 14).",
+    "articulo": "Art. 122.5 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7848,7 +8197,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 15).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 122.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7861,7 +8211,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 16).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 124.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7873,7 +8224,8 @@ window.LOTES_BASE = [
      "La asistencia al concejal-secretario de la Junta de Gobierno Local"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 17)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 17).",
+    "articulo": "Art. 123.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7885,7 +8237,8 @@ window.LOTES_BASE = [
      "El desarrollo de la gestión económica"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 18)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 18).",
+    "articulo": "Art. 123.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7897,7 +8250,8 @@ window.LOTES_BASE = [
      "El planteamiento de conflictos de competencia a otras entidades locales y otras Administraciones públicas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 19)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 19).",
+    "articulo": "Art. 124.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7909,7 +8263,8 @@ window.LOTES_BASE = [
      "El asesoramiento legal al Pleno"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 20)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 20).",
+    "articulo": "Art. 122.5 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7922,7 +8277,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 21).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Arts. 122.3 y 123.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7934,7 +8290,8 @@ window.LOTES_BASE = [
      "La Administración General del Estado"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 22)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 22).",
+    "articulo": "Art. 138 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7946,7 +8303,8 @@ window.LOTES_BASE = [
      "El interventor general municipal"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 23)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 23).",
+    "articulo": "Art. 130.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7959,7 +8317,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 24).",
-    "dudosa": true
+    "dudosa": true,
+    "articulo": "Arts. 125.1 y 126.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7971,7 +8330,8 @@ window.LOTES_BASE = [
      "Los Distritos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 25)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 25).",
+    "articulo": "Art. 122.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7983,7 +8343,8 @@ window.LOTES_BASE = [
      "Siempre que se trate de asuntos sobre materias para las que se exija una mayoría no cualificada"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 26)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 26).",
+    "articulo": "Art. 122.5 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -7995,7 +8356,8 @@ window.LOTES_BASE = [
      "Reservadas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 27)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 27).",
+    "articulo": "Art. 126.5 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8007,7 +8369,8 @@ window.LOTES_BASE = [
      "El Consejo de Ministros"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 28)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 28).",
+    "articulo": "Art. 121.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8019,7 +8382,8 @@ window.LOTES_BASE = [
      "El Pleno del Ayuntamiento respectivo"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 29)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 29).",
+    "articulo": "Art. 121.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8031,7 +8395,8 @@ window.LOTES_BASE = [
      "El Consejo Social de la Ciudad"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 30)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 30).",
+    "articulo": "Art. 131.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8044,7 +8409,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 31).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 129.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8056,7 +8422,8 @@ window.LOTES_BASE = [
      "El Alcalde"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 32)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 32).",
+    "articulo": "Art. 128.2 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8068,7 +8435,8 @@ window.LOTES_BASE = [
      "El Título X"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 33)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 33).",
+    "articulo": "Título X LBRL (arts. 121 a 143)"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8081,7 +8449,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 34).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 130.4 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8093,7 +8462,8 @@ window.LOTES_BASE = [
      "Al Pleno"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 35)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 35).",
+    "articulo": "Art. 123.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8105,7 +8475,8 @@ window.LOTES_BASE = [
      "El Pleno"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 36)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 36).",
+    "articulo": "Art. 123.1 LBRL"
    },
    {
     "categoria": "Tema 3: Ley de Bases del Régimen Local",
@@ -8117,7 +8488,8 @@ window.LOTES_BASE = [
      "El Alcalde"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 37)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Municipios Gran Población Iii Parte, pregunta 37).",
+    "articulo": "Art. 128.3 LBRL"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8129,7 +8501,8 @@ window.LOTES_BASE = [
      "La libre designación"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 1)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 1).",
+    "articulo": "Art. 80.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8141,7 +8514,8 @@ window.LOTES_BASE = [
      "La libre designación"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 2).",
+    "articulo": "Art. 79.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8153,7 +8527,8 @@ window.LOTES_BASE = [
      "Se le computará a efectos de ascensos, reconocimiento de trienios, promoción interna y derechos en el régimen de Seguridad Social que le sea de aplicación"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 3)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 3).",
+    "articulo": "Art. 87 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8165,7 +8540,8 @@ window.LOTES_BASE = [
      "Prorrogable de tres años"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 4)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 4).",
+    "articulo": "Art. 70.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8177,7 +8553,8 @@ window.LOTES_BASE = [
      "4 años"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 5)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 5).",
+    "articulo": "Art. 70.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8189,7 +8566,8 @@ window.LOTES_BASE = [
      "Se aprobará anualmente por los órganos de Gobierno de las Administraciones Públicas y deberá ser publicada en el Diario oficial correspondiente"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 6)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 6).",
+    "articulo": "Art. 70.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8201,7 +8579,8 @@ window.LOTES_BASE = [
      "Oposición, concurso y concurso-oposición"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 7).",
+    "articulo": "Art. 78.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8213,7 +8592,8 @@ window.LOTES_BASE = [
      "Igualdad, mérito, capacidad y publicidad"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 8).",
+    "articulo": "Art. 78.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8226,7 +8606,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 9).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 75 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8239,7 +8620,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 10).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 76 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8251,7 +8633,8 @@ window.LOTES_BASE = [
      "Suspensión de funciones"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 11)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 11).",
+    "articulo": "Art. 88 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8264,7 +8647,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 12).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 85 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8276,7 +8660,8 @@ window.LOTES_BASE = [
      "Cuando sean adscritos a los servicios del Tribunal Constitucional o del Defensor del Pueblo o destinados al Tribunal de Cuentas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 13)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 13).",
+    "articulo": "Art. 87.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8288,7 +8673,8 @@ window.LOTES_BASE = [
      "Cuando sean elegidos o designados para formar parte de los Órganos Constitucionales o de los órganos estatutarios de las comunidades autónomas u otros cuya elección corresponda al Congreso de los Diputados, al Senado o a las asambleas legislativas de las comunidades autónomas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 14)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 14).",
+    "articulo": "Art. 87.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8300,7 +8686,8 @@ window.LOTES_BASE = [
      "Cuando sean activados como reservistas forzosos para prestar servicios en las Fuerzas Armadas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 15)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 15).",
+    "articulo": "Art. 87.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8312,7 +8699,8 @@ window.LOTES_BASE = [
      "Título de graduado en educación secundaria obligatoria"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 16)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 16).",
+    "articulo": "Art. 76 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8324,7 +8712,8 @@ window.LOTES_BASE = [
      "Título de graduado en educación secundaria obligatoria"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 17)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 17).",
+    "articulo": "Art. 76 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8336,7 +8725,8 @@ window.LOTES_BASE = [
      "Las retribuciones del puesto o cargo que desempeñen y no las que les correspondan como funcionarios de carrera, sin derecho a percibir los trienios que tengan reconocidos en cada momento"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 18)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 18).",
+    "articulo": "Art. 87 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8348,7 +8738,8 @@ window.LOTES_BASE = [
      "Suspensión de funciones"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 19)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 19).",
+    "articulo": "Art. 86 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8360,7 +8751,8 @@ window.LOTES_BASE = [
      "La composición de los órganos que valoren los méritos y capacidades de los candidatos, responderá al principio de profesionalidad y especialización de sus miembros"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 20)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 I Parte, pregunta 20).",
+    "articulo": "Art. 79 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8373,7 +8765,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 1).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 89.4 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8385,7 +8778,8 @@ window.LOTES_BASE = [
      "Al menos, durante tres años. Transcurrido este periodo, dicha reserva lo será a un puesto en la misma localidad y de igual retribución"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 2).",
+    "articulo": "Art. 89.4 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8397,7 +8791,8 @@ window.LOTES_BASE = [
      "Excedencia forzosa"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 3)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 3).",
+    "articulo": "Art. 89.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8409,7 +8804,8 @@ window.LOTES_BASE = [
      "Durante los 3 primeros meses tendrán derecho a la reserva del puesto de trabajo que desempeñaran, sin que sea computable dicho período a efectos de antigüedad, carrera y derechos del régimen de Seguridad Social que sea de aplicación"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 4)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 4).",
+    "articulo": "Art. 89.5 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8421,7 +8817,8 @@ window.LOTES_BASE = [
      "Durante los tres primeros meses tendrán derecho a percibir las retribuciones básicas y, en su caso, las prestaciones familiares por hijo a cargo"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 5)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 5).",
+    "articulo": "Art. 89.5 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8433,7 +8830,8 @@ window.LOTES_BASE = [
      "Sin tener que haber prestado un tiempo mínimo de servicios previos y sin que sea exigible plazo de permanencia en la misma"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 6)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 6).",
+    "articulo": "Art. 89.5 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8446,7 +8844,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 7).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 92 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8458,7 +8857,8 @@ window.LOTES_BASE = [
      "No superior a 3 años"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 8).",
+    "articulo": "Art. 89.4 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8470,7 +8870,8 @@ window.LOTES_BASE = [
      "Periodo mínimo de 10 años inmediatamente anteriores"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 9)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 9).",
+    "articulo": "Art. 89.2 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8482,7 +8883,8 @@ window.LOTES_BASE = [
      "Sin el requisito de haber prestado servicios efectivos en cualquiera de las Administraciones Públicas durante el periodo establecido"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 10)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 10).",
+    "articulo": "Art. 89.3 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8494,7 +8896,8 @@ window.LOTES_BASE = [
      "No devengarán retribuciones, pero les será computable el tiempo que permanezcan en tal situación a efectos de ascensos, trienios y derechos en el régimen de Seguridad Social que les sea de aplicación"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 11)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 11).",
+    "articulo": "Art. 89.2 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8506,7 +8909,8 @@ window.LOTES_BASE = [
      "Procederá declararla de oficio cuando finalizada la causa que determinó el pase a una situación distinta a la de servicio activo, se incumpla la obligación de solicitar el reingreso al servicio activo en el plazo de 10 días"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 12)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 12).",
+    "articulo": "Art. 89.2 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8518,7 +8922,8 @@ window.LOTES_BASE = [
      "La suspensión firme por sanción disciplinaria no podrá exceder de seis meses"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 13)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Ii Parte, pregunta 13).",
+    "articulo": "Art. 90 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8542,7 +8947,8 @@ window.LOTES_BASE = [
      "Las retribuciones íntegras y, en su caso, las prestaciones familiares por hijo a cargo"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 2)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 2).",
+    "articulo": "Art. 98 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8554,7 +8960,8 @@ window.LOTES_BASE = [
      "Que la falta se hubiera cometido o desde que se tenga conocimiento de la misma"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 3)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 3).",
+    "articulo": "Art. 97 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8567,7 +8974,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 4).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 95.2 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8579,7 +8987,8 @@ window.LOTES_BASE = [
      "Las faltas consumadas muy graves o graves, cuando de dichos actos se derive daño muy grave para la Administración o los ciudadanos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 5)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 5).",
+    "articulo": "Art. 95 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8591,7 +9000,8 @@ window.LOTES_BASE = [
      "Principio de culpabilidad y principio de presunción de inocencia"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 6)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 6).",
+    "articulo": "Art. 94.2 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8603,7 +9013,8 @@ window.LOTES_BASE = [
      "6 años"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 7)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 7).",
+    "articulo": "Art. 98 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8615,7 +9026,8 @@ window.LOTES_BASE = [
      "Muy graves, graves y leves"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 8)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 8).",
+    "articulo": "Art. 95.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8627,7 +9039,8 @@ window.LOTES_BASE = [
      "El descrédito para la imagen pública de la Administración"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 9)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 9).",
+    "articulo": "Art. 95.3 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8639,7 +9052,8 @@ window.LOTES_BASE = [
      "A los 6 meses"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 10)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 10).",
+    "articulo": "Art. 97 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8651,7 +9065,8 @@ window.LOTES_BASE = [
      "A los 6 meses"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 11)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 11).",
+    "articulo": "Art. 97 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8663,7 +9078,8 @@ window.LOTES_BASE = [
      "Faltas leves sino mediante el procedimiento previamente establecido"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 12)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 12).",
+    "articulo": "Art. 98.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8675,7 +9091,8 @@ window.LOTES_BASE = [
      "Cuando la suspensión provisional sea declarada firme, el tiempo de duración de la misma se computará como de servicio activo"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 13)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 13).",
+    "articulo": "Art. 98 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8688,7 +9105,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 14).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 98 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8701,7 +9119,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 15).",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 98 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -8713,7 +9132,8 @@ window.LOTES_BASE = [
      "Faltas leves"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 16)."
+    "explicacion": "Respuesta según la clave del test que aportaste (Test Tema 2 Iii Parte, pregunta 16).",
+    "articulo": "Art. 98 TREBEP"
    }
   ],
   "id": "52-tests-municipio-tema2"
@@ -10403,7 +10823,8 @@ window.LOTES_BASE = [
      "A la protección de datos de carácter personal, y en particular a la seguridad y confidencialidad de los datos que figuren en los ficheros, sistemas y aplicaciones de las Administraciones Públicas."
     ],
     "correcta": 2,
-    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 9."
+    "explicacion": "Test oficial de preparación (Atención al público II), pregunta 9.",
+    "articulo": "Art. 13 Ley 39/2015"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -10453,7 +10874,8 @@ window.LOTES_BASE = [
      "La Constitución Española de 1978"
     ],
     "correcta": 0,
-    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 1."
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 1.",
+    "articulo": "Real Decreto 208/1996, de 9 de febrero"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -10465,7 +10887,8 @@ window.LOTES_BASE = [
      "Todos son programas recogidos en el Real Decreto"
     ],
     "correcta": 3,
-    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 2."
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 2.",
+    "articulo": "Real Decreto 951/2005"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -10503,7 +10926,8 @@ window.LOTES_BASE = [
      "Ha sido regulado por la Ley Orgánica 1/2004, de 12 de noviembre"
     ],
     "correcta": 2,
-    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 5."
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 5.",
+    "articulo": "Ley Orgánica 4/2001, de 12 de noviembre"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -10563,7 +10987,8 @@ window.LOTES_BASE = [
      "No se regula la discapacidad en el Real Decreto Legislativo 1/2013, sino en la RAE"
     ],
     "correcta": 0,
-    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 10."
+    "explicacion": "Test oficial de preparación (Atención al público III), pregunta 10.",
+    "articulo": "RDL 1/2013, de 29 de noviembre"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -16548,7 +16973,8 @@ window.LOTES_BASE = [
      "165"
     ],
     "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 1."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 1.",
+    "articulo": "Estructura de la CE: Preámbulo, Título Preliminar, 10 Títulos y 169 artículos"
    },
    {
     "categoria": "Constitución",
@@ -16560,7 +16986,8 @@ window.LOTES_BASE = [
      "Que persigan fines delictivos o utilicen medios peligrosos"
     ],
     "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 2."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 2.",
+    "articulo": "Art. 22.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -16572,7 +16999,8 @@ window.LOTES_BASE = [
      "Cuatro"
     ],
     "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 3."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 3.",
+    "articulo": "Art. 159.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -16584,7 +17012,8 @@ window.LOTES_BASE = [
      "Integridad y soberanía"
     ],
     "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 4."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 4.",
+    "articulo": "Art. 56.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -16596,7 +17025,8 @@ window.LOTES_BASE = [
      "Quien determinen las Cortes Generales"
     ],
     "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 5."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 5.",
+    "articulo": "Art. 59.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -16608,7 +17038,8 @@ window.LOTES_BASE = [
      "A todos los españoles mayores de edad"
     ],
     "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 6."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 6.",
+    "articulo": "Art. 66.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -16620,7 +17051,8 @@ window.LOTES_BASE = [
      "No, solamente ejercerán las propias del mandato parlamentario"
     ],
     "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 7."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 7.",
+    "articulo": "Art. 98.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -16632,7 +17064,8 @@ window.LOTES_BASE = [
      "Promoción del deporte"
     ],
     "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 9."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 9.",
+    "articulo": "Art. 149.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -16644,7 +17077,8 @@ window.LOTES_BASE = [
      "El producto de las operaciones de crédito"
     ],
     "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 10."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 10.",
+    "articulo": "Art. 157.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -16656,7 +17090,8 @@ window.LOTES_BASE = [
      "Las comarcas"
     ],
     "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 11."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 11.",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Administración Local",
@@ -16668,7 +17103,8 @@ window.LOTES_BASE = [
      "Todas las respuestas anteriores son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 12."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 12.",
+    "articulo": "Art. 142 CE"
    },
    {
     "categoria": "Administración Local",
@@ -16680,7 +17116,8 @@ window.LOTES_BASE = [
      "Las Provincias"
     ],
     "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 13."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 13.",
+    "articulo": "Art. 3.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -16692,7 +17129,8 @@ window.LOTES_BASE = [
      "La jurisdicción municipal"
     ],
     "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 14."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 14.",
+    "articulo": "Art. 12.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -16704,7 +17142,8 @@ window.LOTES_BASE = [
      "Número de documento nacional de identidad"
     ],
     "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 15."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 15.",
+    "articulo": "Art. 16.2 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -16716,7 +17155,8 @@ window.LOTES_BASE = [
      "Todas las contestaciones anteriores son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 16."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 16.",
+    "articulo": "Art. 121 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -16728,7 +17168,8 @@ window.LOTES_BASE = [
      "Las Áreas Metropolitanas"
     ],
     "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 17."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 17.",
+    "articulo": "Art. 128.1 LBRL"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -16740,7 +17181,8 @@ window.LOTES_BASE = [
      "Quienes desempeñan funciones retribuidas en las AA.PP al servicio de los intereses generales"
     ],
     "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 18."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 18.",
+    "articulo": "Art. 8.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -16752,7 +17194,8 @@ window.LOTES_BASE = [
      "Tendrán derecho de opción entre las retribuciones del cargo que desempeñen y las que les correspondan como funcionarios de carrera"
     ],
     "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 19."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 19.",
+    "articulo": "Art. 87 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -16789,7 +17232,8 @@ window.LOTES_BASE = [
      "En los dos últimos meses del año anterior"
     ],
     "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 30."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 30.",
+    "articulo": "Art. 169 TRLRHL"
    },
    {
     "categoria": "Administración Local",
@@ -16801,7 +17245,8 @@ window.LOTES_BASE = [
      "La naturaleza funcional y económica de los ingresos y de los gastos, así como las finalidades, metas u objetivos que con estos últimos se propongan conseguir"
     ],
     "correcta": 2,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 31."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 31.",
+    "articulo": "Art. 167 TRLRHL"
    },
    {
     "categoria": "Administración Local",
@@ -16813,7 +17258,8 @@ window.LOTES_BASE = [
      "Las demás prestaciones de derecho público"
     ],
     "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 32."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 32.",
+    "articulo": "Art. 2 TRLRHL"
    },
    {
     "categoria": "Administración Local",
@@ -16837,7 +17283,8 @@ window.LOTES_BASE = [
      "Siempre que se haya autorizado dicha licencia, aún cuando lo hubiera sido de forma verbal"
     ],
     "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 34."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 34.",
+    "articulo": "Art. 100 TRLRHL"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -16873,7 +17320,8 @@ window.LOTES_BASE = [
      "La Mutua de AT y EP, en todo caso"
     ],
     "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 43."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 43.",
+    "articulo": "Art. 22.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -16885,7 +17333,8 @@ window.LOTES_BASE = [
      "7"
     ],
     "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 44."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 44.",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -16897,7 +17346,8 @@ window.LOTES_BASE = [
      "Trimestralmente, y siempre que lo solicite alguna de las representaciones en el mismo"
     ],
     "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 45."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 45.",
+    "articulo": "Art. 38.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Constitución",
@@ -16909,7 +17359,8 @@ window.LOTES_BASE = [
      "A los ciudadanos"
     ],
     "correcta": 0,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 46."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 46.",
+    "articulo": "Art. 9.2 CE"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18395,7 +18846,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 1.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 9.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -18408,7 +18860,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 3.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Título Preliminar CE (arts. 1 a 9)"
    },
    {
     "categoria": "Constitución",
@@ -18421,7 +18874,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 4.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Estructura de la CE: Preámbulo, Título Preliminar, 10 Títulos y 169 artículos"
    },
    {
     "categoria": "Constitución",
@@ -18434,7 +18888,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 5.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 1.1 CE"
    },
    {
     "categoria": "Administración Local",
@@ -18447,7 +18902,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 141.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 127 TRRL (RDL 781/1986)"
    },
    {
     "categoria": "Administración Local",
@@ -18473,7 +18929,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 143.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 101 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -18486,7 +18943,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 144.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 101 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -18512,7 +18970,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 1.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Título VII LBRL (arts. 89 a 104)"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -18525,7 +18984,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 2.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 3.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -18538,7 +18998,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 3.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 1.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -18551,7 +19012,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 4.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 1.3 TREBEP"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18564,7 +19026,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 17.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 22 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18577,7 +19040,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 18.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 23 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18590,7 +19054,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 19.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 24 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -18603,7 +19068,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 20.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 25 LO 3/2007"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -18616,7 +19082,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 78.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 28.5 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -18629,7 +19096,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 79.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 29.2 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -18642,7 +19110,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 80.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "articulo": "Art. 29.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -19188,7 +19657,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 1.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 45 CE"
    },
    {
     "categoria": "Constitución",
@@ -19201,7 +19671,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 2.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 55.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -19214,7 +19685,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 3.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -19227,7 +19699,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 4.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -19240,7 +19713,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 5.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 1.2 CE"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19253,7 +19727,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 6.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 3 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19266,7 +19741,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 7.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 6 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19279,7 +19755,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 8.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 8 LO 3/2007"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19292,7 +19769,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 9.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 14 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19305,7 +19783,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 10.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 15 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19318,7 +19797,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 11.",
-    "academia": "temarioapp.com"
+    "academia": "temarioapp.com",
+    "articulo": "Art. 16 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Atención al ciudadano",
@@ -19431,7 +19911,8 @@ window.LOTES_BASE = [
      "De las relaciones entre el Gobierno y las Cortes Generales"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 1."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 1.",
+    "articulo": "Título VIII CE (arts. 137 a 158)"
    },
    {
     "categoria": "Constitución",
@@ -19443,7 +19924,8 @@ window.LOTES_BASE = [
      "Obligatorio"
     ],
     "correcta": 0,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 2."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 2.",
+    "articulo": "Art. 16.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -19455,7 +19937,8 @@ window.LOTES_BASE = [
      "A elegir libremente su residencia y a circular por el territorio nacional y extranjero"
     ],
     "correcta": 1,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 3."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 3.",
+    "articulo": "Art. 19 CE"
    },
    {
     "categoria": "Constitución",
@@ -19467,7 +19950,8 @@ window.LOTES_BASE = [
      "Comprende todos los derechos anteriores"
     ],
     "correcta": 3,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 4."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 4.",
+    "articulo": "Art. 28.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -19479,7 +19963,8 @@ window.LOTES_BASE = [
      "La productividad nacional"
     ],
     "correcta": 0,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 5."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 5.",
+    "articulo": "Art. 38 CE"
    },
    {
     "categoria": "Constitución",
@@ -19491,7 +19976,8 @@ window.LOTES_BASE = [
      "Normas básicas del régimen de prensa, radio y televisión"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 7."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 7.",
+    "articulo": "Art. 148.1.2.ª CE"
    },
    {
     "categoria": "Constitución",
@@ -19503,7 +19989,8 @@ window.LOTES_BASE = [
      "No, salvo que sean asumidas por los respectivos Estatutos"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 9."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 9.",
+    "articulo": "Arts. 148.1.15.ª y 149.1.28.ª CE"
    },
    {
     "categoria": "Constitución",
@@ -19515,7 +20002,8 @@ window.LOTES_BASE = [
      "La Asamblea deliberante"
     ],
     "correcta": 3,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 10."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 10.",
+    "articulo": "Art. 152.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -19527,7 +20015,8 @@ window.LOTES_BASE = [
      "Mediante referéndum"
     ],
     "correcta": 1,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 11."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 11.",
+    "articulo": "Art. 152.1 CE"
    },
    {
     "categoria": "Administración Local",
@@ -19539,7 +20028,8 @@ window.LOTES_BASE = [
      "Sí, siempre que se la otorgue la Provincia"
     ],
     "correcta": 1,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 12."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 12.",
+    "articulo": "Art. 11.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -19551,7 +20041,8 @@ window.LOTES_BASE = [
      "Cumplidos todos los trámites anteriores"
     ],
     "correcta": 3,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 13."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 13.",
+    "articulo": "Art. 14 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -19575,7 +20066,8 @@ window.LOTES_BASE = [
      "Al Alcalde y a los Concejales"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 15."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 15.",
+    "articulo": "Art. 19.1 LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -19587,7 +20079,8 @@ window.LOTES_BASE = [
      "La Comisión Especial de Cuentas y Tesorería"
     ],
     "correcta": 0,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 16."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 16.",
+    "articulo": "Art. 20.1.e LBRL"
    },
    {
     "categoria": "Administración Local",
@@ -19611,7 +20104,8 @@ window.LOTES_BASE = [
      "De entre los miembros de la Comisión de Gobierno y, donde ésta no exista, de entre los Concejales"
     ],
     "correcta": 3,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 18."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 18.",
+    "articulo": "Art. 23.3 LBRL"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -19623,7 +20117,8 @@ window.LOTES_BASE = [
      "Eficacia en la planificación y gestión de los recursos humanos"
     ],
     "correcta": 1,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 19."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 19.",
+    "articulo": "Art. 1.3 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -19635,7 +20130,8 @@ window.LOTES_BASE = [
      "La objetividad, profesionalidad, especialiA DIGITAL Página 8 www.temar dad e imparcialidad en el servicio"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 20."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 20.",
+    "articulo": "Art. 14.a TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -19647,7 +20143,8 @@ window.LOTES_BASE = [
      "Todas las contestaciones anteriores son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 21."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 21.",
+    "articulo": "Art. 2 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -19659,7 +20156,8 @@ window.LOTES_BASE = [
      "Expresamente motivadas por necesidad y urgencia"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 23."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 23.",
+    "articulo": "Art. 10 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -19671,7 +20169,8 @@ window.LOTES_BASE = [
      "En virtud de contrato de trabajo formalizado verbalmente o por escrito"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 24."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 24.",
+    "articulo": "Art. 11.1 TREBEP"
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -19683,7 +20182,8 @@ window.LOTES_BASE = [
      "Responsabilidad por su gestión"
     ],
     "correcta": 1,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 25."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 25.",
+    "articulo": "Art. 13 TREBEP"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19707,7 +20207,8 @@ window.LOTES_BASE = [
      "Cuando así se convenga con los sindicatos y representantes de los trabajadores"
     ],
     "correcta": 1,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 27."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 27.",
+    "articulo": "Art. 33.1 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Prevención de riesgos laborales",
@@ -19719,7 +20220,8 @@ window.LOTES_BASE = [
      "Semestralmente"
     ],
     "correcta": 2,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 28."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 28.",
+    "articulo": "Art. 38.3 LPRL (Ley 31/1995)"
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -19863,7 +20365,8 @@ window.LOTES_BASE = [
      "Una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto a personas del otro"
     ],
     "correcta": 3,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 43."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 43.",
+    "articulo": "Art. 6.2 LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19875,7 +20378,8 @@ window.LOTES_BASE = [
      "Participación igualitaria"
     ],
     "correcta": 0,
-    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 44."
+    "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 44.",
+    "articulo": "Disposición adicional primera LO 3/2007"
    },
    {
     "categoria": "Igualdad y violencia de género",
