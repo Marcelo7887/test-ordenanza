@@ -1327,7 +1327,8 @@ window.LOTES_BASE = [
      "Colgar y que el ciudadano vuelva a llamar",
      "Dejarla en espera sin explicación"
     ],
-    "pregunta": "Si hay que transferir una llamada a otra persona, se debe:"
+    "pregunta": "Si hay que transferir una llamada a otra persona, se debe:",
+    "fijo": true
    },
    {
     "categoria": "Atención al ciudadano",
@@ -1663,7 +1664,8 @@ window.LOTES_BASE = [
      "A, B y C",
      "Solo D"
     ],
-    "pregunta": "Un extintor de polvo polivalente (ABC) es apto para fuegos de clase:"
+    "pregunta": "Un extintor de polvo polivalente (ABC) es apto para fuegos de clase:",
+    "fijo": true
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -7044,7 +7046,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave del test que aportaste (Test Municipio Iii, pregunta 12).",
-    "articulo": "Art. 7.1 LBRL"
+    "articulo": "Art. 7.1 LBRL",
+    "fijo": true
    },
    {
     "categoria": "Administración Local",
@@ -11165,7 +11168,8 @@ window.LOTES_BASE = [
      "Ambas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 8."
+    "explicacion": "Test oficial de preparación (Tema 6 parte I), pregunta 8.",
+    "fijo": true
    },
    {
     "categoria": "Atención al ciudadano",
@@ -11291,7 +11295,8 @@ window.LOTES_BASE = [
      "Ambas son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 9."
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 9.",
+    "fijo": true
    },
    {
     "categoria": "Atención al ciudadano",
@@ -11302,7 +11307,8 @@ window.LOTES_BASE = [
      "Ambas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 10."
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 10.",
+    "fijo": true
    },
    {
     "categoria": "Atención al ciudadano",
@@ -11313,7 +11319,8 @@ window.LOTES_BASE = [
      "Ambas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 11."
+    "explicacion": "Test oficial de preparación (Tema 6 parte II), pregunta 11.",
+    "fijo": true
    },
    {
     "categoria": "Atención al ciudadano",
@@ -14931,7 +14938,8 @@ window.LOTES_BASE = [
      "a) y b) son correctas. ccoo@us.es 954551151"
     ],
     "correcta": 0,
-    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 4."
+    "explicacion": "Test RD 208/1996 (formador Antonio Carmona Ponce), pregunta 4.",
+    "fijo": true
    },
    {
     "categoria": "Atención al ciudadano",
@@ -16100,7 +16108,8 @@ window.LOTES_BASE = [
      "Darle de beber agua"
     ],
     "correcta": 1,
-    "explicacion": "RCP precoz y desfibrilación precoz."
+    "explicacion": "RCP precoz y desfibrilación precoz.",
+    "fijo": true
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -17104,7 +17113,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 12.",
-    "articulo": "Art. 142 CE"
+    "articulo": "Art. 142 CE",
+    "fijo": true
    },
    {
     "categoria": "Administración Local",
@@ -17156,7 +17166,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 16.",
-    "articulo": "Art. 121 LBRL"
+    "articulo": "Art. 121 LBRL",
+    "fijo": true
    },
    {
     "categoria": "Administración Local",
@@ -18631,7 +18642,8 @@ window.LOTES_BASE = [
      "Son las brigadas contraincendios que actúan cuando la emergencia se considera grave."
     ],
     "correcta": 1,
-    "explicacion": "Test Tema 11 II parte, pregunta 4."
+    "explicacion": "Test Tema 11 II parte, pregunta 4.",
+    "fijo": true
    },
    {
     "categoria": "Emergencias y primeros auxilios",
@@ -18889,7 +18901,8 @@ window.LOTES_BASE = [
     "correcta": 1,
     "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 5.",
     "academia": "AvA Oposiciones",
-    "articulo": "Art. 1.1 CE"
+    "articulo": "Art. 1.1 CE",
+    "fijo": true
    },
    {
     "categoria": "Administración Local",
@@ -18944,7 +18957,8 @@ window.LOTES_BASE = [
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 1), pregunta 144.",
     "academia": "AvA Oposiciones",
-    "articulo": "Art. 101 LBRL"
+    "articulo": "Art. 101 LBRL",
+    "fijo": true
    },
    {
     "categoria": "Administración Local",
@@ -18985,7 +18999,8 @@ window.LOTES_BASE = [
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 2 (parte 2), pregunta 2.",
     "academia": "AvA Oposiciones",
-    "articulo": "Art. 3.1 TREBEP"
+    "articulo": "Art. 3.1 TREBEP",
+    "fijo": true
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -19041,7 +19056,8 @@ window.LOTES_BASE = [
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 3, pregunta 18.",
     "academia": "AvA Oposiciones",
-    "articulo": "Art. 23 LO 3/2007"
+    "articulo": "Art. 23 LO 3/2007",
+    "fijo": true
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -19111,7 +19127,8 @@ window.LOTES_BASE = [
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 4, pregunta 80.",
     "academia": "AvA Oposiciones",
-    "articulo": "Art. 29.3 LPRL (Ley 31/1995)"
+    "articulo": "Art. 29.3 LPRL (Ley 31/1995)",
+    "fijo": true
    },
    {
     "categoria": "Atención al ciudadano",
@@ -19215,7 +19232,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 6, pregunta 4.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "fijo": true
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19254,7 +19272,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 96.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "fijo": true
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19306,7 +19325,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 7 (parte 1), pregunta 100.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "fijo": true
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19332,7 +19352,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 7 (parte 2), pregunta 102.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "fijo": true
    },
    {
     "categoria": "Correspondencia y cargas",
@@ -19540,7 +19561,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "AvA Oposiciones, Test Tema 9, pregunta 128.",
-    "academia": "AvA Oposiciones"
+    "academia": "AvA Oposiciones",
+    "fijo": true
    },
    {
     "categoria": "Seguridad en el trabajo y señalización",
@@ -19672,7 +19694,8 @@ window.LOTES_BASE = [
     "correcta": 3,
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 2.",
     "academia": "temarioapp.com",
-    "articulo": "Art. 55.1 CE"
+    "articulo": "Art. 55.1 CE",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -20144,7 +20167,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Test Portero/a Ayto. de Córdoba 2013 (Ed. Tema Digital), pregunta 21.",
-    "articulo": "Art. 2 TREBEP"
+    "articulo": "Art. 2 TREBEP",
+    "fijo": true
    },
    {
     "categoria": "Tema 3: TREBEP",
@@ -21758,25 +21782,27 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el tenor literal del art. 13 de la CE, los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España, se establecerá por:",
     "opciones": [
-     "Una ley ordinaria ",
-     "La ley ",
+     "Una ley ordinaria",
+     "La ley",
      "Cada Comunidad Autónoma",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Ninguna confesión tendrá carácter estatal. Los poderes públicos mantendrán las consiguientes relaciones de cooperación con:",
     "opciones": [
      "La Iglesia Católica, exclusivamente",
-     "Demás confesiones ",
+     "Demás confesiones",
      "a) y b) son correctas",
      "a) y b) son incorrectas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -21785,10 +21811,11 @@ window.LOTES_BASE = [
      "Sin el consentimiento del titular, en todo caso",
      "Sin una resolución judicial, exclusivamente",
      "a) y b) son correctas",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -21796,11 +21823,12 @@ window.LOTES_BASE = [
     "opciones": [
      "En cumplimiento de un tratado",
      "En cumplimiento de una ley",
-     "a) y b) son correctas ",
+     "a) y b) son correctas",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -21808,11 +21836,12 @@ window.LOTES_BASE = [
     "opciones": [
      "De acuerdo con lo establecido por la Constitución",
      "De acuerdo con lo establecido por los tratados",
-     "De acuerdo con lo establecido por la ley ",
+     "De acuerdo con lo establecido por la ley",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -21821,10 +21850,11 @@ window.LOTES_BASE = [
      "Será puesto en libertad, en todo caso",
      "Pasará a disposición de la autoridad militar",
      "a) y b) son correctas",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -21832,7 +21862,7 @@ window.LOTES_BASE = [
     "opciones": [
      "No podrá ser limitado por motivos políticos o ideológicos",
      "No podrá ser limitado por motivos políticos o económicos",
-     "No podrá ser limitado por motivos políticos o sociales ",
+     "No podrá ser limitado por motivos políticos o sociales",
      "No podrá ser limitado por motivos políticos o culturales"
     ],
     "correcta": 0,
@@ -21845,7 +21875,7 @@ window.LOTES_BASE = [
      "El Tribunal Supremo",
      "El Tribunal Superior de Justicia de la Comunidad Autónoma correspondiente",
      "La Audiencia Nacional",
-     "El Tribunal Constitucional "
+     "El Tribunal Constitucional"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -21857,7 +21887,7 @@ window.LOTES_BASE = [
      "El alto comisionado del Congreso",
      "El alto comisionado del Estado",
      "El alto comisionado del Gobierno",
-     "El alto comisionado de las Cortes Generales "
+     "El alto comisionado de las Cortes Generales"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -21866,13 +21896,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Los poderes públicos promoverán las condiciones para la participación libre y eficaz de la juventud en el desarrollo:",
     "opciones": [
-     "Político, social, económico y cultural ",
+     "Político, social, económico y cultural",
      "Político, social y cultural",
      "Político, social y económico",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -21880,7 +21911,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Sanciones penales, en todo caso",
      "Sanciones administrativas, exclusivamente",
-     "La obligación de restaurar el daño causado ",
+     "La obligación de restaurar el daño causado",
      "Sanciones judiciales únicamente"
     ],
     "correcta": 2,
@@ -21892,7 +21923,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Para fines de interés social",
      "Para fines de interés particular",
-     "Para fines de interés general ",
+     "Para fines de interés general",
      "Para fines de interés universal"
     ],
     "correcta": 2,
@@ -21903,7 +21934,7 @@ window.LOTES_BASE = [
     "pregunta": "Señale la incorrecta:",
     "opciones": [
      "Los poderes públicos garantizarán la protección económica de la familia",
-     "Los poderes públicos garantizarán la protección política de la familia ",
+     "Los poderes públicos garantizarán la protección política de la familia",
      "Los poderes públicos garantizarán la protección social de la familia",
      "Los poderes públicos garantizarán la protección jurídica de la familia"
     ],
@@ -21917,7 +21948,7 @@ window.LOTES_BASE = [
      "El Gobierno",
      "El Defensor del Pueblo",
      "Los poderes públicos",
-     "El estado "
+     "El estado"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -21927,7 +21958,7 @@ window.LOTES_BASE = [
     "pregunta": "Los derechos y deberes de todos con respecto a la sanidad se establecerán mediante una:",
     "opciones": [
      "Ley orgánica",
-     "Ley ",
+     "Ley",
      "Decreto legislativo",
      "Decreto ley"
     ],
@@ -21938,20 +21969,21 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Cuándo podrán interceptarse las comunicaciones telefónicas, según el artículo 18.3:",
     "opciones": [
-     "Caso de flagrante delito ",
+     "Caso de flagrante delito",
      "En caso de resolución administrativa",
      "Resolución judicial",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Cuál de los siguientes derechos podrá ser suspendido en caso de acordarse el estado de excepción o de sitio:",
     "opciones": [
      "Derecho a la propia imagen.",
-     "Derecho al secreto de las comunicaciones ",
+     "Derecho al secreto de las comunicaciones",
      "Derecho a la sanidad",
      "Derecho de fundación"
     ],
@@ -21965,7 +21997,7 @@ window.LOTES_BASE = [
      "Cuando se declare el estado de sitio",
      "Cuando se declare el estado de excepción",
      "Cuando se declare es estado de alarma",
-     "En ningún caso "
+     "En ningún caso"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -21976,11 +22008,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Los españoles tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes",
      "Las personas tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes",
-     "Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes ",
+     "Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -21989,17 +22022,18 @@ window.LOTES_BASE = [
      "Las asociaciones secretas y las de carácter paramilitar",
      "Los Tribunales de Honor en el ámbito de la Administración civil",
      "Los Tribunales de Honor en el ámbito de las organizaciones profesionales",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Todas las personas tienen derecho a obtener tutela efectiva de los jueces y tribunales en el ejercicio de sus:",
     "opciones": [
      "Derechos e intereses legítimos, sin que, en ningún caso pueda producirse coacción",
-     "Derechos e intereses legítimos, sin que, en ningún caso pueda producirse indefensión ",
+     "Derechos e intereses legítimos, sin que, en ningún caso pueda producirse indefensión",
      "Derechos e intereses legítimos, sin que, en ningún caso pueda producirse desamparo",
      "Derechos e intereses legítimos, sin que, en ningún caso pueda producirse abandono"
     ],
@@ -22012,11 +22046,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Cuando se acuerde el estado de excepción",
      "Cuando se acuerde el estado de sitio",
-     "En virtud de resolución judicial motivada ",
+     "En virtud de resolución judicial motivada",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22024,11 +22059,12 @@ window.LOTES_BASE = [
     "opciones": [
      "El derecho al honor, a la intimidad y a la propia imagen",
      "La protección de la juventud y de la tercera edad",
-     "anulada ",
+     "anulada",
      "Todas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22037,22 +22073,24 @@ window.LOTES_BASE = [
      "Grave riesgo",
      "Catástrofe",
      "Calamidad pública",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "De acuerdo con el artículo 31.3 de la Constitución de 1978, las prestaciones personales o patrimoniales de carácter público, podrán establecerse:",
     "opciones": [
-     "Con arreglo a la ley, solamente ",
+     "Con arreglo a la ley, solamente",
      "Con arreglo a la ley, entre otras opciones",
      "Con arreglo a la Constitución",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22060,7 +22098,7 @@ window.LOTES_BASE = [
     "opciones": [
      "La ley",
      "Una Ley básica",
-     "Una Ley orgánica ",
+     "Una Ley orgánica",
      "Una Ley ordinaria"
     ],
     "correcta": 2,
@@ -22073,7 +22111,7 @@ window.LOTES_BASE = [
      "Organizadas",
      "Homogéneas",
      "Estructuradas",
-     "Democráticas "
+     "Democráticas"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -22084,7 +22122,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El poner a disposición judicial a toda persona detenida de forma ilegal en el plazo máximo de setenta y dos horas",
      "El poner a disposición de la policía a toda persona detenida de forma ilegal en el plazo máximo de setenta y dos horas",
-     "Producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente ",
+     "Producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente",
      "Producir la inmediata puesta en libertad de toda persona detenida ilegalmente"
     ],
     "correcta": 2,
@@ -22096,11 +22134,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Necesitará autorización previa",
      "Necesitará resolución judicial previa",
-     "No necesitará autorización previa ",
+     "No necesitará autorización previa",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22109,7 +22148,7 @@ window.LOTES_BASE = [
      "Dos",
      "Tres",
      "Cuatro",
-     "Cinco "
+     "Cinco"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -22120,7 +22159,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El Gobierno podrá limitar o exceptuar el ejercicio de este derecho",
      "El Estado podrá limitar o exceptuar el ejercicio de este derecho",
-     "La ley podrá limitar o exceptuar el ejercicio de este derecho ",
+     "La ley podrá limitar o exceptuar el ejercicio de este derecho",
      "Un reglamento interno podrá limitar o exceptuar el ejercicio de este derecho"
     ],
     "correcta": 2,
@@ -22133,7 +22172,7 @@ window.LOTES_BASE = [
      "Deberá establecerse un servicio civil",
      "Podrá establecerse un servicio social",
      "Deberá establecerse un servicio social",
-     "Podrá establecerse un servicio civil "
+     "Podrá establecerse un servicio civil"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -22144,7 +22183,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Ilícitas",
      "Irregulares",
-     "Ilegales ",
+     "Ilegales",
      "Ilegítimas"
     ],
     "correcta": 2,
@@ -22155,12 +22194,13 @@ window.LOTES_BASE = [
     "pregunta": "Cuándo podrá prohibirse manifestaciones en lugares de tránsito público:",
     "opciones": [
      "Cuando existan razones fundadas de alteración del orden social",
-     "Cuando existan razones fundadas de alteración del orden publico ",
+     "Cuando existan razones fundadas de alteración del orden publico",
      "Cuando existan razones fundadas de alteración del interés general",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22169,10 +22209,11 @@ window.LOTES_BASE = [
      "Hasta cumplir los 18 años, exclusivamente",
      "Durante su minoría de edad",
      "En aquellos casos en los que legalmente proceda",
-     "b) y c) son correctas "
+     "b) y c) son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22181,7 +22222,7 @@ window.LOTES_BASE = [
      "El Estado",
      "El Gobierno",
      "Los partidos políticos",
-     "Los poderes públicos "
+     "Los poderes públicos"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
@@ -22192,11 +22233,12 @@ window.LOTES_BASE = [
     "opciones": [
      "La juventud",
      "La sociedad",
-     "El interés general ",
+     "El interés general",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22205,10 +22247,11 @@ window.LOTES_BASE = [
      "Su salud, entre otras cosas",
      "Sus intereses económicos, exclusivamente",
      "Su seguridad",
-     "a ) y c) son correctas "
+     "a ) y c) son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22217,10 +22260,11 @@ window.LOTES_BASE = [
      "Ante la jurisdicción ordinaria",
      "Ante los Tribunales ordinarios de preferencia y sumariedad",
      "Ante el Tribunal Supremo, a través del recurso de amparo",
-     "b) y c) son correctas "
+     "b) y c) son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22228,20 +22272,21 @@ window.LOTES_BASE = [
     "opciones": [
      "El Gobierno",
      "El Estado",
-     "Los poderes públicos ",
+     "Los poderes públicos",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Señala la correcta:",
     "opciones": [
      "los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico",
-     "los ciudadanos están sujetos a la Constitución y al resto del ordenamiento jurídico ",
+     "los ciudadanos están sujetos a la Constitución y al resto del ordenamiento jurídico",
      "los ciudadanos y los poderes públicos están sujetos a la Constitución",
-     "los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico "
+     "los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
@@ -22250,7 +22295,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Regulará las bases de la organización militar conforme a los principios de la presente Constitución:",
     "opciones": [
-     "una ley orgánica ",
+     "una ley orgánica",
      "un decreto ley",
      "una norma con rango de ley",
      "una ley de bases"
@@ -22262,7 +22307,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La bandera de España está formada por:",
     "opciones": [
-     "A tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas ",
+     "A tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas",
      "tres franjas horizontales, amarilla, roja y amarilla, siendo la roja la mitaque cada una de las amarillas",
      "tres franjas horizontales, roja, amarilla y roja, siendo la amarilla la mitaque cada una de las rojas",
      "tres franjas horizontales, amarilla, roja y amarilla, siendo la roja de doble anchura que cada una de las amarillas"
@@ -22277,7 +22322,7 @@ window.LOTES_BASE = [
      "A el Gobierno",
      "el Jefe de Estado",
      "los tribunales",
-     "las Fuerzas Armadas "
+     "las Fuerzas Armadas"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
@@ -22287,19 +22332,20 @@ window.LOTES_BASE = [
     "pregunta": "Expresan el pluralismo político, concurren a la formación y manifestación de la voluntapopular y son instrumento fundamental para la participación política:",
     "opciones": [
      "los sindicatos de trabajadores y las asociaciones empresariales",
-     "los partidos políticos ",
+     "los partidos políticos",
      "las Fuerzas Armadas",
      "todas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "El domicilio es inviolable:",
     "opciones": [
      "ninguna entrada o registro podrá hacerse en él salvo en caso de flagrante delito",
-     "ninguna entrada o registro podrá hacerse en él sin consentimiento del titular, salvo en caso de flagrante delito ",
+     "ninguna entrada o registro podrá hacerse en él sin consentimiento del titular, salvo en caso de flagrante delito",
      "ninguna entrada o registro podrá hacerse en él sin resolución judicial, salvo en caso de flagrante delito",
      "ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito"
     ],
@@ -22312,11 +22358,12 @@ window.LOTES_BASE = [
     "opciones": [
      "deberán inscribirse en un registro a los solos efectos de publicidad",
      "sólo podrán ser disueltas o suspendidas en sus actividades en virtude resolución judicial motivada",
-     "son ilegales ",
+     "son ilegales",
      "ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22324,17 +22371,18 @@ window.LOTES_BASE = [
     "opciones": [
      "tienen el derecho de defender a España",
      "tienen el deber de defender a España",
-     "tienen el derecho y el deber de defender a España ",
+     "tienen el derecho y el deber de defender a España",
      "ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Podrá establecerse un servicio civil:",
     "opciones": [
-     "para el cumplimiento de fines de interés general ",
+     "para el cumplimiento de fines de interés general",
      "por causas de fuerza mayor",
      "por razones de interés público",
      "en caso de grave riesgo"
@@ -22348,11 +22396,12 @@ window.LOTES_BASE = [
     "opciones": [
      "que, excepcionalmente, tendrá alcance confiscatorio",
      "que tendrá carácter confiscatorio",
-     "que, en ningún caso, tendrá alcance confiscatorio ",
+     "que, en ningún caso, tendrá alcance confiscatorio",
      "ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22360,7 +22409,7 @@ window.LOTES_BASE = [
     "opciones": [
      "todos tienen derecho a sindicarse libremente",
      "la ley podrá limitar o exceptuar el ejercicio de este derecho a los funcionarios públicos",
-     "la ley regulará las peculiaridades de su ejercicio a las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar ",
+     "la ley regulará las peculiaridades de su ejercicio a las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar",
      "todos los ciudadanos están obligados a afiliarse a un sindicato"
     ],
     "correcta": 0,
@@ -22373,7 +22422,7 @@ window.LOTES_BASE = [
      "los hijos habidos dentro del matrimonio, durante su minoría de eday en los demás casos en que legalmente proceda",
      "los hijos habidos dentro o fuera del matrimonio, hasta que alcancen la independencia económica y en los demás casos en que legalmente proceda",
      "los hijos habidos dentro del matrimonio, hasta que alcancen la independencia económica y en los demás casos en que legalmente proceda",
-     "los hijos habidos dentro o fuera del matrimonio, durante su minoría de eday en los demás casos en que legalmente proceda "
+     "los hijos habidos dentro o fuera del matrimonio, durante su minoría de eday en los demás casos en que legalmente proceda"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
@@ -22382,7 +22431,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El Estado velará especialmente por la salvaguardia de:",
     "opciones": [
-     "los derechos económicos y sociales de los trabajadores españoles en el extranjero ",
+     "los derechos económicos y sociales de los trabajadores españoles en el extranjero",
      "los derechos civiles y económicos de los trabajadores españoles en el extranjero",
      "los derechos políticos y sociales de los trabajadores españoles en el extranjero",
      "los derechos económicos y políticos de los trabajadores españoles en el extranjero"
@@ -22395,7 +22444,7 @@ window.LOTES_BASE = [
     "pregunta": "Respecto al medio ambiente no es correcto:",
     "opciones": [
      "todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona",
-     "todos tienen el deber de conservar el medio ambiente ",
+     "todos tienen el deber de conservar el medio ambiente",
      "los poderes públicos velarán por la utilización racional de todos los recursos naturales, con el fin de proteger y mejorar la calidade la vida y defender y restaurar el medio ambiente",
      "para quienes violen lo dispuesto en el apartado anterior se establecerán sanciones administrativas, así como la obligación de reparar el daño causado. En ningún caso podrán establecerse sanciones penales"
     ],
@@ -22408,7 +22457,7 @@ window.LOTES_BASE = [
     "opciones": [
      "sin que en ningún caso pueda hacerse discriminación por razón de raza",
      "sin que en ningún caso pueda hacerse discriminación por razón de religión",
-     "sin que en ningún caso pueda hacerse discriminación por razón de sexo ",
+     "sin que en ningún caso pueda hacerse discriminación por razón de sexo",
      "sin que en ningún caso pueda hacerse discriminación por razón de cualquier circunstancia personal o social"
     ],
     "correcta": 2,
@@ -22418,7 +22467,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Constitución Española establece que es obligatoria y gratuita:",
     "opciones": [
-     "la enseñanza básica ",
+     "la enseñanza básica",
      "la educación primaria",
      "la educación secundaria",
      "la educación infantil"
@@ -22433,7 +22482,7 @@ window.LOTES_BASE = [
      "petición individual, por escrito",
      "petición colectiva, por escrito",
      "petición individual y colectiva, por escrito o verbalmente",
-     "petición individual y colectiva, por escrito "
+     "petición individual y colectiva, por escrito"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
@@ -22443,7 +22492,7 @@ window.LOTES_BASE = [
     "pregunta": "Es el alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en el Título I de la Constitución Española:",
     "opciones": [
      "el Congreso",
-     "el Defensor del Pueblo ",
+     "el Defensor del Pueblo",
      "el Jefe de Estado",
      "el Senado"
     ],
@@ -22456,7 +22505,7 @@ window.LOTES_BASE = [
     "opciones": [
      "de excepción",
      "de sitio",
-     "de excepción o de sitio ",
+     "de excepción o de sitio",
      "de alarma, de excepción o de sitio"
     ],
     "correcta": 2,
@@ -22469,7 +22518,7 @@ window.LOTES_BASE = [
      "podrá suspenderse cuando se declare el estado de excepción",
      "podrá suspenderse cuando se declare el estado de sitio",
      "podrá suspenderse cuando se declare el estado de excepción o de sitio",
-     "no podrá suspenderse en ningún caso "
+     "no podrá suspenderse en ningún caso"
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
@@ -22479,7 +22528,7 @@ window.LOTES_BASE = [
     "pregunta": "El derecho de asociación:",
     "opciones": [
      "podrá suspenderse cuando se declare el estado de excepción",
-     "suspenderse cuando se declare el estado de sitio ",
+     "suspenderse cuando se declare el estado de sitio",
      "podrá suspenderse cuando se declare el estado de excepción o de sitio",
      "no podrá suspenderse en ningún caso"
     ],
@@ -22491,7 +22540,7 @@ window.LOTES_BASE = [
     "pregunta": "Para suspender los derechos fundamentales de forma individual:",
     "opciones": [
      "se necesita intervención administrativa",
-     "se necesita intervención judicial ",
+     "se necesita intervención judicial",
      "se necesita autorización judicial",
      "se necesita autorización administrativa o judicial"
     ],
@@ -22503,12 +22552,13 @@ window.LOTES_BASE = [
     "pregunta": "Según el artículo 3 de la Constitución Española, en adelante CE, la riqueza de las distintas modalidades lingüísticas de España es un:",
     "opciones": [
      "Patrimonio político",
-     "Patrimonio social ",
-     "Patrimonio cultural ",
+     "Patrimonio social",
+     "Patrimonio cultural",
      "Todas son falsas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22516,11 +22566,12 @@ window.LOTES_BASE = [
     "opciones": [
      "De leyes",
      "De reglamentos",
-     "Del ordenamiento jurídico ",
+     "Del ordenamiento jurídico",
      "Todas son ciertas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22529,7 +22580,7 @@ window.LOTES_BASE = [
      "La ciudad de Madrid",
      "La capital de Madrid",
      "La capital de España",
-     "La villa de Madrid "
+     "La villa de Madrid"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
@@ -22539,12 +22590,13 @@ window.LOTES_BASE = [
     "pregunta": "Según el art. 2 de la CE, la Constitución se fundamenta en la indisoluble unidad de:",
     "opciones": [
      "La Monarquía Española",
-     "La Nación Española ",
+     "La Nación Española",
      "a) y b) son correctas",
      "a) y b) son incorrectas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22553,10 +22605,11 @@ window.LOTES_BASE = [
      "Garantizar la convivencia democrática dentro de la Constitución",
      "Proteger a todos los extranjeros y pueblos de España en el ejercicio de los derechos humanos, sus culturas y tradiciones, lenguas e instituciones",
      "Promover el progreso de la cultura y de la política para asegurar a todos una digna calidad de vida",
-     "b) y c) son incorrectas "
+     "b) y c) son incorrectas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22565,10 +22618,11 @@ window.LOTES_BASE = [
      "Justicia",
      "Libertad",
      "Seguridad",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22576,11 +22630,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Título Preliminar de la CE",
      "Título VIII de la CE",
-     "Preámbulo de la CE ",
+     "Preámbulo de la CE",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22588,7 +22643,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Social y económico de Derecho",
      "Social y político de Derecho",
-     "Social y democrático de Derecho ",
+     "Social y democrático de Derecho",
      "Social y jurídico de Derecho"
     ],
     "correcta": 2,
@@ -22598,7 +22653,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el art. 2 de la CE, la Constitución:",
     "opciones": [
-     "Reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran ",
+     "Reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran",
      "Reconoce y garantiza el derecho a la autonomía de las provincias y regiones que la integran",
      "Reconoce y garantiza el derecho a la autonomía de las regiones y provincias que la integran",
      "Reconoce y garantiza el derecho a la autonomía de las nacionalidades y provincias que la integran"
@@ -22611,12 +22666,13 @@ window.LOTES_BASE = [
     "pregunta": "Conforme a lo establecido por el art 6 de la CE, los partidos políticos expresan el:",
     "opciones": [
      "Pluralismo autonómico",
-     "Pluralismo político ",
+     "Pluralismo político",
      "Pluralismo económico",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22624,23 +22680,25 @@ window.LOTES_BASE = [
     "opciones": [
      "El ejército Español",
      "La soberanía Española",
-     "Las Fuerzas Armadas ",
+     "Las Fuerzas Armadas",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Según el art. 8 de la CE, las bases de la organización militar conforme a los principios de la presente Constitución, será regulada por una:",
     "opciones": [
      "Ley de bases",
-     "Ley orgánica ",
+     "Ley orgánica",
      "Ley",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22648,7 +22706,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Ejercito español",
      "Estado social y democrático de Derecho",
-     "Pueblo español ",
+     "Pueblo español",
      "Estado de derecho"
     ],
     "correcta": 2,
@@ -22658,7 +22716,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "\"los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico\", que artículo de la CE indica lo anterior\":",
     "opciones": [
-     "Artículo 9 ",
+     "Artículo 9",
      "Artículo 1",
      "Artículo 2",
      "Artículo 7"
@@ -22671,7 +22729,7 @@ window.LOTES_BASE = [
     "pregunta": "Según el art. 9 de la CE, la Constitución garantiza el principio de (señale la incorrecta):",
     "opciones": [
      "Libertad",
-     "Ilegalidad ",
+     "Ilegalidad",
      "Seguridad jurídica"
     ],
     "correcta": 1,
@@ -22681,7 +22739,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el art. 9 de la CE, la Constitución garantiza el principio de (señale la incorrecta):",
     "opciones": [
-     "Libertad ",
+     "Libertad",
      "legalidad",
      "Seguridad jurídica"
     ],
@@ -22694,7 +22752,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Otros estatutos",
      "Otras comunidades autónomas",
-     "Banderas y enseñas propias de las Comunidades autónomas ",
+     "Banderas y enseñas propias de las Comunidades autónomas",
      "La bandera española"
     ],
     "correcta": 2,
@@ -22707,7 +22765,7 @@ window.LOTES_BASE = [
      "Los partidos políticos",
      "El gobierno",
      "El poder legislativo",
-     "Los poderes públicos "
+     "Los poderes públicos"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
@@ -22718,11 +22776,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Normas",
      "Leyes",
-     "Estatutos ",
+     "Estatutos",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22730,11 +22789,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Patria única y común",
      "Patria común e inviolable",
-     "Patria común e indivisible ",
+     "Patria común e indivisible",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22743,7 +22803,7 @@ window.LOTES_BASE = [
      "Participación social",
      "Libertad y la igualdad del individuo",
      "La seguridad jurídica",
-     "Participación política "
+     "Participación política"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
@@ -22755,10 +22815,11 @@ window.LOTES_BASE = [
      "El derecho a conocerlo y usarlo",
      "El deber de usarlo y el derecho a conocerlo",
      "El derecho y el deber de usarlo",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22766,7 +22827,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El pueblo español",
      "El Estado social",
-     "La Monarquía Parlamentaria ",
+     "La Monarquía Parlamentaria",
      "La soberanía nacional"
     ],
     "correcta": 2,
@@ -22778,11 +22839,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Las Cortes",
      "El Rey",
-     "El pueblo español ",
+     "El pueblo español",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22791,7 +22853,7 @@ window.LOTES_BASE = [
      "Protege",
      "Consolida",
      "Garantiza",
-     "Promueve "
+     "Promueve"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
@@ -22802,11 +22864,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Facilitar la participación de todos los ciudadanos en la vida cultural",
      "Facilitar la participación de todos los ciudadanos en la vida social",
-     "a) y b) son correctas ",
+     "a) y b) son correctas",
      "a) y b) son incorrectas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22814,18 +22877,19 @@ window.LOTES_BASE = [
     "opciones": [
      "Soberanía y dependencia de España",
      "Independencia y autonomía de España",
-     "Soberanía e independencia de España ",
+     "Soberanía e independencia de España",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Según la Constitución, la bandera de España está formada por:",
     "opciones": [
      "Tres franjas verticales",
-     "Dos franjas horizontales ",
+     "Dos franjas horizontales",
      "Tres franjas diagonales",
      "Tres franjas horizontales"
     ],
@@ -22839,10 +22903,11 @@ window.LOTES_BASE = [
      "Los sindicatos de trabajadores y las asociaciones empresariales contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios.",
      "La estructura interna y funcionamiento de los partidos políticos, sindicatos de trabajadores y asociaciones empresariales, deberán ser democráticos.",
      "Los estatutos podrán reconocer banderas y enseñas propias de las Comunidades Autónomas. Estas se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales.",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22850,18 +22915,19 @@ window.LOTES_BASE = [
     "opciones": [
      "El castellano es la lengua oficial del Estado.",
      "La Capital del Estado es la villa de Madrid",
-     "Una ley ordinaria regulará las bases de la organización militar ",
+     "Una ley ordinaria regulará las bases de la organización militar",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Según el Preámbulo de la CE, las Cortes con respecto a la CE la:",
     "opciones": [
      "Ratifican",
-     "Aprueban ",
+     "Aprueban",
      "Aprueban y ratifican",
      "Aprueba el pueblo español y ratifican las Cortes"
     ],
@@ -22875,7 +22941,7 @@ window.LOTES_BASE = [
      "Propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político",
      "Adopta como forma política la Monarquía parlamentaria",
      "Garantiza la convivencia democrática dentro de la Constitución",
-     "Reside en el pueblo español, del que emanan los poderes del Estado "
+     "Reside en el pueblo español, del que emanan los poderes del Estado"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
@@ -22886,11 +22952,12 @@ window.LOTES_BASE = [
     "opciones": [
      "El progreso de la cultura y de la economía para asegurar a todos una digna calidad de vida",
      "El fortalecimiento de unas relaciones pacíficas y de eficaz cooperación entre todos los pueblos de la Tierra.",
-     "Un Estado de Derecho que asegure el imperio de la ley como expresión de la voluntad popular. ",
+     "Un Estado de Derecho que asegure el imperio de la ley como expresión de la voluntad popular.",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22898,11 +22965,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Capital de España",
      "Capital del Estado Español",
-     "Capital del Estado ",
+     "Capital del Estado",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22911,16 +22979,17 @@ window.LOTES_BASE = [
      "Democráticos",
      "Libres",
      "Manifestación de la voluntad popular",
-     "a) y b) son correctas "
+     "a) y b) son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Conforme al artículo 1 de la Constitución Española, son valores superiores del ordenamiento jurídico (señale la incorrecta):",
     "opciones": [
-     "La fraternidad ",
+     "La fraternidad",
      "La justicia",
      "El pluralismo político",
      "La libertad"
@@ -22933,7 +23002,7 @@ window.LOTES_BASE = [
     "pregunta": "La Constitución Española fue aprobada por las Cortes Generales:",
     "opciones": [
      "El 31 de octubre de 1978",
-     "El 6 de diciembre de 1978 ",
+     "El 6 de diciembre de 1978",
      "El 27 de diciembre de 1978",
      "El 29 de diciembre de 1978"
     ],
@@ -22944,7 +23013,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Constitución Española fue ratificada en referéndum por el pueblo español:",
     "opciones": [
-     "El 31 de octubre de 1978 ",
+     "El 31 de octubre de 1978",
      "El 6 de diciembre de 1978",
      "El 27 de diciembre de 1978",
      "El 29 de diciembre de 1978"
@@ -22957,19 +23026,20 @@ window.LOTES_BASE = [
     "pregunta": "Según el art. 7 de la CE, los sindicatos de trabajadores y las asociaciones empresariales contribuyen a la",
     "opciones": [
      "Defensa y protección de los intereses económicos",
-     "Defensa y promoción de los intereses económicos ",
+     "Defensa y promoción de los intereses económicos",
      "Defensa y promulgación de los intereses económicos",
      "a) y b) son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Cuántos artículos tiene el titulo preliminar de la CE:",
     "opciones": [
      "10",
-     "9 ",
+     "9",
      "8",
      "7"
     ],
@@ -22983,18 +23053,19 @@ window.LOTES_BASE = [
      "Irretroactividad de las disposiciones sancionadoras no favorables",
      "Interdicción de la arbitrariedad de los poderes públicos",
      "Seguridad jurídica",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "¿En qué fecha fue promulgada la Ley para la Reforma Política?",
     "opciones": [
      "El 15 de diciembre de 1977.",
-     "El 15 de diciembre de 1976. ",
-     "El 4 de enero de 1977. ",
+     "El 15 de diciembre de 1976.",
+     "El 4 de enero de 1977.",
      "El 12 de enero de 1976."
     ],
     "correcta": 2,
@@ -23005,7 +23076,7 @@ window.LOTES_BASE = [
     "pregunta": "¿El preámbulo de la Constitución, es una norma de aplicación directa?:",
     "opciones": [
      "No, porque no forma parte de la Constitución.",
-     "No, porque su concreción no es posible, dado su carácter genérico y ambiguo. ",
+     "No, porque su concreción no es posible, dado su carácter genérico y ambiguo.",
      "Sí, por tratarse de una parte integrante de la norma fundamental.",
      "Sí, porque recoge los principios garantizados mediante la Constitución."
     ],
@@ -23017,7 +23088,7 @@ window.LOTES_BASE = [
     "pregunta": "¿De cuántas Disposiciones Transitorias consta la Constitución?",
     "opciones": [
      "Seis.",
-     "Nueve. ",
+     "Nueve.",
      "Cuatro.",
      "Tres."
     ],
@@ -23030,7 +23101,7 @@ window.LOTES_BASE = [
     "opciones": [
      "En el Jefe del Estado y en el pueblo español.",
      "En las distintas partes que forman el Estado español.",
-     "En el pueblo español. ",
+     "En el pueblo español.",
      "En las Cortes Generales."
     ],
     "correcta": 2,
@@ -23043,7 +23114,7 @@ window.LOTES_BASE = [
      "Sí, la parte dogmática sería el preámbulo y el resto formaría la parte orgánica.",
      "Todas las demás opciones son falsas.",
      "No, su estructura es única, estando dividida en títulos.",
-     "Sí, la parte dogmática agruparía los grandes principios y derechos que inspiran el desarrollo del Estado, mientras que la parte orgánica se referiría a la Organización del Estado. "
+     "Sí, la parte dogmática agruparía los grandes principios y derechos que inspiran el desarrollo del Estado, mientras que la parte orgánica se referiría a la Organización del Estado."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
@@ -23055,7 +23126,7 @@ window.LOTES_BASE = [
      "Un Título Preliminar, 10 títulos, 4 Disposiciones Adicionales, 9 Transitorias y una Final.",
      "Un Preámbulo, un Título Preliminar y 10 Títulos más.",
      "Un Título Preliminar y 10 Títulos más, así como una Disposición Final.",
-     "Un Preámbulo, un Título Preliminar, 10 Títulos, y por 4 Disposiciones Adicionales, 9 Transitorias, 1 Derogatoria y una Final. "
+     "Un Preámbulo, un Título Preliminar, 10 Títulos, y por 4 Disposiciones Adicionales, 9 Transitorias, 1 Derogatoria y una Final."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
@@ -23065,7 +23136,7 @@ window.LOTES_BASE = [
     "pregunta": "El Título Preliminar de la Constitución consta de:",
     "opciones": [
      "7 artículos.",
-     "9 artículos. ",
+     "9 artículos.",
      "8 artículos.",
      "10 artículos."
     ],
@@ -23079,7 +23150,7 @@ window.LOTES_BASE = [
      "El 1 de enero de 1979.",
      "El 27 de diciembre de 1978.",
      "El 28 de diciembre de 1978.",
-     "El 29 de diciembre de 1978. "
+     "El 29 de diciembre de 1978."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
@@ -23090,7 +23161,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Uno, el extraordinario.",
      "Tres, ordinario, extraordinario y sumario.",
-     "Dos, ordinario y extraordinario. ",
+     "Dos, ordinario y extraordinario.",
      "Dos, ordinario y sumario."
     ],
     "correcta": 2,
@@ -23101,7 +23172,7 @@ window.LOTES_BASE = [
     "pregunta": "Los sindicatos de trabajadores:",
     "opciones": [
      "Contribuyen en solitario a la promoción de los intereses sociales.",
-     "Contribuyen junto con las asociaciones de empresarios a la defensa y promoción de los intereses económicos y sociales que le son propios. ",
+     "Contribuyen junto con las asociaciones de empresarios a la defensa y promoción de los intereses económicos y sociales que le son propios.",
      "Contribuyen a la defensa de sus exclusivos intereses económicos.",
      "Contribuyen junto a las asociaciones de empresarios a la defensa de los intereses sociales, pero no de naturaleza propia, sino general."
     ],
@@ -23112,7 +23183,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Qué artículo abre el Título II de la Constitución española de 1978?",
     "opciones": [
-     "Ninguna de las otras respuestas es correcta. ",
+     "Ninguna de las otras respuestas es correcta.",
      "El artículo 57.",
      "El artículo 54.",
      "El artículo 55."
@@ -23124,7 +23195,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el artículo 9 de la Constitución española de 1978, ¿a qué están sujetos los poderes públicos y los ciudadanos:",
     "opciones": [
-     "A la Constitución y al resto del ordenamiento jurídico. ",
+     "A la Constitución y al resto del ordenamiento jurídico.",
      "A la Constitución, a la ley y al resto del ordenamiento jurídico.",
      "A la ley y al ordenamiento jurídico.",
      "A la Constitución y a la ley."
@@ -23137,7 +23208,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué fecha fue publicada la Constitución española en el Boletín Oficial del Estado?",
     "opciones": [
      "El 27 de diciembre de 1978.",
-     "El 29 de diciembre de 1978. ",
+     "El 29 de diciembre de 1978.",
      "El 6 de diciembre de 1978.",
      "Ninguna de las otras respuestas es correcta."
     ],
@@ -23150,7 +23221,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Es libre, previa la autorización de la ley y del respeto a la Constitución.",
      "Ha de respetar la defensa de los intereses sociales y económicos de los sindicatos.",
-     "Es libre. ",
+     "Es libre.",
      "Ha de ser prevista por la ley."
     ],
     "correcta": 2,
@@ -23160,7 +23231,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿En qué fecha fue sancionada la Constitución española de 1978?",
     "opciones": [
-     "El 27 de diciembre de 1978. ",
+     "El 27 de diciembre de 1978.",
      "El 6 de diciembre de 1978.",
      "El 29 de diciembre de 1978.",
      "El 31 de octubre de 1978."
@@ -23173,7 +23244,7 @@ window.LOTES_BASE = [
     "pregunta": "De los Títulos indicados a continuación, ¿cuál hace referencia a la reforma constitucional?",
     "opciones": [
      "El Titulo VIII.",
-     "El Título X. ",
+     "El Título X.",
      "El Título VII.",
      "El Título IX."
     ],
@@ -23185,7 +23256,7 @@ window.LOTES_BASE = [
     "pregunta": "¿En qué año se aprobó la Constitución inmediata anterior a la actual de 1978?",
     "opciones": [
      "1933.",
-     "1931. ",
+     "1931.",
      "1936.",
      "1940."
     ],
@@ -23199,17 +23270,18 @@ window.LOTES_BASE = [
      "Cada una de las rojas, de doble anchura que la amarilla.",
      "todas del mismo ancho.",
      "Ninguna es cierta.",
-     "La amarilla de doble anchura que cada una de las rojas. "
+     "La amarilla de doble anchura que cada una de las rojas."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Sólo una de los siguientes principios está garantizado constitucionalmente:",
     "opciones": [
      "La seguridad del tráfico.",
-     "La seguridad jurídica. ",
+     "La seguridad jurídica.",
      "La seguridad ciudadana.",
      "La seguridad mercantil."
     ],
@@ -23223,7 +23295,7 @@ window.LOTES_BASE = [
      "Se regulan en la propia Constitución, en el Título Preliminar.",
      "Se regulan en la propia Constitución, en el Título Octavo.",
      "Se regulan por Ley Ordinaria, conforme al mandato constitucional.",
-     "Se regulan por Ley Orgánica, conforme al mandato constitucional. "
+     "Se regulan por Ley Orgánica, conforme al mandato constitucional."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
@@ -23233,7 +23305,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cuántas Disposiciones Adicionales tiene la Constitución española de 1978?",
     "opciones": [
      "Ninguna de las otras respuestas es correcta.",
-     "Cuatro. ",
+     "Cuatro.",
      "Nueve.",
      "Cinco."
     ],
@@ -23245,7 +23317,7 @@ window.LOTES_BASE = [
     "pregunta": "Señale la respuesta correcta:",
     "opciones": [
      "Artículo 4.1 La bandera de España está formada por tres franjas horizontales, roja, amarilla y roja, siendo la roja de doble anchura que cada una de las amarillas.",
-     "Artículo 9.1 Los españoles y los poderes públicos están sujetos a la Constitución y al resto de ordenamiento jurídico. ",
+     "Artículo 9.1 Los españoles y los poderes públicos están sujetos a la Constitución y al resto de ordenamiento jurídico.",
      "Artículo 4.2 Los Estatutos podrán reconocer banderas y enseñas propias de las Comunidades Autónomas. Estas se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales.",
      "Artículo 8.2 Una Ley Ordinaria regulará las bases de la organización militar conforme a los principios de la presente Constitución."
     ],
@@ -23258,7 +23330,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El Título IX.",
      "El Título VI.",
-     "El Título VIII. ",
+     "El Título VIII.",
      "El Título VII."
     ],
     "correcta": 2,
@@ -23268,7 +23340,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Quién ratificó la Constitución española de 1978?",
     "opciones": [
-     "El pueblo español. ",
+     "El pueblo español.",
      "Las Cortes Generales.",
      "El Rey.",
      "Ninguna de las otras respuestas es correcta."
@@ -23282,7 +23354,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El pueblo español.",
      "El Congreso de los Diputados.",
-     "Las Cortes Generales. ",
+     "Las Cortes Generales.",
      "El Senado"
     ],
     "correcta": 2,
@@ -23292,7 +23364,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿A qué materia está dedicado el Título IV?",
     "opciones": [
-     "Al Gobierno y a la Administración. ",
+     "Al Gobierno y a la Administración.",
      "A las Cortes Generales.",
      "Al Gobierno y a las Cortes Generales.",
      "Al Gobierno."
@@ -23306,7 +23378,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Al Tribunal Constitucional.",
      "A las Cortes Generales.",
-     "A las Fuerzas Armadas. ",
+     "A las Fuerzas Armadas.",
      "Al Gobierno y a las Cortes Generales."
     ],
     "correcta": 2,
@@ -23316,7 +23388,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Qué artículo de la Constitución hace referencia a los sindicatos de trabajadores?",
     "opciones": [
-     "El artículo 7. ",
+     "El artículo 7.",
      "El artículo 8.",
      "El artículo 5.",
      "El artículo 9"
@@ -23329,7 +23401,7 @@ window.LOTES_BASE = [
     "pregunta": "Las demás lenguas españolas serán también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos, según el artículo ...",
     "opciones": [
      "Artículo 2.2",
-     "Artículo 3.2 ",
+     "Artículo 3.2",
      "Artículo 2.3",
      "Artículo 3.1"
     ],
@@ -23342,7 +23414,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Social, democrático y capitalista.",
      "Social, liberal y de derecho.",
-     "Democrático, de derecho y social. ",
+     "Democrático, de derecho y social.",
      "La constitución del estado español no se recoge en el artículo citado en la pregunta."
     ],
     "correcta": 2,
@@ -23355,7 +23427,7 @@ window.LOTES_BASE = [
      "Estructurada.",
      "Transparente.",
      "Jerárquica.",
-     "Democrática. "
+     "Democrática."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
@@ -23367,7 +23439,7 @@ window.LOTES_BASE = [
      "Del 1 al 8.",
      "Del 1 al 12.",
      "Del 1 al 14.",
-     "Del 1 al 9. "
+     "Del 1 al 9."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
@@ -23377,12 +23449,13 @@ window.LOTES_BASE = [
     "pregunta": "La capital del Estado es:",
     "opciones": [
      "Madrid, según art 5",
-     "Villa de Madrid, según art 5 ",
+     "Villa de Madrid, según art 5",
      "Madrid, según art 4",
      "a y b son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -23390,7 +23463,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Se utilizarán junto con la española sólo en los actos oficiales de carácter estatal",
      "La utilización conjunta de la bandera de España y la de cada Comunidad Autónoma es potestad de las autoridades de la administración autonómica.",
-     "Se utilizarán junto a la española en sus edificios públicos y en sus actos oficiales. ",
+     "Se utilizarán junto a la española en sus edificios públicos y en sus actos oficiales.",
      "Se utilizarán en sustitución de la española en los edificios públicos oficiales propios de cada Comunidad."
     ],
     "correcta": 2,
@@ -23400,7 +23473,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Cuantos Artículos tiene la Constitución Española de 1.978?:",
     "opciones": [
-     "169 ",
+     "169",
      "100.",
      "200.",
      "185"
@@ -23415,7 +23488,7 @@ window.LOTES_BASE = [
      "Artículo 7.",
      "Artículo 8.",
      "Artículo 9.",
-     "Artículo 6 "
+     "Artículo 6"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
@@ -23424,7 +23497,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Qué significado tiene el principio de publicidad normativa?",
     "opciones": [
-     "Que todas las normas deben ser publicadas en un diario oficial. ",
+     "Que todas las normas deben ser publicadas en un diario oficial.",
      "Que a los ciudadanos están obligados a conocer las normas para que les pueda ser exigible su contenido.",
      "Ninguna de las otras respuestas es correcta.",
      "Que todas las normas deben publicarse en un periódico de difusión nacional."
@@ -23437,19 +23510,20 @@ window.LOTES_BASE = [
     "pregunta": "La CE, garantiza el principio de:",
     "opciones": [
      "retroactividad de disposiciones sancionadoras no favorables y restrictivas de derechos individuales",
-     "irretroactividad de disposiciones sancionadoras no favorables y restrictivas de derechos individuales ",
+     "irretroactividad de disposiciones sancionadoras no favorables y restrictivas de derechos individuales",
      "ninguna es correcta",
      "irretroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "La CE fue promulgada y sancionada por:",
     "opciones": [
      "el pueblo",
-     "el rey ",
+     "el rey",
      "las cortes gererales",
      "todos ellos"
     ],
@@ -23461,7 +23535,7 @@ window.LOTES_BASE = [
     "pregunta": "En lo que concierne al derecho del trabajo, la CE se remite:",
     "opciones": [
      "al estatuto de los trabajadores",
-     "a la ley de libertad sindical  ",
+     "a la ley de libertad sindical",
      "al estatuto de los trabajadores y a la ley de libertad sindical",
      "al estatuto de los trabajadores y a la ley general de seguridad social"
     ],
@@ -23472,7 +23546,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine la ley:",
     "opciones": [
-     "Los ciudadanos ",
+     "Los ciudadanos",
      "Los españoles y extranjeros",
      "Los españoles de origen",
      "Todos los españoles"
@@ -23487,16 +23561,17 @@ window.LOTES_BASE = [
      "el matenimiento del poder adquisitivo de los salarios",
      "su revisión anual",
      "su fuerza vinculante",
-     "a y c son correctas "
+     "a y c son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "El derecho a la huelga:",
     "opciones": [
-     "Es susceptible de ciertas limitaciones en su ejercicio para asegurar el mantenimiento de los servicios esenciales de la comunidad ",
+     "Es susceptible de ciertas limitaciones en su ejercicio para asegurar el mantenimiento de los servicios esenciales de la comunidad",
      "se configura constitucionalmente como un derecho absoluto de los trabajadores, sin limitación alguna",
      "está expresamente prohibido en la CE para los funcionarios públicos",
      "sólo pueden ejercer tal derecho, en nombre de los trabajadores, las centrales sindicalesmayoritarias"
@@ -23508,7 +23583,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según la CE, todo ciudadano deberá contribuir al sostenimiento de los gastos públicos:",
     "opciones": [
-     "de forma equitativa ",
+     "de forma equitativa",
      "de acuerdo con su respectiva capacidad económica",
      "de forma progresiva",
      "de acuerdo con su respectiv arenta"
@@ -23521,7 +23596,7 @@ window.LOTES_BASE = [
     "pregunta": "Los ppios rectores de la política social y económica están en la CE:",
     "opciones": [
      "capítulo II del título I",
-     "capítulo III del título I ",
+     "capítulo III del título I",
      "capítulo I del título I",
      "capítulo V del título I"
     ],
@@ -23533,7 +23608,7 @@ window.LOTES_BASE = [
     "pregunta": "Los derechos fundamentales y libertades públicas que se contemplan en la sección I del capítulo II del título I pueden regularse:",
     "opciones": [
      "sólo por ley orgánica",
-     "por ley orgánica u ordinaria ",
+     "por ley orgánica u ordinaria",
      "dereto ley",
      "decreto legislativo"
     ],
@@ -23545,12 +23620,13 @@ window.LOTES_BASE = [
     "pregunta": "El recurso y la cuestión de inconstitucionalidad, se plantean ante:",
     "opciones": [
      "tribunal supremo",
-     "tribunal constitucional ",
+     "tribunal constitucional",
      "tribunales ordinarios",
      "todas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -23558,7 +23634,7 @@ window.LOTES_BASE = [
     "opciones": [
      "por cualquier persona física en demanda de protección de derechos y libertades fundamentales",
      "sólo por el presidente de gobierno",
-     "entre otros, por 50 diputados y 50 senadores ",
+     "entre otros, por 50 diputados y 50 senadores",
      "sólo por el defensor del pueblo"
     ],
     "correcta": 2,
@@ -23568,13 +23644,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La cuestón de inconstitucionalidad, puede ser planteada por:",
     "opciones": [
-     "cualquier persona física en demanda de protección de derechos y libertades fundamentales ",
+     "cualquier persona física en demanda de protección de derechos y libertades fundamentales",
      "el presidente del gobierno o por el defensor del pueblo",
      "jueces y tribunales",
      "las tres son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -23582,7 +23659,7 @@ window.LOTES_BASE = [
     "opciones": [
      "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección primera del capítulo segundo del título I de la CE",
      "exclusivamente de los derechos fundamentales y libertades públicas que se contemplan en la sección I del capítulo II del título I de la CE, y además, el derecho de igualdad ante la ley, regulado en al art 14",
-     "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección I del capítulo segundo del título I de la CE y, además, el derecho de igualdad ante la ley en el art 14, junto con la objeción de conciencia del art 30 ",
+     "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección I del capítulo segundo del título I de la CE y, además, el derecho de igualdad ante la ley en el art 14, junto con la objeción de conciencia del art 30",
      "los derechos y libertades que se contempaln en los capítulos primero y tercero del título I de la CE"
     ],
     "correcta": 2,
@@ -23592,19 +23669,20 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El recurso de amparo se plantea ante el:",
     "opciones": [
-     "el tribunal constitucional ",
+     "el tribunal constitucional",
      "tribunales ordinarios",
      "defensor del pueblo",
      "Todas son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "El recurso de amparo puede ser planteado:",
     "opciones": [
-     "por cualquier persona, natural o jurídica, que invoqueun interés legitimo ",
+     "por cualquier persona, natural o jurídica, que invoqueun interés legitimo",
      "sólo por el defensor del pueblo",
      "sólo por el presidente de gobierno",
      "sólo por 50 diputados y por 50 senadores"
@@ -23617,7 +23695,7 @@ window.LOTES_BASE = [
     "pregunta": "Ante los tribunales ordinarios y mediante un procedimiento basado en los ppios de preferencia y sumariedad, pueden invocarse:",
     "opciones": [
      "exclusivamnete los derechos fundamnetales y libertades públicas que se contemplan en la sección primera del capitulo segundo del titulo I de la CE",
-     "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección primera del capítulo segundo del título I, y además el art 14 ",
+     "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección primera del capítulo segundo del título I, y además el art 14",
      "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección primera del capítulo segundo del título I, y además el art 14 y el art 30",
      "los derechos y libertades que se contemplan en los capítulos primero y tercero de titulo I"
     ],
@@ -23628,7 +23706,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El defensor del pueblo aparece recogido por primera vez, en:",
     "opciones": [
-     "CE 1978 ",
+     "CE 1978",
      "constitución 1812",
      "constitución 1931"
     ],
@@ -23641,7 +23719,7 @@ window.LOTES_BASE = [
     "opciones": [
      "francia",
      "EEUU",
-     "Suecia ",
+     "Suecia",
      "Alemania"
     ],
     "correcta": 2,
@@ -23652,7 +23730,7 @@ window.LOTES_BASE = [
     "pregunta": "La misión del defensor del pueblo se centra en la defensa de:",
     "opciones": [
      "todos los preceptos constitucionales",
-     "los derechos contemplados en el titulo I ",
+     "los derechos contemplados en el titulo I",
      "los derechos fundamnetales y libertades publicas de la sección I del capítulo segundo",
      "los derechos del titulo I no susceptibles del recurso de amparo"
     ],
@@ -23664,7 +23742,7 @@ window.LOTES_BASE = [
     "pregunta": "En qué art se refleja el defensor del pueblo:",
     "opciones": [
      "art 30",
-     "art 54 ",
+     "art 54",
      "art 45",
      "art 60"
     ],
@@ -23676,7 +23754,7 @@ window.LOTES_BASE = [
     "pregunta": "El defensor del pueblo se configura constitucionalmente como un alto comisionado del o de las:",
     "opciones": [
      "pueblo",
-     "cortes generales ",
+     "cortes generales",
      "poder judicial",
      "gobierno"
     ],
@@ -23688,12 +23766,13 @@ window.LOTES_BASE = [
     "pregunta": "Para el cumplimiento de sus fines, el defensor del pueblo puede inspeccionar:",
     "opciones": [
      "las decisiones del gobierno de naturaleza política",
-     "la actividad de la administración ",
+     "la actividad de la administración",
      "la actividad de las cortes generales",
      "todas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -23701,7 +23780,7 @@ window.LOTES_BASE = [
     "opciones": [
      "el pueblo",
      "el rey",
-     "cortes generales ",
+     "cortes generales",
      "el gobierno"
     ],
     "correcta": 2,
@@ -23713,7 +23792,7 @@ window.LOTES_BASE = [
     "opciones": [
      "de oficio",
      "de parte",
-     "de oficio o de parte ",
+     "de oficio o de parte",
      "a instancia de las cortes generales"
     ],
     "correcta": 2,
@@ -23725,11 +23804,12 @@ window.LOTES_BASE = [
     "opciones": [
      "titulo V",
      "relaciones entre gobierno y cortes generales",
-     "art 116 ",
+     "art 116",
      "todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -23737,7 +23817,7 @@ window.LOTES_BASE = [
     "opciones": [
      "el congreso de los diputados",
      "el gobierno, previa autorización del congreso",
-     "el gobierno, para posteriormente dar cuenta al congreso ",
+     "el gobierno, para posteriormente dar cuenta al congreso",
      "el gobierno, para posteriormente dar cuenta a la cortes generales"
     ],
     "correcta": 2,
@@ -23747,7 +23827,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "En ppio el estado de alrma dura:",
     "opciones": [
-     "15 días ",
+     "15 días",
      "30 días",
      "60 días",
      "no se fija plazo alguno"
@@ -23762,7 +23842,7 @@ window.LOTES_BASE = [
      "sólo es susceptible de suspensión el derecho a la inviolabilidad del domicilio",
      "entre otros, puede suspenderse el derecho a la inviolabilidad del domicilio",
      "el derecho a la huelga, puede suspenderse, entre otros",
-     "no es susceptible de suspensión ningún derecho "
+     "no es susceptible de suspensión ningún derecho"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
@@ -23771,7 +23851,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El plazo en el que se declara el estado de alarma puede ser prorrogado:",
     "opciones": [
-     "si, por otros 15 días ",
+     "si, por otros 15 días",
      "si, por otros 30 días",
      "si, por otros 60 días",
      "si, pero en la CE, no se fija plazo alguno de prórroga"
@@ -23784,7 +23864,7 @@ window.LOTES_BASE = [
     "pregunta": "En su caso, la prórroga del estado de alarma deberá ser declarada por:",
     "opciones": [
      "el congreso",
-     "el gobierno, previa autorización del congreso ",
+     "el gobierno, previa autorización del congreso",
      "el gobierno, dando cuenta al congreso",
      "el gobierno, dando cuenta a las cortes generales"
     ],
@@ -23796,7 +23876,7 @@ window.LOTES_BASE = [
     "pregunta": "Qué órgano puede declarar el estado de excepción:",
     "opciones": [
      "el congreso",
-     "el gobierno, previa autorización del congreso ",
+     "el gobierno, previa autorización del congreso",
      "las cortes generales",
      "el gobierno, para posteriormnete dar cuenta al congreso"
     ],
@@ -23808,7 +23888,7 @@ window.LOTES_BASE = [
     "pregunta": "En principio, el estado de excepción se declara por un plazo máximo de:",
     "opciones": [
      "15 días",
-     "30 días ",
+     "30 días",
      "60 días",
      "no se fija plazo alguno"
     ],
@@ -23822,7 +23902,7 @@ window.LOTES_BASE = [
      "si, por otros 15 días",
      "si, por otros 30 días",
      "si, por otros 60 días",
-     "si, pero en la CE, no se fija plazo de prórroga "
+     "si, pero en la CE, no se fija plazo de prórroga"
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
@@ -23832,7 +23912,7 @@ window.LOTES_BASE = [
     "pregunta": "La Sección 1ª del Capítulo II, ¿qué artículos comprende? :",
     "opciones": [
      "15 al 29, ambos inclusive.",
-     "14 al 29, ambos inclusive.  ",
+     "14 al 29, ambos inclusive.",
      "15 al 45, ambos inclusive.",
      "15 al 65, ambos inclusive."
     ],
@@ -23845,23 +23925,25 @@ window.LOTES_BASE = [
     "opciones": [
      "No podrá naturalizarse en otro país sin perder su nacionalidad",
      "Conserva y pierde su nacionalidad según lo dispuesto en el Código Civil",
-     "No podrá ser privado de su nacionalidad ",
+     "No podrá ser privado de su nacionalidad",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "La extradición (señala la proposición incorrecta)",
     "opciones": [
      "Se concederá en cumplimiento de tratado",
-     "Es aplicable para los delitos políticos ",
+     "Es aplicable para los delitos políticos",
      "Procederá según el principio de reciprocidad",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -23869,7 +23951,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El derecho a la protección de la salud.",
      "El derecho de acceso a la cultura.",
-     "El derecho al honor. ",
+     "El derecho al honor.",
      "El derecho a disfrutar de una vivienda digna y adecuada."
     ],
     "correcta": 2,
@@ -23881,7 +23963,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Están protegidos mediante acceso al recurso de amparo.",
      "No cabe la interposición del recurso de amparo, pero es posible la vía judicial sumaria y preferente.",
-     "Informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. ",
+     "Informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos.",
      "Están sujetos a reserva de Ley Orgánica."
     ],
     "correcta": 2,
@@ -23893,7 +23975,7 @@ window.LOTES_BASE = [
     "opciones": [
      "La religión.",
      "La opinión.",
-     "La edad. ",
+     "La edad.",
      "La raza."
     ],
     "correcta": 2,
@@ -23906,7 +23988,7 @@ window.LOTES_BASE = [
      "Son derechos constitucionales sin limitación alguna.",
      "No se recogen expresamente en la Constitución.",
      "Son derechos constitucionales con la sola limitación de lo que pueda establecer la ley en los casos de alarma, excepción y sitio.",
-     "Son derechos constitucionales con la sola limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley. "
+     "Son derechos constitucionales con la sola limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
@@ -23915,7 +23997,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Respecto a su ideología, religión o creencias, ninguna persona puede ser obligada por nadie a manifestarse en tal sentido.",
     "opciones": [
-     "Cierto, en todo caso. ",
+     "Cierto, en todo caso.",
      "Falso, en todo caso.",
      "Sólo puede ser obligada por Jueces o Tribunales.",
      "Sólo puede ser obligada cuando se trate de asuntos políticos."
@@ -23929,7 +24011,7 @@ window.LOTES_BASE = [
     "opciones": [
      "En todo caso, 72 horas.",
      "En todo caso, 48 horas.",
-     "El tiempo mínimo necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, pero, en todo caso, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial en el plazo máximo de 72 horas. ",
+     "El tiempo mínimo necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, pero, en todo caso, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial en el plazo máximo de 72 horas.",
      "El tiempo mínimo necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, pero, en todo caso, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial en el plazo máximo de 48 horas."
     ],
     "correcta": 2,
@@ -23941,7 +24023,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Prohíbe el trabajo remunerado en todos los casos.",
      "Reconoce el derecho al trabajo remunerado, pero sólo cuando se trate de trabajos forzados.",
-     "Prohíbe los trabajos forzados. ",
+     "Prohíbe los trabajos forzados.",
      "Ninguna de las respuestas anteriores es correcta."
     ],
     "correcta": 2,
@@ -23951,7 +24033,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Como finalidades de las penas privativas de libertad se señalan en la Constitución:",
     "opciones": [
-     "La reeducación y reinserción social del penado. ",
+     "La reeducación y reinserción social del penado.",
      "El arrepentimiento y reinserción social del penado.",
      "La formación profesional y el arrepentimiento del penado.",
      "La formación profesional y reeducación del penado."
@@ -23966,7 +24048,7 @@ window.LOTES_BASE = [
      "En todos los casos podrá efectuarse la entrada o registro en el mismo con el consentimiento del titular.",
      "Además del consentimiento del titular, hace falta en todos los casos resolución judicial.",
      "Aun con el consentimiento del titular y resolución judicial hay casos en que la entrada o registro no puede legalmente llevarse a cabo.",
-     "Ninguna de las respuestas anteriores es correcta. "
+     "Ninguna de las respuestas anteriores es correcta."
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
@@ -23976,7 +24058,7 @@ window.LOTES_BASE = [
     "pregunta": "A falta de consentimiento del titular y de resolución judicial, la entrada o registro del domicilio puede llevarse a cabo en caso de:",
     "opciones": [
      "Delito político.",
-     "Flagrante delito. ",
+     "Flagrante delito.",
      "Delito contra la propiedad.",
      "Ninguna de las respuestas anteriores es correcta."
     ],
@@ -23987,7 +24069,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Constitución, al limitar el uso de la informática, tiende a garantizar:",
     "opciones": [
-     "El honor y la intimidad personal y familiar de los ciudadanos y el pleno ejercicio de sus derechos. ",
+     "El honor y la intimidad personal y familiar de los ciudadanos y el pleno ejercicio de sus derechos.",
      "El secreto de las comunicaciones entre ordenadores por vía telefónica.",
      "Los derechos de autor en programas informáticos.",
      "El secreto profesional."
@@ -24002,7 +24084,7 @@ window.LOTES_BASE = [
      "Puede ser negado por cualquier motivo.",
      "Sólo puede ser negado por motivos políticos.",
      "Sólo puede ser negado por motivos ideológicos.",
-     "No puede ser limitado por motivos ideológicos o políticos. "
+     "No puede ser limitado por motivos ideológicos o políticos."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
@@ -24013,18 +24095,19 @@ window.LOTES_BASE = [
     "opciones": [
      "Proceso abierto sin dilaciones indebidas",
      "Juez ordinario predeterminado por la Constitución",
-     "Ambos son derechos recogidos en la Constitución ",
+     "Ambos son derechos recogidos en la Constitución",
      "a y b son incorrectas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "El ejercicio del derecho a la libre sindicación:",
     "opciones": [
      "No tiene limitación alguna.",
-     "Puede exceptuarse o limitarse por ley a las Fuerzas Armadas. ",
+     "Puede exceptuarse o limitarse por ley a las Fuerzas Armadas.",
      "Implica al mismo tiempo el deber de todo trabajador de afiliarse obligatoriamente a un sindicato.",
      "Ninguna de las respuestas anteriores es correcta."
     ],
@@ -24035,7 +24118,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Los miembros de las Fuerzas Armadas o de Cuerpos sometidos a disciplina militar, ¿pueden ejercer el derecho de petición?",
     "opciones": [
-     "Sí, pero solamente a título individual. ",
+     "Sí, pero solamente a título individual.",
      "Sí, en las mismas condiciones que los demás ciudadanos.",
      "Sí, pero sólo pueden hacerlo de forma colectiva.",
      "No, en ningún caso."
@@ -24047,7 +24130,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Los derechos de propiedad y herencia se reconocen en la Constitución:",
     "opciones": [
-     "En el art. 33. ",
+     "En el art. 33.",
      "En la Sección Primera del Capítulo Segundo del Título I.",
      "En el art. 36.",
      "En el Capítulo Tercero del Título I."
@@ -24060,7 +24143,7 @@ window.LOTES_BASE = [
     "pregunta": "Al regular el derecho al trabajo, la Constitución prohíbe expresamente la discriminación por razón de:",
     "opciones": [
      "Edad.",
-     "Sexo. ",
+     "Sexo.",
      "Estado civil.",
      "Opinión o cualquier otra condición o circunstancia personal o social."
     ],
@@ -24072,7 +24155,7 @@ window.LOTES_BASE = [
     "pregunta": "Dentro de los principios rectores de la política social y económica no se contempla:",
     "opciones": [
      "La redistribución de la renta.",
-     "El fomento del deporte. ",
+     "El fomento del deporte.",
      "La política orientada a combatir la inflación.",
      "La proteccion a las personas con discapacidad en el art 49."
     ],
@@ -24083,7 +24166,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El recurso de amparo se planteará ante:",
     "opciones": [
-     "El Tribunal Constitucional. ",
+     "El Tribunal Constitucional.",
      "Los Tribunales ordinarios.",
      "El Defensor del Pueblo.",
      "Las tres respuestas anteriores son correctas."
@@ -24095,7 +24178,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El recurso de amparo puede ser planteado:",
     "opciones": [
-     "Por cualquier persona, a título individual. ",
+     "Por cualquier persona, a título individual.",
      "Sólo por el Defensor del Pueblo.",
      "Sólo por el Presidente del Gobierno.",
      "Sólo por cincuenta Diputados o cincuenta Senadores."
@@ -24109,7 +24192,7 @@ window.LOTES_BASE = [
     "opciones": [
      "En el art. 30.",
      "En el art. 45.",
-     "En el art. 54. ",
+     "En el art. 54.",
      "En el art. 60."
     ],
     "correcta": 2,
@@ -24121,7 +24204,7 @@ window.LOTES_BASE = [
     "opciones": [
      "De reunión",
      "De huelga",
-     "De asociación ",
+     "De asociación",
      "Todos pueden suspenderse"
     ],
     "correcta": 2,
@@ -24132,12 +24215,13 @@ window.LOTES_BASE = [
     "pregunta": "Según el art. 24 de la Constitución Española, en adelante CE, los ciudadanos (señala la correcta):",
     "opciones": [
      "Tienen derecho a acceder a los altos cargos de la Administración",
-     "Tienen derecho al Magistrado ordinario predeterminado por la ley ",
-     "Tienen derecho a obtener tutela efectiva de los jueces y tribunales ",
+     "Tienen derecho al Magistrado ordinario predeterminado por la ley",
+     "Tienen derecho a obtener tutela efectiva de los jueces y tribunales",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24146,10 +24230,11 @@ window.LOTES_BASE = [
      "Los españoles tienen el derecho y el deber de defender a España",
      "Todos tienen el derecho a la educación",
      "Todos los españoles tendrán el derecho de petición individual y colectiva",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24166,7 +24251,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La CE, se compone de:",
     "opciones": [
-     "169 artículos ",
+     "169 artículos",
      "179 artículos",
      "189 artículos",
      "199 artículos"
@@ -24179,19 +24264,20 @@ window.LOTES_BASE = [
     "pregunta": "Según el art. 35 de la Constitución de 1978:",
     "opciones": [
      "Una ley orgánica regulará el estatuto de los trabajadores.",
-     "La ley regulará un estatuto de los trabajadores. ",
+     "La ley regulará un estatuto de los trabajadores.",
      "Los tratados y acuerdos regularán un estatuto de los trabajadores.",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "De conformidad con el artículo 26 de la Constitución Española, los tribunales de Honor:",
     "opciones": [
      "Se prohíben en el ámbito militar",
-     "Se prohíben en el ámbito de la administración civil ",
+     "Se prohíben en el ámbito de la administración civil",
      "Se prohíben en el ámbito político",
      "Se prohíben en el ámbito sindical"
     ],
@@ -24205,7 +24291,7 @@ window.LOTES_BASE = [
      "Se regulará mediante una ley orgánica",
      "Podrá derivar en la imposición de una prestación económica sustitutoria",
      "Se regulará mediante un decreto legislativo",
-     "Podrá derivar en la imposición de una prestación social sustitutoria "
+     "Podrá derivar en la imposición de una prestación social sustitutoria"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24214,13 +24300,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Constitución Española entró en vigor:",
     "opciones": [
-     "29 de diciembre de 1978 ",
+     "29 de diciembre de 1978",
      "27 de diciembre de 1978",
      "6 de diciembre de 1978",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24228,7 +24315,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Los derechos y deberes de los cónyuges",
      "Las formas de matrimonio",
-     "La edad y capacidad económica para contraerlo ",
+     "La edad y capacidad económica para contraerlo",
      "Las causas de separación y disolución y sus efectos"
     ],
     "correcta": 2,
@@ -24240,7 +24327,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Los padres deben prestar asistencia de todo orden a los hijos habidos dentro o fuera del matrimonio.",
      "La ley posibilitará la investigación de la paternidad.",
-     "Los niños gozarán de la protección prevista en los acuerdos nacionales que velan por sus derechos. "
+     "Los niños gozarán de la protección prevista en los acuerdos nacionales que velan por sus derechos."
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24250,12 +24337,13 @@ window.LOTES_BASE = [
     "pregunta": "De conformidad con el artículo 33 de la CE, el ejercicio del derecho a la propiedad privada y a la herencia:",
     "opciones": [
      "Viene delimitado, en cuanto a su contenido y, siempre de acuerdo con las leyes, por su función social",
-     "Está reconocido sin limitación alguna ",
+     "Está reconocido sin limitación alguna",
      "No está reconocido en el art. 33 de la CE",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24263,7 +24351,7 @@ window.LOTES_BASE = [
     "opciones": [
      "No podrán ser disueltas sino en virtud de resolución judicial motivada",
      "Deberán inscribirse en un registro a los solos efectos de publicida",
-     "Las asociaciones que persigan fines o utilicen medios tipificados como delitos son legales "
+     "Las asociaciones que persigan fines o utilicen medios tipificados como delitos son legales"
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24274,7 +24362,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Todas las personas tienen derecho a obtener tutela efectiva de los jueces y tribunales",
      "Los ciudadanos tienen derecho a participar en los asuntos públicos",
-     "La administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de liberta ",
+     "La administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de liberta",
      "Se prohíben los Tribunales de Honor en el ámbito de la Administración Civil"
     ],
     "correcta": 2,
@@ -24287,7 +24375,7 @@ window.LOTES_BASE = [
      "La educación",
      "La sindicación",
      "La huelga",
-     "Todos son derechos fundamentales "
+     "Todos son derechos fundamentales"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24298,7 +24386,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Art. 27",
      "Art. 28",
-     "Art. 29 ",
+     "Art. 29",
      "Art. 30"
     ],
     "correcta": 2,
@@ -24311,10 +24399,11 @@ window.LOTES_BASE = [
      "Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada",
      "Hacer efectivo este derecho es responsabilidad de los poderes públicos",
      "La comunidad participará en las plusvalías que genere la acción urbanística de los entes públicos",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24323,17 +24412,18 @@ window.LOTES_BASE = [
      "La confesión oficial del Estado Español es la religión católica",
      "Se garantiza la libertad ideológica, económica y de culto",
      "Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias, salvo resolución judicial",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Qué epígrafe se corresponde con el Título I de la CE:",
     "opciones": [
      "De los españoles y los extranjeros",
-     "Derechos y libertades ",
+     "Derechos y libertades",
      "De los derechos fundamentales y las libertades públicas",
      "De los derechos y deberes fundamentales"
     ],
@@ -24345,12 +24435,13 @@ window.LOTES_BASE = [
     "pregunta": "De conformidad con el art. 13 de la CE, quiénes serán titulares de los derechos reconocidos en el art.23 de la CE:",
     "opciones": [
      "Solamente los españoles, sin excepciones",
-     "Españoles y extranjeros con residencia en España, en todo caso ",
+     "Españoles y extranjeros con residencia en España, en todo caso",
      "Solamente los españoles, con alguna excepción",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24359,7 +24450,7 @@ window.LOTES_BASE = [
      "Derechos y libertades",
      "De los españoles y los extranjeros",
      "De los derechos y deberes de los ciudadanos",
-     "De los derechos fundamentales y las libertades públicas "
+     "De los derechos fundamentales y las libertades públicas"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24368,13 +24459,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "De acuerdo con el artículo 24 de la CE, el derecho a obtener tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos, se dará, sin que pueda producirse indefensión:",
     "opciones": [
-     "En ningún caso ",
+     "En ningún caso",
      "En ningún momento, salvo excepciones",
      "Normalmente, salvo excepciones",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24383,17 +24475,18 @@ window.LOTES_BASE = [
      "Necesitará autorización previa",
      "No necesitará autorización previa",
      "En caso de manifestaciones se dará comunicación previa a la autorida",
-     "b) y c) son correctas "
+     "b) y c) son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Tal y como indica el artículo 37 de la CE, con respecto a los convenios entre trabajadores y empresarios, se reconoce su carácter:",
     "opciones": [
      "Preceptivo",
-     "Facultativo ",
+     "Facultativo",
      "Vinculante",
      "Obligatorio"
     ],
@@ -24406,11 +24499,12 @@ window.LOTES_BASE = [
     "opciones": [
      "REALES Y EFECTIVAS",
      "SEGURAS Y EFICACES",
-     "IGUALES Y EFECTIVAS ",
+     "IGUALES Y EFECTIVAS",
      "NINGUNA ES CORRECTA"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24419,7 +24513,7 @@ window.LOTES_BASE = [
      "Título I Capítulo II Sección Primera",
      "Título I Capítulo I Sección Primera",
      "Título II Capítulo II Sección Segunda",
-     "Título I Capítulo II Sección Segunda "
+     "Título I Capítulo II Sección Segunda"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24428,7 +24522,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "En cuyo caso, (con respecto a la pregunta anterior), la sección correspondiente llevará por título:",
     "opciones": [
-     "De los derechos y deberes de los ciudadanos ",
+     "De los derechos y deberes de los ciudadanos",
      "Derechos y libertades",
      "De los derechos fundamentales y de las libertades públicas",
      "De los principios rectores de la política social y económica"
@@ -24442,7 +24536,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El Estado",
      "El Gobierno",
-     "Los poderes públicos ",
+     "Los poderes públicos",
      "Los profesores"
     ],
     "correcta": 2,
@@ -24452,7 +24546,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Indica, según el art::23 de la CE, la proposición correcta:",
     "opciones": [
-     "Los individuos tienen el derecho a participar en los asuntos públicos ",
+     "Los individuos tienen el derecho a participar en los asuntos públicos",
      "Los ciudadanos tienen el derecho a participar en los asuntos públicos",
      "Las personas tienen el derecho a participar en los asuntos públicos",
      "Los españoles tienen el derecho a participar en los asuntos públicos"
@@ -24467,10 +24561,11 @@ window.LOTES_BASE = [
      "En caso de acordarse el estado de alarma",
      "En caso de acordarse el estado de excepción",
      "En caso de acordarse el estado de sitio",
-     "b) y c) son correctas "
+     "b) y c) son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24478,11 +24573,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Al Congreso",
      "Al Senado",
-     "A las Cortes Generales ",
+     "A las Cortes Generales",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24491,7 +24587,7 @@ window.LOTES_BASE = [
      "Los poderes públicos promoverán la información y la orientación de los consumidores y usuarios",
      "Los poderes públicos promoverán la comunicación y la orientación de los consumidores y usuarios",
      "Los poderes públicos promoverán la información y la formación de los consumidores y usuarios",
-     "Los poderes públicos promoverán la información y la educación de los consumidores y usuarios "
+     "Los poderes públicos promoverán la información y la educación de los consumidores y usuarios"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24502,7 +24598,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Correspondencia",
      "Igualda",
-     "Reciprocida ",
+     "Reciprocida",
      "Compensación"
     ],
     "correcta": 2,
@@ -24515,7 +24611,7 @@ window.LOTES_BASE = [
      "En las diligencias policiales y judiciales en los términos que establezcan los reglamentos",
      "En las diligencias policiales y procesales en los términos que la ley establezca",
      "En las diligencias policiales y procesales en los términos que establezcan los reglamentos",
-     "En las diligencias policiales y judiciales en los términos que la ley establezca "
+     "En las diligencias policiales y judiciales en los términos que la ley establezca"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24527,10 +24623,11 @@ window.LOTES_BASE = [
      "De parentesco, exclusivamente",
      "De parentesco, entre otras",
      "De secreto profesional, exclusivamente",
-     "a) y c) son correctas "
+     "a) y c) son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24539,10 +24636,11 @@ window.LOTES_BASE = [
      "Investigaciones sobre bandas armadas",
      "Estado de sitio",
      "Estado de excepción",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24550,7 +24648,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Artículo 56",
      "Artículo 54",
-     "Artículo 55 ",
+     "Artículo 55",
      "Artículo 57"
     ],
     "correcta": 2,
@@ -24560,7 +24658,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Constitución Española fue sancionada por S.M. el Rey:",
     "opciones": [
-     "27 de diciembre de 1978 ",
+     "27 de diciembre de 1978",
      "29 de diciembre de 1978",
      "26 de diciembre de 1978",
      "28 de diciembre de 1978"
@@ -24572,13 +24670,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el art. 31 de la CE, el gasto público realizará una asignación equitativa de los recursos públicos, y su programación y ejecución responderá a los criterios de:",
     "opciones": [
-     "Eficiencia y economía ",
+     "Eficiencia y economía",
      "Eficacia y economía",
      "Efectividad y economía",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24587,7 +24686,7 @@ window.LOTES_BASE = [
      "La legislación vigente",
      "La Constitución",
      "La economía de mercado",
-     "La economía de libre mercado "
+     "La economía de libre mercado"
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
@@ -24599,17 +24698,18 @@ window.LOTES_BASE = [
      "El Tribunal Constitucional a través del recurso de amparo",
      "Los Tribunales ordinarios de preferencia y sumarieda",
      "La jurisdicción ordinaria",
-     "a) y b) son correctas "
+     "a) y b) son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "El capítulo II del Título Primero de la Constitución Española, en adelante CE, lleva por título:",
     "opciones": [
-     "Derechos y Libertades ",
-     "De los derechos fundamentales y las libertades públicas ",
+     "Derechos y Libertades",
+     "De los derechos fundamentales y las libertades públicas",
      "De los españoles y los extranjeros",
      "De los derechos y deberes fundamentales"
     ],
@@ -24621,19 +24721,20 @@ window.LOTES_BASE = [
     "pregunta": "\"Todos tienen derecho a la vida y a la integridad física y moral, sin que, en ningún caso, puedan ser sometidos a tortura ni a penas o tratos inhumanos o degradantes\". Qué artículo de la Constitución Española recoge este precepto:",
     "opciones": [
      "Artículo 14",
-     "Artículo 15 ",
+     "Artículo 15",
      "Artículo 16",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Conforme al art. 13 de la CE, quedan excluidos de la extradición:",
     "opciones": [
      "Los delitos económicos",
-     "Los actos de terrorismo ",
+     "Los actos de terrorismo",
      "Los delitos políticos",
      "Los delitos fiscales"
     ],
@@ -24645,7 +24746,7 @@ window.LOTES_BASE = [
     "pregunta": "Según el tenor literal del art. 30 de la CE, los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública, podrán regularse mediante:",
     "opciones": [
      "Tratados o acuerdos",
-     "Una ley ",
+     "Una ley",
      "Un reglamento",
      "Un decreto legislativo"
     ],
@@ -24658,7 +24759,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Nadie podrá ser privado de sus bienes y propiedades sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes",
      "Nadie podrá ser privado de sus bienes y posesiones sino por causa justificada de utilidad pública o interés político, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes",
-     "Nadie podrá ser privado de sus bienes y derechos sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes ",
+     "Nadie podrá ser privado de sus bienes y derechos sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes",
      "Nadie podrá ser privado de sus bienes y hacienda sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes"
     ],
     "correcta": 2,
@@ -24668,25 +24769,27 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el art. 20 de la CE, se reconocen y protegen los derechos (señale la incorrecta):",
     "opciones": [
-     "A la producción y creación literaria, artística, científica y al deporte ",
+     "A la producción y creación literaria, artística, científica y al deporte",
      "A la libertad de cátedra",
      "A expresar y difundir libremente los pensamientos, ideas y opiniones mediante la palabra, el escrito o cualquier otro medio de reproducción",
      "Todas son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Conforme al art. 25.2 de la CE, las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia la reeducación y reinserción social y no podrán consistir en:",
     "opciones": [
      "Sanciones pecuniarias que no estén tipificadas como tales en una ley",
-     "Trabajos forzados ",
+     "Trabajos forzados",
      "Prisión incondicional",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24695,7 +24798,7 @@ window.LOTES_BASE = [
      "Los poderes públicos promoverán las condiciones para la participación libre y eficaz de la juventud en el desarrollo político, social, económico y cultural",
      "Se reconoce el derecho a la protección de la salud",
      "Los poderes públicos promoverán la ciencia y la investigación científica y técnica en beneficio del interés general",
-     "Todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el deber de conservarlo "
+     "Todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el deber de conservarlo"
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
@@ -24704,25 +24807,27 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el art. 49 de la CE, Los poderes públicos impulsarán las políticas que garanticen la plena autonomía personal y la inclusión social de las personas con discapacidad, en entornos:",
     "opciones": [
-     "adecuados y accesibles ",
+     "adecuados y accesibles",
      "accesibles",
      "universalmente accesibles",
      "ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Según el art. 49 de la CE, Se atenderán particularmente las necesidades específicas de:",
     "opciones": [
-     "las mujeres y los menores con discapacidad. ",
+     "las mujeres y los menores con discapacidad.",
      "los menores y mayores con discapacidad.",
      "las personas con discapacidad",
      "todas son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24731,10 +24836,11 @@ window.LOTES_BASE = [
      "Los intereses de sus afiliados",
      "Los intereses político-económicos que les sean propios",
      "Los intereses económicos que les sean propios",
-     "a) y c) son correctas "
+     "a) y c) son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24743,7 +24849,7 @@ window.LOTES_BASE = [
      "Raza",
      "Sexo",
      "Origen",
-     "Opinión "
+     "Opinión"
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
@@ -24753,12 +24859,13 @@ window.LOTES_BASE = [
     "pregunta": "De conformidad con el artículo 18 de la Constitución Española, se garantiza el secreto de las comunicaciones y, en especial, de las:",
     "opciones": [
      "Telemáticas",
-     "Telegráficas ",
+     "Telegráficas",
      "Verbales",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24766,11 +24873,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Todos los residentes en territorio español",
      "Todos los ciudadanos residentes en territorio español",
-     "Los españoles ",
+     "Los españoles",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24778,18 +24886,19 @@ window.LOTES_BASE = [
     "opciones": [
      "En el capítulo II, sección primera del Título I de la CE",
      "En el capítulo I, sección segunda del Título I de la CE",
-     "En el capítulo II, sección segunda del Título I de la CE ",
+     "En el capítulo II, sección segunda del Título I de la CE",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "El derecho de petición reconocido en el art. 29 de la CE, podrá ser ejercido por los Cuerpos sometidos a disciplina militar:",
     "opciones": [
      "De forma individual y colectiva",
-     "Sólo individualmente ",
+     "Sólo individualmente",
      "Sólo colectivamente",
      "Depende de la normativa propia de cada Cuerpo"
     ],
@@ -24801,19 +24910,20 @@ window.LOTES_BASE = [
     "pregunta": "Señale la afirmación verdadera:",
     "opciones": [
      "La Administración civil podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
-     "Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza. ",
+     "Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza.",
      "El hombre y la mujer tienen derecho a contraer matrimonio sin plena igualdad jurídica.",
      "Todas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Si nos atenemos al tenor literal del artículo 15 de la Constitución Española, ¿quiénes tienen el derecho a la vida y a la integridad física y moral?:",
     "opciones": [
      "Los españoles",
-     "Todos ",
+     "Todos",
      "Los residentes en España",
      "Los españoles y los extranjeros residentes en España"
     ],
@@ -24827,10 +24937,11 @@ window.LOTES_BASE = [
      "Directamente",
      "Por medio de representantes, exclusivamente",
      "Según indiquen las leyes",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24839,10 +24950,11 @@ window.LOTES_BASE = [
      "Estado de excepción",
      "Estado de alarma",
      "Estado de sitio",
-     "a) y c) son correctas "
+     "a) y c) son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24850,7 +24962,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Al gobierno",
      "Al estado",
-     "A los poderes públicos ",
+     "A los poderes públicos",
      "Una ley lo determinará"
     ],
     "correcta": 2,
@@ -24860,7 +24972,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el art. 46 de la CE, con respecto al patrimonio histórico, cultural y artístico de los pueblos de España, compete a los poderes públicos, garantizar su:",
     "opciones": [
-     "Protección y promoción ",
+     "Protección y promoción",
      "Defensa y promoción",
      "Mantenimiento y promoción",
      "Conservación y promoción"
@@ -24873,7 +24985,7 @@ window.LOTES_BASE = [
     "pregunta": "Según el art. 21 de la Constitución Española, quién podrá prohibir reuniones en lugares de tránsito público:",
     "opciones": [
      "El delegado de gobierno",
-     "Las fuerzas de orden público ",
+     "Las fuerzas de orden público",
      "El gobierno",
      "La autoridad"
     ],
@@ -24886,11 +24998,12 @@ window.LOTES_BASE = [
     "opciones": [
      "27 de diciembre de 1978",
      "28 de diciembre de 1978",
-     "29 de diciembre de 1978 ",
+     "29 de diciembre de 1978",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24899,7 +25012,7 @@ window.LOTES_BASE = [
      "Las leyes que velen por sus derechos",
      "Convenios internacionales que velan por sus derechos",
      "Conciertos internacionales que velan por sus derechos",
-     "Acuerdos internacionales que velan por sus derechos "
+     "Acuerdos internacionales que velan por sus derechos"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
@@ -24910,17 +25023,18 @@ window.LOTES_BASE = [
     "opciones": [
      "La formación y readaptación profesionales",
      "La seguridad e higiene en el trabajo",
-     "El descanso semanal ",
+     "El descanso semanal",
      "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "De conformidad con el art. 55 de la CE, cuál de estos derechos no podrá ser suspendido en los casos de estado de excepción o de sitio:",
     "opciones": [
-     "La libertad de cátedra ",
+     "La libertad de cátedra",
      "Comunicar o recibir libremente información veraz por cualquier medio de difusión",
      "A expresar y difundir libremente los pensamientos, ideas y opiniones mediante la palabra, el escrito o cualquier otro medio de reproducción",
      "El derecho de reunión pacífica y sin armas"
@@ -24934,7 +25048,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Economía y progresividad",
      "Flexibilidad y progresividad",
-     "Igualdad y progresividad ",
+     "Igualdad y progresividad",
      "Justicia y progresividad"
     ],
     "correcta": 2,
@@ -24945,18 +25059,19 @@ window.LOTES_BASE = [
     "pregunta": "La Constitución prevé en su artículo 22 que, las asociaciones, en virtud de resolución judicial motivada, podrán ser:",
     "opciones": [
      "Disueltas, exclusivamente",
-     "Suspendidas en sus actividades ",
+     "Suspendidas en sus actividades",
      "Separadas de sus funciones",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Según el art. 28 de la CE, se reconoce:",
     "opciones": [
-     "El derecho de sindicación, entre otros ",
+     "El derecho de sindicación, entre otros",
      "El derecho de sindicación, únicamente",
      "El derecho de huelga, exclusivamente",
      "Además del de huelga, el de reunión"
@@ -24971,10 +25086,11 @@ window.LOTES_BASE = [
      "Raza",
      "Ideología",
      "Sexo",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24982,7 +25098,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Artículo 17",
      "Artículo 19",
-     "Artículo 22 ",
+     "Artículo 22",
      "Todos ellos"
     ],
     "correcta": 2,
@@ -24995,7 +25111,7 @@ window.LOTES_BASE = [
      "Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado del Congreso",
      "Una ley regulará la institución del Defensor del Pueblo, como alto comisionado del Congreso",
      "Una ley regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales",
-     "Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales "
+     "Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
@@ -25004,13 +25120,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El capítulo V del Título I de la CE, lleva por título:",
     "opciones": [
-     "De la suspensión de los derechos y libertades ",
+     "De la suspensión de los derechos y libertades",
      "De las garantías de las libertades y derechos fundamentales",
      "De los derechos y deberes de los ciudadanos",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25018,7 +25135,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El funcionamiento de los servicios mínimos de la comunidad",
      "El funcionamiento de los servicios fundamentales de la comunidad",
-     "El funcionamiento de los servicios esenciales de la comunidad ",
+     "El funcionamiento de los servicios esenciales de la comunidad",
      "El funcionamiento de los servicios básicos de la comunidad"
     ],
     "correcta": 2,
@@ -25031,7 +25148,7 @@ window.LOTES_BASE = [
      "Protección colectiva, financiera, y legal de la familia",
      "Protección social, financiera y jurídica de la familia",
      "Protección comunitaria, económica y jurídica de la familia",
-     "Protección social, económica y jurídica de la familia "
+     "Protección social, económica y jurídica de la familia"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
@@ -25042,11 +25159,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito",
      "Las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia la reeducación y restitución social",
-     "La administración civil podrá imponer sanciones que, directa o subsidiariamente impliquen privación de libertad ",
+     "La administración civil podrá imponer sanciones que, directa o subsidiariamente impliquen privación de libertad",
      "a) y b) son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25055,10 +25173,11 @@ window.LOTES_BASE = [
      "Ningún español de origen podrá ser privado de su nacionalidad",
      "El Gobierno podrá concertar tratados de doble nacionalidad con los países iberoamericanos o con aquellos que hayan tenido o tengan una particular vinculación con España",
      "La nacionalidad española se adquiere, se conserva y se pierde de acuerdo con lo establecido por la ley",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25067,7 +25186,7 @@ window.LOTES_BASE = [
      "Equidad",
      "Bilateralidad",
      "Correspondencia",
-     "Reciprocidad "
+     "Reciprocidad"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
@@ -25079,7 +25198,7 @@ window.LOTES_BASE = [
      "La libertad de cátedra",
      "La producción y creación literaria, artística, científica y técnica",
      "Comunicar o recibir libremente información veraz por cualquier medio de difusión",
-     "Ninguno de ellos "
+     "Ninguno de ellos"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
@@ -25089,7 +25208,7 @@ window.LOTES_BASE = [
     "pregunta": "Cuál es el primer artículo del Título Primero de la CE:",
     "opciones": [
      "Artículo 10",
-     "Artículo 11 ",
+     "Artículo 11",
      "Artículo 12",
      "Artículo 14"
     ],
@@ -25100,10 +25219,10 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según refiere la Constitución Española, en adelante CE, los extranjeros gozarán en España de las libertades públicas que garantiza el Titulo I de la Constitución en los términos que establezcan:",
     "opciones": [
-     "Las leyes ",
+     "Las leyes",
      "Los poderes públicos",
      "Los tratados de doble nacionalidad",
-     "Los tratados y la ley "
+     "Los tratados y la ley"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25113,12 +25232,13 @@ window.LOTES_BASE = [
     "pregunta": "La extradición se concederá atendiendo al principio de:",
     "opciones": [
      "Igualdad",
-     "Reciprocidad ",
+     "Reciprocidad",
      "Inviolabilidad",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25127,10 +25247,11 @@ window.LOTES_BASE = [
      "Las secretas",
      "Las de carácter paramilitar",
      "a) y b) son incorrectas",
-     "a) y b) son correctas "
+     "a) y b) son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25138,7 +25259,7 @@ window.LOTES_BASE = [
     "opciones": [
      "En virtud de resolución administrativa firme",
      "En virtud de resolución judicial",
-     "En virtud de resolución judicial motivada ",
+     "En virtud de resolución judicial motivada",
      "En virtud de resolución judicial acordada"
     ],
     "correcta": 1,
@@ -25148,7 +25269,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Atendiendo a lo indicado por la CE en su artículo 24, todas las personas tienen derecho a obtener:",
     "opciones": [
-     "Tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos ",
+     "Tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos",
      "Tutela efectiva de los jueces y magistrados en el ejercicio de sus obligaciones e intereses legítimos",
      "Tutela efectiva de los abogados y tribunales en el ejercicio de sus derechos y obligaciones legítimas",
      "Tutela efectiva de los abogados y magistrados en el ejercicio de sus derechos e intereses legítimos"
@@ -25163,7 +25284,7 @@ window.LOTES_BASE = [
      "General y gratuita",
      "Necesaria y obligatoria",
      "Esencial y obligatoria",
-     "Obligatoria y gratuita "
+     "Obligatoria y gratuita"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25172,19 +25293,20 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Quiénes tienen el derecho y el deber de defender a España:",
     "opciones": [
-     "Los españoles ",
+     "Los españoles",
      "Los españoles y los extranjeros con residencia administrativa en España",
      "Todos",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "El derecho de fundación reconocido en el art. 34 de la CE, se refiere a su aplicación para:",
     "opciones": [
-     "Fines de interés general ",
+     "Fines de interés general",
      "Fines de interés general y particular",
      "Fines de interés universal",
      "Fines de interés particular"
@@ -25198,7 +25320,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Los españoles",
      "Los ciudadanos",
-     "El hombre y la mujer ",
+     "El hombre y la mujer",
      "Todos"
     ],
     "correcta": 2,
@@ -25210,7 +25332,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Los partidos políticos",
      "Las organizaciones sindicales y los empresarios",
-     "Los poderes públicos ",
+     "Los poderes públicos",
      "Todos ellos"
     ],
     "correcta": 2,
@@ -25222,11 +25344,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Los españoles",
      "Todos los españoles",
-     "Todos los ciudadanos ",
+     "Todos los ciudadanos",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25235,7 +25358,7 @@ window.LOTES_BASE = [
      "Mediante pensiones consolidadas y periódicamente actualizadas, la suficiencia económica a los ciudadanos durante la tercera edad",
      "Mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a los españoles durante la tercera edad",
      "Mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a las personas durante la tercera edad",
-     "Mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a los ciudadanos durante la tercera edad "
+     "Mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a los ciudadanos durante la tercera edad"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25246,7 +25369,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Las organizaciones empresariales",
      "Las organizaciones sindicales",
-     "Las propias organizaciones de consumidores y usuarios ",
+     "Las propias organizaciones de consumidores y usuarios",
      "Los poderes públicos"
     ],
     "correcta": 3,
@@ -25259,7 +25382,7 @@ window.LOTES_BASE = [
      "Todos los españoles tienen el deber de trabajar y el derecho al trabajo, a la libre elección de profesión u oficio, a la promoción a través del trabajo y a una remuneración suficiente para satisfacer sus necesidades y las de su familia, sin que en ningún caso pueda hacerse discriminación por razón de sus creencias.",
      "Nadie podrá ser privado de sus bienes y derechos sino por causa justificada de utilidad privada o interés particular, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes.",
      "Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada. Los partidos políticos promoverán las condiciones necesarias y establecerán las normas pertinentes para hacer efectivo este derecho, regulando la utilización del suelo de acuerdo con el interés general para impedir la especulación",
-     "Los poderes públicos garantizarán la defensa de los consumidores y usuarios, protegiendo, mediante procedimientos eficaces, la seguridad, la salud y los legítimos intereses económicos de los mismos. "
+     "Los poderes públicos garantizarán la defensa de los consumidores y usuarios, protegiendo, mediante procedimientos eficaces, la seguridad, la salud y los legítimos intereses económicos de los mismos."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25271,7 +25394,7 @@ window.LOTES_BASE = [
      "Capítulo II",
      "Capítulo III",
      "Capítulo IV",
-     "Capítulo V "
+     "Capítulo V"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25283,16 +25406,17 @@ window.LOTES_BASE = [
      "Informarán la legislación positiva",
      "Informarán la práctica judicial",
      "Informarán la actuación de los poderes públicos",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Quien participará, como indica el art. 47 de la CE, en las plusvalías que genere la acción urbanística de los entes públicos:",
     "opciones": [
-     "Los ciudadanos ",
+     "Los ciudadanos",
      "Los españoles",
      "La comunidad",
      "Los Ayuntamientos"
@@ -25307,7 +25431,7 @@ window.LOTES_BASE = [
      "Penales, en todo caso",
      "Administrativas, exclusivamente",
      "Económicas, solamente",
-     "Penales o administrativas, según proceda "
+     "Penales o administrativas, según proceda"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25319,10 +25443,11 @@ window.LOTES_BASE = [
      "Los españoles",
      "Los ciudadanos",
      "Todos",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25331,10 +25456,11 @@ window.LOTES_BASE = [
      "El pleno desarrollo de la personalidad humana",
      "El respeto a los principios políticos de convivencia",
      "El respeto a los derechos y obligaciones fundamentales",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25343,7 +25469,7 @@ window.LOTES_BASE = [
      "Nadie puede ser condenado o multado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento",
      "Nadie puede ser condenado o enjuiciado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento",
      "Nadie puede ser juzgado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento",
-     "Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento "
+     "Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25355,10 +25481,11 @@ window.LOTES_BASE = [
      "Del tiempo aproximadamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos",
      "De setenta y dos horas",
      "De sesenta y dos horas",
-     "a) y b) son correctas "
+     "a) y b) son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25367,10 +25494,11 @@ window.LOTES_BASE = [
      "De los españoles",
      "De los individuos",
      "De las confesiones",
-     "b) y c) son correctas "
+     "b) y c) son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25379,16 +25507,17 @@ window.LOTES_BASE = [
      "Los derechos inviolables de las personas",
      "La dignidad de la persona",
      "El respeto a la ley",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Señale la afirmación falsa:",
     "opciones": [
-     "La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de extradición en España ",
+     "La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de extradición en España",
      "La extradición sólo se concederá en cumplimiento de un tratado o de una ley",
      "Los extranjeros gozarán en España de las libertades públicas que garantiza el Título I en los términos que establezcan los tratados y la ley",
      "Ningun español de origen es privado de su nacionalidad"
@@ -25403,22 +25532,24 @@ window.LOTES_BASE = [
      "El artículo 18 de la Constitución garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen",
      "La ley limitará el uso de la informática para garantizar la libertad y la seguridad personal y familiar de los ciudadanos",
      "El domicilio es inviolable. Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial motivada, aun en caso de flagrante delito",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Ateniéndonos al artículo 23.2 de la Constitución Española:",
     "opciones": [
-     "Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señale una ley orgánica ",
+     "Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señale una ley orgánica",
      "Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señale una ley ordinaria",
      "Los ciudadanos tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25426,11 +25557,12 @@ window.LOTES_BASE = [
     "opciones": [
      "La ley regulará los casos en que, por razón de afinidad o de secreto profesional, no se estará obligado a declarar sobre hechos presuntamente delictivos",
      "Todas las personas tienen derecho a obtener tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos",
-     "a) y b) son correctas ",
+     "a) y b) son correctas",
      "a) y b) son incorrectas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25438,11 +25570,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Las asociaciones que persigan fines o utilicen medios tipificados como delitos son ilegales",
      "Según el artículo 22.4 de la CE, las asociaciones sólo podrán ser disueltas o suspendidas en sus actividades en virtud de resolución judicial motivada",
-     "a) y b) son correctas ",
+     "a) y b) son correctas",
      "a) y b) son incorrectas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25450,7 +25583,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Todos tienen derecho a la educación. Se reconoce la libertad de enseñanza",
      "La enseñanza básica es obligatoria y gratuita",
-     "Los poderes judiciales ayudarán a los centros docentes que reúnan los requisitos que la ley establezca ",
+     "Los poderes judiciales ayudarán a los centros docentes que reúnan los requisitos que la ley establezca",
      "Se reconoce la autonomía de las Universidades, en los términos que la ley establezca. Se reconoce la autonomía de las Universidades, en los términos que la ley establezca. Se reconoce la autonomía de las Universidades, en los términos que la ley establezca."
     ],
     "correcta": 2,
@@ -25463,10 +25596,11 @@ window.LOTES_BASE = [
      "Delito",
      "Falta",
      "Infracción administrativa",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25475,10 +25609,11 @@ window.LOTES_BASE = [
      "La objeción de conciencia",
      "Las demás causas de exención del servicio militar obligatorio",
      "Los derechos de los ciudadanos en los casos de catástrofe",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25487,7 +25622,7 @@ window.LOTES_BASE = [
      "El artículo 26 de la Constitución se refiere a la prohibición de los Tribunales de Honor en el ámbito de la Administración Civil y de las organizaciones profesionales",
      "El artículo 27 de la Constitución reconoce el derecho a la educación",
      "El artículo 28 de la Constitución reconoce el derecho a sindicarse libremente",
-     "El artículo 29 de la Constitución reconoce el derecho de los ciudadanos a participar en los asuntos públicos "
+     "El artículo 29 de la Constitución reconoce el derecho de los ciudadanos a participar en los asuntos públicos"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25499,10 +25634,11 @@ window.LOTES_BASE = [
      "Se podrá suspender de forma individual",
      "La suspensión requerirá intervención judicial",
      "La suspensión requerirá control parlamentario",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25511,10 +25647,11 @@ window.LOTES_BASE = [
      "Las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas",
      "Promoverán la información y educación de los consumidores y usuarios",
      "Regularán las peculiaridades propias del régimen jurídico de los Colegios Profesionales y el ejercicio de las profesiones tituladas",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25523,7 +25660,7 @@ window.LOTES_BASE = [
      "Igualdad y progresividad",
      "Eficacia y economía",
      "Coordinación y desconcentración",
-     "Eficiencia y economía "
+     "Eficiencia y economía"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25535,7 +25672,7 @@ window.LOTES_BASE = [
      "El artículo 21 de la Constitución Española reconoce el derecho de reunión",
      "El artículo 22 de la Constitución Española reconoce el derecho de asociación",
      "El artículo 23 de la Constitución Española reconoce el derecho de los ciudadanos a participar en los asuntos públicos",
-     "El artículo 24 de la Constitución Española reconoce el derecho de fundación para fines de interés general "
+     "El artículo 24 de la Constitución Española reconoce el derecho de fundación para fines de interés general"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
@@ -25545,19 +25682,20 @@ window.LOTES_BASE = [
     "pregunta": "De acuerdo con el artículo 20 de la Constitución de 1978, el secuestro de publicaciones sólo podrá acordarse:",
     "opciones": [
      "En virtud de resolución judicial",
-     "En virtud de resolución judicial motivada ",
+     "En virtud de resolución judicial motivada",
      "En virtud de comunicación previa a la autoridad judicial",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Qué Capítulo del Título Primero de la Constitución Española se denomina; \"De los principios rectores de la política social y económica\"",
     "opciones": [
      "Capítulo II",
-     "Capítulo III ",
+     "Capítulo III",
      "Capítulo IV",
      "Capítulo V"
     ],
@@ -25569,7 +25707,7 @@ window.LOTES_BASE = [
     "pregunta": "Cuál es la única parte de la CE que no tiene fuerza jurídica:",
     "opciones": [
      "Las disposiciones",
-     "El preámbulo  ",
+     "El preámbulo",
      "El titulo preliminar",
      "El titulo I"
     ],
@@ -25583,7 +25721,7 @@ window.LOTES_BASE = [
      "6",
      "5",
      "2",
-     "4 "
+     "4"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
@@ -25593,7 +25731,7 @@ window.LOTES_BASE = [
     "pregunta": "Cuántos artículos tiene la CE:",
     "opciones": [
      "250",
-     "169 ",
+     "169",
      "179",
      "189"
     ],
@@ -25604,7 +25742,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Cuántos títulos tiene la CE:",
     "opciones": [
-     "10 títulos ",
+     "10 títulos",
      "11 títulos",
      "9 títulos",
      "Solo el título preliminar"
@@ -25619,10 +25757,11 @@ window.LOTES_BASE = [
      "En el BOE",
      "En todos los boletines del territorio español",
      "Se publicó en castellano y en lenguas cooficiales de España",
-     "a y c son correctas "
+     "a y c son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25630,7 +25769,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Poder judicial",
      "Cortes generales",
-     "Economía y hacienda ",
+     "Economía y hacienda",
      "Tribunal constitucional"
     ],
     "correcta": 0,
@@ -25642,7 +25781,7 @@ window.LOTES_BASE = [
     "opciones": [
      "31 octubre 1978",
      "6 diciembre 1978",
-     "27 diciembre 1978 ",
+     "27 diciembre 1978",
      "29 diciembre 1978"
     ],
     "correcta": 2,
@@ -25654,7 +25793,7 @@ window.LOTES_BASE = [
     "opciones": [
      "La libertad",
      "La igualdad",
-     "La solidaridad ",
+     "La solidaridad",
      "La justicia"
     ],
     "correcta": 2,
@@ -25665,7 +25804,7 @@ window.LOTES_BASE = [
     "pregunta": "Gobierno y administración se encuentra en el título:",
     "opciones": [
      "III",
-     "IV ",
+     "IV",
      "V",
      "VI"
     ],
@@ -25676,7 +25815,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La CE está estructurada en:",
     "opciones": [
-     "Preámbulo, TP, 10 títulos, 9 disposiciones transitorias, 4 disposiciones adicionales, 1 disposición derogatoria y 1 disposición final ",
+     "Preámbulo, TP, 10 títulos, 9 disposiciones transitorias, 4 disposiciones adicionales, 1 disposición derogatoria y 1 disposición final",
      "Preámbulo, TP, 9 títulos, 9 disposiciones transitorias, 4 disposiciones adicionales, 1 disposición derogatoria y 1 disposición final",
      "Preámbulo, TP, 10 títulos, 5 disposiciones transitorias, 4 disposiciones adicionales, 1 disposición derogatoria y 1 disposición final",
      "Preámbulo, TP, 10 títulos, 9 disposiciones transitorias, 3 disposiciones adicionales, 1 disposición derogatoria y 1 disposición final"
@@ -25691,7 +25830,7 @@ window.LOTES_BASE = [
      "Parte dogmática",
      "Parte programática",
      "Parte territorial",
-     "Parte orgánica "
+     "Parte orgánica"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
@@ -25700,19 +25839,20 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La estructura interna de los partidos políticos y sindicatos deberá ser:",
     "opciones": [
-     "Democráticos ",
+     "Democráticos",
      "Parlamentarios",
      "Judiciales",
      "Ninguna es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "La Nación española, deseando establecer la justicia, la libertad y la seguridad y promover el bien de cuantos la integran, en uso de su soberanía, proclama su voluntad de",
     "opciones": [
-     "Garantizar la convivencia democrática dentro de la Constitución y de las leyes conforme a un orden económico y social justo ",
+     "Garantizar la convivencia democrática dentro de la Constitución y de las leyes conforme a un orden económico y social justo",
      "Consolidar el progreso de la cultura y de la economía para asegurar a todos una digna calidad de vida",
      "Establecer un Estado de Derecho que asegure el imperio de la ley como expresión de la voluntad popular",
      "Establecer una sociedad democrática justa"
@@ -25725,7 +25865,7 @@ window.LOTES_BASE = [
     "pregunta": "La organización territorial del Estado se encuentra en el título:",
     "opciones": [
      "IV",
-     "VIII ",
+     "VIII",
      "V",
      "VI"
     ],
@@ -25737,7 +25877,7 @@ window.LOTES_BASE = [
     "pregunta": "La parte dogmática de la Ce recoge:",
     "opciones": [
      "Las líneas generales de la CE",
-     "Los valores, derechos y principios ",
+     "Los valores, derechos y principios",
      "Las estrategias del estado español",
      "Los órganos del estado español"
     ],
@@ -25749,12 +25889,13 @@ window.LOTES_BASE = [
     "pregunta": "La soberanía nacional reside en:",
     "opciones": [
      "El rey del que emanan los poderes del pueblo",
-     "El pueblo español del que emanan los poderes del estado ",
+     "El pueblo español del que emanan los poderes del estado",
      "El pueblo español del que emanan los poderes del rey",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25763,7 +25904,7 @@ window.LOTES_BASE = [
      "I",
      "II",
      "V",
-     "III "
+     "III"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
@@ -25775,7 +25916,7 @@ window.LOTES_BASE = [
      "Ejército de tierra, policía y guardia civil",
      "Policía y guardia civil",
      "Ejército de tierra y armada",
-     "Ejército de tierra, armada y aire "
+     "Ejército de tierra, armada y aire"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
@@ -25785,7 +25926,7 @@ window.LOTES_BASE = [
     "pregunta": "Qué artículo de la CE regula los sindicatos:",
     "opciones": [
      "Art 6",
-     "Art 7 ",
+     "Art 7",
      "Art 5",
      "Art 8"
     ],
@@ -25796,7 +25937,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Quien sancionó la CE:",
     "opciones": [
-     "El rey ",
+     "El rey",
      "El pueblo",
      "Las cortes generales",
      "El presidente del gobierno"
@@ -25809,18 +25950,19 @@ window.LOTES_BASE = [
     "pregunta": "Regula las bases de la organización militar:",
     "opciones": [
      "Una ley ordinaria",
-     "Una ley orgánica ",
+     "Una ley orgánica",
      "Un decreto ley",
      "Todas son correctas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Según art 4.1 de la CE:",
     "opciones": [
-     "La bandera de España está formada por tres franjas verticales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas ",
+     "La bandera de España está formada por tres franjas verticales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas",
      "La bandera de España está formada por tres franjas verticales, roja, amarilla y roja, siendo la amarilla de la misma anchura que cada una de las rojas",
      "La bandera de España está formada por tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas",
      "La bandera de España está formada por tres franjas verticales, roja, amarilla y roja, siendo la roja de doble anchura que cada una de las amarillas"
@@ -25832,13 +25974,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según art 5 de la CE:",
     "opciones": [
-     "La capital de estado es la villa de Madrid ",
+     "La capital de estado es la villa de Madrid",
      "Los estatutos podrán reconocer banderas y enseñas propias de las CCAA",
      "La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural que será objeto de especial respeto y protección",
      "a y c son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25847,7 +25990,7 @@ window.LOTES_BASE = [
      "Los partidos políticos expresan el pluralismo sindical",
      "Los partidos políticos expresan el pluralismo político",
      "Los sindicatos y asociaciones expresan el pluralismo político",
-     "La c, añadiendo que su estructura interna y funcionamiento beberán ser democráticos "
+     "La c, añadiendo que su estructura interna y funcionamiento beberán ser democráticos"
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
@@ -25857,8 +26000,8 @@ window.LOTES_BASE = [
     "pregunta": "El Defensor del Pueblo:",
     "opciones": [
      "Es designado por el Rey, dando cuenta de su actividad a las Cortes Generales.",
-     "Es designado por el Congreso de los Diputados, dando cuenta de su actividad al Rey. ",
-     "Es designado por las Cortes Generales, a las que dará cuenta. ",
+     "Es designado por el Congreso de los Diputados, dando cuenta de su actividad al Rey.",
+     "Es designado por las Cortes Generales, a las que dará cuenta.",
      "Es designado por el Gobierno de la Nación, al que dará cuenta."
     ],
     "correcta": 2,
@@ -25869,7 +26012,7 @@ window.LOTES_BASE = [
     "pregunta": "El derecho a adoptar medidas de conflicto colectivo:",
     "opciones": [
      "Su ejercicio no está sujeto a medida limitadora alguna.",
-     "Su ejercicio deberá estar sometido a las garantías precisas para asegurar el funcionamiento de los servicios esenciales de la comunidad. ",
+     "Su ejercicio deberá estar sometido a las garantías precisas para asegurar el funcionamiento de los servicios esenciales de la comunidad.",
      "Se reconoce únicamente a los empresarios.",
      "Se reconoce únicamente a los trabajadores."
     ],
@@ -25881,7 +26024,7 @@ window.LOTES_BASE = [
     "pregunta": "El derecho a participar en los asuntos públicos:",
     "opciones": [
      "Sólo corresponde a los ciudadanos españoles.",
-     "Podrá corresponder también a los ciudadanos extranjeros, tanto para el sufragio activo como para el pasivo en las elecciones municipales. ",
+     "Podrá corresponder también a los ciudadanos extranjeros, tanto para el sufragio activo como para el pasivo en las elecciones municipales.",
      "Nunca puede corresponder a los extranjeros.",
      "Podrá corresponder a los ciudadanos extranjeros, pero sólo para el derecho de sufragio activo en las elecciones municipales."
     ],
@@ -25895,7 +26038,7 @@ window.LOTES_BASE = [
      "En ningún caso da cobertura al desempleo.",
      "Los poderes públicos mantendrán un régimen público de Seguridad Social para la población activa.",
      "La asistencia y prestaciones complementarias a la Seguridad Social, son obligatorias.",
-     "Garantizará la asistencia y prestaciones sociales suficientes ante situaciones de necesidad. "
+     "Garantizará la asistencia y prestaciones sociales suficientes ante situaciones de necesidad."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
@@ -25905,7 +26048,7 @@ window.LOTES_BASE = [
     "pregunta": "En relación con el derecho a la libertad religiosa, ¿qué declara la Constitución Española?",
     "opciones": [
      "La reconoce.",
-     "La garantiza. ",
+     "La garantiza.",
      "La reconoce y la garantiza.",
      "La reconoce, la garantiza y la protege."
     ],
@@ -25917,7 +26060,7 @@ window.LOTES_BASE = [
     "pregunta": "En torno a los Colegios Profesionales:",
     "opciones": [
      "Todas las otras respuestas son falsas.",
-     "Su estructura interna y su funcionamiento deberán ser democráticos. ",
+     "Su estructura interna y su funcionamiento deberán ser democráticos.",
      "Están detalladamente regulados en la Constitución.",
      "La Constitución afirma que serán regulados por Ley Orgánica."
     ],
@@ -25931,7 +26074,7 @@ window.LOTES_BASE = [
      "Menos de setenta y dos horas.",
      "Más de veinticuatro horas.",
      "Más de cuarenta y ocho horas.",
-     "Más del tiempo imprescindible para la realización de las averiguaciones necesarias tendentes al esclarecimiento de los hechos. "
+     "Más del tiempo imprescindible para la realización de las averiguaciones necesarias tendentes al esclarecimiento de los hechos."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
@@ -25940,7 +26083,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Ley garantizará el acceso a los medios de comunicación social del Estado:",
     "opciones": [
-     "De los grupos sociales y políticos significativos. ",
+     "De los grupos sociales y políticos significativos.",
      "De todos los grupos sociales y políticos.",
      "Respetando el pluralismo de la sociedad, dando cabida a los grupos económicos y políticos más representativos.",
      "Debiendo utilizarse en todo caso la lengua oficial del Estado."
@@ -25955,7 +26098,7 @@ window.LOTES_BASE = [
      "Comprende los artículos treinta a cincuenta y dos.",
      "No existe.",
      "Comprende los artículos quince a veintinueve.",
-     "Comprende los artículos treinta a treinta y ocho. "
+     "Comprende los artículos treinta a treinta y ocho."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
@@ -25966,7 +26109,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Se prohíben en el art. 25.4 de la Constitución.",
      "Se prohíben en el ámbito de la Administración Militar.",
-     "Se prohíben en el ámbito de las organizaciones profesionales. ",
+     "Se prohíben en el ámbito de las organizaciones profesionales.",
      "Permanecen vigentes en la administración civil tras la aprobación de la Constitución."
     ],
     "correcta": 2,
@@ -25977,7 +26120,7 @@ window.LOTES_BASE = [
     "pregunta": "Sólo podrán ejercer el derecho de petición individualmente y con arreglo a lo dispuesto en su normativa específica:",
     "opciones": [
      "Los componentes de la Armada.",
-     "Todas las otras respuestas son correctas. ",
+     "Todas las otras respuestas son correctas.",
      "Los integrantes de la Guardia Civil.",
      "Los miembros del Ejército de Tierra."
     ],
@@ -25990,7 +26133,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Sí, por medio de resolución administrativa.",
      "No, en ningún caso.",
-     "Sólo mediante resolución judicial. ",
+     "Sólo mediante resolución judicial.",
      "Sí, por medio de resolución judicial o administrativa."
     ],
     "correcta": 2,
@@ -26003,7 +26146,7 @@ window.LOTES_BASE = [
      "El artículo 39.",
      "El artículo 33.",
      "El artículo 37.",
-     "El artículo 35. "
+     "El artículo 35."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
@@ -26015,7 +26158,7 @@ window.LOTES_BASE = [
      "Los artículos del 14 al 29 ambos inclusive.",
      "Los artículos del 15 al 30 ambos inclusive.",
      "Los artículos del 14 al 30 ambos inclusive.",
-     "Los artículos del 15 al 29 ambos inclusive. "
+     "Los artículos del 15 al 29 ambos inclusive."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
@@ -26024,8 +26167,8 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Con respecto a la reforma del estatuto de autonomía para Andalucía, ¿cuál de las siguientes afirmaciones es correcta?",
     "opciones": [
-     "La iniciativa de la reforma corresponderá al gobierno o al parlamento de Andalucía, a propuesta de una cuarta parte de sus miembros, o a las cortes generales. ",
-     "La propuesta de reforma requerirá, en todo caso, la aprobación del parlamento de Andalucía por mayoría de tres quintos, la aprobación de las cortes generales mediante ley orgánica y, finalmente, el referéndum positivo de los electores andaluces y andaluzas. ",
+     "La iniciativa de la reforma corresponderá al gobierno o al parlamento de Andalucía, a propuesta de una cuarta parte de sus miembros, o a las cortes generales.",
+     "La propuesta de reforma requerirá, en todo caso, la aprobación del parlamento de Andalucía por mayoría de tres quintos, la aprobación de las cortes generales mediante ley orgánica y, finalmente, el referéndum positivo de los electores andaluces y andaluzas.",
      "La Junta de Andalucía someterá a referéndum la reforma en el plazo máximo de seis meses, una vez sea ratificada mediante ley orgánica por las cortes generales que llevará implícita la autorización de la consulta.",
      "Si la propuesta de reforma no es aprobada por el parlamento o por las cortes generales, o no es confirmada mediante referéndum del cuerpo electoral, no podrá ser sometida nuevamente a debate y votación del parlamento hasta que hayan transcurrido tres años."
     ],
@@ -26036,7 +26179,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Con respecto al sistema de acceso especial a la autonomía establecido en el art. 151.1 de la constitución española, ¿cuál de las siguientes afirmaciones es correcta?",
     "opciones": [
-     "No será preciso dejar transcurrir el plazo de cinco años a que se refiere el apartado 2 del artículo 148 cuando la iniciativa del proceso autonómico sea acordada dentro del plazo del artículo 143.2, además de por las diputaciones o los órganos interinsulares correspondientes, por las tres cuartas partes de los municipios de cada una de las provincias afectadas que representen, al menos, la mayoría del censo electoral de cada una de ellas y dicha iniciativa sea ratificada mediante referéndum por el voto afirmativo de la mayoría absoluta de los electores de cada provincia en los términos que establezca una ley orgánica. ",
+     "No será preciso dejar transcurrir el plazo de cinco años a que se refiere el apartado 2 del artículo 148 cuando la iniciativa del proceso autonómico sea acordada dentro del plazo del artículo 143.2, además de por las diputaciones o los órganos interinsulares correspondientes, por las tres cuartas partes de los municipios de cada una de las provincias afectadas que representen, al menos, la mayoría del censo electoral de cada una de ellas y dicha iniciativa sea ratificada mediante referéndum por el voto afirmativo de la mayoría absoluta de los electores de cada provincia en los términos que establezca una ley orgánica.",
      "No será preciso dejar transcurrir el plazo de cinco años a que se refiere el apartado 2 del artículo 148 cuando la iniciativa del proceso autonómico sea acordada dentro del plazo del artículo 143.2, además de por las diputaciones o los órganos interinsulares correspondientes, por la mayoría de los municipios de cada una de las provincias afectadas que representen, al menos, la mayoría del censo electoral de cada una de ellas y dicha iniciativa sea ratificada mediante referéndum por el voto afirmativo de la mayoría absoluta de los electores de cada provincia en los términos que establezca una ley orgánica.",
      "No será preciso dejar transcurrir el plazo de cinco años a que se refiere el apartado 2 del artículo 148 cuando la iniciativa del proceso autonómico sea acordada dentro del plazo del artículo 143.2, además de por las diputaciones o los órganos interinsulares correspondientes, por las tres cuartas partes de los municipios de cada una de las provincias afectadas que representen, al menos, la mayoría del censo electoral de cada una de ellas y dicha iniciativa sea ratificada mediante referéndum por el voto afirmativo de la mayoría de los votos válidamente emitidos de los electores de cada provincia en los términos que establezca una ley orgánica.",
      "No será preciso dejar transcurrir el plazo de cinco años a que se refiere el apartado 2 del artículo 148 cuando la iniciativa del proceso autonómico sea acordada dentro del plazo del artículo 143.2, además de por las diputaciones o los órganos interinsulares correspondientes, por las tres cuartas partes de los municipios de cada una de las provincias afectadas que representen, al menos, la mitad del censo electoral de cada una de ellas y dicha iniciativa sea ratificada mediante referéndum por el voto afirmativo de la mayoría absoluta de los electores de cada provincia en los términos que establezca una ley orgánica."
@@ -26049,7 +26192,7 @@ window.LOTES_BASE = [
     "pregunta": "Conforme a lo regulado por el artículo 150.3 de la constitución española, las leyes dictadas por el estado que establezcan los principios necesarios para armonizar las disposiciones normativas de las comunidades autónomas, aun en el caso de materias atribuidas a la competencia de éstas, cuando así lo exija el interés general, son:",
     "opciones": [
      "Leyes de transferencia.",
-     "Leyes de armonización. ",
+     "Leyes de armonización.",
      "Leyes marco.",
      "Leyes de delegación."
     ],
@@ -26062,7 +26205,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Garantiza la inviolabilidad del domicilio.",
      "Garantiza el secreto de las comunicaciones y, en especial, de las postales, telegráficas y telefónicas, salvo resolución judicial.",
-     "Garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen. ",
+     "Garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen.",
      "Reconoce el derecho de los españoles a elegir libremente su residencia y a circular por el territorio nacional."
     ],
     "correcta": 2,
@@ -26073,7 +26216,7 @@ window.LOTES_BASE = [
     "pregunta": "El art. 141.1 de la constitución española define a la provincia como:",
     "opciones": [
      "Una entidad local con personalidad jurídica, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del estado.",
-     "Una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del estado. ",
+     "Una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del estado.",
      "Una entidad local con personalidad jurídica, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades de la comunidad autónoma.",
      "Ninguna de las opciones anteriores es correcta."
     ],
@@ -26087,7 +26230,7 @@ window.LOTES_BASE = [
      "Privilegios económicos o sociales, salvo que se recojan en una ley.",
      "Privilegios fiscales o sociales, en ningún caso.",
      "Privilegios de ningún tipo, en ningún caso.",
-     "Privilegios económicos o sociales, en ningún caso. "
+     "Privilegios económicos o sociales, en ningún caso."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26097,7 +26240,7 @@ window.LOTES_BASE = [
     "pregunta": "El artículo 140 de la ce establece que los concejales serán elegidos por:",
     "opciones": [
      "La asamblea legislativa de la correspondiente comunidad autónoma.",
-     "Los vecinos del municipio. ",
+     "Los vecinos del municipio.",
      "Los alcaldes,",
      "Los vecinos del municipio o mancomunidad de municipios."
     ],
@@ -26108,7 +26251,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El control de la actividad de los órganos de las comunidades autónomas en relación con el ejercicio de las funciones delegadas a las que se refiere el artículo 150.2 de la constitución española, se ejercerá por:",
     "opciones": [
-     "El gobierno, previo dictamen del ministerio competente en materia de administraciones públicas. ",
+     "El gobierno, previo dictamen del ministerio competente en materia de administraciones públicas.",
      "El senado.",
      "La jurisdicción contenciosa-administrativa.",
      "El gobierno, previo dictamen del consejo de estado."
@@ -26122,18 +26265,19 @@ window.LOTES_BASE = [
     "opciones": [
      "Promoviendo la igualdad de impuestos en todas las partes del territorio español.",
      "Velando por el establecimiento de un equilibrio económico, adecuado y progresivo entre las diversas partes del territorio español y atendiendo en particular a las circunstancias del hecho insular y de los territorios de montaña.",
-     "Velando por el establecimiento de un equilibrio económico, adecuado y justo entre las diversas partes del territorio español y atendiendo en particular a las circunstancias del hecho insular. ",
+     "Velando por el establecimiento de un equilibrio económico, adecuado y justo entre las diversas partes del territorio español y atendiendo en particular a las circunstancias del hecho insular.",
      "Todas las respuestas son correctas."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "En relación con el régimen del concejo abierto:",
     "opciones": [
      "Está prohibido expresamente por la constitución.",
-     "Una ley orgánica regulará las condiciones en las que proceda. ",
+     "Una ley orgánica regulará las condiciones en las que proceda.",
      "La ley regulará las condiciones en las que proceda.",
      "Sólo se permitirá en caso de la aceptación por mayoría absoluta de los vecinos de cualquier municipio."
     ],
@@ -26146,7 +26290,7 @@ window.LOTES_BASE = [
     "opciones": [
      "No existe autonomía para los municipios.",
      "Se accederá a la misma en los casos en que una ley así lo recoja expresamente.",
-     "Se garantiza en la constitución. ",
+     "Se garantiza en la constitución.",
      "Ninguna de las otras respuestas es correcta."
     ],
     "correcta": 2,
@@ -26157,9 +26301,9 @@ window.LOTES_BASE = [
     "pregunta": "En su art. 9.2 la constitución española señala que corresponde a los poderes públicos:",
     "opciones": [
      "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y eficaces, facilitando la participación de todos los ciudadanos en la vida política, económica, cultural y social.",
-     "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas; remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social. ",
+     "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas; remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social.",
      "Promover las condiciones para que la libertad y la igualdad del individuo sean reales y efectivas; remover los obstáculos que las impidan o dificulten y facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social.",
-     "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales, efectivas, eficaces y eficientes; remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida económica, cultural y social. "
+     "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales, efectivas, eficaces y eficientes; remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida económica, cultural y social."
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26170,7 +26314,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Las ferias interiores.",
      "La sanidad e higiene.",
-     "La autorización para la convocatoria de consultas populares por vía de referéndum. ",
+     "La autorización para la convocatoria de consultas populares por vía de referéndum.",
      "Los montes y aprovechamientos forestales."
     ],
     "correcta": 2,
@@ -26181,7 +26325,7 @@ window.LOTES_BASE = [
     "pregunta": "Indique qué libertades y derechos son susceptibles de tutela a través del recurso de amparo ante el tribunal constitucional.",
     "opciones": [
      "Los derechos y libertades reconocidos en el capítulo segundo del título primero de la constitución española.",
-     "Las libertades y derechos reconocidos en el artículo 14, en la sección primera del capítulo segundo del título primero, y a la objeción de conciencia reconocida en el artículo 30, de la constitución española. ",
+     "Las libertades y derechos reconocidos en el artículo 14, en la sección primera del capítulo segundo del título primero, y a la objeción de conciencia reconocida en el artículo 30, de la constitución española.",
      "Los derechos y libertades reconocidos en el capítulo tercero del título primero de la constitución española.",
      "Todos los derechos y libertades reconocidos en el título primero de la constitución española."
     ],
@@ -26194,7 +26338,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Preámbulo, título preliminar, 10 títulos, 4 disposiciones adicionales, 9 disposiciones transitorias, 2 disposiciones derogatorias y 1 disposición final.",
      "Preámbulo, título preliminar, 9 títulos, 4 disposiciones adicionales, 10 disposiciones transitorias, 1 disposición derogatoria y 1 disposición final.",
-     "Preámbulo, título preliminar, 10 títulos, 4 disposiciones adicionales, 9 disposiciones transitorias, 1 disposición derogatoria y 1 disposición final. ",
+     "Preámbulo, título preliminar, 10 títulos, 4 disposiciones adicionales, 9 disposiciones transitorias, 1 disposición derogatoria y 1 disposición final.",
      "Preámbulo, título preliminar, 10 títulos, 9 disposiciones adicionales, 4 disposiciones transitorias, 1 disposición derogatoria y 1 disposición final."
     ],
     "correcta": 2,
@@ -26205,7 +26349,7 @@ window.LOTES_BASE = [
     "pregunta": "La provincia es una entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y:",
     "opciones": [
      "División territorial para el cumplimiento de las actividades propias.",
-     "División territorial para el cumplimiento de las actividades de las comunidades autónomas en que se encuentren integradas. ",
+     "División territorial para el cumplimiento de las actividades de las comunidades autónomas en que se encuentren integradas.",
      "Sin división territorial.",
      "División territorial para el cumplimiento de las actividades del estado."
     ],
@@ -26219,7 +26363,7 @@ window.LOTES_BASE = [
      "Por consenso entre los concejales y los vecinos.",
      "En todo caso por los concejales.",
      "Directamente por los vecinos mediante sufragio universal, igual, libre, directo y secreto.",
-     "Por los concejales o por los vecinos. "
+     "Por los concejales o por los vecinos."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26231,16 +26375,17 @@ window.LOTES_BASE = [
      "La denominación, organización y sede de las instituciones autónomas propias.",
      "Las competencias asumidas dentro del marco establecido en la constitución y las bases para el traspaso de los servicios correspondientes a las mismas.",
      "Sus símbolos y la sede de su capitalidad.",
-     "a y b son correctas. "
+     "a y b son correctas."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Según el artículo 139 de la constitución, tendrán los mismos derechos y obligaciones en cualquier parte del territorio del estado:",
     "opciones": [
-     "Todos los ciudadanos. ",
+     "Todos los ciudadanos.",
      "Todos los españoles.",
      "Todas las personas.",
      "Todos los españoles e extranjeros."
@@ -26254,7 +26399,7 @@ window.LOTES_BASE = [
     "opciones": [
      "No gozarán de personalidad jurídica.",
      "Gozarán de personalidad jurídica propia.",
-     "Gozarán de personalidad jurídica plena. ",
+     "Gozarán de personalidad jurídica plena.",
      "Gozarán de personalidad jurídica propia y plena."
     ],
     "correcta": 2,
@@ -26267,7 +26412,7 @@ window.LOTES_BASE = [
      "Decreto-ley.",
      "Decreto-legislativo.",
      "Ley ordinaria.",
-     "Ley orgánica. "
+     "Ley orgánica."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26279,7 +26424,7 @@ window.LOTES_BASE = [
      "Aquellos sujetos de una relación laboral como aquellos que lo sean de una relación de carácter administrativo o estatutario al servicio de las administraciones públicas.",
      "Los jueces, magistrados y fiscales que no se hallen en activo.",
      "Los catedráticos, profesores titulares y profesores asociados de las universidades.",
-     "Los miembros de las fuerzas armadas y de los institutos armados de carácter militar. "
+     "Los miembros de las fuerzas armadas y de los institutos armados de carácter militar."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26291,7 +26436,7 @@ window.LOTES_BASE = [
      "Prestaciones en caso de catástrofes.",
      "Una prestación laboral obligatoria.",
      "Una prestación social sustitutoria.",
-     "Un servicio civil para fines de interés general. "
+     "Un servicio civil para fines de interés general."
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26302,7 +26447,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Debe evitarse.",
      "Está permitida.",
-     "Debe impedirse regulándose la utilización del suelo de acuerdo con el interés general. ",
+     "Debe impedirse regulándose la utilización del suelo de acuerdo con el interés general.",
      "Pueden hacerla los poderes públicos y los ciudadanos."
     ],
     "correcta": 2,
@@ -26312,7 +26457,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según el tenor literal del artículo 149.1.7ª de la constitución española, el estado tiene competencia exclusiva:",
     "opciones": [
-     "Legislación laboral; sin perjuicio de su desarrollo y ejecución por las comunidades autónomas. ",
+     "Legislación laboral; sin perjuicio de su desarrollo y ejecución por las comunidades autónomas.",
      "Legislación laboral; sin perjuicio de su ejecución por los órganos de las comunidades autónomas.",
      "Legislación laboral y su ejecución.",
      "Legislación laboral sin perjuicio de la legislación de desarrollo de las comunidades autónomas."
@@ -26324,7 +26469,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Según la constitución española, ¿tienen los extranjeros derecho a participar en los asuntos públicos, directamente o por medio de representantes?",
     "opciones": [
-     "Sí, porque el artículo 23.1 hace referencia a los “ciudadanos”, sin distinguir españoles o extranjeros. ",
+     "Sí, porque el artículo 23.1 hace referencia a los “ciudadanos”, sin distinguir españoles o extranjeros.",
      "No, porque el artículo 13.2 enuncia que solamente los españoles serán titulares de los derechos reconocidos en el artículo 23.",
      "Sí, porque el artículo 13.1 declara que los extranjeros gozarán en España de las libertades públicas que garantiza el titulo i en los términos que establezcan los tratados y la ley.",
      "Solo en lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales."
@@ -26337,7 +26482,7 @@ window.LOTES_BASE = [
     "pregunta": "Según lo establecido en el artículo 55.2 de la constitución española, en investigaciones correspondientes a la actuación de bandas armadas o elementos terroristas, que derecho se podrá suspender a personas determinadas, de forma individual:",
     "opciones": [
      "El derecho a ser informadas de forma inmediata de las razones de su detención.",
-     "El tiempo máximo de la detención preventiva. ",
+     "El tiempo máximo de la detención preventiva.",
      "El derecho a entrar y salir libremente de España.",
      "El derecho a la intimidad personal."
     ],
@@ -26351,7 +26496,7 @@ window.LOTES_BASE = [
      "Los delitos políticos y los actos de terrorismo.",
      "Los delitos de terrorismo.",
      "Los delitos penales, no considerándose como tales los delitos de terrorismo.",
-     "Los delitos políticos, no considerándose como tales los actos de terrorismo. "
+     "Los delitos políticos, no considerándose como tales los actos de terrorismo."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26360,7 +26505,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿A quién corresponde el gobierno y administración de los municipios?",
     "opciones": [
-     "A sus respectivos ayuntamientos. ",
+     "A sus respectivos ayuntamientos.",
      "A los vecinos o a los ayuntamientos.",
      "A los vecinos.",
      "A los ayuntamientos, o a los vecinos en los municipios acogidos al régimen de concejo abierto."
@@ -26373,7 +26518,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cómo se denominan los capítulos del titulo VIII de la constitución?",
     "opciones": [
      "Principios generales; de la administración local; de las comunidades autónomas.",
-     "De la organización territorial del estado; de la administración local; de las comunidades autónomas. ",
+     "De la organización territorial del estado; de la administración local; de las comunidades autónomas.",
      "De la administración; principios generales; de la administración local y de las comunidades autónomas.",
      "Ninguna de las otras respuestas es correcta."
     ],
@@ -26384,7 +26529,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Cómo se organiza el titulo VIII de la constitución?",
     "opciones": [
-     "En capítulos. ",
+     "En capítulos.",
      "En secciones.",
      "En capítulos y secciones.",
      "Únicamente en artículos."
@@ -26397,7 +26542,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Cómo se organiza territorialmente el estado, según el artículo 137 de la constitución española?",
     "opciones": [
      "En entidades locales y autonómicas.",
-     "En municipios, en provincias y en las comunidades autónomas que se constituyan. ",
+     "En municipios, en provincias y en las comunidades autónomas que se constituyan.",
      "En municipios, mancomunidades, provincias, territorios insulares y comunidades autónomas.",
      "En municipios, provincias, territorios insulares y en las comunidades autónomas que se constituyan."
     ],
@@ -26411,22 +26556,24 @@ window.LOTES_BASE = [
      "Las provincias.",
      "Los municipios.",
      "Las comunidades autónomas.",
-     "Todas son correctas. "
+     "Todas son correctas."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "¿Cuál de las siguientes entidades locales tiene personalidad jurídica propia, según el artículo 141 de la ce?",
     "opciones": [
-     "La provincia. ",
+     "La provincia.",
      "El municipio.",
      "Las comunidades autónomas.",
      "Todas son correctas."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -26435,7 +26582,7 @@ window.LOTES_BASE = [
      "El 138.",
      "El 125.",
      "El 141.",
-     "El 137. "
+     "El 137."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
@@ -26444,7 +26591,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿De cuál de las siguientes libertades y derechos reconocidos en la constitución española cualquier ciudadano podrá recabar su tutela ante los tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad?",
     "opciones": [
-     "Objeción de conciencia. ",
+     "Objeción de conciencia.",
      "Derecho a contraer matrimonio.",
      "Derecho a la propiedad privada.",
      "Ninguna de las respuestas anteriores son correctas."
@@ -26457,7 +26604,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Quién garantiza la realización efectiva del principio de solidaridad, según el artículo 138 de la ce?",
     "opciones": [
      "El gobierno.",
-     "El estado. ",
+     "El estado.",
      "Las cortes generales.",
      "El senado."
     ],
@@ -26470,7 +26617,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Las cortes generales, en cualquier caso.",
      "El gobierno, mediante la correspondiente delegación legislativa.",
-     "Ninguna autoridad podrá adoptar medidas que directa o indirectamente lo obstaculicen. ",
+     "Ninguna autoridad podrá adoptar medidas que directa o indirectamente lo obstaculicen.",
      "Las asambleas legislativas u órganos colegiado superiores de las distintas comunidades autónomas."
     ],
     "correcta": 2,
@@ -26481,7 +26628,7 @@ window.LOTES_BASE = [
     "pregunta": "¿Quiénes integrarán los ayuntamientos, tal y como recoge el artículo 140 de la constitución?",
     "opciones": [
      "Los alcaldes, los concejales y los interventores.",
-     "Los alcaldes y los concejales. ",
+     "Los alcaldes y los concejales.",
      "Los alcaldes, los concejales y la junta de gobierno local.",
      "Los alcaldes, los concejales y los interventores."
     ],
@@ -26493,8 +26640,8 @@ window.LOTES_BASE = [
     "pregunta": "De acuerdo con el Art.9.3 de la Constitución Española se garantiza entre otros:",
     "opciones": [
      "El principio de jerarquía reglamentaria.",
-     "El principio de la interdicción de la discrecionalidad de los poderes públicos. ",
-     "El principio de seguridad jurídica. ",
+     "El principio de la interdicción de la discrecionalidad de los poderes públicos.",
+     "El principio de seguridad jurídica.",
      "El principio de irretroactividad de todas las disposiciones sancionadoras."
     ],
     "correcta": 2,
@@ -26506,7 +26653,7 @@ window.LOTES_BASE = [
     "opciones": [
      "La fraternidad",
      "La solidaridad.",
-     "La justicia. ",
+     "La justicia.",
      "La unidad."
     ],
     "correcta": 2,
@@ -26517,7 +26664,7 @@ window.LOTES_BASE = [
     "pregunta": "El artículo 9.3 de nuestra Constitución de 1978 establece:",
     "opciones": [
      "\"La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la retroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.\"",
-     "\"La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.\" ",
+     "\"La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.\"",
      "\"La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la irresponsabilidad y la interdicción de la arbitrariedad de los poderes públicos.\"",
      "\"La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones no sancionadoras y favorables, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.\""
     ],
@@ -26531,7 +26678,7 @@ window.LOTES_BASE = [
      "Debe ser autorizado por la autoridad gubernativa.",
      "Sólo requiere la autorización de la autoridad gubernativa cuando la reunión se vaya a celebrar en la vía pública",
      "Si la reunión se va a celebrar en un lugar cerrado sólo requiere la previa comunicación a la autoridad gubernativa",
-     "No requiere autorización de la autoridad gubernativa. "
+     "No requiere autorización de la autoridad gubernativa."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
@@ -26542,7 +26689,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Garantiza la primacía de la Constitución y enjuicia la conformidad o disconformidad con ella de las Leyes, disposiciones o actos impugnados.",
      "Se utiliza para recabar la tutela ante los Tribunales Ordinarios de los derechos y libertades reconocidos en el Título 1º, Capítulo II, sección 1ª de la Constitución Español",
-     "Se utiliza para recabar la tutela ante el Tribunal Constitucional de los derechos y libertades reconocidos en el Título 1º, Capítulo II, sección 1ª de la Constitución Española. ",
+     "Se utiliza para recabar la tutela ante el Tribunal Constitucional de los derechos y libertades reconocidos en el Título 1º, Capítulo II, sección 1ª de la Constitución Española.",
      "Garantiza exclusivamente los Derechos de los Menores de Edad."
     ],
     "correcta": 2,
@@ -26553,7 +26700,7 @@ window.LOTES_BASE = [
     "pregunta": "En la Constitución Española NO se recoge:",
     "opciones": [
      "El promocionar y tutelar el acceso a la cultura.",
-     "El derecho a la autodeterminación de las Comunidades Autónomas. ",
+     "El derecho a la autodeterminación de las Comunidades Autónomas.",
      "El derecho a la educación",
      "El derecho a sindicarse libremente."
     ],
@@ -26566,7 +26713,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Se garantiza en todos los casos.",
      "Se reconoce a los españoles.",
-     "Se garantiza, salvo resolución judicial. ",
+     "Se garantiza, salvo resolución judicial.",
      "Se garantiza, salvo resolución administrativa."
     ],
     "correcta": 2,
@@ -26577,7 +26724,7 @@ window.LOTES_BASE = [
     "pregunta": "Es estado de excepción:",
     "opciones": [
      "Será declarado por el Rey, previa autorización de las Cortes Generales.",
-     "Será declarado por el Gobierno mediante Decreto acordado en Consejo de Ministros, dando cuenta al Congreso de los Diputados, reunido inmediatamente al efecto. ",
+     "Será declarado por el Gobierno mediante Decreto acordado en Consejo de Ministros, dando cuenta al Congreso de los Diputados, reunido inmediatamente al efecto.",
      "Será declarado por el Gobierno mediante Decreto acordado en Consejo de Ministros, previa autorización del Congreso de los Diputados",
      "Será declarado a propuesta exclusiva del Gobierno, por mayoría absoluta del Congreso de los Diputados."
     ],
@@ -26588,7 +26735,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Constitución española de 1978 fue:",
     "opciones": [
-     "Aprobada por las Cortes y ratificada por el pueblo español. ",
+     "Aprobada por las Cortes y ratificada por el pueblo español.",
      "Aprobada por el pueblo español y ratificada por las Cortes.",
      "Aprobada por el Rey y ratificada por el Consejo de Estado.",
      "Aprobada por las Cortes y ratificada por el Rey."
@@ -26602,7 +26749,7 @@ window.LOTES_BASE = [
     "opciones": [
      "La Corona.",
      "Los partidos políticos",
-     "El Pueblo. ",
+     "El Pueblo.",
      "Las Cortes Generales."
     ],
     "correcta": 2,
@@ -26612,7 +26759,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La Constitución española, expresa en el art. 18.4, que el uso de la informática se limitará por Ley para:",
     "opciones": [
-     "Garantizar el honor y la intimidad de los ciudadanos. ",
+     "Garantizar el honor y la intimidad de los ciudadanos.",
      "Proteger la difusión de las ideas y opiniones",
      "Regular la participación en los asuntos públicos.",
      "Reconocer y proteger la libertad de cátedra."
@@ -26626,7 +26773,7 @@ window.LOTES_BASE = [
     "opciones": [
      "No es obligatoria.",
      "Es obligatoria y pública.",
-     "Es obligatoria y gratuita. ",
+     "Es obligatoria y gratuita.",
      "Es obligatoria salvo en los colegios concertados."
     ],
     "correcta": 2,
@@ -26636,7 +26783,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La libertad ideológica y de culto, es garantizada por la Constitución dentro de:",
     "opciones": [
-     "Los derechos fundamentales y libertades públicas. ",
+     "Los derechos fundamentales y libertades públicas.",
      "Los derechos y deberes de los ciudadanos.",
      "Los derechos de los españoles y extranjeros.",
      "Los derechos y deberes en general"
@@ -26648,25 +26795,27 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La libertad, la justicia, la igualdad y el pluralismo político:",
     "opciones": [
-     "Se configuran en el texto constitucional como valores superiores de nuestro ordenamiento jurídico. ",
+     "Se configuran en el texto constitucional como valores superiores de nuestro ordenamiento jurídico.",
      "Se configuran en el texto constitucional como principios rectores de la política social y económica.",
      "Forman parte de los Derechos fundamentales y libertades públicas, regulados en la Sección primera del Capítulo Segundo del Título primero de la Constitución.",
      "Ninguna de las anteriores respuestas es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "La vigente Constitución Española fue ratificada en referéndum:",
     "opciones": [
      "El 8 de diciembre de 1978.",
-     "El 6 de diciembre de 1978. ",
+     "El 6 de diciembre de 1978.",
      "El 6 de diciembre de 1979.",
      "Ninguna es correcta."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -26675,7 +26824,7 @@ window.LOTES_BASE = [
      "Sólo pueden ser alegados ante el Tribunal Constitucional.",
      "De conformidad con la Constitución.",
      "De acuerdo con lo dispuesto en sus leyes de desarrollo.",
-     "En todo caso. "
+     "En todo caso."
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
@@ -26686,18 +26835,19 @@ window.LOTES_BASE = [
     "opciones": [
      "Mayoría de dos tercios de los miembros del Congreso de los Diputados.",
      "Mayoría cualificada de dos tercios de los miembros del Congreso de los Diputados y del Senado.",
-     "Mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto. ",
+     "Mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto.",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Para proceder, con carácter general, a la suspensión de determinados derechos fundamentales, es preciso la declaración del estado de:",
     "opciones": [
      "Alarma y excepción.",
-     "Sitio y excepción. ",
+     "Sitio y excepción.",
      "Alarma y sitio.",
      "Excepción, alarma y sitio."
     ],
@@ -26710,7 +26860,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Una Ley Ordinaria.",
      "Un Decreto Ley.",
-     "Una Ley Orgánica. ",
+     "Una Ley Orgánica.",
      "Un Decreto Legislativo"
     ],
     "correcta": 2,
@@ -26722,7 +26872,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Quinto.",
      "Tercero.",
-     "Segundo ",
+     "Segundo",
      "Primero"
     ],
     "correcta": 2,
@@ -26733,9 +26883,9 @@ window.LOTES_BASE = [
     "pregunta": "Cómo se denomina generalmente, al órgano legislativo de la Comunidad Autónoma?",
     "opciones": [
      "Consejo legislativo.",
-     "Legislador. ",
+     "Legislador.",
      "Cortes autonómicas.",
-     "Asamblea Legislativa "
+     "Asamblea Legislativa"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -26744,7 +26894,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Con respecto a la nacionalidad de los españoles:",
     "opciones": [
-     "Nunca podrá ser privado de ella ningún español de origen. ",
+     "Nunca podrá ser privado de ella ningún español de origen.",
      "Nunca podrá ser privado de ella quien la haya adquirido por residencia.",
      "Podrá ser privado de ella cualquier español.",
      "Nunca podrá ser privado de ella ningún español que lo sea por carta de naturaleza."
@@ -26757,7 +26907,7 @@ window.LOTES_BASE = [
     "pregunta": "El artículo quince de la Constitución Española:",
     "opciones": [
      "Reconoce el derecho a la integridad física y psíquica de las personas.",
-     "Afirma que todos tienen derecho a la vida. ",
+     "Afirma que todos tienen derecho a la vida.",
      "Abre la posibilidad de que el ser humano pueda ser sometido a trato degradante.",
      "Admite la práctica de la tortura para el esclarecimiento de delitos relacionados con el terrorismo."
     ],
@@ -26770,7 +26920,7 @@ window.LOTES_BASE = [
     "opciones": [
      "De los derechos y libertades.",
      "De la suspensión de los derechos y libertades.",
-     "De los principios rectores de la política social y económica. ",
+     "De los principios rectores de la política social y económica.",
      "De las garantías de las libertades y derechos fundamentales."
     ],
     "correcta": 2,
@@ -26782,7 +26932,7 @@ window.LOTES_BASE = [
     "opciones": [
      "A la defensa y asistencia de Abogado.",
      "A ser informado de la acusación formulada contra él.",
-     "A un Juez especial predeterminado por la Ley. ",
+     "A un Juez especial predeterminado por la Ley.",
      "A un proceso público sin dilaciones indebidas."
     ],
     "correcta": 2,
@@ -26795,7 +26945,7 @@ window.LOTES_BASE = [
      "Primera fuente del derecho en el ordenamiento jurídico de las Comunidades Autónomas.",
      "No será aplicable en las Comunidades Autónomas en cuyos Estatutos así se determine.",
      "En algunos casos, supletorio del derecho de las Comunidades Autónomas.",
-     "En todo caso, supletorio del derecho de las Comunidades Autónomas. "
+     "En todo caso, supletorio del derecho de las Comunidades Autónomas."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -26807,7 +26957,7 @@ window.LOTES_BASE = [
      "158.4",
      "158.3",
      "158.1",
-     "158.2 "
+     "158.2"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -26816,13 +26966,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "El gasto público:",
     "opciones": [
-     "Realizará una asignación progresiva de los recursos públicos. ",
+     "Realizará una asignación progresiva de los recursos públicos.",
      "Todas son falsas",
      "Su programación responderá al criterio de austeridad.",
      "Su ejecución responderá al criterio de jerarquización del gasto."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -26830,7 +26981,7 @@ window.LOTES_BASE = [
     "opciones": [
      "A Diputaciones y Subdelegaciones del Gobierno.",
      "A Diputaciones y Mancomunidades de Municipios.",
-     "A Diputaciones u otras Corporaciones de carácter representativo. ",
+     "A Diputaciones u otras Corporaciones de carácter representativo.",
      "A Diputaciones y Mancomunidades Provinciales."
     ],
     "correcta": 2,
@@ -26843,7 +26994,7 @@ window.LOTES_BASE = [
      "Serán políticamente responsables ante las Cortes Generales del Estado.",
      "Serán penalmente responsables ante la Asamblea Legislativa.",
      "Carecerán de responsabilidad política alguna.",
-     "Serán políticamente responsables ante la Asamblea Legislativa. "
+     "Serán políticamente responsables ante la Asamblea Legislativa."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -26853,7 +27004,7 @@ window.LOTES_BASE = [
     "pregunta": "En el caso de detención preventiva ¿en qué momentos está garantizada por la Constitución la asistencia de abogado?",
     "opciones": [
      "En las diligencias policiales.",
-     "En las diligencias policiales y judiciales. ",
+     "En las diligencias policiales y judiciales.",
      "Sólo en las diligencias judiciales.",
      "Sólo en las diligencias policiales en las que lo solicite el interesado."
     ],
@@ -26867,7 +27018,7 @@ window.LOTES_BASE = [
      "Las islas serán gestionadas por la administración del archipiélago.",
      "Todas las otras respuestas son falsas.",
      "Las islas carecerán de administración propia.",
-     "Las islas tendrán su administración propia en forma de Cabildos o Consejos. "
+     "Las islas tendrán su administración propia en forma de Cabildos o Consejos."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -26878,7 +27029,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Habrá de ser aprobada por los Parlamentos autonómicos de las Comunidades Autónomas afectadas, o exclusivamente por el de aquella a la que pertenezca la provincia en cuestión.",
      "Está prohibida por la Constitución.",
-     "Habrá de ser aprobada por las Cortes Generales mediante Ley Orgánica. ",
+     "Habrá de ser aprobada por las Cortes Generales mediante Ley Orgánica.",
      "Habrá de ser aprobada por mayoría absoluta del Congreso de los Diputados."
     ],
     "correcta": 2,
@@ -26890,7 +27041,7 @@ window.LOTES_BASE = [
     "opciones": [
      "En cumplimiento del principio de legalidad.",
      "En cumplimiento del espíritu constitucional.",
-     "En cumplimiento de un tratado o de la ley. ",
+     "En cumplimiento de un tratado o de la ley.",
      "Nunca atendiendo al mero principio de reciprocidad."
     ],
     "correcta": 2,
@@ -26900,7 +27051,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "La realización efectiva del principio de solidaridad, se garantiza por el Estado:",
     "opciones": [
-     "Procurando el establecimiento de un equilibrio económico adecuado y justo entre las diversas provincias del territorio del Estado. ",
+     "Procurando el establecimiento de un equilibrio económico adecuado y justo entre las diversas provincias del territorio del Estado.",
      "Atendiendo en particular a las circunstancias del hecho insular.",
      "Atendiendo en particular a las circunstancias de las zonas de montaña.",
      "Velando por el establecimiento de una renta per cápita pareja entre todos los ciudadanos del Estado."
@@ -26913,7 +27064,7 @@ window.LOTES_BASE = [
     "pregunta": "Las competencias de colaboración financiera entre las Comunidades Autónomas y el Estado:",
     "opciones": [
      "Serán reguladas en los Estatutos de Autonomía.",
-     "Serán reguladas mediante Ley Orgánica. ",
+     "Serán reguladas mediante Ley Orgánica.",
      "No es susceptible de regulación, en tanto en cuanto tal colaboración no es posible.",
      "Están reguladas en la Constitución."
     ],
@@ -26925,7 +27076,7 @@ window.LOTES_BASE = [
     "pregunta": "Las penas privativas de libertad:",
     "opciones": [
      "No podrán consistir en trabajos forzados.",
-     "Estarán orientadas hacia la reeducación social y la reinserción laboral. ",
+     "Estarán orientadas hacia la reeducación social y la reinserción laboral.",
      "Podrán estar orientadas hacia la reeducación.",
      "En algunos casos deberán dirigirse a la obtención de la reinserción social."
     ],
@@ -26938,7 +27089,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Son incompatibles.",
      "Implican que los ciudadanos disfrutarán de tanta seguridad como libertad entreguen al Estado.",
-     "Se reconocen por el artículo dieciocho de nuestra Constitución. ",
+     "Se reconocen por el artículo dieciocho de nuestra Constitución.",
      "Implican que nadie podrá ser privado de su libertad sino con la observancia de lo establecido en la Constitución y las leyes"
     ],
     "correcta": 3,
@@ -26950,7 +27101,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Mediante la agrupación de municipios aunque no sean limítrofes.",
      "Sin personalidad jurídica propia.",
-     "Mediante la agrupación de municipios limítrofes. ",
+     "Mediante la agrupación de municipios limítrofes.",
      "En ningún caso."
     ],
     "correcta": 2,
@@ -26963,7 +27114,7 @@ window.LOTES_BASE = [
      "Vigilancia y protección de sus edificios e instalaciones.",
      "Promoción del deporte.",
      "Promoción de la adecuada utilización del ocio.",
-     "Bases del régimen minero y energético. "
+     "Bases del régimen minero y energético."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -26973,7 +27124,7 @@ window.LOTES_BASE = [
     "pregunta": "Según el artículo 20.4, uno de los siguientes no supone límite al ejercicio de los derechos reconocidos por el art. 20 de la Constitución:",
     "opciones": [
      "La protección de la juventud.",
-     "El derecho al secreto profesional. ",
+     "El derecho al secreto profesional.",
      "El derecho a la intimidad.",
      "La protección de la infancia."
     ],
@@ -26984,7 +27135,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Sólo uno de los siguientes derechos podrá ser suspendido de forma individual en los casos previstos:",
     "opciones": [
-     "La libertad personal. ",
+     "La libertad personal.",
      "El derecho al secreto de las comunicaciones.",
      "El derecho a la intimidad.",
      "Todas las otras respuestas son falsas."
@@ -26999,17 +27150,18 @@ window.LOTES_BASE = [
      "Que persigan fines o utilicen medios tipificados como delito.",
      "De carácter paramilitar.",
      "Secretas.",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Un Delegado nombrado por el Gobierno en el territorio de la Comunidad Autónoma:",
     "opciones": [
      "Asumirá las funciones en la Comunidad Autónoma de los Gobernadores Civiles destinados en las distintas provincias integrantes de la misma.",
-     "Ostentará la representación máxima del Estado ante las autoridades y organismos autónomos. ",
+     "Ostentará la representación máxima del Estado ante las autoridades y organismos autónomos.",
      "Dirigirá la Administración autonómica en coordinación con los responsables territoriales de la misma.",
      "Dirigirá la Administración del Estado en dicho territorio, y la coordinará, cuando proceda, con la administración propia de la Comunidad."
     ],
@@ -27023,7 +27175,7 @@ window.LOTES_BASE = [
      "Los concejales son elegidos por los vecinos del municipio, mediante sufragio universal, libre, igual, directo y secreto.",
      "Los Ayuntamientos están integrados por los Alcaldes y los Concejales.",
      "El gobierno y administración de los municipios corresponde a sus respectivos Ayuntamientos.",
-     "Los municipios gozarán de personalidad de obrar plena. "
+     "Los municipios gozarán de personalidad de obrar plena."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -27034,7 +27186,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Los ingresos de derecho privado.",
      "Los rendimientos procedentes de su patrimonio.",
-     "El producto de las operaciones bursátiles. ",
+     "El producto de las operaciones bursátiles.",
      "El producto de las operaciones de crédito."
     ],
     "correcta": 2,
@@ -27047,7 +27199,7 @@ window.LOTES_BASE = [
      "En los Capítulos Primero y Segundo del Título Primero.",
      "En los Capítulos Primero, Segundo y Tercero del Título Primero.",
      "En los Capítulos Primero y Tercero del Título Primero.",
-     "En el Capítulo Segundo del Título Primero. "
+     "En el Capítulo Segundo del Título Primero."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -27059,7 +27211,7 @@ window.LOTES_BASE = [
      "Ante el Gobierno y la Administración.",
      "Ante los Tribunales y el Congreso de los Diputados.",
      "Ante el Congreso de los Diputados.",
-     "Ante las Cortes Generales. "
+     "Ante las Cortes Generales."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -27068,7 +27220,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Ante quien jura su cargo el Presidente de una Comunidad Autónoma?",
     "opciones": [
-     "Ante el Rey. ",
+     "Ante el Rey.",
      "Ante el Congreso de los Diputados.",
      "Ante las Cortes Generales.",
      "Ante el Senado."
@@ -27080,7 +27232,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Cuál de las siguientes afirmaciones es correcta?",
     "opciones": [
-     "La provincia es una entidad local determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades de la Comunidad Autónoma. ",
+     "La provincia es una entidad local determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades de la Comunidad Autónoma.",
      "La provincia es una entidad local determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del Gobierno.",
      "La provincia es una entidad local determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades de los vecinos.",
      "La provincia es una entidad local determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado."
@@ -27092,7 +27244,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "¿Cuál de los siguientes territorios no podía constituirse como Comunidad Autónoma?",
     "opciones": [
-     "Los territorios no integrados en la organización provincial. ",
+     "Los territorios no integrados en la organización provincial.",
      "Los territorios con entidad provincial histórica.",
      "Las provincias limítrofes con características históricas, culturales, sociales y económicas comunes.",
      "Los territorios insulares"
@@ -27107,7 +27259,7 @@ window.LOTES_BASE = [
      "Art. 146 y 157.",
      "Art. 153 y 151.",
      "Art. 144 y 143.",
-     "Art. 143 y 151. "
+     "Art. 143 y 151."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -27119,7 +27271,7 @@ window.LOTES_BASE = [
      "Estado católico.",
      "Estado civil.",
      "Estado laico.",
-     "Estado aconfesional. "
+     "Estado aconfesional."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -27130,7 +27282,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Ley marco.",
      "Ley de bases.",
-     "Ley orgánica. ",
+     "Ley orgánica.",
      "Ley ordinaria."
     ],
     "correcta": 2,
@@ -27143,7 +27295,7 @@ window.LOTES_BASE = [
      "El Alcalde.",
      "El Pleno.",
      "Los Concejales.",
-     "El Alcalde y los Concejales. "
+     "El Alcalde y los Concejales."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
@@ -27154,7 +27306,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El Alcalde",
      "Los Concejales",
-     "El Alcalde y los Concejales ",
+     "El Alcalde y los Concejales",
      "El Alcalde, los Concejales y los vecinos"
     ],
     "correcta": 2,
@@ -27167,7 +27319,7 @@ window.LOTES_BASE = [
      "Las provincias",
      "Las comarcas",
      "Las islas",
-     "Los municipios "
+     "Los municipios"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
@@ -27178,17 +27330,18 @@ window.LOTES_BASE = [
     "opciones": [
      "Las Diputaciones interesadas cuando lo solicite la mayoría de sus miembros",
      "El órgano interinsular correspondiente",
-     "Las tres quintas partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla ",
+     "Las tres quintas partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "La ley regulará las condiciones en las que proceda el régimen del:",
     "opciones": [
-     "Concejo abierto ",
+     "Concejo abierto",
      "Concejo único",
      "Concejo limitado",
      "Concejo histórico"
@@ -27202,7 +27355,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Personalidad jurídica plena",
      "Personalidad jurídica única",
-     "Personalidad jurídica propia ",
+     "Personalidad jurídica propia",
      "Personalidad jurídica íntegra"
     ],
     "correcta": 2,
@@ -27215,7 +27368,7 @@ window.LOTES_BASE = [
      "Tributos propios y de participación en los de las Comunidades Autónomas",
      "La participación en los tributos del Estado y de las Comunidades Autónomas",
      "Tributos propios y de participación en los del Estado",
-     "Tributos propios y de participación en los del Estado y de las Comunidades Autónomas "
+     "Tributos propios y de participación en los del Estado y de las Comunidades Autónomas"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
@@ -27226,11 +27379,12 @@ window.LOTES_BASE = [
     "opciones": [
      "El Alcalde del municipio en la forma establecida por la ley",
      "Los vecinos o por el Alcalde del municipio en la forma establecida por la ley",
-     "Los vecinos del municipio mediante sufragio universal, igual, libre, directo y secreto ",
+     "Los vecinos del municipio mediante sufragio universal, igual, libre, directo y secreto",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27238,7 +27392,7 @@ window.LOTES_BASE = [
     "opciones": [
      "3 meses desde el primer acuerdo adoptado al respecto por alguna de las Corporaciones locales interesadas",
      "6 meses desde el último acuerdo adoptado al respecto por alguna de las Corporaciones locales interesadas",
-     "6 meses desde el primer acuerdo adoptado al respecto por alguna de las Corporaciones locales interesadas ",
+     "6 meses desde el primer acuerdo adoptado al respecto por alguna de las Corporaciones locales interesadas",
      "3 meses desde el último acuerdo adoptado al respecto por alguna de las Corporaciones locales interesadas"
     ],
     "correcta": 2,
@@ -27251,10 +27405,11 @@ window.LOTES_BASE = [
      "Las provincias limítrofes con características históricas, culturales y económicas comunes",
      "Los territorios insulares",
      "Las provincias con entidad regional histórica",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27263,16 +27418,17 @@ window.LOTES_BASE = [
      "Se podrán crear agrupaciones de municipios diferentes de la provincia",
      "En los archipiélagos, las islas tendrán además su administración propia en forma de Cabildos o Consejos",
      "Las Haciendas Locales deberán disponer de los medios suficientes para el desempeño de las funciones que la ley atribuye a las Corporaciones respectivas",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Señala la incorrecta:",
     "opciones": [
-     "Las diferencias entre los Estatutos de las distintas Comunidades Autónomas podrán implicar privilegios económicos o sociales ",
+     "Las diferencias entre los Estatutos de las distintas Comunidades Autónomas podrán implicar privilegios económicos o sociales",
      "Todos los españoles tienen los mismos derechos y obligaciones en cualquier parte del territorio del Estado",
      "Ninguna autoridad podrá adoptar medidas que directa o indirectamente obstaculicen la libertad de circulación y establecimiento de las personas y la libre circulación de bienes en todo el territorio español",
      "Los municipios gozan de autonomía para la gestión de sus respectivos intereses"
@@ -27284,7 +27440,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Velando por el establecimiento de un equilibrio económico, adecuado y justo, entre las diversas partes del territorio español, el Estado garantiza la realización efectiva del principio de:",
     "opciones": [
-     "Solidaridad ",
+     "Solidaridad",
      "Igualdad",
      "Seguridad jurídica",
      "Justicia universal"
@@ -27298,7 +27454,7 @@ window.LOTES_BASE = [
     "opciones": [
      "1",
      "2",
-     "3 ",
+     "3",
      "4"
     ],
     "correcta": 2,
@@ -27309,7 +27465,7 @@ window.LOTES_BASE = [
     "pregunta": "Con qué fin se constituye el Fondo de Compensación con destino a gastos de inversión (señale la incorrecta):",
     "opciones": [
      "Para corregir desequilibrios económicos interterritoriales",
-     "Para hacer efectivo el principio de igualdad  ",
+     "Para hacer efectivo el principio de igualdad",
      "Para hacer efectivo el principio de solidaridad"
     ],
     "correcta": 1,
@@ -27322,7 +27478,7 @@ window.LOTES_BASE = [
      "Sólo se admitirá por motivos de interés nacional",
      "No se podrá admitir si no reúne las condiciones del apartado 1 del artículo 143 de la Constitución",
      "Los Estatutos podrán prever los supuestos, requisitos y términos en que las Comunidades Autónomas podrán federarse para la gestión y prestación de servicios propios de las mismas",
-     "No se admitirá la federación de Comunidades Autónomas, en ningún caso "
+     "No se admitirá la federación de Comunidades Autónomas, en ningún caso"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
@@ -27333,7 +27489,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Cuando así lo exija el interés nacional",
      "Cuando así lo exija el interés comunitario",
-     "Cuando así lo exija el interés general ",
+     "Cuando así lo exija el interés general",
      "El enunciado es imposible"
     ],
     "correcta": 2,
@@ -27346,7 +27502,7 @@ window.LOTES_BASE = [
      "La agricultura y la ganadería",
      "La acuicultura",
      "La pesca fluvial",
-     "La pesca marítima "
+     "La pesca marítima"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
@@ -27358,7 +27514,7 @@ window.LOTES_BASE = [
      "Antes de tres años",
      "Después de tres años",
      "Antes de cinco años",
-     "Después de cinco años "
+     "Después de cinco años"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
@@ -27369,7 +27525,7 @@ window.LOTES_BASE = [
     "opciones": [
      "El Tribunal Supremo, sin perjuicio de la jurisdicción que corresponde al Tribunal Constitucional, en lo relativo a la constitucionalidad de sus disposiciones normativas con fuerza de ley",
      "El Tribunal Supremo, sin perjuicio de la jurisdicción de la Audiencia Nacional en lo relativo a las garantías de cualquier derecho",
-     "Un Tribunal Superior de Justicia, sin perjuicio de la jurisdicción que corresponda al Tribunal Supremo ",
+     "Un Tribunal Superior de Justicia, sin perjuicio de la jurisdicción que corresponda al Tribunal Supremo",
      "Un Tribunal Superior de Justicia, sin perjuicio de la jurisdicción que corresponda al Tribunal Constitucional"
     ],
     "correcta": 2,
@@ -27380,18 +27536,19 @@ window.LOTES_BASE = [
     "pregunta": "De acuerdo con el artículo 153 de la Constitución, quién de los siguientes ejercerá algún tipo de control de la actividad de los órganos de las Comunidades Autónomas:",
     "opciones": [
      "El Tribunal Supremo",
-     "El Tribunal de Cuentas ",
+     "El Tribunal de Cuentas",
      "El Consejo de Estado",
      "Ninguna es correcta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "De acuerdo con lo establecido en el artículo 149.3 de la Constitución Española, la competencia sobre las materias que no se hayan asumido por los Estatutos de Autonomía corresponderán:",
     "opciones": [
-     "Al Estado, cuyas normas prevalecerán, en caso de conflicto, sobre las de las Comunidades Autónomas en todo lo que no esté atribuido a la exclusiva competencia de éstas ",
+     "Al Estado, cuyas normas prevalecerán, en caso de conflicto, sobre las de las Comunidades Autónomas en todo lo que no esté atribuido a la exclusiva competencia de éstas",
      "Al Estado, cuyas normas prevalecerán, en caso de conflicto, sobre las de las Comunidades Autónomas en todo lo que esté atribuido a la exclusiva competencia de éstas",
      "Al Estado, cuyas normas prevalecerán, en cualquier caso, sobre las de las Comunidades Autónomas en todo lo que esté atribuido a la exclusiva competencia de éstas",
      "Al Estado, cuyas normas prevalecerán, en cualquier caso, sobre las de las Comunidades Autónomas en todo lo que no esté atribuido a la exclusiva competencia de éstas"
@@ -27405,11 +27562,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Será elevado al Congreso de los Diputados para su tramitación como ley",
      "Será elaborado por una asamblea compuesta por los miembros de la Diputación u órgano interinsular, exclusivamente",
-     "Será elaborado por una asamblea compuesta, entre otros, por Diputados y Senadores elegidos en las provincias afectadas ",
+     "Será elaborado por una asamblea compuesta, entre otros, por Diputados y Senadores elegidos en las provincias afectadas",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27417,7 +27575,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Deberán corresponder a las Comunidades Autónomas, en virtud de sus respectivos Estatutos",
      "Deberán corresponder a las Comunidades Autónomas, en virtud de esta Constitución",
-     "Podrán corresponder a las Comunidades Autónomas, en virtud de sus respectivos Estatutos ",
+     "Podrán corresponder a las Comunidades Autónomas, en virtud de sus respectivos Estatutos",
      "Podrán corresponder a las Comunidades Autónomas, en virtud de esta Constitución"
     ],
     "correcta": 2,
@@ -27430,10 +27588,11 @@ window.LOTES_BASE = [
      "Coordinación con la Hacienda estatal",
      "Inembargabilidad",
      "Solidaridad entre todos los individuos",
-     "a) y c) son correctas "
+     "a) y c) son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27442,17 +27601,18 @@ window.LOTES_BASE = [
      "Las competencias financieras de los recursos de las Comunidades Autónomas",
      "Las normas para resolver los conflictos que pudieran surgir",
      "Las posibles formas de colaboración entre las Comunidades Autónomas",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "De qué plazo dispone la Comisión Constitucional del Congreso para examinar, y determinar de común acuerdo, la formulación definitiva del proyecto de Estatuto aprobado por la Asamblea de Parlamentarios y remitido a la misma:",
     "opciones": [
      "Un mes",
-     "Dos meses ",
+     "Dos meses",
      "Cuatro meses",
      "Seis meses"
     ],
@@ -27466,7 +27626,7 @@ window.LOTES_BASE = [
      "De la Administración Local",
      "De la Organización Territorial del Estado",
      "Principios generales d",
-     "De las Comunidades Autónomas "
+     "De las Comunidades Autónomas"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
@@ -27478,10 +27638,11 @@ window.LOTES_BASE = [
      "Puertos deportivos",
      "Aeropuertos deportivos",
      "Puertos de refugio",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27490,16 +27651,17 @@ window.LOTES_BASE = [
      "Legislación básica sobre protección del medio ambiente",
      "Régimen de producción, comercio, tenencia y uso de armas y explosivos",
      "Autorización para la convocatoria de consultas populares por vía referéndum",
-     "Todas son competencia exclusiva del Estado "
+     "Todas son competencia exclusiva del Estado"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "La autorización para constituir una comunidad autónoma cuando su ámbito territorial no supere el de una provincia y no reúna las condiciones del apartado 1 del artículo 143 de la Constitución, se llevará a cabo por:",
     "opciones": [
-     "Motivos de interés económico, cultural y social ",
+     "Motivos de interés económico, cultural y social",
      "Motivos de interés político, cultural y social",
      "Motivos de interés nacional",
      "Motivos de interés autonómico"
@@ -27514,16 +27676,17 @@ window.LOTES_BASE = [
      "Las aguas minerales y termales",
      "Fomento de la cultura y de la investigación",
      "Sanidad e higiene",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Los Estatutos de Autonomía deberán contener (señale la incorrecta):",
     "opciones": [
-     "La denominación de la Comunidad que mejor corresponda con su identidad socioeconómica ",
+     "La denominación de la Comunidad que mejor corresponda con su identidad socioeconómica",
      "La delimitación de su territorio",
      "La denominación, organización y sede de las instituciones autónomas propias"
     ],
@@ -27534,7 +27697,7 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Los recursos de las Comunidades Autónomas estarán constituidos por (señale la incorrecta):",
     "opciones": [
-     "Impuestos cedidos total o parcialmente por el Estado ",
+     "Impuestos cedidos total o parcialmente por el Estado",
      "Sus propios impuestos y tasas",
      "Rendimientos procedentes del patrimonio del Estado e ingresos de derecho público"
     ],
@@ -27548,10 +27711,11 @@ window.LOTES_BASE = [
      "Todas las Diputaciones interesadas",
      "Al órgano interisular correspondiente",
      "las dos terceras partes de los municipios cuya población represente, al menos, la mayoría del censo electoral de cada provincia o isla",
-     "Todas son correctas "
+     "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27560,7 +27724,7 @@ window.LOTES_BASE = [
      "El Gobierno",
      "El Rey, a propuesta del Presidente del Gobierno",
      "El Congreso de los Diputados",
-     "Las Cortes Generales "
+     "Las Cortes Generales"
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
@@ -27571,7 +27735,7 @@ window.LOTES_BASE = [
     "opciones": [
      "Las Comunidades Autónomas no podrán actuar como delegados o colaboradores del Estado para la recaudación, la gestión y la liquidación de los recursos tributarios",
      "El control de la actividad de la Comunidad Autónoma en lo referente a la administración autónoma y sus normas reglamentarias será llevado a cabo por el Tribunal Constitucional",
-     "Mediante la agrupación de provincias limítrofes los Estatutos podrán establecer circunscripciones territoriales propias, que gozarán de plena personalidad jurídica ",
+     "Mediante la agrupación de provincias limítrofes los Estatutos podrán establecer circunscripciones territoriales propias, que gozarán de plena personalidad jurídica",
      "El control de la actividad de la Comunidad Autónoma en lo referente a la transferencia o delegación por parte del Estado de materias de titularidad estatal susceptibles de transferencia por su propia naturaleza, será ejercido por el Gobierno"
     ],
     "correcta": 3,
@@ -27584,22 +27748,24 @@ window.LOTES_BASE = [
      "Legislación mercantil, penal y penitenciaria",
      "Legislación sobre propiedad intelectual e industrial",
      "Legislación básica y régimen económico de la Seguridad Social",
-     "Ninguna es correcta "
+     "Ninguna es correcta"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Señale la afirmación falsa:",
     "opciones": [
      "Los recursos de las Comunidades Autónomas están constituidos, entre otros, por transferencias de un Fondo de Compensación Interterritorial, así como, otras asignaciones con cargo a los Presupuestos Generales del Estado",
-     "Mediante la agrupación de Comunidades Autonómicas limítrofes los Estatutos deberán establecer circunscripciones territoriales propias, que gozarán de plena personalidad jurídica ",
+     "Mediante la agrupación de Comunidades Autonómicas limítrofes los Estatutos deberán establecer circunscripciones territoriales propias, que gozarán de plena personalidad jurídica",
      "El Estado tiene competencia exclusiva sobre las Relaciones Internacionales",
      "Todas son falsas"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27607,11 +27773,12 @@ window.LOTES_BASE = [
     "opciones": [
      "Los Estatutos de Autonomía deberán contener las competencias asumidas dentro del marco establecido en el propio Estatuto y las bases para el traspaso de los servicios correspondientes a las mismas",
      "Las Comunidades Autónomas deberán asumir la competencia sobre Ferias interiores",
-     "En ningún caso se podrán crear agrupaciones de municipios diferentes al de la provincia ",
+     "En ningún caso se podrán crear agrupaciones de municipios diferentes al de la provincia",
      "Todas son incorrectas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -27619,7 +27786,7 @@ window.LOTES_BASE = [
     "opciones": [
      "La Constitución garantiza la autonomía de los municipios",
      "Los Concejales serán elegidos por los vecinos del municipio en la forma establecida por la ley",
-     "Una ley orgánica regulará las condiciones en las que proceda el régimen de concejo abierto ",
+     "Una ley orgánica regulará las condiciones en las que proceda el régimen de concejo abierto",
      "Ninguna autoridad podrá adoptar medidas que directa o indirectamente obstaculicen la libertad de circulación y establecimiento de las personas y la libre circulación de bienes en todo el territorio español"
     ],
     "correcta": 2,
@@ -27632,34 +27799,37 @@ window.LOTES_BASE = [
      "Las Cortes Generales, mediante ley orgánica, podrán por motivos de interés nacional, autorizar un Estatuto de autonomía para territorios que no estén integrados en la organización provincial",
      "La federación de Comunidades Autónomas necesitará autorización de las Cortes Generales",
      "El Gobierno reconocerá y amparará como parte integrante de su ordenamiento jurídico a los Estatutos de Autonomía",
-     "a) y c) son correctas "
+     "a) y c) son correctas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Señale la incorrecta en relación con la reforma de los Estatutos:",
     "opciones": [
      "La reforma se ajustará al procedimiento establecido en los mismos",
-     "La reforma requerirá la aprobación por las Cortes Generales, en todo caso ",
+     "La reforma requerirá la aprobación por las Cortes Generales, en todo caso",
      "La aprobación de la reforma se llevará a cabo mediante una ley orgánica",
      "Todas son correctas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
     "pregunta": "Tal y como señala el artículo 149.1.29 de la Constitución, las Comunidades Autónomas podrán crear policías en la forma que se establezca en los respectivos Estatutos y:",
     "opciones": [
      "Apoyándose en lo que establezca una ley marco",
-     "Basándose en lo que establezca una ley de transferencia ",
+     "Basándose en lo que establezca una ley de transferencia",
      "En el marco de lo que establezca una ley orgánica",
      "Ninguna es correcta"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "fijo": true
    },
    {
     "categoria": "Constitución",
