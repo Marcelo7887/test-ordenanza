@@ -23578,13 +23578,14 @@ window.LOTES_BASE = [
     "categoria": "Constitución",
     "pregunta": "Ante los tribunales ordinarios y mediante un procedimiento basado en los ppios de preferencia y sumariedad, pueden invocarse:",
     "opciones": [
-     "exclusivamnete los derechos fundamnetales y libertades públicas que se contemplan en la sección primera del capitulo segundo del titulo I de la CE",
+     "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección primera del capítulo segundo del título I de la CE",
      "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección primera del capítulo segundo del título I, y además el art 14",
      "exclusivamente los derechos fundamentales y libertades públicas que se contemplan en la sección primera del capítulo segundo del título I, y además el art 14 y el art 30",
      "los derechos y libertades que se contemplan en los capítulos primero y tercero de titulo I"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Art. 53.2 CE: ante los tribunales ordinarios (preferencia y sumariedad) se tutelan el art. 14 y la Sección 1.ª del Capítulo II. La objeción de conciencia (art. 30) solo se añade para el recurso de amparo ante el Tribunal Constitucional, no para el procedimiento ante tribunales ordinarios.",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26443,7 +26444,8 @@ window.LOTES_BASE = [
      "Ninguna de las respuestas anteriores son correctas."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Art. 53.2 CE: la tutela ante los tribunales ordinarios por procedimiento preferente y sumario alcanza al art. 14 y a la Sección 1.ª del Capítulo II. Ni la objeción de conciencia (art. 30, solo amparo), ni el matrimonio (art. 32) ni la propiedad (art. 33) están incluidos.",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
