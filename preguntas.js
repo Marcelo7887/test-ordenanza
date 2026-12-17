@@ -21967,19 +21967,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Cuándo podrán interceptarse las comunicaciones telefónicas, según el artículo 18.3:",
-    "opciones": [
-     "Caso de flagrante delito",
-     "En caso de resolución administrativa",
-     "Resolución judicial",
-     "Ninguna es correcta"
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Cuál de los siguientes derechos podrá ser suspendido en caso de acordarse el estado de excepción o de sitio:",
     "opciones": [
      "Derecho a la propia imagen.",
@@ -22305,18 +22292,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "La bandera de España está formada por:",
-    "opciones": [
-     "A tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas",
-     "tres franjas horizontales, amarilla, roja y amarilla, siendo la roja la mitaque cada una de las amarillas",
-     "tres franjas horizontales, roja, amarilla y roja, siendo la amarilla la mitaque cada una de las rojas",
-     "tres franjas horizontales, amarilla, roja y amarilla, siendo la roja de doble anchura que cada una de las amarillas"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Tiene como misión garantizar la soberanía e independencia de España, defender su integridaterritorial y el ordenamiento constitucional:",
     "opciones": [
      "A el Gobierno",
@@ -22351,19 +22326,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Las asociaciones que persigan fines o utilicen medios tipificados como delito:",
-    "opciones": [
-     "deberán inscribirse en un registro a los solos efectos de publicidad",
-     "sólo podrán ser disueltas o suspendidas en sus actividades en virtude resolución judicial motivada",
-     "son ilegales",
-     "ninguna es correcta"
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
-    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -22689,19 +22651,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Según el art. 8 de la CE, las bases de la organización militar conforme a los principios de la presente Constitución, será regulada por una:",
-    "opciones": [
-     "Ley de bases",
-     "Ley orgánica",
-     "Ley",
-     "Ninguna es correcta"
-    ],
-    "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "De conformidad con la Constitución Española, la soberanía nacional reside en el:",
     "opciones": [
      "Ejercito español",
@@ -22760,18 +22709,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Señale de conformidad con lo previsto en el art. 9 de la CE, quién debe promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas:",
-    "opciones": [
-     "Los partidos políticos",
-     "El gobierno",
-     "El poder legislativo",
-     "Los poderes públicos"
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Según la Constitución, las demás lenguas españolas serán también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus:",
     "opciones": [
      "Normas",
@@ -22820,18 +22757,6 @@ window.LOTES_BASE = [
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
     "fijo": true
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Según el art. 1 de la CE la forma política del Estado español es:",
-    "opciones": [
-     "El pueblo español",
-     "El Estado social",
-     "La Monarquía Parlamentaria",
-     "La soberanía nacional"
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
    },
    {
     "categoria": "Constitución",
@@ -23093,18 +23018,6 @@ window.LOTES_BASE = [
      "Tres."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "¿Dónde reside la soberanía nacional a tenor del contenido del art.1.2. de la Constitución española de 1978?",
-    "opciones": [
-     "En el Jefe del Estado y en el pueblo español.",
-     "En las distintas partes que forman el Estado español.",
-     "En el pueblo español.",
-     "En las Cortes Generales."
-    ],
-    "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
    },
    {
@@ -23471,18 +23384,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "¿Cuantos Artículos tiene la Constitución Española de 1.978?:",
-    "opciones": [
-     "169",
-     "100.",
-     "200.",
-     "185"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Los partidos políticos expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política. Su creación y el ejercicio de su actividad son libres dentro del respeto a la Constitución y a la Ley. Su estructura interna y funcionamiento deberán ser democráticos. ¿Qué artículo es?",
     "opciones": [
      "Artículo 7.",
@@ -23664,19 +23565,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "El recurso de amparo se plantea ante el:",
-    "opciones": [
-     "el tribunal constitucional",
-     "tribunales ordinarios",
-     "defensor del pueblo",
-     "Todas son correctas"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
-    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24164,18 +24052,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "El recurso de amparo se planteará ante:",
-    "opciones": [
-     "El Tribunal Constitucional.",
-     "Los Tribunales ordinarios.",
-     "El Defensor del Pueblo.",
-     "Las tres respuestas anteriores son correctas."
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "El recurso de amparo puede ser planteado:",
     "opciones": [
      "Por cualquier persona, a título individual.",
@@ -24295,19 +24171,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "La Constitución Española entró en vigor:",
-    "opciones": [
-     "29 de diciembre de 1978",
-     "27 de diciembre de 1978",
-     "6 de diciembre de 1978",
-     "Ninguna es correcta"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -24656,18 +24519,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "La Constitución Española fue sancionada por S.M. el Rey:",
-    "opciones": [
-     "27 de diciembre de 1978",
-     "29 de diciembre de 1978",
-     "26 de diciembre de 1978",
-     "28 de diciembre de 1978"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Según el art. 31 de la CE, el gasto público realizará una asignación equitativa de los recursos públicos, y su programación y ejecución responderá a los criterios de:",
     "opciones": [
      "Eficiencia y economía",
@@ -24678,18 +24529,6 @@ window.LOTES_BASE = [
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
     "fijo": true
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Conforme al artículo 38 de la CE, se reconoce la libertad de empresa en el marco de:",
-    "opciones": [
-     "La legislación vigente",
-     "La Constitución",
-     "La economía de mercado",
-     "La economía de libre mercado"
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
    },
    {
     "categoria": "Constitución",
@@ -25229,19 +25068,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "La extradición se concederá atendiendo al principio de:",
-    "opciones": [
-     "Igualdad",
-     "Reciprocidad",
-     "Inviolabilidad",
-     "Ninguna es correcta"
-    ],
-    "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Qué tipo de asociaciones quedan prohibidas por la CE:",
     "opciones": [
      "Las secretas",
@@ -25464,18 +25290,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Según el art. 25 de la CE, (señale la correcta):",
-    "opciones": [
-     "Nadie puede ser condenado o multado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento",
-     "Nadie puede ser condenado o enjuiciado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento",
-     "Nadie puede ser juzgado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento",
-     "Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento"
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "La detención preventiva no podrá durar más:",
     "opciones": [
      "Del tiempo aproximadamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos",
@@ -25655,18 +25469,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "La programación y ejecución del gasto público responderá a los criterios de:",
-    "opciones": [
-     "Igualdad y progresividad",
-     "Eficacia y economía",
-     "Coordinación y desconcentración",
-     "Eficiencia y economía"
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Señale la afirmación incorrecta:",
     "opciones": [
      "El artículo 21 de la Constitución Española reconoce el derecho de reunión",
@@ -25676,19 +25478,6 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "De acuerdo con el artículo 20 de la Constitución de 1978, el secuestro de publicaciones sólo podrá acordarse:",
-    "opciones": [
-     "En virtud de resolución judicial",
-     "En virtud de resolución judicial motivada",
-     "En virtud de comunicación previa a la autoridad judicial",
-     "Ninguna es correcta"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
    },
    {
     "categoria": "Constitución",
@@ -25724,18 +25513,6 @@ window.LOTES_BASE = [
      "4"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Cuántos artículos tiene la CE:",
-    "opciones": [
-     "250",
-     "169",
-     "179",
-     "189"
-    ],
-    "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
    },
    {
@@ -26395,18 +26172,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Según el artículo 140 de la constitución, los municipios:",
-    "opciones": [
-     "No gozarán de personalidad jurídica.",
-     "Gozarán de personalidad jurídica propia.",
-     "Gozarán de personalidad jurídica plena.",
-     "Gozarán de personalidad jurídica propia y plena."
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Según el artículo 141.1 de la constitución española, cualquier alteración de los límites provinciales habrá de ser aprobada por las cortes generales mediante:",
     "opciones": [
      "Decreto-ley.",
@@ -26535,18 +26300,6 @@ window.LOTES_BASE = [
      "Únicamente en artículos."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "¿Cómo se organiza territorialmente el estado, según el artículo 137 de la constitución española?",
-    "opciones": [
-     "En entidades locales y autonómicas.",
-     "En municipios, en provincias y en las comunidades autónomas que se constituyan.",
-     "En municipios, mancomunidades, provincias, territorios insulares y comunidades autónomas.",
-     "En municipios, provincias, territorios insulares y en las comunidades autónomas que se constituyan."
-    ],
-    "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
    },
    {
@@ -26769,18 +26522,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "La enseñanza básica según la Constitución Española:",
-    "opciones": [
-     "No es obligatoria.",
-     "Es obligatoria y pública.",
-     "Es obligatoria y gratuita.",
-     "Es obligatoria salvo en los colegios concertados."
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "La libertad ideológica y de culto, es garantizada por la Constitución dentro de:",
     "opciones": [
      "Los derechos fundamentales y libertades públicas.",
@@ -26801,19 +26542,6 @@ window.LOTES_BASE = [
      "Ninguna de las anteriores respuestas es correcta"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "La vigente Constitución Española fue ratificada en referéndum:",
-    "opciones": [
-     "El 8 de diciembre de 1978.",
-     "El 6 de diciembre de 1978.",
-     "El 6 de diciembre de 1979.",
-     "Ninguna es correcta."
-    ],
-    "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
     "fijo": true
    },
@@ -27363,31 +27091,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Las Haciendas Locales se nutrirán fundamentalmente de:",
-    "opciones": [
-     "Tributos propios y de participación en los de las Comunidades Autónomas",
-     "La participación en los tributos del Estado y de las Comunidades Autónomas",
-     "Tributos propios y de participación en los del Estado",
-     "Tributos propios y de participación en los del Estado y de las Comunidades Autónomas"
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Los Concejales serán elegidos por:",
-    "opciones": [
-     "El Alcalde del municipio en la forma establecida por la ley",
-     "Los vecinos o por el Alcalde del municipio en la forma establecida por la ley",
-     "Los vecinos del municipio mediante sufragio universal, igual, libre, directo y secreto",
-     "Ninguna es correcta"
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Los requisitos de iniciativa del proceso autonómico deberán ser cumplidos en el plazo de:",
     "opciones": [
      "3 meses desde el primer acuerdo adoptado al respecto por alguna de las Corporaciones locales interesadas",
@@ -27671,19 +27374,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Las Comunidades Autónomas podrán asumir competencias en:",
-    "opciones": [
-     "Las aguas minerales y termales",
-     "Fomento de la cultura y de la investigación",
-     "Sanidad e higiene",
-     "Todas son correctas"
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Los Estatutos de Autonomía deberán contener (señale la incorrecta):",
     "opciones": [
      "La denominación de la Comunidad que mejor corresponda con su identidad socioeconómica",
@@ -27839,18 +27529,6 @@ window.LOTES_BASE = [
      "A los principios de igualdad, fraternidad, libertad y solidaridad.",
      "A los principios constitucionales de convivencia y a los derechos fundamentales.",
      "A los principios democráticos de convivencia y a los derechos y libertades fundamentales"
-    ],
-    "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "El artículo 138 de la Constitución Española de 1978 establece que \"El Estado garantiza la realización efectiva del principio de solidaridad consagrado en el artículo 2 de la Constitución velando por:",
-    "opciones": [
-     "El establecimiento de un equilibrio social y educativo adecuado y justo entre las diversas partes del territorio español, y atendiendo en particular a las circunstancias del hecho insular.",
-     "El establecimiento de un equilibrio económico adecuado y justo entre las diversas partes del territorio español, y atendiendo en particular a las circunstancias de cada Comunidad Autónoma.",
-     "El establecimiento de unas políticas sociales equilibradas y justas entre las diversas partes del territorio español, y atendiendo en particular a las circunstancias del hecho insular.",
-     "El establecimiento de un equilibrio económico adecuado y justo entre las diversas partes del territorio español, y atendiendo en particular a tas circunstancias del hecho insular."
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste."
