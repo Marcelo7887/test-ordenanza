@@ -399,7 +399,7 @@
 </main>
 
 
-<script src="preguntas.js?v=202612161015"></script>
+<script src="preguntas.js?v=202612170838"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -1409,7 +1409,11 @@
       coger(nuevas.filter(noRec), N);
       var libre = function (p) { return !descansa(p); };
       coger(malas.filter(libre), N); coger(repasos.filter(libre), N); coger(nuevas.filter(libre), N);
-      coger(malas, N); coger(repasos, N); coger(nuevas, N);
+      // si ya no quedan descansadas suficientes: primero las que llevan MÁS tiempo sin salir (y no las de hoy)
+      var resto = malas.concat(repasos, nuevas).sort(function (a, b) {
+        return (prog["d_" + a.clave] || 0) - (prog["d_" + b.clave] || 0) || (rec[a.clave] ? 1 : 0) - (rec[b.clave] ? 1 : 0);
+      });
+      coger(resto, N);
       lista = barajar(elegidas);
     }
     guardarRecientes(lista);
@@ -1967,6 +1971,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 16/12/2026 10:15</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 17/12/2026 08:38</p>
 </body>
 </html>
