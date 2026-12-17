@@ -16974,19 +16974,6 @@ window.LOTES_BASE = [
   "preguntas": [
    {
     "categoria": "Constitución",
-    "pregunta": "¿Cuántos artículos tiene la Constitución?:",
-    "opciones": [
-     "159",
-     "169",
-     "171",
-     "165"
-    ],
-    "correcta": 1,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 1.",
-    "articulo": "Estructura de la CE: Preámbulo, Título Preliminar, 10 Títulos y 169 artículos"
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Son ilegales las asociaciones:",
     "opciones": [
      "Que persigan fines tipificados como delito",
@@ -18890,21 +18877,6 @@ window.LOTES_BASE = [
     "articulo": "Estructura de la CE: Preámbulo, Título Preliminar, 10 Títulos y 169 artículos"
    },
    {
-    "categoria": "Constitución",
-    "pregunta": "Según lo establecido en el artículo 1 del Título Preliminar de la Constitución, los valores superiores del ordenamiento jurídico del Estado español son:",
-    "opciones": [
-     "Legalidad, jerarquía normativa, publicidad de las normas, irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, seguridad jurídica, responsabilidad, y la interdicción de la arbitrariedad de los poderes públicos.",
-     "Libertad, justicia, igualdad y pluralismo político.",
-     "Las respuestas a) y b) son correctas.",
-     "Ninguna respuesta es correcta, pues los valores superiores del ordenamiento jurídico no se enuncian en el Título Preliminar de la Constitución."
-    ],
-    "correcta": 1,
-    "explicacion": "AvA Oposiciones, Test Tema 1, pregunta 5.",
-    "academia": "AvA Oposiciones",
-    "articulo": "Art. 1.1 CE",
-    "fijo": true
-   },
-   {
     "categoria": "Administración Local",
     "pregunta": "El artículo 127 del Real Decreto Legislativo 781/1986, de 18 de abril, por el que se aprueba el texto refundido de las disposiciones legales vigentes en materia de Régimen Local, señala que una vez aprobada la Relación de Puestos de Trabajo se remitirá copia a la Administración del Estado y, en su caso, a la de la Comunidad Autónoma respectiva, dentro del plazo de:",
     "opciones": [
@@ -19710,34 +19682,6 @@ window.LOTES_BASE = [
     "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 3.",
     "academia": "temarioapp.com",
     "articulo": "Art. 53.2 CE"
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Conforme al artículo 54 de la Constitución Española, el Defensor del Pueblo es:",
-    "opciones": [
-     "El alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en el Título I.",
-     "Un órgano auxiliar del Gobierno para la defensa de los derechos ciudadanos.",
-     "El alto comisionado del Gobierno designado por el Congreso.",
-     "Un órgano del poder judicial designado por el Tribunal Supremo."
-    ],
-    "correcta": 0,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 4.",
-    "academia": "temarioapp.com",
-    "articulo": "Art. 54 CE"
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Según el artículo 1.2 de la Constitución Española, ¿en quién reside la soberanía nacional?",
-    "opciones": [
-     "En las Cortes Generales, como representantes del pueblo",
-     "En la Corona, que la ejerce a través del Rey",
-     "En el Gobierno, que es el órgano ejecutivo del Estado",
-     "En el pueblo español, del que emanan los poderes del Estado"
-    ],
-    "correcta": 3,
-    "explicacion": "Test gratuito Subalterno (temarioapp.com), pregunta 5.",
-    "academia": "temarioapp.com",
-    "articulo": "Art. 1.2 CE"
    },
    {
     "categoria": "Igualdad y violencia de género",
@@ -21789,7 +21733,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 13 CE"
    },
    {
     "categoria": "Constitución",
@@ -21815,7 +21760,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -21841,7 +21787,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 11 CE"
    },
    {
     "categoria": "Constitución",
@@ -21854,7 +21801,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -21866,7 +21814,8 @@ window.LOTES_BASE = [
      "No podrá ser limitado por motivos políticos o culturales"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 19 CE"
    },
    {
     "categoria": "Constitución",
@@ -21878,7 +21827,8 @@ window.LOTES_BASE = [
      "El Tribunal Constitucional"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -21890,7 +21840,8 @@ window.LOTES_BASE = [
      "El alto comisionado de las Cortes Generales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -21903,7 +21854,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 48 CE"
    },
    {
     "categoria": "Constitución",
@@ -21915,7 +21867,8 @@ window.LOTES_BASE = [
      "Sanciones judiciales únicamente"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 45 CE"
    },
    {
     "categoria": "Constitución",
@@ -21927,7 +21880,8 @@ window.LOTES_BASE = [
      "Para fines de interés universal"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 34 CE"
    },
    {
     "categoria": "Constitución",
@@ -21951,7 +21905,8 @@ window.LOTES_BASE = [
      "El estado"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 42 CE"
    },
    {
     "categoria": "Constitución",
@@ -21975,7 +21930,8 @@ window.LOTES_BASE = [
      "Derecho de fundación"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -21987,7 +21943,8 @@ window.LOTES_BASE = [
      "En ningún caso"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 16.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -22025,7 +21982,8 @@ window.LOTES_BASE = [
      "Derechos e intereses legítimos, sin que, en ningún caso pueda producirse abandono"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 24 CE"
    },
    {
     "categoria": "Constitución",
@@ -22051,7 +22009,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 20.4 CE"
    },
    {
     "categoria": "Constitución",
@@ -22077,7 +22036,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 31.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -22089,7 +22049,8 @@ window.LOTES_BASE = [
      "Una Ley ordinaria"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -22101,7 +22062,8 @@ window.LOTES_BASE = [
      "Democráticas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 52 CE"
    },
    {
     "categoria": "Constitución",
@@ -22113,7 +22075,8 @@ window.LOTES_BASE = [
      "Producir la inmediata puesta en libertad de toda persona detenida ilegalmente"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -22126,7 +22089,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 20 CE"
    },
    {
     "categoria": "Constitución",
@@ -22150,7 +22114,8 @@ window.LOTES_BASE = [
      "Un reglamento interno podrá limitar o exceptuar el ejercicio de este derecho"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 28 CE"
    },
    {
     "categoria": "Constitución",
@@ -22174,7 +22139,8 @@ window.LOTES_BASE = [
      "Ilegítimas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 34 CE"
    },
    {
     "categoria": "Constitución",
@@ -22200,7 +22166,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 32 CE"
    },
    {
     "categoria": "Constitución",
@@ -22212,7 +22179,8 @@ window.LOTES_BASE = [
      "Los poderes públicos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
+    "articulo": "Art. 41 CE"
    },
    {
     "categoria": "Constitución",
@@ -22238,7 +22206,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 51 CE"
    },
    {
     "categoria": "Constitución",
@@ -22251,7 +22220,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 01. Título I (1ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 22 CE"
    },
    {
     "categoria": "Constitución",
@@ -22288,7 +22258,8 @@ window.LOTES_BASE = [
      "una ley de bases"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 8 CE"
    },
    {
     "categoria": "Constitución",
@@ -22325,7 +22296,8 @@ window.LOTES_BASE = [
      "ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -22363,7 +22335,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 31 CE"
    },
    {
     "categoria": "Constitución",
@@ -22375,7 +22348,8 @@ window.LOTES_BASE = [
      "todos los ciudadanos están obligados a afiliarse a un sindicato"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 28 CE"
    },
    {
     "categoria": "Constitución",
@@ -22411,7 +22385,8 @@ window.LOTES_BASE = [
      "para quienes violen lo dispuesto en el apartado anterior se establecerán sanciones administrativas, así como la obligación de reparar el daño causado. En ningún caso podrán establecerse sanciones penales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 45 CE"
    },
    {
     "categoria": "Constitución",
@@ -22423,7 +22398,8 @@ window.LOTES_BASE = [
      "sin que en ningún caso pueda hacerse discriminación por razón de cualquier circunstancia personal o social"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 35 CE"
    },
    {
     "categoria": "Constitución",
@@ -22471,7 +22447,8 @@ window.LOTES_BASE = [
      "de alarma, de excepción o de sitio"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 28 CE"
    },
    {
     "categoria": "Constitución",
@@ -22483,7 +22460,8 @@ window.LOTES_BASE = [
      "no podrá suspenderse en ningún caso"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -22495,7 +22473,8 @@ window.LOTES_BASE = [
      "no podrá suspenderse en ningún caso"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 03. Título Preliminar y Título I», test que aportaste.",
+    "articulo": "Art. 22 CE"
    },
    {
     "categoria": "Constitución",
@@ -22520,7 +22499,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 3 CE"
    },
    {
     "categoria": "Constitución",
@@ -22533,7 +22513,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 9.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -22545,7 +22526,8 @@ window.LOTES_BASE = [
      "La villa de Madrid"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 5 CE"
    },
    {
     "categoria": "Constitución",
@@ -22558,7 +22540,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 2 CE"
    },
    {
     "categoria": "Constitución",
@@ -22609,7 +22592,8 @@ window.LOTES_BASE = [
      "Social y jurídico de Derecho"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 1 CE"
    },
    {
     "categoria": "Constitución",
@@ -22621,7 +22605,8 @@ window.LOTES_BASE = [
      "Reconoce y garantiza el derecho a la autonomía de las nacionalidades y provincias que la integran"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 2 CE"
    },
    {
     "categoria": "Constitución",
@@ -22634,7 +22619,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 6 CE"
    },
    {
     "categoria": "Constitución",
@@ -22659,7 +22645,8 @@ window.LOTES_BASE = [
      "Estado de derecho"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 1.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -22671,7 +22658,8 @@ window.LOTES_BASE = [
      "Artículo 7"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 9 CE"
    },
    {
     "categoria": "Constitución",
@@ -22682,7 +22670,8 @@ window.LOTES_BASE = [
      "Seguridad jurídica"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 9 CE"
    },
    {
     "categoria": "Constitución",
@@ -22693,7 +22682,8 @@ window.LOTES_BASE = [
      "Seguridad jurídica"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 9 CE"
    },
    {
     "categoria": "Constitución",
@@ -22718,7 +22708,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 3 CE"
    },
    {
     "categoria": "Constitución",
@@ -22731,7 +22722,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 2 CE"
    },
    {
     "categoria": "Constitución",
@@ -22743,7 +22735,8 @@ window.LOTES_BASE = [
      "Participación política"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 6 CE"
    },
    {
     "categoria": "Constitución",
@@ -22756,7 +22749,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 3 CE"
    },
    {
     "categoria": "Constitución",
@@ -22794,7 +22788,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 9 CE"
    },
    {
     "categoria": "Constitución",
@@ -22807,7 +22802,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 8 CE"
    },
    {
     "categoria": "Constitución",
@@ -22819,7 +22815,8 @@ window.LOTES_BASE = [
      "Tres franjas horizontales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 4 CE"
    },
    {
     "categoria": "Constitución",
@@ -22869,7 +22866,8 @@ window.LOTES_BASE = [
      "Reside en el pueblo español, del que emanan los poderes del Estado"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 1.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -22895,7 +22893,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 5 CE"
    },
    {
     "categoria": "Constitución",
@@ -22908,7 +22907,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 6 CE"
    },
    {
     "categoria": "Constitución",
@@ -22920,7 +22920,8 @@ window.LOTES_BASE = [
      "La libertad"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
+    "articulo": "Art. 1 CE"
    },
    {
     "categoria": "Constitución",
@@ -22957,7 +22958,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 7 CE"
    },
    {
     "categoria": "Constitución",
@@ -22982,7 +22984,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 04. Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 9.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -22994,7 +22997,8 @@ window.LOTES_BASE = [
      "El 12 de enero de 1976."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 1.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -23078,7 +23082,8 @@ window.LOTES_BASE = [
      "Dos, ordinario y sumario."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 166 CE"
    },
    {
     "categoria": "Constitución",
@@ -23114,7 +23119,8 @@ window.LOTES_BASE = [
      "A la Constitución y a la ley."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 9 CE"
    },
    {
     "categoria": "Constitución",
@@ -23162,7 +23168,8 @@ window.LOTES_BASE = [
      "El Título IX."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 166 CE"
    },
    {
     "categoria": "Constitución",
@@ -23187,7 +23194,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 4 CE"
    },
    {
     "categoria": "Constitución",
@@ -23211,7 +23219,8 @@ window.LOTES_BASE = [
      "Se regulan por Ley Orgánica, conforme al mandato constitucional."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 8 CE"
    },
    {
     "categoria": "Constitución",
@@ -23311,18 +23320,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "Las demás lenguas españolas serán también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos, según el artículo ...",
-    "opciones": [
-     "Artículo 2.2",
-     "Artículo 3.2",
-     "Artículo 2.3",
-     "Artículo 3.1"
-    ],
-    "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "A tenor del contenido del artículo 1.1. de la Constitución española de 1978, ¿en qué tipo de Estado se constituyó el Estado español?",
     "opciones": [
      "Social, democrático y capitalista.",
@@ -23331,7 +23328,8 @@ window.LOTES_BASE = [
      "La constitución del estado español no se recoge en el artículo citado en la pregunta."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 1.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -23343,7 +23341,8 @@ window.LOTES_BASE = [
      "Democrática."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 6 CE"
    },
    {
     "categoria": "Constitución",
@@ -23359,19 +23358,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "La capital del Estado es:",
-    "opciones": [
-     "Madrid, según art 5",
-     "Villa de Madrid, según art 5",
-     "Madrid, según art 4",
-     "a y b son correctas"
-    ],
-    "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "Las Banderas y enseñas propias de las Comunidades Autónomas, reconocidas en sus Estatutos:",
     "opciones": [
      "Se utilizarán junto con la española sólo en los actos oficiales de carácter estatal",
@@ -23380,7 +23366,8 @@ window.LOTES_BASE = [
      "Se utilizarán en sustitución de la española en los edificios públicos oficiales propios de cada Comunidad."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 4 CE"
    },
    {
     "categoria": "Constitución",
@@ -23392,7 +23379,8 @@ window.LOTES_BASE = [
      "Artículo 6"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 05. Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 6 CE"
    },
    {
     "categoria": "Constitución",
@@ -23453,7 +23441,8 @@ window.LOTES_BASE = [
      "Todos los españoles"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 29 CE"
    },
    {
     "categoria": "Constitución",
@@ -23466,7 +23455,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 37 CE"
    },
    {
     "categoria": "Constitución",
@@ -23478,7 +23468,8 @@ window.LOTES_BASE = [
      "sólo pueden ejercer tal derecho, en nombre de los trabajadores, las centrales sindicalesmayoritarias"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 28 CE"
    },
    {
     "categoria": "Constitución",
@@ -23490,7 +23481,8 @@ window.LOTES_BASE = [
      "de acuerdo con su respectiv arenta"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 31 CE"
    },
    {
     "categoria": "Constitución",
@@ -23527,7 +23519,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 163 CE"
    },
    {
     "categoria": "Constitución",
@@ -23539,7 +23532,8 @@ window.LOTES_BASE = [
      "sólo por el defensor del pueblo"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 162 CE"
    },
    {
     "categoria": "Constitución",
@@ -23564,7 +23558,8 @@ window.LOTES_BASE = [
      "los derechos y libertades que se contempaln en los capítulos primero y tercero del título I de la CE"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -23576,7 +23571,8 @@ window.LOTES_BASE = [
      "sólo por 50 diputados y por 50 senadores"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -23599,7 +23595,8 @@ window.LOTES_BASE = [
      "constitución 1931"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23611,7 +23608,8 @@ window.LOTES_BASE = [
      "Alemania"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23623,7 +23621,8 @@ window.LOTES_BASE = [
      "los derechos del titulo I no susceptibles del recurso de amparo"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23635,7 +23634,8 @@ window.LOTES_BASE = [
      "art 60"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23647,7 +23647,8 @@ window.LOTES_BASE = [
      "gobierno"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23660,7 +23661,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23672,7 +23674,8 @@ window.LOTES_BASE = [
      "el gobierno"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23684,7 +23687,8 @@ window.LOTES_BASE = [
      "a instancia de las cortes generales"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -23709,7 +23713,8 @@ window.LOTES_BASE = [
      "el gobierno, para posteriormente dar cuenta a la cortes generales"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -23733,7 +23738,8 @@ window.LOTES_BASE = [
      "no es susceptible de suspensión ningún derecho"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -23745,7 +23751,8 @@ window.LOTES_BASE = [
      "si, pero en la CE, no se fija plazo alguno de prórroga"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -23757,7 +23764,8 @@ window.LOTES_BASE = [
      "el gobierno, dando cuenta a las cortes generales"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -23769,7 +23777,8 @@ window.LOTES_BASE = [
      "el gobierno, para posteriormnete dar cuenta al congreso"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -23781,7 +23790,8 @@ window.LOTES_BASE = [
      "no se fija plazo alguno"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -23793,7 +23803,8 @@ window.LOTES_BASE = [
      "si, pero en la CE, no se fija plazo de prórroga"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 06. Estado de alarma, excepción y sitio», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -23867,7 +23878,8 @@ window.LOTES_BASE = [
      "La raza."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 14 CE"
    },
    {
     "categoria": "Constitución",
@@ -23891,7 +23903,8 @@ window.LOTES_BASE = [
      "Sólo puede ser obligada cuando se trate de asuntos políticos."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 16.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -23903,7 +23916,8 @@ window.LOTES_BASE = [
      "El tiempo mínimo necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, pero, en todo caso, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial en el plazo máximo de 48 horas."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -23927,7 +23941,8 @@ window.LOTES_BASE = [
      "La formación profesional y reeducación del penado."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 25 CE"
    },
    {
     "categoria": "Constitución",
@@ -23939,7 +23954,8 @@ window.LOTES_BASE = [
      "Ninguna de las respuestas anteriores es correcta."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -23951,7 +23967,8 @@ window.LOTES_BASE = [
      "Ninguna de las respuestas anteriores es correcta."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -24012,7 +24029,8 @@ window.LOTES_BASE = [
      "No, en ningún caso."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 8 CE"
    },
    {
     "categoria": "Constitución",
@@ -24024,7 +24042,8 @@ window.LOTES_BASE = [
      "En el Capítulo Tercero del Título I."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 33 CE"
    },
    {
     "categoria": "Constitución",
@@ -24036,7 +24055,8 @@ window.LOTES_BASE = [
      "Opinión o cualquier otra condición o circunstancia personal o social."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 14 CE"
    },
    {
     "categoria": "Constitución",
@@ -24052,18 +24072,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "El recurso de amparo puede ser planteado:",
-    "opciones": [
-     "Por cualquier persona, a título individual.",
-     "Sólo por el Defensor del Pueblo.",
-     "Sólo por el Presidente del Gobierno.",
-     "Sólo por cincuenta Diputados o cincuenta Senadores."
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "¿En qué artículo constitucional se define el Defensor del Pueblo?",
     "opciones": [
      "En el art. 30.",
@@ -24072,7 +24080,8 @@ window.LOTES_BASE = [
      "En el art. 60."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -24084,7 +24093,8 @@ window.LOTES_BASE = [
      "Todos pueden suspenderse"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Repaso Título I», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -24097,7 +24107,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 24 CE"
    },
    {
     "categoria": "Constitución",
@@ -24146,7 +24157,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 35 CE"
    },
    {
     "categoria": "Constitución",
@@ -24158,7 +24170,8 @@ window.LOTES_BASE = [
      "Se prohíben en el ámbito sindical"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 26 CE"
    },
    {
     "categoria": "Constitución",
@@ -24170,7 +24183,8 @@ window.LOTES_BASE = [
      "Podrá derivar en la imposición de una prestación social sustitutoria"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 30 CE"
    },
    {
     "categoria": "Constitución",
@@ -24182,7 +24196,8 @@ window.LOTES_BASE = [
      "Las causas de separación y disolución y sus efectos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 32 CE"
    },
    {
     "categoria": "Constitución",
@@ -24193,7 +24208,8 @@ window.LOTES_BASE = [
      "Los niños gozarán de la protección prevista en los acuerdos nacionales que velan por sus derechos."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 39.4 CE"
    },
    {
     "categoria": "Constitución",
@@ -24206,7 +24222,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 33 CE"
    },
    {
     "categoria": "Constitución",
@@ -24217,7 +24234,8 @@ window.LOTES_BASE = [
      "Las asociaciones que persigan fines o utilicen medios tipificados como delitos son legales"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 22 CE"
    },
    {
     "categoria": "Constitución",
@@ -24229,7 +24247,8 @@ window.LOTES_BASE = [
      "Se prohíben los Tribunales de Honor en el ámbito de la Administración Civil"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 25 CE"
    },
    {
     "categoria": "Constitución",
@@ -24253,7 +24272,8 @@ window.LOTES_BASE = [
      "Art. 30"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 29 CE"
    },
    {
     "categoria": "Constitución",
@@ -24266,7 +24286,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 47 CE"
    },
    {
     "categoria": "Constitución",
@@ -24279,7 +24300,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 16 CE"
    },
    {
     "categoria": "Constitución",
@@ -24304,7 +24326,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 13 CE"
    },
    {
     "categoria": "Constitución",
@@ -24329,7 +24352,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 24 CE"
    },
    {
     "categoria": "Constitución",
@@ -24342,7 +24366,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 21 CE"
    },
    {
     "categoria": "Constitución",
@@ -24354,7 +24379,8 @@ window.LOTES_BASE = [
      "Obligatorio"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 37 CE"
    },
    {
     "categoria": "Constitución",
@@ -24367,7 +24393,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 49 CE"
    },
    {
     "categoria": "Constitución",
@@ -24379,7 +24406,8 @@ window.LOTES_BASE = [
      "Título I Capítulo II Sección Segunda"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 30 CE"
    },
    {
     "categoria": "Constitución",
@@ -24403,7 +24431,8 @@ window.LOTES_BASE = [
      "Los profesores"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 27 CE"
    },
    {
     "categoria": "Constitución",
@@ -24428,7 +24457,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 55 CE"
    },
    {
     "categoria": "Constitución",
@@ -24441,7 +24471,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -24453,7 +24484,8 @@ window.LOTES_BASE = [
      "Los poderes públicos promoverán la información y la educación de los consumidores y usuarios"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 51 CE"
    },
    {
     "categoria": "Constitución",
@@ -24477,7 +24509,8 @@ window.LOTES_BASE = [
      "En las diligencias policiales y judiciales en los términos que la ley establezca"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -24490,7 +24523,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 24 CE"
    },
    {
     "categoria": "Constitución",
@@ -24503,7 +24537,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -24528,7 +24563,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 31 CE"
    },
    {
     "categoria": "Constitución",
@@ -24541,7 +24577,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 07. Título I (3ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 53 CE"
    },
    {
     "categoria": "Constitución",
@@ -24566,7 +24603,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 15 CE"
    },
    {
     "categoria": "Constitución",
@@ -24578,7 +24616,8 @@ window.LOTES_BASE = [
      "Los delitos fiscales"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 13 CE"
    },
    {
     "categoria": "Constitución",
@@ -24590,7 +24629,8 @@ window.LOTES_BASE = [
      "Un decreto legislativo"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 30 CE"
    },
    {
     "categoria": "Constitución",
@@ -24602,7 +24642,8 @@ window.LOTES_BASE = [
      "Nadie podrá ser privado de sus bienes y hacienda sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 33 CE"
    },
    {
     "categoria": "Constitución",
@@ -24615,7 +24656,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 20 CE"
    },
    {
     "categoria": "Constitución",
@@ -24628,7 +24670,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 25.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -24640,7 +24683,8 @@ window.LOTES_BASE = [
      "Todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el deber de conservarlo"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 44 CE"
    },
    {
     "categoria": "Constitución",
@@ -24653,7 +24697,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 49 CE"
    },
    {
     "categoria": "Constitución",
@@ -24666,7 +24711,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 49 CE"
    },
    {
     "categoria": "Constitución",
@@ -24679,7 +24725,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 52 CE"
    },
    {
     "categoria": "Constitución",
@@ -24704,7 +24751,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -24730,7 +24778,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 22 CE"
    },
    {
     "categoria": "Constitución",
@@ -24742,7 +24791,8 @@ window.LOTES_BASE = [
      "Depende de la normativa propia de cada Cuerpo"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 29 CE"
    },
    {
     "categoria": "Constitución",
@@ -24767,7 +24817,8 @@ window.LOTES_BASE = [
      "Los españoles y los extranjeros residentes en España"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 15 CE"
    },
    {
     "categoria": "Constitución",
@@ -24780,7 +24831,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 23 CE"
    },
    {
     "categoria": "Constitución",
@@ -24793,7 +24845,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 55 CE"
    },
    {
     "categoria": "Constitución",
@@ -24805,7 +24858,8 @@ window.LOTES_BASE = [
      "Una ley lo determinará"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 43 CE"
    },
    {
     "categoria": "Constitución",
@@ -24817,7 +24871,8 @@ window.LOTES_BASE = [
      "Conservación y promoción"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 46 CE"
    },
    {
     "categoria": "Constitución",
@@ -24829,7 +24884,8 @@ window.LOTES_BASE = [
      "La autoridad"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 21 CE"
    },
    {
     "categoria": "Constitución",
@@ -24867,7 +24923,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 40 CE"
    },
    {
     "categoria": "Constitución",
@@ -24879,7 +24936,8 @@ window.LOTES_BASE = [
      "El derecho de reunión pacífica y sin armas"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 55 CE"
    },
    {
     "categoria": "Constitución",
@@ -24891,7 +24949,8 @@ window.LOTES_BASE = [
      "Justicia y progresividad"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 31 CE"
    },
    {
     "categoria": "Constitución",
@@ -24904,7 +24963,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 22 CE"
    },
    {
     "categoria": "Constitución",
@@ -24916,7 +24976,8 @@ window.LOTES_BASE = [
      "Además del de huelga, el de reunión"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 28 CE"
    },
    {
     "categoria": "Constitución",
@@ -24929,7 +24990,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 35 CE"
    },
    {
     "categoria": "Constitución",
@@ -24941,7 +25003,8 @@ window.LOTES_BASE = [
      "Todos ellos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 55 CE"
    },
    {
     "categoria": "Constitución",
@@ -24953,7 +25016,8 @@ window.LOTES_BASE = [
      "Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -24978,7 +25042,8 @@ window.LOTES_BASE = [
      "El funcionamiento de los servicios básicos de la comunidad"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 37 CE"
    },
    {
     "categoria": "Constitución",
@@ -24990,7 +25055,8 @@ window.LOTES_BASE = [
      "Protección social, económica y jurídica de la familia"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 39 CE"
    },
    {
     "categoria": "Constitución",
@@ -25003,7 +25069,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 25 CE"
    },
    {
     "categoria": "Constitución",
@@ -25016,7 +25083,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 11 CE"
    },
    {
     "categoria": "Constitución",
@@ -25040,7 +25108,8 @@ window.LOTES_BASE = [
      "Ninguno de ellos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 08. Título I (4ª parte)», test que aportaste.",
+    "articulo": "Art. 20 CE"
    },
    {
     "categoria": "Constitución",
@@ -25064,7 +25133,8 @@ window.LOTES_BASE = [
      "Los tratados y la ley"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 13 CE"
    },
    {
     "categoria": "Constitución",
@@ -25089,7 +25159,8 @@ window.LOTES_BASE = [
      "En virtud de resolución judicial acordada"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 20 CE"
    },
    {
     "categoria": "Constitución",
@@ -25101,7 +25172,8 @@ window.LOTES_BASE = [
      "Tutela efectiva de los abogados y magistrados en el ejercicio de sus derechos e intereses legítimos"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 24 CE"
    },
    {
     "categoria": "Constitución",
@@ -25113,7 +25185,8 @@ window.LOTES_BASE = [
      "Obligatoria y gratuita"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 27 CE"
    },
    {
     "categoria": "Constitución",
@@ -25126,7 +25199,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 30 CE"
    },
    {
     "categoria": "Constitución",
@@ -25138,7 +25212,8 @@ window.LOTES_BASE = [
      "Fines de interés particular"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 34 CE"
    },
    {
     "categoria": "Constitución",
@@ -25150,7 +25225,8 @@ window.LOTES_BASE = [
      "Todos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 32 CE"
    },
    {
     "categoria": "Constitución",
@@ -25162,7 +25238,8 @@ window.LOTES_BASE = [
      "Todos ellos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 40 CE"
    },
    {
     "categoria": "Constitución",
@@ -25175,7 +25252,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 47 CE"
    },
    {
     "categoria": "Constitución",
@@ -25199,7 +25277,8 @@ window.LOTES_BASE = [
      "Los poderes públicos"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 51 CE"
    },
    {
     "categoria": "Constitución",
@@ -25248,7 +25327,8 @@ window.LOTES_BASE = [
      "Los Ayuntamientos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 47 CE"
    },
    {
     "categoria": "Constitución",
@@ -25260,7 +25340,8 @@ window.LOTES_BASE = [
      "Penales o administrativas, según proceda"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 45 CE"
    },
    {
     "categoria": "Constitución",
@@ -25286,7 +25367,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 27 CE"
    },
    {
     "categoria": "Constitución",
@@ -25299,7 +25381,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -25312,7 +25395,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 16.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -25363,7 +25447,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 23.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -25376,7 +25461,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 24 CE"
    },
    {
     "categoria": "Constitución",
@@ -25389,7 +25475,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 22 CE"
    },
    {
     "categoria": "Constitución",
@@ -25401,7 +25488,8 @@ window.LOTES_BASE = [
      "Se reconoce la autonomía de las Universidades, en los términos que la ley establezca. Se reconoce la autonomía de las Universidades, en los términos que la ley establezca. Se reconoce la autonomía de las Universidades, en los términos que la ley establezca."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
+    "articulo": "Art. 27 CE"
    },
    {
     "categoria": "Constitución",
@@ -25414,7 +25502,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 25 CE"
    },
    {
     "categoria": "Constitución",
@@ -25452,7 +25541,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Cuestionario 09. Título I (5ª parte)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 55.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -25614,19 +25704,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Constitución",
-    "pregunta": "La estructura interna de los partidos políticos y sindicatos deberá ser:",
-    "opciones": [
-     "Democráticos",
-     "Parlamentarios",
-     "Judiciales",
-     "Ninguna es correcta"
-    ],
-    "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
-    "fijo": true
-   },
-   {
-    "categoria": "Constitución",
     "pregunta": "La Nación española, deseando establecer la justicia, la libertad y la seguridad y promover el bien de cuantos la integran, en uso de su soberanía, proclama su voluntad de",
     "opciones": [
      "Garantizar la convivencia democrática dentro de la Constitución y de las leyes conforme a un orden económico y social justo",
@@ -25672,7 +25749,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 1.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -25696,7 +25774,8 @@ window.LOTES_BASE = [
      "Ejército de tierra, armada y aire"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 8 CE"
    },
    {
     "categoria": "Constitución",
@@ -25733,7 +25812,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 8 CE"
    },
    {
     "categoria": "Constitución",
@@ -25745,20 +25825,8 @@ window.LOTES_BASE = [
      "La bandera de España está formada por tres franjas verticales, roja, amarilla y roja, siendo la roja de doble anchura que cada una de las amarillas"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "Según art 5 de la CE:",
-    "opciones": [
-     "La capital de estado es la villa de Madrid",
-     "Los estatutos podrán reconocer banderas y enseñas propias de las CCAA",
-     "La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural que será objeto de especial respeto y protección",
-     "a y c son correctas"
-    ],
-    "correcta": 0,
     "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
-    "fijo": true
+    "articulo": "Art. 4.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -25770,19 +25838,8 @@ window.LOTES_BASE = [
      "La c, añadiendo que su estructura interna y funcionamiento beberán ser democráticos"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "El Defensor del Pueblo:",
-    "opciones": [
-     "Es designado por el Rey, dando cuenta de su actividad a las Cortes Generales.",
-     "Es designado por el Congreso de los Diputados, dando cuenta de su actividad al Rey.",
-     "Es designado por las Cortes Generales, a las que dará cuenta.",
-     "Es designado por el Gobierno de la Nación, al que dará cuenta."
-    ],
-    "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Estructura y Título Preliminar», test que aportaste.",
+    "articulo": "Art. 6 CE"
    },
    {
     "categoria": "Constitución",
@@ -25794,7 +25851,8 @@ window.LOTES_BASE = [
      "Se reconoce únicamente a los trabajadores."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 37 CE"
    },
    {
     "categoria": "Constitución",
@@ -25806,7 +25864,8 @@ window.LOTES_BASE = [
      "Podrá corresponder a los ciudadanos extranjeros, pero sólo para el derecho de sufragio activo en las elecciones municipales."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 23 CE"
    },
    {
     "categoria": "Constitución",
@@ -25818,7 +25877,8 @@ window.LOTES_BASE = [
      "Garantizará la asistencia y prestaciones sociales suficientes ante situaciones de necesidad."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 41 CE"
    },
    {
     "categoria": "Constitución",
@@ -25830,7 +25890,8 @@ window.LOTES_BASE = [
      "La reconoce, la garantiza y la protege."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 16.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -25842,7 +25903,8 @@ window.LOTES_BASE = [
      "La Constitución afirma que serán regulados por Ley Orgánica."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 36 CE"
    },
    {
     "categoria": "Constitución",
@@ -25854,7 +25916,8 @@ window.LOTES_BASE = [
      "Más del tiempo imprescindible para la realización de las averiguaciones necesarias tendentes al esclarecimiento de los hechos."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -25890,7 +25953,8 @@ window.LOTES_BASE = [
      "Permanecen vigentes en la administración civil tras la aprobación de la Constitución."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 26 CE"
    },
    {
     "categoria": "Constitución",
@@ -25902,7 +25966,8 @@ window.LOTES_BASE = [
      "Los miembros del Ejército de Tierra."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 29 CE"
    },
    {
     "categoria": "Constitución",
@@ -25914,7 +25979,8 @@ window.LOTES_BASE = [
      "Sí, por medio de resolución judicial o administrativa."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -25926,7 +25992,8 @@ window.LOTES_BASE = [
      "El artículo 35."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test preguntas oficiales CE», test que aportaste.",
+    "articulo": "Art. 35 CE"
    },
    {
     "categoria": "Constitución",
@@ -25962,7 +26029,8 @@ window.LOTES_BASE = [
      "No será preciso dejar transcurrir el plazo de cinco años a que se refiere el apartado 2 del artículo 148 cuando la iniciativa del proceso autonómico sea acordada dentro del plazo del artículo 143.2, además de por las diputaciones o los órganos interinsulares correspondientes, por las tres cuartas partes de los municipios de cada una de las provincias afectadas que representen, al menos, la mitad del censo electoral de cada una de ellas y dicha iniciativa sea ratificada mediante referéndum por el voto afirmativo de la mayoría absoluta de los electores de cada provincia en los términos que establezca una ley orgánica."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 151.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -25974,7 +26042,8 @@ window.LOTES_BASE = [
      "Leyes de delegación."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 150.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -25986,7 +26055,8 @@ window.LOTES_BASE = [
      "Reconoce el derecho de los españoles a elegir libremente su residencia y a circular por el territorio nacional."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -25998,7 +26068,8 @@ window.LOTES_BASE = [
      "Ninguna de las opciones anteriores es correcta."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 141.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -26022,7 +26093,8 @@ window.LOTES_BASE = [
      "Los vecinos del municipio o mancomunidad de municipios."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -26034,7 +26106,8 @@ window.LOTES_BASE = [
      "El gobierno, previo dictamen del consejo de estado."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 150.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26047,7 +26120,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 2,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26071,7 +26145,8 @@ window.LOTES_BASE = [
      "Ninguna de las otras respuestas es correcta."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -26083,7 +26158,8 @@ window.LOTES_BASE = [
      "Promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales, efectivas, eficaces y eficientes; remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida económica, cultural y social."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 9.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26095,7 +26171,8 @@ window.LOTES_BASE = [
      "Los montes y aprovechamientos forestales."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 148 CE"
    },
    {
     "categoria": "Constitución",
@@ -26107,7 +26184,8 @@ window.LOTES_BASE = [
      "Todos los derechos y libertades reconocidos en el título primero de la constitución española."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26131,7 +26209,8 @@ window.LOTES_BASE = [
      "División territorial para el cumplimiento de las actividades del estado."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 141 CE"
    },
    {
     "categoria": "Constitución",
@@ -26168,7 +26247,8 @@ window.LOTES_BASE = [
      "Todos los españoles e extranjeros."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 139 CE"
    },
    {
     "categoria": "Constitución",
@@ -26180,7 +26260,8 @@ window.LOTES_BASE = [
      "Ley orgánica."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 141.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -26192,7 +26273,8 @@ window.LOTES_BASE = [
      "Los miembros de las fuerzas armadas y de los institutos armados de carácter militar."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 28 CE"
    },
    {
     "categoria": "Constitución",
@@ -26204,7 +26286,8 @@ window.LOTES_BASE = [
      "Un servicio civil para fines de interés general."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 30 CE"
    },
    {
     "categoria": "Constitución",
@@ -26216,7 +26299,8 @@ window.LOTES_BASE = [
      "Pueden hacerla los poderes públicos y los ciudadanos."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 47 CE"
    },
    {
     "categoria": "Constitución",
@@ -26228,7 +26312,8 @@ window.LOTES_BASE = [
      "Legislación laboral sin perjuicio de la legislación de desarrollo de las comunidades autónomas."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 149.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -26240,7 +26325,8 @@ window.LOTES_BASE = [
      "Solo en lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 13 CE"
    },
    {
     "categoria": "Constitución",
@@ -26252,7 +26338,8 @@ window.LOTES_BASE = [
      "El derecho a la intimidad personal."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 55.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26264,7 +26351,8 @@ window.LOTES_BASE = [
      "Los delitos políticos, no considerándose como tales los actos de terrorismo."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 13.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -26276,7 +26364,8 @@ window.LOTES_BASE = [
      "A los ayuntamientos, o a los vecinos en los municipios acogidos al régimen de concejo abierto."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -26288,7 +26377,8 @@ window.LOTES_BASE = [
      "Ninguna de las otras respuestas es correcta."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 137 CE"
    },
    {
     "categoria": "Constitución",
@@ -26300,7 +26390,8 @@ window.LOTES_BASE = [
      "Únicamente en artículos."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 137 CE"
    },
    {
     "categoria": "Constitución",
@@ -26326,7 +26417,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 141 CE"
    },
    {
     "categoria": "Constitución",
@@ -26338,7 +26430,8 @@ window.LOTES_BASE = [
      "El 137."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 137 CE"
    },
    {
     "categoria": "Constitución",
@@ -26362,7 +26455,8 @@ window.LOTES_BASE = [
      "El senado."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 138 CE"
    },
    {
     "categoria": "Constitución",
@@ -26386,7 +26480,8 @@ window.LOTES_BASE = [
      "Los alcaldes, los concejales y los interventores."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test repaso CE», test que aportaste.",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -26398,7 +26493,8 @@ window.LOTES_BASE = [
      "El principio de irretroactividad de todas las disposiciones sancionadoras."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 9.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -26410,7 +26506,8 @@ window.LOTES_BASE = [
      "La unidad."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 1.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -26422,7 +26519,8 @@ window.LOTES_BASE = [
      "\"La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones no sancionadoras y favorables, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.\""
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 9.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -26434,7 +26532,8 @@ window.LOTES_BASE = [
      "No requiere autorización de la autoridad gubernativa."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 21 CE"
    },
    {
     "categoria": "Constitución",
@@ -26446,7 +26545,8 @@ window.LOTES_BASE = [
      "Garantiza exclusivamente los Derechos de los Menores de Edad."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 53.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26470,7 +26570,8 @@ window.LOTES_BASE = [
      "Se garantiza, salvo resolución administrativa."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 18 CE"
    },
    {
     "categoria": "Constitución",
@@ -26482,7 +26583,8 @@ window.LOTES_BASE = [
      "Será declarado a propuesta exclusiva del Gobierno, por mayoría absoluta del Congreso de los Diputados."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 116 CE"
    },
    {
     "categoria": "Constitución",
@@ -26494,18 +26596,6 @@ window.LOTES_BASE = [
      "Aprobada por las Cortes y ratificada por el Rey."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
-   },
-   {
-    "categoria": "Constitución",
-    "pregunta": "La Constitución Española, en su Título Preliminar, artículo 1, reconoce que la soberanía nacional reside en:",
-    "opciones": [
-     "La Corona.",
-     "Los partidos políticos",
-     "El Pueblo.",
-     "Las Cortes Generales."
-    ],
-    "correcta": 2,
     "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
    },
    {
@@ -26530,7 +26620,8 @@ window.LOTES_BASE = [
      "Los derechos y deberes en general"
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 16.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -26592,7 +26683,8 @@ window.LOTES_BASE = [
      "Un Decreto Legislativo"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Tema 1 Corporaciones Locales (II parte)», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -26676,7 +26768,8 @@ window.LOTES_BASE = [
      "En todo caso, supletorio del derecho de las Comunidades Autónomas."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 149.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -26701,7 +26794,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 31 CE"
    },
    {
     "categoria": "Constitución",
@@ -26737,7 +26831,8 @@ window.LOTES_BASE = [
      "Sólo en las diligencias policiales en las que lo solicite el interesado."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 17 CE"
    },
    {
     "categoria": "Constitución",
@@ -26749,7 +26844,8 @@ window.LOTES_BASE = [
      "Las islas tendrán su administración propia en forma de Cabildos o Consejos."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 141.4 CE"
    },
    {
     "categoria": "Constitución",
@@ -26761,7 +26857,8 @@ window.LOTES_BASE = [
      "Habrá de ser aprobada por mayoría absoluta del Congreso de los Diputados."
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 141 CE"
    },
    {
     "categoria": "Constitución",
@@ -26809,7 +26906,8 @@ window.LOTES_BASE = [
      "En algunos casos deberán dirigirse a la obtención de la reinserción social."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 25 CE"
    },
    {
     "categoria": "Constitución",
@@ -26845,7 +26943,8 @@ window.LOTES_BASE = [
      "Bases del régimen minero y energético."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 149 CE"
    },
    {
     "categoria": "Constitución",
@@ -26857,7 +26956,8 @@ window.LOTES_BASE = [
      "La protección de la infancia."
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 20.4 CE"
    },
    {
     "categoria": "Constitución",
@@ -26942,7 +27042,8 @@ window.LOTES_BASE = [
      "Ante las Cortes Generales."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 54 CE"
    },
    {
     "categoria": "Constitución",
@@ -27002,7 +27103,8 @@ window.LOTES_BASE = [
      "Estado aconfesional."
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título I y Título VIII», test que aportaste.",
+    "articulo": "Art. 16 CE"
    },
    {
     "categoria": "Constitución",
@@ -27038,7 +27140,8 @@ window.LOTES_BASE = [
      "El Alcalde, los Concejales y los vecinos"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
+    "articulo": "Art. 140 CE"
    },
    {
     "categoria": "Constitución",
@@ -27087,7 +27190,8 @@ window.LOTES_BASE = [
      "Personalidad jurídica íntegra"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
+    "articulo": "Art. 141 CE"
    },
    {
     "categoria": "Constitución",
@@ -27161,7 +27265,8 @@ window.LOTES_BASE = [
      "4"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II-b)», test que aportaste.",
+    "articulo": "Art. 137 CE"
    },
    {
     "categoria": "Constitución",
@@ -27184,7 +27289,8 @@ window.LOTES_BASE = [
      "No se admitirá la federación de Comunidades Autónomas, en ningún caso"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "articulo": "Art. 145 CE"
    },
    {
     "categoria": "Constitución",
@@ -27220,7 +27326,8 @@ window.LOTES_BASE = [
      "Después de cinco años"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "articulo": "Art. 143.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -27232,7 +27339,8 @@ window.LOTES_BASE = [
      "Un Tribunal Superior de Justicia, sin perjuicio de la jurisdicción que corresponda al Tribunal Constitucional"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "articulo": "Art. 152.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -27245,7 +27353,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 1,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 153 CE"
    },
    {
     "categoria": "Constitución",
@@ -27282,7 +27391,8 @@ window.LOTES_BASE = [
      "Podrán corresponder a las Comunidades Autónomas, en virtud de esta Constitución"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "articulo": "Art. 149.3 CE"
    },
    {
     "categoria": "Constitución",
@@ -27295,7 +27405,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 0,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 156.1 CE"
    },
    {
     "categoria": "Constitución",
@@ -27332,7 +27443,8 @@ window.LOTES_BASE = [
      "De las Comunidades Autónomas"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "articulo": "Art. 137 CE"
    },
    {
     "categoria": "Constitución",
@@ -27370,7 +27482,8 @@ window.LOTES_BASE = [
      "Motivos de interés autonómico"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "articulo": "Art. 143 CE"
    },
    {
     "categoria": "Constitución",
@@ -27405,7 +27518,8 @@ window.LOTES_BASE = [
     ],
     "correcta": 3,
     "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
-    "fijo": true
+    "fijo": true,
+    "articulo": "Art. 143.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -27417,7 +27531,8 @@ window.LOTES_BASE = [
      "Las Cortes Generales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Test Título VIII (parte II)», test que aportaste.",
+    "articulo": "Art. 144 CE"
    },
    {
     "categoria": "Constitución",
@@ -27531,7 +27646,8 @@ window.LOTES_BASE = [
      "A los principios democráticos de convivencia y a los derechos y libertades fundamentales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste.",
+    "articulo": "Art. 27.2 CE"
    },
    {
     "categoria": "Constitución",
@@ -27543,7 +27659,8 @@ window.LOTES_BASE = [
      "Sanidad e higiene"
     ],
     "correcta": 1,
-    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste.",
+    "articulo": "Art. 149 CE"
    },
    {
     "categoria": "Constitución",
@@ -27555,7 +27672,8 @@ window.LOTES_BASE = [
      "Administración de Justicia."
     ],
     "correcta": 0,
-    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste.",
+    "articulo": "Art. 148 CE"
    },
    {
     "categoria": "Constitución",
@@ -27567,7 +27685,8 @@ window.LOTES_BASE = [
      "La ley garantizará el derecho a la negociación colectiva laboral entre los representantes de los trabajadores y empresarios, así como el carácter no vinculante de los convenios"
     ],
     "correcta": 2,
-    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste.",
+    "articulo": "Art. 37 CE"
    },
    {
     "categoria": "Constitución",
@@ -27579,7 +27698,8 @@ window.LOTES_BASE = [
      "Los Alcaldes y los Concejales"
     ],
     "correcta": 3,
-    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste."
+    "explicacion": "Respuesta según la clave de «Preguntas oficiales CE (con respuestas)», test que aportaste.",
+    "articulo": "Art. 140 CE"
    }
   ],
   "id": "68-constitucion-cuestionarios"
@@ -27735,5 +27855,1961 @@ window.LOTES_BASE = [
    }
   ],
   "id": "67-centros-civicos-cordobapedia"
+ },
+ {
+  "titulo": "Manual de emergencias en edificios municipales del Ayuntamiento de Córdoba",
+  "fecha": "2026-12-17",
+  "orden": 246,
+  "origen": "pdf",
+  "academia": "Manual Ayto. Córdoba",
+  "preguntas": [
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Según el Manual de emergencias de los edificios municipales del Ayuntamiento de Córdoba, ¿cuántos niveles de emergencia se distinguen por su gravedad?",
+    "opciones": [
+     "Dos: leve y grave",
+     "Cuatro: leve, moderada, grave y crítica",
+     "Cinco, numerados del 1 al 5",
+     "Tres: conato, emergencia parcial y emergencia general"
+    ],
+    "correcta": 3,
+    "explicacion": "El manual clasifica las emergencias en tres niveles: conato (nivel 1), emergencia parcial (nivel 2) y emergencia general (nivel 3).",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el Manual de emergencias del Ayuntamiento de Córdoba, el «conato de emergencia» es el nivel:",
+    "opciones": [
+     "0",
+     "2",
+     "3",
+     "1"
+    ],
+    "correcta": 3,
+    "explicacion": "Conato de emergencia = nivel 1; emergencia parcial = nivel 2; emergencia general = nivel 3.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué es un conato de emergencia según el Manual del Ayuntamiento de Córdoba?",
+    "opciones": [
+     "Una situación que puede controlarse de forma sencilla y rápida con los medios disponibles en el lugar",
+     "Una situación que obliga a evacuar todo el edificio",
+     "Una emergencia que solo afecta a una planta y exige al Equipo de Intervención",
+     "Una emergencia que requiere siempre ayuda externa"
+    ],
+    "correcta": 0,
+    "explicacion": "El conato (nivel 1) lo controla el personal con los medios de protección y recursos del lugar del incidente.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Según el Manual, la emergencia parcial (nivel 2) es aquella que:",
+    "opciones": [
+     "Requiere la intervención de equipos designados e instruidos y afecta a una zona del edificio",
+     "Obliga siempre a abandonar el edificio",
+     "Puede ser controlada por cualquier persona con un extintor",
+     "Solo se produce fuera del horario laboral"
+    ],
+    "correcta": 0,
+    "explicacion": "En la emergencia parcial interviene el Equipo de Intervención y puede ser necesaria la evacuación horizontal de la zona afectada.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuándo se declara una emergencia general (nivel 3)?",
+    "opciones": [
+     "Cuando está en peligro la seguridad de las personas y hay que evacuar el edificio",
+     "Cuando se detecta cualquier humo",
+     "Cuando se corta la luz unos minutos",
+     "Cuando el Equipo de Intervención apaga un fuego"
+    ],
+    "correcta": 0,
+    "explicacion": "La emergencia general exige desalojo, la actuación de todos los equipos y de los Servicios de Ayuda Externa.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién puede declarar el estado de «Emergencia General» en un edificio municipal de Córdoba?",
+    "opciones": [
+     "Solo el Jefe/a de Emergencias",
+     "El Equipo de Alarma y Evacuación",
+     "El Equipo de Intervención",
+     "Cualquier empleado que detecte el peligro"
+    ],
+    "correcta": 0,
+    "explicacion": "Sólo el Jefe/a de Emergencias puede declarar la emergencia general y activar el sistema de Alarma General.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién activa el Plan de Emergencia del edificio?",
+    "opciones": [
+     "La Policía Local siempre",
+     "El primer usuario que detecta el peligro",
+     "El Equipo de Intervención",
+     "El Jefe/a de Emergencias"
+    ],
+    "correcta": 3,
+    "explicacion": "El Jefe/a de Emergencias activa el Plan cuando los Servicios Públicos de Emergencias lo determinen o se produzca una alerta o emergencia en el centro.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién declara el fin de la emergencia y desactiva el Plan cuando lo activó el propio Jefe/a de Emergencias?",
+    "opciones": [
+     "El conserje",
+     "El último usuario en salir",
+     "El Jefe/a de Emergencias",
+     "El Equipo de Alarma y Evacuación"
+    ],
+    "correcta": 2,
+    "explicacion": "Si se han presentado los Servicios Públicos de Emergencias, se siguen sus instrucciones; si la activación fue externa, la desactivan las autoridades exteriores.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Según el Manual, ¿cómo se denomina el nivel de alarma que corresponde a una emergencia parcial?",
+    "opciones": [
+     "Alerta",
+     "Alarma preventiva",
+     "Alarma local",
+     "Alarma general"
+    ],
+    "correcta": 2,
+    "explicacion": "Nivel 1 = alerta; nivel 2 = alarma local; nivel 3 = alarma general.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Según el Manual, ¿cómo se denomina el nivel de alarma que corresponde al conato de emergencia?",
+    "opciones": [
+     "Alarma general",
+     "Alarma local",
+     "Pre-emergencia",
+     "Alerta"
+    ],
+    "correcta": 3,
+    "explicacion": "Conato (nivel 1): alerta.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuáles son los tres planes en que se ordenan las actuaciones de emergencia en el Manual?",
+    "opciones": [
+     "Alerta, confinamiento y recuento",
+     "Detección, extinción y salvamento",
+     "Prevención, protección y rescate",
+     "Alarma, intervención y evacuación"
+    ],
+    "correcta": 3,
+    "explicacion": "Plan de Alarma, Plan de Intervención y Plan de Evacuación.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué personal designado se moviliza en una emergencia según el Manual del Ayuntamiento de Córdoba?",
+    "opciones": [
+     "Director, Equipo Sanitario y Equipo de Rescate",
+     "Jefe de Seguridad, Bomberos y Policía",
+     "Coordinador, Vigilantes y Brigada",
+     "Jefe/a de Emergencias, Equipo de Intervención y Equipo de Alarma y Evacuación"
+    ],
+    "correcta": 3,
+    "explicacion": "Los equipos son JE, EI y EAE (más el Centro de Coordinación si procede).",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Quién da el aviso de una emergencia detectada, según el Manual, debe comunicarlo en primer lugar:",
+    "opciones": [
+     "A todos los usuarios del edificio",
+     "A la Policía Nacional",
+     "Al Jefe/a de Emergencias",
+     "Directamente a los Bomberos"
+    ],
+    "correcta": 2,
+    "explicacion": "Cualquier persona cercana al lugar de la emergencia contactará con el Jefe/a de Emergencias para que active el Plan.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Una vez confirmada la emergencia, ¿por quién se canalizan los avisos a los equipos y a los Servicios de Ayuda Externa?",
+    "opciones": [
+     "Por el personal de mantenimiento",
+     "Por la persona que descubrió el siniestro",
+     "Por el Jefe/a de Emergencias",
+     "Por cualquier miembro del Equipo de Intervención"
+    ],
+    "correcta": 2,
+    "explicacion": "Todos los avisos se canalizan a través del Jefe/a de Emergencias, que puede designar a alguien para hacerlos en su nombre.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cómo funciona el aviso automático por detectores de incendio según el Manual?",
+    "opciones": [
+     "Llama automáticamente a los Bomberos",
+     "Se inicia un aviso silencioso en la central de alarma para que una persona verifique la emergencia",
+     "Activa la evacuación sin intervención humana",
+     "Suena de inmediato la alarma general en todo el edificio"
+    ],
+    "correcta": 1,
+    "explicacion": "El aviso silencioso da tiempo a la respuesta humana para verificar y, si es negativo, paralizar el aviso.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una situación de alerta (nivel 1), el Jefe/a de Emergencias espera el informe del Equipo de Intervención durante un tiempo limitado de:",
+    "opciones": [
+     "10 minutos",
+     "5 minutos",
+     "30 minutos",
+     "15 minutos"
+    ],
+    "correcta": 0,
+    "explicacion": "Transcurridos 10 minutos: si el informe es negativo se da por controlada; si es positivo o no contestan, se sube el nivel.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el nivel de alerta, si el Equipo de Intervención no contesta pasados 10 minutos, el Jefe/a de Emergencias:",
+    "opciones": [
+     "Espera otros 10 minutos",
+     "Da por controlada la situación",
+     "Sube el nivel de emergencia",
+     "Desactiva el Plan"
+    ],
+    "correcta": 2,
+    "explicacion": "Si el informe es positivo o no contestan, se sube de conato a emergencia parcial o general según proceda.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una alarma local (nivel 2), el Equipo de Alarma y Evacuación:",
+    "opciones": [
+     "Evacúa el edificio completo",
+     "Llama a los Bomberos",
+     "Acude a apagar el fuego",
+     "Queda en situación de espera por si se declara la alarma general"
+    ],
+    "correcta": 3,
+    "explicacion": "El Equipo de Intervención acude a la zona y el EAE queda preparado en su puesto.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una alarma local (nivel 2), el Jefe/a de Emergencias moviliza:",
+    "opciones": [
+     "A todo el Equipo de Intervención, preavisa al EAE y a los servicios externos necesarios",
+     "A ninguno, hasta recibir el informe",
+     "Solo a dos miembros del Equipo de Intervención",
+     "Únicamente al Equipo de Alarma y Evacuación"
+    ],
+    "correcta": 0,
+    "explicacion": "Movilizar a todo el EI, dar preaviso al EAE y preaviso a los Servicios de Ayuda Externa necesarios.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al declararse la alarma general, las instrucciones generales para las personas del edificio incluyen:",
+    "opciones": [
+     "No correr, no usar ascensores y no retroceder bajo ningún concepto",
+     "Volver al puesto cuando cese la sirena",
+     "Usar el ascensor si hay personas mayores",
+     "Recoger los objetos personales antes de salir"
+    ],
+    "correcta": 0,
+    "explicacion": "Desalojar por el itinerario de su zona, serenidad, sin ascensores, sin detenerse en las salidas y sin volver atrás.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Dónde deben esperar las personas evacuadas una vez fuera del edificio?",
+    "opciones": [
+     "En su vehículo",
+     "En la puerta principal del edificio",
+     "En el Punto de Reunión previsto",
+     "Pueden irse a su casa sin avisar"
+    ],
+    "correcta": 2,
+    "explicacion": "El Punto de Reunión (principal y alternativo) se determina por cada edificio.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una detección automática de incendio, una vez confirmen la presencia del incendio y que no pueden controlarlo, se:",
+    "opciones": [
+     "Declara la situación de emergencia",
+     "Declara solo la alerta",
+     "Espera a que lo apaguen los Bomberos",
+     "Silencia la central y se vuelve a la normalidad"
+    ],
+    "correcta": 0,
+    "explicacion": "Con detección automática se avisa al Jefe/a y al EI; confirmado el incendio incontrolable, se declara emergencia.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un accidente grave o enfermedad repentina, se declara:",
+    "opciones": [
+     "Inmediatamente la situación de emergencia",
+     "Ninguna situación hasta que llegue la ambulancia",
+     "Solo la alerta preventiva",
+     "La situación de alerta durante 10 minutos"
+    ],
+    "correcta": 0,
+    "explicacion": "Se comunica al Jefe/a de Emergencias la situación y el tipo de accidente; este moviliza al EI con conocimientos de primeros auxilios y a los servicios externos.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una amenaza de bomba o un paquete sospechoso se determina inmediatamente la situación de:",
+    "opciones": [
+     "Alerta",
+     "Conato",
+     "Emergencia general",
+     "Normalidad hasta que se compruebe"
+    ],
+    "correcta": 0,
+    "explicacion": "Se avisa al Jefe/a de Emergencias, que se coordina con las Fuerzas y Cuerpos de Seguridad del Estado y con el máximo responsable del edificio.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué instrucción sirve de referencia en el Manual para la actuación ante amenazas terroristas?",
+    "opciones": [
+     "La Ley 31/1995 de Prevención de Riesgos Laborales",
+     "La Instrucción nº 6/2017 de la Secretaría de Estado de Seguridad",
+     "La Instrucción 1/2010 de la Policía Local",
+     "El Real Decreto 393/2007"
+    ],
+    "correcta": 1,
+    "explicacion": "Se cita la Instrucción nº 6/2017 de la Secretaría de Estado de Seguridad, de 27/12/2017, sobre autoprotección y actuación ante atentados.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un bulto u objeto sospechoso, la Instrucción nº 6/2017 indica:",
+    "opciones": [
+     "No manipularlo y alertar inmediatamente al personal de seguridad o a las Fuerzas y Cuerpos de Seguridad",
+     "Abrirlo con cuidado para comprobar su contenido",
+     "Taparlo y seguir trabajando",
+     "Trasladarlo a la calle"
+    ],
+    "correcta": 0,
+    "explicacion": "No lo manipule y alerte inmediatamente.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Según la Instrucción nº 6/2017, en caso de atentado en un edificio, una persona debe:",
+    "opciones": [
+     "Detenerse a grabar el ataque",
+     "Tirarse al suelo fingiendo haber sido abatida",
+     "Recoger sus pertenencias antes de salir",
+     "Alejarse del foco de peligro si la ruta es segura y evitar los ascensores"
+    ],
+    "correcta": 3,
+    "explicacion": "No se detenga a recoger objetos ni a grabar, y no se tire al suelo fingiendo haber sido abatido.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si no puede alejarse del lugar de un atentado, la Instrucción nº 6/2017 recomienda:",
+    "opciones": [
+     "Gritar para avisar a los demás",
+     "Salir corriendo hacia el atacante",
+     "Ocultarse, cerrar la puerta reforzándola con muebles, hacer el menor ruido y silenciar el móvil",
+     "Encender las luces para ser visto"
+    ],
+    "correcta": 2,
+    "explicacion": "Protéjase tras un obstáculo resistente, cierre la puerta, silencie el teléfono y evite quedar en un lugar sin salida.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué aplicación gratuita para smartphones menciona el Manual para enviar una alerta con la posición a la policía?",
+    "opciones": [
+     "CopsLive",
+     "AlertCops",
+     "112 Alerta",
+     "SafeCity"
+    ],
+    "correcta": 1,
+    "explicacion": "AlertCops permite enviar una alerta con la posición geográfica a los cuerpos policiales más cercanos.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Cuando llegan las Fuerzas y Cuerpos de Seguridad a un atentado, los presentes deben:",
+    "opciones": [
+     "Esconderse hasta que se vayan",
+     "Guardar las manos en los bolsillos",
+     "Correr hacia ellos para informar",
+     "Evitar movimientos bruscos, mantener las manos a la vista y seguir sus indicaciones"
+    ],
+    "correcta": 3,
+    "explicacion": "Evite movimientos bruscos que puedan ser considerados amenazas y siga todas las instrucciones.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Respecto a las llamadas telefónicas de amenaza de bomba, el Manual indica que:",
+    "opciones": [
+     "Todas serán consideradas seriamente hasta que se compruebe su veracidad",
+     "Se atienden solo si dan una hora exacta",
+     "Solo se atienden si llegan por la centralita",
+     "Casi todas son falsas y se pueden ignorar"
+    ],
+    "correcta": 0,
+    "explicacion": "Todas las llamadas recibidas se toman en serio hasta verificar su veracidad.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Una llamada de amenaza recibida en un teléfono independiente de la centralita o con línea directa:",
+    "opciones": [
+     "Es siempre falsa",
+     "No debe anotarse",
+     "Particulariza la amenaza",
+     "Debe transferirse sin atender"
+    ],
+    "correcta": 2,
+    "explicacion": "La recepción en teléfonos independientes de la centralita o con línea reservada particulariza la amenaza.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al recibir una llamada con amenaza de bomba, la persona que la atiende debe:",
+    "opciones": [
+     "Colgar de inmediato",
+     "Gritar para avisar a los compañeros",
+     "Mantener la calma, ser cortés, escuchar con atención y mantener al que llama en línea el mayor tiempo posible",
+     "Interrumpir al que llama para pedirle su nombre"
+    ],
+    "correcta": 2,
+    "explicacion": "Fíjese en acento, entonación y frases, y anote todo literalmente en el formulario.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Durante una llamada de amenaza de bomba, el trabajador debe anotar el mensaje:",
+    "opciones": [
+     "De memoria al terminar la llamada",
+     "Literalmente y con el máximo detalle, usando el formulario previsto",
+     "Solo la hora de la llamada",
+     "Sin anotar el acento ni las frases"
+    ],
+    "correcta": 1,
+    "explicacion": "Se anota literalmente todo lo que diga en el formulario para la recepción de amenazas.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Tras una llamada de amenaza de bomba, la persona que la recibió debe:",
+    "opciones": [
+     "Evacuar sola el edificio",
+     "Registrar el edificio sin avisar a nadie",
+     "Alertar al Jefe/a de Emergencias",
+     "Llamar a los medios de comunicación"
+    ],
+    "correcta": 2,
+    "explicacion": "Tras la llamada, alertar al Jefe/a de Emergencias y seguir sus indicaciones.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Con cuál de las siguientes características se considera sospechoso un paquete postal?",
+    "opciones": [
+     "Con remite claro y franqueo normal",
+     "Con el nombre correcto del destinatario",
+     "Sin remite, con franqueo excesivo y con exceso de celo o cuerdas",
+     "De peso y tamaño habituales"
+    ],
+    "correcta": 2,
+    "explicacion": "Entre los indicios: sin remite, franqueo excesivo, matasellos y remite de áreas diferentes, exceso de celo o cuerdas, manchas de aceite, etc.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuál es un indicio de paquete sospechoso según el Manual?",
+    "opciones": [
+     "Que sea muy ligero y flexible",
+     "Que tenga un remite completo",
+     "Que haya llegado por mensajería habitual",
+     "Indicadores como «personal privado o confidencial»"
+    ],
+    "correcta": 3,
+    "explicacion": "«Personal privado o confidencial», sellos extranjeros, manuscrito distorsionado o con letras recortadas, entre otros.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un paquete sospechoso, lo primero que debe hacerse es:",
+    "opciones": [
+     "No abrirlo, manipularlo ni vaciarlo",
+     "Moverlo a otra sala",
+     "Sacudirlo para comprobar el contenido",
+     "Abrirlo con guantes"
+    ],
+    "correcta": 0,
+    "explicacion": "No abrir, manipular ni vaciar el sobre o paquete.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si el sobre o paquete sospechoso ya ha sido abierto, se debe:",
+    "opciones": [
+     "Dejarlo sobre la mesa y abrir las ventanas",
+     "Tirarlo a la basura",
+     "Introducirlo en una bolsa de plástico, cerrada lo más herméticamente posible y sin vaciar el aire",
+     "Lavarlo con agua"
+    ],
+    "correcta": 2,
+    "explicacion": "Se usa protección en las manos y se cierra la bolsa sin vaciar el aire de su interior.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si se sospecha que el paquete puede contener un artefacto explosivo, en lugar de cerrar puertas y ventanas hay que:",
+    "opciones": [
+     "Abrirlas, para minimizar los daños de la onda expansiva",
+     "Cerrarlas con llave",
+     "Apagar las luces",
+     "Taparlas con mantas"
+    ],
+    "correcta": 0,
+    "explicacion": "Nota del Manual: en caso de sospecha de explosivo se abren puertas y ventanas.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Tras manipular un paquete sospechoso abierto, el Manual recomienda ducharse con agua y jabón pero:",
+    "opciones": [
+     "Usar lejía diluida",
+     "Usar alcohol",
+     "No utilizar desinfectantes para la piel",
+     "Aplicar gel hidroalcohólico"
+    ],
+    "correcta": 2,
+    "explicacion": "Lávese las manos con agua y jabón, evite tocarse la cara, dúchese sin desinfectantes y guarde la ropa en una bolsa.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un paquete sospechoso, el Manual indica hacer una lista con:",
+    "opciones": [
+     "Las visitas de la semana",
+     "Los teléfonos de los vecinos",
+     "El nombre de todas las personas que estaban en el despacho o área",
+     "Los objetos del paquete"
+    ],
+    "correcta": 2,
+    "explicacion": "Se anotan los nombres de las personas presentes cuando estaba el paquete.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Las opciones de actuación ante una amenaza de bomba, según el Manual, son:",
+    "opciones": [
+     "Solo evacuar",
+     "Ignorar o llamar a la prensa",
+     "Solo registrar con la Policía",
+     "No tomar acción, registrar sin evacuar, o evacuar y registrar"
+    ],
+    "correcta": 3,
+    "explicacion": "Se elige tras un estudio de credibilidad del mensaje.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién decide la opción de actuación ante una amenaza de bomba?",
+    "opciones": [
+     "El Equipo de Alarma y Evacuación",
+     "El Jefe/a de Emergencias, asesorado por las Fuerzas y Cuerpos de Seguridad del Estado",
+     "La empresa de seguridad",
+     "Cualquier empleado"
+    ],
+    "correcta": 1,
+    "explicacion": "Las Fuerzas y Cuerpos de Seguridad deben ser avisados inmediatamente tras recibir la amenaza.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En la búsqueda de un artefacto, si entran dos miembros del Equipo de Intervención en una zona:",
+    "opciones": [
+     "Buscan juntos siempre en el mismo punto",
+     "Se reparten por plantas",
+     "Uno busca y el otro espera fuera",
+     "Se reparten el volumen de rastreo al 50 %"
+    ],
+    "correcta": 3,
+    "explicacion": "Además la búsqueda se realiza en tres fases según la altura.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si un rastreador localiza un artefacto sospechoso, debe:",
+    "opciones": [
+     "Intentar desactivarlo",
+     "No tocarlo, comunicarlo al Jefe/a de Emergencias con detalles y señalizar la zona",
+     "Taparlo con una manta",
+     "Moverlo a un lugar seguro"
+    ],
+    "correcta": 1,
+    "explicacion": "Informar de tamaño, forma, apariencia y ubicación, evitando que otras personas se aproximen.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el registro de instalaciones por amenaza de bomba, entre las dependencias de una zona se comienza por:",
+    "opciones": [
+     "El sótano",
+     "La más alejada de la salida",
+     "La de más fácil acceso o de uso generalizado",
+     "La de mayor valor"
+    ],
+    "correcta": 2,
+    "explicacion": "Con atención especial a huecos y vanos formados por tabiques, maquinaria y mobiliario.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si la amenaza de bomba se debe a un paquete sospechoso, el Jefe/a de Emergencias:",
+    "opciones": [
+     "Manda abrirlo",
+     "Espera sin tomar medidas",
+     "Indica que se acordone la zona y ordena que nadie acceda a ella",
+     "Pide a un empleado que lo traslade"
+    ],
+    "correcta": 2,
+    "explicacion": "Además valora la fiabilidad de la amenaza y decide la evacuación.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante cualquier emergencia detectada, el Jefe/a de Emergencias ordena por precaución:",
+    "opciones": [
+     "La evacuación del personal ajeno al centro",
+     "La evacuación de los empleados solo",
+     "El cierre de las ventanas",
+     "El apagado del edificio"
+    ],
+    "correcta": 0,
+    "explicacion": "Se ordena evacuar por precaución a las personas ajenas al centro.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al ser avisado de una emergencia en el centro, el Jefe/a de Emergencias se dirige al punto de reunión:",
+    "opciones": [
+     "Con el teléfono móvil en la mano",
+     "Con un extintor",
+     "Con las llaves del edificio",
+     "Con el botiquín"
+    ],
+    "correcta": 0,
+    "explicacion": "Desde allí organiza los equipos en función de la naturaleza de la emergencia.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuándo termina la emergencia por amenaza de bomba?",
+    "opciones": [
+     "Cuando el último empleado sale",
+     "Cuando el Jefe/a de Emergencias y el mando de la Policía estiman que carece de fundamento o la búsqueda finaliza sin objeto sospechoso",
+     "A los 10 minutos de la llamada",
+     "Cuando llega el servicio de limpieza"
+    ],
+    "correcta": 1,
+    "explicacion": "Se permanece en alerta, normalmente hasta que finalice el plazo para la explosión si el autor dio uno.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.9",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En caso de incendio, el Equipo de Intervención se dirige al lugar de la emergencia:",
+    "opciones": [
+     "Sin ningún medio",
+     "Llevando consigo el extintor más cercano",
+     "Con una BIE desenrollada",
+     "Con el botiquín"
+    ],
+    "correcta": 1,
+    "explicacion": "Valoran e intentan la extinción con extintores y piden más extintores a los compañeros.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si no es posible extinguir un incendio, el Equipo de Intervención debe:",
+    "opciones": [
+     "Seguir intentando hasta consumir los extintores",
+     "Abrir las puertas para ventilar",
+     "Abandonar el edificio sin avisar",
+     "Evitar su propagación cerrando puertas y dar indicaciones para la evacuación de la zona"
+    ],
+    "correcta": 3,
+    "explicacion": "Si se consigue la extinción, se comunica al Jefe/a y se retiran los extintores usados para su recarga.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si intervienen los bomberos en un incendio, el mando y la iniciativa:",
+    "opciones": [
+     "El Jefe/a de Emergencias",
+     "Los llevan los Servicios de Extinción de Incendios y Salvamento",
+     "La dirección del edificio",
+     "El Equipo de Alarma y Evacuación"
+    ],
+    "correcta": 1,
+    "explicacion": "El Equipo de Intervención se retira al Centro de Coordinación si no es precisa su colaboración.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si un miembro del Equipo de Intervención descubre un incendio estando solo, debe:",
+    "opciones": [
+     "Avisar al Jefe/a de Emergencias de que va a atacar el fuego y dar la alerta",
+     "Evacuar sin dar aviso",
+     "Atacarlo en solitario sin avisar",
+     "Esperar a que alguien lo vea"
+    ],
+    "correcta": 0,
+    "explicacion": "Se actúa siempre con ayuda de otra persona, no en solitario.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al abandonar la zona de un incendio, el Equipo de Intervención debe:",
+    "opciones": [
+     "Retirar los extintores",
+     "Cerrar puertas y ventanas antes de salir",
+     "Dejar todo abierto para ventilar",
+     "Apagar las luces de emergencia"
+    ],
+    "correcta": 1,
+    "explicacion": "También retira del conato los objetos o materiales que puedan arder.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué es una BIE?",
+    "opciones": [
+     "Un extintor portátil de polvo",
+     "Un pulsador de alarma",
+     "Una instalación fija de agua con gran capacidad de extinción, de uso por personal instruido",
+     "Un detector de humos"
+    ],
+    "correcta": 2,
+    "explicacion": "Las Bocas de Incendio Equipadas deben ser utilizadas por miembros del Equipo de Intervención.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién debe utilizar las BIE según el Manual?",
+    "opciones": [
+     "Solo el Jefe/a de Emergencias",
+     "Cualquier persona",
+     "Personas instruidas al efecto, miembros del Equipo de Intervención",
+     "Solo los Bomberos"
+    ],
+    "correcta": 2,
+    "explicacion": "Están previstas para incendios difíciles de controlar con extintores.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los extintores, según el Manual:",
+    "opciones": [
+     "Se usan solo con autorización del Jefe de Emergencias",
+     "Solo los usa el Equipo de Intervención",
+     "Son medios portátiles para pequeños incendios que puede utilizar cualquier persona",
+     "Sirven únicamente en grandes incendios"
+    ],
+    "correcta": 2,
+    "explicacion": "Frente a la BIE, que requiere personal instruido.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Para usar un extintor, el precinto o anilla de seguridad se quita:",
+    "opciones": [
+     "Cuando se está en posición de ataque",
+     "Nunca; se rompe al disparar",
+     "Antes de descolgarlo",
+     "Al terminar"
+    ],
+    "correcta": 0,
+    "explicacion": "Se descuelga, se traslada sin quitar el precinto, se quita en posición y se prueba el disparo.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al atacar un fuego con extintor, el chorro se dirige:",
+    "opciones": [
+     "A la base de la llama, apagando por zonas",
+     "Al humo",
+     "Al techo",
+     "A lo alto de las llamas"
+    ],
+    "correcta": 0,
+    "explicacion": "De espaldas al viento, a favor de la corriente, de abajo hacia arriba, con la salida asegurada y a unos 2 m.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al atacar un fuego con extintor, la distancia aproximada que se guarda es de:",
+    "opciones": [
+     "10 metros",
+     "2 metros",
+     "50 centímetros",
+     "5 metros"
+    ],
+    "correcta": 1,
+    "explicacion": "Se guarda la distancia según alcance (aproximadamente 2 m).",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al usar una BIE, antes de abrir la válvula hay que asegurarse de que la lanza:",
+    "opciones": [
+     "Está enrollada",
+     "Está completamente abierta",
+     "Está desmontada",
+     "Está en posición de «cerrado»"
+    ],
+    "correcta": 3,
+    "explicacion": "Romper el cristal, desenrollar la manguera, asegurar la lanza cerrada y abrir la válvula.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una BIE, el «agua pulverizada» tiene:",
+    "opciones": [
+     "Mayor capacidad de enfriamiento y protege de radiaciones y calor",
+     "Menor capacidad de extinción",
+     "Mayor alcance que el chorro",
+     "Uso exclusivo en fuegos eléctricos"
+    ],
+    "correcta": 0,
+    "explicacion": "El «chorro» tiene más alcance y concentra el agua en un punto.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Quién puede activar el sistema de alarma general?",
+    "opciones": [
+     "El Equipo de Alarma y Evacuación",
+     "Cualquier usuario con el pulsador",
+     "El personal de mantenimiento",
+     "Solo el Jefe/a de Emergencias, desde la central de alarmas"
+    ],
+    "correcta": 3,
+    "explicacion": "El pulsador manual transmite la llamada a la central, pero la alarma general la acciona solo el JE.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La señal que recibe la central de alarmas al accionar un pulsador de alarma es:",
+    "opciones": [
+     "Una sirena para todo el edificio",
+     "Solo luminosa",
+     "Una llamada al 112",
+     "Óptica y acústica, solo audible en su entorno"
+    ],
+    "correcta": 3,
+    "explicacion": "El pulsador se acciona presionando hacia dentro.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La notificación de las emergencias se realiza en tres direcciones; ¿cuál NO es una de ellas?",
+    "opciones": [
+     "Del Jefe/a de Emergencias al Equipo de Intervención y usuarios",
+     "Del Jefe/a de Emergencias a los Servicios de Ayuda Externa",
+     "De los usuarios a los medios de comunicación",
+     "Del lugar del siniestro al Jefe/a de Emergencias"
+    ],
+    "correcta": 2,
+    "explicacion": "Las tres direcciones son siniestro→JE, JE→equipos/usuarios y JE→ayuda externa.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Cuando haya que avisar a varios Servicios de Ayuda Externa, el Manual recomienda llamar al:",
+    "opciones": [
+     "091",
+     "112",
+     "080",
+     "092"
+    ],
+    "correcta": 1,
+    "explicacion": "Con una sola llamada al 112 se avisa a todos los servicios necesarios.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuál es el teléfono de los Bomberos que figura en el directorio del Manual del Ayuntamiento de Córdoba?",
+    "opciones": [
+     "080",
+     "061",
+     "112",
+     "085"
+    ],
+    "correcta": 0,
+    "explicacion": "Bomberos: 080. Emergencias: 112. Policía Local: 092. Policía Nacional: 091. Urgencias sanitarias: 061.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 7",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuál es el teléfono de la Policía Local en el directorio del Manual?",
+    "opciones": [
+     "080",
+     "091",
+     "061",
+     "092"
+    ],
+    "correcta": 3,
+    "explicacion": "Policía Local 092; Policía Nacional 091.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 7",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuál es el teléfono de la Policía Nacional en el directorio del Manual?",
+    "opciones": [
+     "092",
+     "091",
+     "080",
+     "062"
+    ],
+    "correcta": 1,
+    "explicacion": "Policía Nacional 091; Guardia Civil no figura en el directorio.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 7",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuál es el teléfono de Urgencias Sanitarias en el directorio del Manual?",
+    "opciones": [
+     "061",
+     "080",
+     "092",
+     "091"
+    ],
+    "correcta": 0,
+    "explicacion": "Urgencias Sanitarias: 061.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 7",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el mensaje tipo para ayudas externas, además del edificio y la dirección, se indica:",
+    "opciones": [
+     "La hora de apertura del edificio",
+     "El nombre del alcalde",
+     "El tipo de emergencia, las secciones afectadas y la fase (conato, parcial o general)",
+     "El número de empleados del Ayuntamiento"
+    ],
+    "correcta": 2,
+    "explicacion": "Se pide también confirmar el tiempo estimado de llegada y se comunica si hay heridos.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el mensaje tipo para ayudas externas, se anota la hora y minuto:",
+    "opciones": [
+     "Solo de la llegada",
+     "De la última evacuación",
+     "Solo de la llamada",
+     "De la llamada y de la indicada por la ayuda externa para su llegada"
+    ],
+    "correcta": 3,
+    "explicacion": "Confirme el tiempo estimado de llegada.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el protocolo de comunicación de la emergencia, entre los heridos se distinguen:",
+    "opciones": [
+     "Atrapados, quemados, traumatizados, intoxicados y muertos",
+     "Adultos y menores",
+     "Trabajadores y visitantes",
+     "Leves, graves y fallecidos"
+    ],
+    "correcta": 0,
+    "explicacion": "Hay/No hay heridos: cuántos de cada tipo.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 8",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Qué debe indicarse en el protocolo de comunicación de la emergencia como lo producido?",
+    "opciones": [
+     "Solo amenaza de bomba",
+     "Incendio, explosión, amenaza de bomba/terrorista, paquete sospechoso o accidente o enfermedad súbita",
+     "Solo incendio",
+     "Cualquier avería informática"
+    ],
+    "correcta": 1,
+    "explicacion": "Se indica también edificio, planta, heridos, hora de inicio y posible afectación al entorno.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 8",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Por quién se aprueba la composición de los equipos de emergencia?",
+    "opciones": [
+     "Por el Pleno",
+     "Por el alcalde",
+     "Por el Comité de Seguridad y Salud Laboral",
+     "Por la Policía Local"
+    ],
+    "correcta": 2,
+    "explicacion": "En cada edificio se designan los miembros de los equipos de emergencia.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El Jefe/a de Emergencias es:",
+    "opciones": [
+     "El responsable de limpieza",
+     "Un técnico externo",
+     "El máximo/a responsable en la organización del Plan de Emergencias",
+     "Un miembro del Equipo de Alarma y Evacuación"
+    ],
+    "correcta": 2,
+    "explicacion": "Asume el mando hasta la llegada de los Servicios Públicos de Emergencias.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Las órdenes e instrucciones del Jefe/a de Emergencias deben ser:",
+    "opciones": [
+     "Claras y concisas, para evitar equívocos",
+     "Entregadas por escrito siempre",
+     "Orales y no repetidas",
+     "Largas y detalladas"
+    ],
+    "correcta": 0,
+    "explicacion": "Para evitar situaciones peligrosas.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al llegar los Servicios Públicos de Emergencias, el Jefe/a de Emergencias:",
+    "opciones": [
+     "Les cierra el acceso",
+     "Mantiene el mando",
+     "Se va al punto de reunión sin informar",
+     "Les informa de la situación, colabora con ellos y les transmite la máxima responsabilidad"
+    ],
+    "correcta": 3,
+    "explicacion": "Recibe a los servicios en el exterior del edificio.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Los Servicios de Ayuda Externa son recibidos, según el Manual:",
+    "opciones": [
+     "En el Punto de Reunión por el EAE",
+     "En la central de alarmas",
+     "En la planta afectada",
+     "En el exterior del edificio por el Jefe/a de Emergencias o la persona en quien delegue"
+    ],
+    "correcta": 3,
+    "explicacion": "Explicando la situación y poniéndose a su disposición.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.8",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El Equipo de Intervención y el Equipo de Alarma y Evacuación nunca deben:",
+    "opciones": [
+     "Cerrar puertas",
+     "Poner en peligro su vida",
+     "Seguir las órdenes del Jefe/a",
+     "Colaborar en la evacuación"
+    ],
+    "correcta": 1,
+    "explicacion": "Colaboran en el control de la emergencia, la evacuación o el confinamiento sin poner en peligro su vida.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Durante la evacuación, el Equipo de Alarma y Evacuación debe:",
+    "opciones": [
+     "Recoger los objetos personales",
+     "Guiar a los ocupantes de su zona, comprobar que no queda nadie y controlar las ausencias en el punto de reunión",
+     "Usar el ascensor para las personas con movilidad reducida",
+     "Esperar fuera del edificio"
+    ],
+    "correcta": 1,
+    "explicacion": "También evita el acceso de personal del exterior al edificio.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Para facilitar la evacuación, los componentes del Equipo de Evacuación y Alarma procederán a:",
+    "opciones": [
+     "Apagar las luces de emergencia",
+     "Cerrar con llave las puertas",
+     "Abrir las puertas de salida y de emergencia y mantenerlas abiertas",
+     "Bloquear las salidas principales"
+    ],
+    "correcta": 2,
+    "explicacion": "Al difundirse el mensaje de evacuación.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Respecto al ascensor durante una evacuación, el Manual indica que:",
+    "opciones": [
+     "Se deja en funcionamiento normal",
+     "Se sube a la última planta",
+     "Se usa para las personas heridas",
+     "Se llama a planta baja y se bloquea con la puerta abierta para que nadie lo use"
+    ],
+    "correcta": 3,
+    "explicacion": "Bajo ningún concepto se utilizan ascensores: en caso de corte eléctrico se convierten en «trampas mortales».",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La evacuación parcial es aquella en que:",
+    "opciones": [
+     "Se desaloja todo el edificio",
+     "Solo es necesario desalojar la zona afectada para facilitar el trabajo al Equipo de Intervención",
+     "Se evacúa a las personas con movilidad reducida",
+     "Se evacúa solo a los visitantes"
+    ],
+    "correcta": 1,
+    "explicacion": "La evacuación general se produce con la emergencia general y obliga a evacuar al exterior.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una alarma local (evacuación parcial), la zona que debe quedar desalojada la determina:",
+    "opciones": [
+     "El Equipo de Intervención",
+     "Los usuarios",
+     "El Equipo de Alarma y Evacuación",
+     "El Jefe/a de Emergencias solo"
+    ],
+    "correcta": 0,
+    "explicacion": "El EAE puede acordonar la zona si el EI lo requiere.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una evacuación, ¿por dónde se empieza a evacuar?",
+    "opciones": [
+     "Por la zona más cercana a la salida",
+     "Por la planta baja",
+     "Por la zona de dirección",
+     "Por la zona o zonas con mayor riesgo"
+    ],
+    "correcta": 3,
+    "explicacion": "Se guía a los usuarios hacia los recorridos y salidas más cercanas.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el punto de reunión, el recuento de personas se realiza:",
+    "opciones": [
+     "De forma visual, comunicando las incidencias al Jefe/a de Emergencias",
+     "Mediante una lista firmada en papel",
+     "Por el servicio de seguridad exterior",
+     "Llamando por teléfono a cada uno"
+    ],
+    "correcta": 0,
+    "explicacion": "Si el lugar no es seguro se dirige al personal a otra zona más segura de la calle.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si hay humo durante una evacuación, el Manual recomienda:",
+    "opciones": [
+     "Respirar profundamente",
+     "Caminar agachado y cubrirse boca y nariz con un pañuelo húmedo",
+     "Mantener la cabeza elevada",
+     "Correr erguido"
+    ],
+    "correcta": 1,
+    "explicacion": "El aire fresco está en el suelo.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si una persona se queda bloqueada por el fuego en una estancia, debe:",
+    "opciones": [
+     "Tirarse por la ventana",
+     "Abrir la puerta para ventilar",
+     "Mantener las puertas cerradas, abrir un poco la ventana y pedir ayuda",
+     "Romper la puerta"
+    ],
+    "correcta": 2,
+    "explicacion": "Comunicar la situación por teléfono o haciendo señales desde la ventana.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.1",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "¿Cuándo se opta por el confinamiento?",
+    "opciones": [
+     "Cuando llegan los bomberos",
+     "Siempre que suene la alarma",
+     "Cuando las vías de evacuación están bloqueadas o por una emergencia exterior como una nube tóxica",
+     "Cuando hay un corte de luz"
+    ],
+    "correcta": 2,
+    "explicacion": "En emergencias exteriores o bloqueo de las vías de evacuación por humo o llamas.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al ordenarse el confinamiento, se apagan los sistemas de climatización y:",
+    "opciones": [
+     "Se enciende la ventilación",
+     "Se cierran las puertas que comunican con el exterior y las ventanas",
+     "Se abren todas las ventanas",
+     "Se sale a la calle"
+    ],
+    "correcta": 1,
+    "explicacion": "Se permanece en el edificio hasta que se indique que el peligro ha desaparecido.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "La orden de confinamiento por una emergencia exterior normalmente la da:",
+    "opciones": [
+     "Los usuarios del edificio",
+     "La Policía Nacional o Local u otro cuerpo de seguridad",
+     "La empresa suministradora",
+     "El alcalde"
+    ],
+    "correcta": 1,
+    "explicacion": "El J.E. ordena entonces que todo el personal entre en el edificio.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Durante un confinamiento, las instrucciones sobre la evolución de la emergencia pueden seguirse:",
+    "opciones": [
+     "Por correo electrónico",
+     "Por carteles",
+     "A través de las emisoras de radio",
+     "Saliendo a la calle"
+    ],
+    "correcta": 2,
+    "explicacion": "El Jefe/a de Emergencias informa periódicamente al personal.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una emergencia sísmica (terremoto), durante el seísmo se debe:",
+    "opciones": [
+     "Salir corriendo por las escaleras",
+     "Acercarse a las ventanas",
+     "Refugiarse bajo el marco de una puerta o debajo de una mesa y alejarse de ventanas",
+     "Usar el ascensor"
+    ],
+    "correcta": 2,
+    "explicacion": "Las lesiones suelen deberse a caída de objetos y materiales constructivos.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Tras un seísmo, si hay duda de escape de gas se debe:",
+    "opciones": [
+     "Encender una luz para ver",
+     "No utilizar cerillas ni mecheros",
+     "Comprobar el gas con una llama",
+     "Abrir las llaves del gas"
+    ],
+    "correcta": 1,
+    "explicacion": "Revisar instalaciones de gas y agua e inspeccionar la estructura.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante una inundación, lo primero que indica el Manual es:",
+    "opciones": [
+     "Evacuar el edificio",
+     "Cortar las llaves de paso",
+     "Llamar a los vecinos",
+     "Abrir las ventanas"
+    ],
+    "correcta": 1,
+    "explicacion": "También desconectar equipos eléctricos sin tocarlos si está mojado.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una inundación, para evitar riesgos eléctricos conviene:",
+    "opciones": [
+     "Desenchufar sin cortar la luz pisando agua",
+     "Tocar los equipos con las manos secas",
+     "Cortar la instalación eléctrica de la zona afectada en los cuadros secundarios o general",
+     "Dejar los equipos conectados"
+    ],
+    "correcta": 2,
+    "explicacion": "No tocar equipos si está mojado o pisando agua.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un temporal de lluvia y viento, el Jefe/a de Emergencias valorará, según lo indicado por Protección Civil:",
+    "opciones": [
+     "Nada, es una incidencia menor",
+     "Mandar a casa a todos",
+     "El cierre del Ayuntamiento",
+     "La necesidad de realizar un confinamiento o evacuación"
+    ],
+    "correcta": 3,
+    "explicacion": "Entre las recomendaciones: alejarse de verjas y ventanas, cerrar puertas y ventanas y desenchufar aparatos eléctricos.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante un corte de suministro de agua, luz o teléfono, se deben seguir:",
+    "opciones": [
+     "Las de la Policía Local",
+     "Ninguna en concreto",
+     "Las instrucciones de la empresa suministradora",
+     "Las del Jefe de Obras"
+    ],
+    "correcta": 2,
+    "explicacion": "Si no se anunció y no hay certeza del restablecimiento, se declara alerta preventiva.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.6",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante actos incívicos (robos, agresiones) en el centro, se pasa:",
+    "opciones": [
+     "Directamente a la fase de emergencia",
+     "A la normalidad",
+     "A confinamiento automático",
+     "A la fase de alerta durante 10 minutos"
+    ],
+    "correcta": 0,
+    "explicacion": "Ante posibles manifestaciones o disturbios se mantiene la fase de alerta.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.3.7",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Ante actos incívicos en las dependencias, el trabajador debe:",
+    "opciones": [
+     "Grabarlo y publicarlo",
+     "Ignorarlo",
+     "Pedir ayuda al compañero/a y no actuar en solitario",
+     "Intervenir solo"
+    ],
+    "correcta": 2,
+    "explicacion": "Si no se controla, avisar por teléfono a las Fuerzas y Cuerpos de Seguridad del Estado.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.7",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En la actuación general ante un accidentado, el esquema básico es:",
+    "opciones": [
+     "Preguntar, anotar y esperar",
+     "Alertar, evacuar y esperar",
+     "Proteger, avisar y socorrer",
+     "Mover, vendar y trasladar"
+    ],
+    "correcta": 2,
+    "explicacion": "PAS: proteger al accidentado, a uno mismo y a los demás; avisar; socorrer.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Al socorrer a un accidentado se exploran los signos vitales, que son:",
+    "opciones": [
+     "Consciencia, respiración y pulso",
+     "Color de piel y tensión",
+     "Temperatura, peso y talla",
+     "Pupilas y vómito"
+    ],
+    "correcta": 0,
+    "explicacion": "Tras proteger y avisar.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Cuando se avisa a los servicios de emergencia por un accidente se debe indicar:",
+    "opciones": [
+     "Solo el nombre del herido",
+     "Nada hasta que lleguen",
+     "Dirección exacta, tipo y número de personas accidentadas, asegurando que la información es correcta",
+     "Solo la hora"
+    ],
+    "correcta": 2,
+    "explicacion": "Dar la dirección y referencias del lugar.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En un accidente de origen eléctrico, lo primero es:",
+    "opciones": [
+     "Tocar al afectado para retirarlo",
+     "Cortar inmediatamente el suministro de energía eléctrica",
+     "Echar agua",
+     "Llamar al electricista y esperar"
+    ],
+    "correcta": 1,
+    "explicacion": "Nunca tocar al afectado si no se ha cortado previamente el suministro.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Para separar a un accidentado de una instalación eléctrica sin cortar la corriente, se emplea:",
+    "opciones": [
+     "Pértigas o material aislante, sin tocarlo directamente",
+     "Una barra metálica",
+     "Las manos con guantes de lana",
+     "Agua"
+    ],
+    "correcta": 0,
+    "explicacion": "Aunque lo primero es cortar la corriente.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si un accidentado eléctrico pierde el conocimiento, es vital:",
+    "opciones": [
+     "Dejarlo reposar",
+     "Mantener la respiración y la actividad cardíaca con boca a boca y masaje cardíaco si hace falta",
+     "Darle de beber",
+     "Incorporarlo bruscamente"
+    ],
+    "correcta": 1,
+    "explicacion": "Hasta que vuelva en sí o llegue personal especialista.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "No se debe dar de beber ni comer a quien:",
+    "opciones": [
+     "Esté sin conocimiento",
+     "Tenga una herida leve",
+     "Esté sentado",
+     "Esté tranquilo"
+    ],
+    "correcta": 0,
+    "explicacion": "Recuerde: no deje nunca solo al accidentado ni lo mueva sin saber lo que tiene.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si un accidentado está en llamas, el Manual indica:",
+    "opciones": [
+     "Dejarlo correr",
+     "Retirar la ropa adherida",
+     "Echarle agua fría y quitarle la ropa",
+     "Cubrirlo con una manta o chaqueta, no retirar la ropa y trasladarlo urgentemente"
+    ],
+    "correcta": 3,
+    "explicacion": "Traslado urgente.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En los primeros auxilios, ¿qué NO se debe hacer según el Manual?",
+    "opciones": [
+     "Tranquilizar al accidentado",
+     "Mover al accidentado sin saber lo que tiene",
+     "Conservar la calma",
+     "Observar antes de actuar"
+    ],
+    "correcta": 1,
+    "explicacion": "No lo deje nunca solo, examínelo sin tocarle innecesariamente.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Las tres reglas básicas en caso de intoxicación son:",
+    "opciones": [
+     "Evitar que aumente el tóxico absorbido, neutralizarlo y favorecer su eliminación",
+     "Lavar, abrigar y vendar",
+     "Dar agua, aire y reposo",
+     "Provocar el vómito, dar leche y esperar"
+    ],
+    "correcta": 0,
+    "explicacion": "Siempre con máxima prudencia, absteniéndose de actuar en caso de duda.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.5.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una intoxicación por inhalación de gases, lo primero es:",
+    "opciones": [
+     "Darle agua",
+     "Dejarlo donde está",
+     "Retirar al sujeto de la zona contaminada y llevarlo a una zona tranquila y bien ventilada",
+     "Hacerle vomitar"
+    ],
+    "correcta": 2,
+    "explicacion": "Reposo absoluto, abrigo suave, desabrochar lo que oprima, no dejarlo solo.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si una persona intoxicada por inhalación tiene el rostro pálido, se la coloca:",
+    "opciones": [
+     "Sentada con el cuerpo elevado",
+     "De pie",
+     "Boca abajo",
+     "Boca arriba con la cabeza de lado y las piernas elevadas"
+    ],
+    "correcta": 3,
+    "explicacion": "Si el rostro está rojo, se acuesta con el cuerpo elevado.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si una persona intoxicada por inhalación tiene el rostro rojo, se la acuesta:",
+    "opciones": [
+     "Con el cuerpo elevado",
+     "De pie",
+     "Boca abajo",
+     "Con las piernas elevadas"
+    ],
+    "correcta": 0,
+    "explicacion": "Si está pálido: boca arriba, cabeza de lado y piernas elevadas.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una agresión de un ácido en la piel, se debe evitar inicialmente:",
+    "opciones": [
+     "Retirar la ropa impregnada",
+     "Acudir al dermatólogo",
+     "Añadir agua, sobre todo con ácido sulfúrico, hasta neutralizarlo",
+     "Usar bicarbonato sódico"
+    ],
+    "correcta": 2,
+    "explicacion": "La mezcla sulfúrico-agua es muy exotérmica y produce quemaduras térmicas.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Para neutralizar un ácido en la piel se lava con:",
+    "opciones": [
+     "Vinagre",
+     "Solución de bicarbonato sódico",
+     "Alcohol",
+     "Agua oxigenada"
+    ],
+    "correcta": 1,
+    "explicacion": "Se deja actuar la capa de bicarbonato 15 o 20 minutos.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En proyección de productos químicos a los ojos, hay que irrigar con agua abundante durante, al menos:",
+    "opciones": [
+     "2 minutos",
+     "5 minutos",
+     "1 hora",
+     "15 minutos"
+    ],
+    "correcta": 3,
+    "explicacion": "Preferiblemente templada, sujetando los párpados.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una intoxicación por vía digestiva con el accidentado inconsciente, NO se debe:",
+    "opciones": [
+     "Colocarlo con la cabeza hacia un lado",
+     "Mantenerlo abrigado",
+     "Estar preparado para el boca a boca",
+     "Hacerle ingerir nada ni intentar provocar el vómito"
+    ],
+    "correcta": 3,
+    "explicacion": "Tampoco dejarlo solo.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En intoxicación digestiva, no debe provocarse el vómito bajo ningún concepto en caso de:",
+    "opciones": [
+     "Intoxicación por alcohol",
+     "Ingestión de medicamentos",
+     "Ingestión de sustancias cáusticas o corrosivas, petróleo y derivados, o estados convulsivos o de inconsciencia",
+     "Cualquier alimento en mal estado"
+    ],
+    "correcta": 2,
+    "explicacion": "Hay riesgo de aumentar los daños o de aspiración al pulmón.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En una intoxicación digestiva con el accidentado consciente, NO se le debe hacer ingerir:",
+    "opciones": [
+     "Líquidos calientes",
+     "Alcohol, salvo indicación médica expresa",
+     "Agua",
+     "Nada, aunque se lo pida"
+    ],
+    "correcta": 1,
+    "explicacion": "El alcohol puede incrementar la absorción del veneno.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si se detecta un olor sospechoso o una superficie excesivamente caliente, el usuario debe:",
+    "opciones": [
+     "Ignorarlo",
+     "Avisar al personal de mantenimiento",
+     "Abrir las ventanas y seguir",
+     "Taparlo"
+    ],
+    "correcta": 1,
+    "explicacion": "Normas de prevención del Manual.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Según las normas de prevención del Manual, en los almacenamientos se debe dejar libre por debajo de cualquier luminaria y detector de incendios una distancia de:",
+    "opciones": [
+     "1 metro",
+     "3 metros",
+     "50 centímetros",
+     "10 centímetros"
+    ],
+    "correcta": 0,
+    "explicacion": "Y no obstaculizar nunca recorridos de evacuación, extintores, cuadros eléctricos ni pulsadores.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "¿En qué se basa la prevención de incendios según el Manual?",
+    "opciones": [
+     "En tener muchos extintores",
+     "En impedir la presencia simultánea de focos de ignición y materiales combustibles",
+     "En prohibir fumar solo",
+     "En revisar la instalación una vez al año"
+    ],
+    "correcta": 1,
+    "explicacion": "Recordar siempre este principio.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Antes de usar regletas, «ladrones» o alargaderas, el Manual recomienda:",
+    "opciones": [
+     "Usarlos con adaptadores baratos",
+     "Consultar previamente a personal cualificado",
+     "Usarlos solo con ventanas abiertas",
+     "Conectar cuantos aparatos hagan falta"
+    ],
+    "correcta": 1,
+    "explicacion": "No sobrecargar los enchufes.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Antes de realizar operaciones «en caliente» (soldadura, llamas, chispas), se debe:",
+    "opciones": [
+     "Revisar el área y seguir procedimientos de trabajo específicos",
+     "Avisar al vecino",
+     "Cerrar las puertas",
+     "Hacerlas sin avisar"
+    ],
+    "correcta": 0,
+    "explicacion": "Normas de prevención del Manual.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Los equipos de extinción, cuadros eléctricos y pulsadores de alarma deben estar:",
+    "opciones": [
+     "Siempre accesibles y sin obstáculos",
+     "Guardados en un almacén",
+     "Bajo llave",
+     "Tapados con cortinas"
+    ],
+    "correcta": 0,
+    "explicacion": "No obstaculizar recorridos y salidas de evacuación.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Al final de la jornada laboral, el Manual recomienda:",
+    "opciones": [
+     "Cerrar con llave sin revisar",
+     "Dejar todo conectado",
+     "Tapar los extintores",
+     "Inspeccionar el lugar de trabajo y desconectar los aparatos eléctricos que no se necesiten"
+    ],
+    "correcta": 3,
+    "explicacion": "Mantener el lugar de trabajo limpio y ordenado.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.2",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Para los usuarios o visitantes que descubren una emergencia, el Manual indica:",
+    "opciones": [
+     "Intentar apagar el fuego solos",
+     "Mantener la calma, no gritar ni correr, cerrar la puerta de la sala y comunicar la localización",
+     "Gritar para avisar",
+     "Abrir las puertas de par en par"
+    ],
+    "correcta": 1,
+    "explicacion": "Comunicar al personal, llamando al Jefe/a de Emergencias o activando el pulsador más próximo.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Seguridad en el trabajo y señalización",
+    "pregunta": "Un visitante que sale al punto de reunión durante una evacuación:",
+    "opciones": [
+     "Debe volver a por sus cosas",
+     "Debe irse a casa sin decir nada",
+     "No debe abandonar las instalaciones sin comunicárselo a alguien",
+     "Debe esperar en su coche"
+    ],
+    "correcta": 2,
+    "explicacion": "Así se evitan operaciones de búsqueda sin fundamento.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 6.4",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el Centro de Coordinación de Emergencias, donde exista, sus miembros:",
+    "opciones": [
+     "Están a las órdenes del Jefe/a de Emergencias y coordinan las comunicaciones externas",
+     "Deciden la evacuación",
+     "Sustituyen al Jefe/a siempre",
+     "Dirigen el Equipo de Intervención"
+    ],
+    "correcta": 0,
+    "explicacion": "También coordinan el recuento en el punto de reunión.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En los centros donde no exista Centro de Coordinación de Emergencias, sus funciones las asume:",
+    "opciones": [
+     "El Jefe/a de Emergencias o persona en quien delegue",
+     "La Policía Local",
+     "El vigilante",
+     "El Equipo de Intervención"
+    ],
+    "correcta": 0,
+    "explicacion": "Según el Manual.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 5.1.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Tras una emergencia, los miembros del Equipo de Intervención:",
+    "opciones": [
+     "Analizan las causas, redactan un informe a la dirección y establecen un programa preventivo",
+     "Esperan nuevas órdenes sin hacer nada",
+     "Archivan el aviso",
+     "Cierran el edificio una semana"
+    ],
+    "correcta": 0,
+    "explicacion": "Para evitar que se repita una situación similar.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.9",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Terminada una emergencia por incendio con extinción, se comunica la nueva situación y se:",
+    "opciones": [
+     "Rearma la central de incendios",
+     "Desconecta los detectores",
+     "Cambia el Punto de Reunión",
+     "Apaga la central"
+    ],
+    "correcta": 0,
+    "explicacion": "Si los Bomberos extinguen el incendio, el oficial de mayor rango da fin a la emergencia.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.9",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "Si los Bomberos extinguen el incendio, el fin de la emergencia lo da:",
+    "opciones": [
+     "El alcalde",
+     "El Jefe/a de Emergencias",
+     "El Equipo de Alarma y Evacuación",
+     "El oficial de bomberos de mayor rango"
+    ],
+    "correcta": 3,
+    "explicacion": "Se comunica a todos los colectivos alertados.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 4.1.9",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En un horario de tarde, de lunes a viernes, según el Manual, es habitual:",
+    "opciones": [
+     "Ausencia total de personal",
+     "La mayor ocupación del día",
+     "Una menor ocupación de personal y de usuarios en los edificios",
+     "Cierre de los edificios"
+    ],
+    "correcta": 2,
+    "explicacion": "Horario 1: mañanas, de mayor ocupación; Horario 2: tardes.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "En el Manual, el horario 1 (mañanas) se caracteriza por:",
+    "opciones": [
+     "La ausencia de usuarios",
+     "La mayor ocupación y presencia de personas externas y usuarias",
+     "Solo personal de limpieza",
+     "La menor ocupación"
+    ],
+    "correcta": 1,
+    "explicacion": "Horario habitual de trabajo en días laborables, de lunes a viernes.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 3.3",
+    "academia": "Manual Ayto. Córdoba"
+   },
+   {
+    "categoria": "Emergencias y primeros auxilios",
+    "pregunta": "El Manual tiene carácter:",
+    "opciones": [
+     "Solo informativo para visitantes",
+     "Divulgativo, sin sustituir a los Planes de Autoprotección y de Emergencia de cada edificio",
+     "Exclusivo para la Policía Local",
+     "Sustitutivo de los Planes de Autoprotección"
+    ],
+    "correcta": 1,
+    "explicacion": "Facilita a los empleados información general sobre cómo actuar en emergencias.",
+    "articulo": "Manual de emergencias Ayto. Córdoba, apdo. 2",
+    "academia": "Manual Ayto. Córdoba"
+   }
+  ],
+  "id": "69-manual-emergencias-cordoba"
  }
 ];

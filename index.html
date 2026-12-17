@@ -285,6 +285,9 @@
     <button id="btn-empezar" class="principal" disabled>Empezar test</button>
     <p id="mejor" class="muted small"></p>
     <p id="dominadas" class="muted small"></p>
+    <p id="meta" class="muted small" hidden></p>
+    <div id="meta-barra" class="progreso" hidden><div></div></div>
+    <button id="btn-falladas" class="secundario" type="button" hidden>Solo mis falladas</button>
     <button id="btn-repaso" class="principal" type="button" hidden>Repasar lo que toca hoy</button>
     <details id="quitadas" hidden><summary id="quitadas-t"></summary><div id="quitadas-lista"></div></details>
     <details id="avisos-det" hidden><summary id="avisos-t"></summary><div id="avisos-lista"></div>
@@ -399,7 +402,7 @@
 </main>
 
 
-<script src="preguntas.js?v=202612170848"></script>
+<script src="preguntas.js?v=202612170940"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -664,6 +667,16 @@
     var t = "";
     if (banco.length) t = "Dominadas: " + dom + " de " + base.length + (mal ? " · falladas pendientes: " + mal : "") + (rep ? " · toca repasar: " + rep : "") + ". Una pregunta se da por dominada al acertarla 2 veces seguidas y vuelve a salir pasados unos días para que no se te olvide.";
     $("dominadas").textContent = t;
+    var meta = $("meta"), mb = $("meta-barra");
+    if (banco.length && base.length) {
+      var objetivo = Math.ceil(base.length * 0.8), falta = Math.max(0, objetivo - dom), pctDom = Math.round(dom / base.length * 100);
+      meta.textContent = falta === 0 ? "🎯 Meta del 80 % alcanzada (" + pctDom + " % dominado)." : "🎯 Meta 80 %: dominar " + objetivo + " de " + base.length + " preguntas. Llevas " + pctDom + " %, te faltan " + falta + ".";
+      mb.firstChild.style.width = Math.min(100, pctDom) + "%";
+      mb.firstChild.style.background = pctDom >= 80 ? "var(--fuerte)" : pctDom >= 60 ? "var(--regular)" : "var(--debil)";
+      meta.hidden = false; mb.hidden = false;
+    } else { meta.hidden = true; mb.hidden = true; }
+    $("btn-falladas").hidden = mal === 0;
+    $("btn-falladas").textContent = "Solo mis falladas (" + mal + ")";
     var hoy = banco.filter(toca);
     $("btn-repaso").hidden = hoy.length === 0;
     $("btn-repaso").textContent = "Repasar lo que toca hoy (" + hoy.length + ")";
@@ -1656,6 +1669,14 @@
     var l = barajar(banco.filter(toca));
     if (l.length) { $("chk-simulacro").checked = false; empezar(l, 20, false, true); }
   });
+  $("btn-falladas").addEventListener("click", function () {
+    var l = barajar(baseTemas().filter(function (p) { return prog[p.clave] < 0; }));
+    if (!l.length) return;
+    var N = Number($("sel-cantidad").value);
+    $("chk-simulacro").checked = false;
+    if (N > 0 && l.length > N) l = l.slice(0, N);
+    empezar(l, 0, false, true);
+  });
   $("btn-siguiente").addEventListener("click", siguiente);
   $("btn-repetir").addEventListener("click", repetirFallos);
   $("btn-inicio").addEventListener("click", volverAlInicio);
@@ -1979,6 +2000,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 17/12/2026 08:48</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 17/12/2026 09:40</p>
 </body>
 </html>
