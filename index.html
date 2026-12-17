@@ -1413,7 +1413,15 @@
       var resto = malas.concat(repasos, nuevas).sort(function (a, b) {
         return (prog["d_" + a.clave] || 0) - (prog["d_" + b.clave] || 0) || (rec[a.clave] ? 1 : 0) - (rec[b.clave] ? 1 : 0);
       });
-      coger(resto, N);
+      if (elegidas.length === 0) {
+        if (!window.__repetirOk) {
+          window.__repetirOk = true;
+          estado("Ya has visto hoy todas las preguntas disponibles de este tema (las demás están descansando). Prueba otro tema, vuelve mañana, o pulsa «Empezar» otra vez si quieres repasar igualmente.", false);
+          return;
+        }
+        coger(resto, N);
+      }
+      window.__repetirOk = false;
       lista = barajar(elegidas);
     }
     guardarRecientes(lista);
