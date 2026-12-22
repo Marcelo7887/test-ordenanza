@@ -3152,7 +3152,7 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 0,
-    "explicacion": "Creados por la LO 1/2004 para la instrucción y el conocimiento de estos casos.",
+    "explicacion": "Creados por la LO 1/2004 para la instrucción y el conocimiento de estos casos. Nota (2026): con la LO 1/2025 (Tribunales de Instancia) los Juzgados de Violencia sobre la Mujer se van integrando como Secciones de Violencia sobre la Mujer, por fases (implantación general desde el 31/12/2025). En los tests y temarios anteriores se sigue hablando de «Juzgados», así que la respuesta del test sigue valiendo.",
     "opciones": [
      "Los Juzgados de Violencia sobre la Mujer",
      "Los Juzgados de lo Mercantil",
@@ -4578,12 +4578,12 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 12).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 12). Nombre actualizado: hoy el art. 29 LO 1/2004 la llama «Delegación del Gobierno contra la Violencia de Género» (en la redacción de 2004 era «Delegación Especial del Gobierno contra la Violencia sobre la Mujer»).",
     "opciones": [
-     "la Administración General del Estado, a través de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, en colaboración con el Observatorio Estatal de la Violencia sobre la Mujer",
-     "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, a través de la Administración General del Estado, en colaboración con el Observatorio Estatal de la Violencia sobre la Mujer",
-     "la Administración General del Estado, a través de el Observatorio Estatal de la Violencia sobre la Mujer, en colaboración con la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
-     "el Observatorio Estatal de la Violencia sobre la Mujer, a través de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, en colaboración con la Administración General del Estado"
+     "la Administración General del Estado, a través de la Delegación del Gobierno contra la Violencia de Género, en colaboración con el Observatorio Estatal de la Violencia sobre la Mujer",
+     "la Delegación del Gobierno contra la Violencia de Género, a través de la Administración General del Estado, en colaboración con el Observatorio Estatal de la Violencia sobre la Mujer",
+     "la Administración General del Estado, a través de el Observatorio Estatal de la Violencia sobre la Mujer, en colaboración con la Delegación del Gobierno contra la Violencia de Género",
+     "el Observatorio Estatal de la Violencia sobre la Mujer, a través de la Delegación del Gobierno contra la Violencia de Género, en colaboración con la Administración General del Estado"
     ],
     "pregunta": "A través de la Ley Orgánica 1/2004 se articula un conjunto integral de medidas encaminadas a establecer un sistema integral de tutela institucional en el que la creación de políticas públicas dirigidas a ofrecer tutela a las víctimas de la violencia contemplada en la presente Ley sea impulsada por:"
    },
@@ -4815,10 +4815,10 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 31).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 31). Nombre actualizado: hoy el art. 29 LO 1/2004 la llama «Delegación del Gobierno contra la Violencia de Género» (en la redacción de 2004 era «Delegación Especial del Gobierno contra la Violencia sobre la Mujer»).",
     "fijo": true,
     "opciones": [
-     "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
+     "la Delegación del Gobierno contra la Violencia de Género",
      "el Instituto de la Mujer u órgano equivalente de cada Comunidad Autónoma",
      "el Ministerio Fiscal",
      "todas son correctas"
@@ -4879,12 +4879,12 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 36).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 36). Nombre actualizado: hoy el art. 29 LO 1/2004 la llama «Delegación del Gobierno contra la Violencia de Género» (en la redacción de 2004 era «Delegación Especial del Gobierno contra la Violencia sobre la Mujer»).",
     "fijo": true,
     "opciones": [
      "las Administraciones educativas competentes",
      "las Asociaciones que tengan como objetivo único la defensa de los intereses de la mujer",
-     "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
+     "la Delegación del Gobierno contra la Violencia de Género",
      "todas las Comunidades Autónomas con competencia en la materia"
     ],
     "pregunta": "La Comisión contra la Violencia de Género del Consejo Interterritorial del Sistema Nacional de Salud estará compuesta por representantes de:"
@@ -4892,11 +4892,11 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 37).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 37). Nombre actualizado: hoy el art. 29 LO 1/2004 la llama «Delegación del Gobierno contra la Violencia de Género» (en la redacción de 2004 era «Delegación Especial del Gobierno contra la Violencia sobre la Mujer»).",
     "opciones": [
      "el Instituto de la Mujer u órgano equivalente de cada Comunidad Autónoma y al Pleno del Consejo Interterritorial",
-     "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial",
-     "el Observatorio Estatal de la Violencia sobre la Mujer y a la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
+     "la Delegación del Gobierno contra la Violencia de Género y al Pleno del Consejo Interterritorial",
+     "el Observatorio Estatal de la Violencia sobre la Mujer y a la Delegación del Gobierno contra la Violencia de Género",
      "el Observatorio Estatal de la Violencia sobre la Mujer y al Pleno del Consejo Interterritorial"
     ],
     "pregunta": "La Comisión contra la Violencia de Género del Consejo Interterritorial del Sistema Nacional de Salud emitirá un informe anual que será remitido a:"
@@ -5224,33 +5224,35 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 63).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 63). Nombre actualizado: hoy el art. 29 LO 1/2004 la llama «Delegación del Gobierno contra la Violencia de Género» (en la redacción de 2004 era «Delegación Especial del Gobierno contra la Violencia sobre la Mujer»).",
     "opciones": [
-     "el titular de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
-     "el director de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
-     "el responsable de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
-     "el encargado de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer"
+     "el titular de la Delegación del Gobierno contra la Violencia de Género",
+     "el director de la Delegación del Gobierno contra la Violencia de Género",
+     "el responsable de la Delegación del Gobierno contra la Violencia de Género",
+     "el encargado de la Delegación del Gobierno contra la Violencia de Género"
     ],
-    "pregunta": "Estará legitimado ante los órganos jurisdiccionales para intervenir en defensa de los derechos y de los intereses tutelados en esta Ley en colaboración y coordinación con las Administraciones con competencias en la materia:"
+    "pregunta": "Estará legitimado ante los órganos jurisdiccionales para intervenir en defensa de los derechos y de los intereses tutelados en esta Ley en colaboración y coordinación con las Administraciones con competencias en la materia:",
+    "articulo": "Art. 29 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 64).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 64). Nombre actualizado: hoy el art. 29 LO 1/2004 la llama «Delegación del Gobierno contra la Violencia de Género» (en la redacción de 2004 era «Delegación Especial del Gobierno contra la Violencia sobre la Mujer»).",
     "opciones": [
      "reglamentariamente",
      "legalmente",
      "mediante orden superior",
      "mediante decreto"
     ],
-    "pregunta": "Se determinará el rango y las funciones concretas del titular de la Delegación Especial del Gobierno contra la Violencia sobre la Mujer:"
+    "pregunta": "Se determinará el rango y las funciones concretas del titular de la Delegación del Gobierno contra la Violencia de Género:",
+    "articulo": "Art. 29 LO 1/2004"
    },
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 1,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 65).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 65). Nombre actualizado: hoy el art. 29 LO 1/2004 la llama «Delegación del Gobierno contra la Violencia de Género» (en la redacción de 2004 era «Delegación Especial del Gobierno contra la Violencia sobre la Mujer»).",
     "opciones": [
-     "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer",
+     "la Delegación del Gobierno contra la Violencia de Género",
      "el Observatorio Estatal de Violencia sobre la Mujer",
      "el Observatorio Regional de la Violencia de Género",
      "las unidades especializadas en la prevención de la violencia de género de las Fuerzas y Cuerpos de Seguridad del Estado"
@@ -5407,7 +5409,7 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 3,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 78).",
+    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 78). Nota (2026): con la LO 1/2025 (Tribunales de Instancia) los Juzgados de Violencia sobre la Mujer se van integrando como Secciones de Violencia sobre la Mujer, por fases (implantación general desde el 31/12/2025). En los tests y temarios anteriores se sigue hablando de «Juzgados», así que la respuesta del test sigue valiendo.",
     "fijo": true,
     "opciones": [
      "de forma exclusiva",
@@ -14508,18 +14510,6 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Correspondencia y cargas",
-    "pregunta": "En la actualidad el servicio de valija inter Centros de la UCO es realizado por la empresa",
-    "opciones": [
-     "UNIPOST:",
-     "Verdadero",
-     "Falso"
-    ],
-    "correcta": 1,
-    "explicacion": "Test de preparación (Tema 9 test I).",
-    "dudosa": true
-   },
-   {
-    "categoria": "Correspondencia y cargas",
     "pregunta": "Las principales funciones del programa Ganes en la gestión de albaranes de entrega son las siguientes:",
     "opciones": [
      "Registro de Albaranes de Entrega",
@@ -17306,7 +17296,8 @@ window.LOTES_BASE = [
      "Lunes a viernes, de 08:30 a 18:00 h"
     ],
     "correcta": 3,
-    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 37."
+    "explicacion": "Test de repaso Auxiliares Administrativos Ayto. de Córdoba (Ed. Tema Digital, 2015), pregunta 37. Dato de 2015: el horario puede haber cambiado; compruébalo en la web del Ayuntamiento antes de darlo por bueno.",
+    "dudosa": true
    },
    {
     "categoria": "Prevención de riesgos laborales",
