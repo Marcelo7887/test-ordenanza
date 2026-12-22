@@ -528,11 +528,11 @@ window.LOTES_BASE = [
    },
    {
     "categoria": "Tema 3: TREBEP",
-    "correcta": 2,
-    "explicacion": "Art. 49.a TREBEP.",
+    "correcta": 1,
+    "explicacion": "Art. 49.a TREBEP, tras el Real Decreto-ley 42/2026, de 24 de noviembre (en vigor desde el 26/11/2026): 20 semanas, de las cuales 6 son obligatorias e ininterrumpidas tras el parto, 11 hasta los 12 meses del hijo y 3 de cuidado del menor hasta los 8 años. Antes eran 16 semanas (RDL 6/2019) y, desde el RDL 9/2025, 19. La semana nueva solo se aplica a nacimientos desde el 26/11/2026 y se solicita desde el 1/3/2027. Pendiente de convalidación en el Congreso a fecha 22/12/2026.",
     "opciones": [
      "Doce semanas, todas voluntarias",
-     "Veinte semanas, de las cuales ocho son obligatorias",
+     "Veinte semanas, de las cuales seis son obligatorias",
      "Dieciséis semanas, de las cuales las seis inmediatamente posteriores al parto son obligatorias",
      "Diez semanas, con tres obligatorias"
     ],
@@ -5211,12 +5211,12 @@ window.LOTES_BASE = [
    {
     "categoria": "Igualdad y violencia de género",
     "correcta": 0,
-    "explicacion": "Respuesta según la clave del test LO 1/2004 que aportaste (pregunta 62).",
+    "explicacion": "Art. 29 LO 1/2004 (texto vigente): la Delegación del Gobierno contra la Violencia de Género, adscrita al Ministerio de Igualdad (o al departamento con competencias en la materia). La redacción original de 2004 decía «Delegación Especial del Gobierno contra la Violencia sobre la Mujer, adscrita al Ministerio de Trabajo y Asuntos Sociales», que es la respuesta que daba la clave del test antiguo. Ojo: el art. 30 conserva literalmente que el Observatorio Estatal está adscrito al Ministerio de Trabajo y Asuntos Sociales.",
     "opciones": [
-     "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, adscrito al Ministerio de Trabajo y Asuntos Sociales",
+     "la Delegación del Gobierno contra la Violencia de Género, adscrita al Ministerio de Igualdad",
      "el Observatorio Estatal de Violencia sobre la Mujer, adscrito al Ministerio de Trabajo y Asuntos Sociales",
-     "la Delegación Especial del Gobierno contra la Violencia sobre la Mujer, adscrito al Ministerio de Administraciones Públicas",
-     "el Observatorio Estatal de Violencia sobre la Mujer, adscrito al Ministerio de Trabajo y Asuntos Sociales"
+     "la Delegación del Gobierno contra la Violencia de Género, adscrita al Ministerio de Hacienda y Administraciones Públicas",
+     "el Observatorio Estatal de Violencia sobre la Mujer, adscrito al Ministerio de Igualdad"
     ],
     "pregunta": "Formulará las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno, y coordinará e impulsará cuantas acciones se realicen en dicha materia, trabajando en colaboración y coordinación con las Administraciones con competencia en la materia:",
     "articulo": "Art. 29 LO 1/2004"
