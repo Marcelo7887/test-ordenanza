@@ -29804,5 +29804,2145 @@ window.LOTES_BASE = [
    }
   ],
   "id": "69-manual-emergencias-cordoba"
+ },
+ {
+  "titulo": "Más TREBEP, LO 3/2007, LO 1/2004 y PRL (texto legal)",
+  "fecha": "2026-12-23",
+  "orden": 247,
+  "preguntas": [
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 1 del TREBEP, el Estatuto tiene por objeto:",
+    "opciones": [
+     "Establecer el régimen de acceso de los jueces y fiscales",
+     "Fijar las retribuciones anuales de todos los empleados públicos",
+     "Regular únicamente el régimen del personal laboral de la Administración General del Estado",
+     "Establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1.1 TREBEP fija las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito.",
+    "articulo": "Art. 1.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El TREBEP se aplica al personal funcionario y, en lo que proceda, al personal laboral al servicio de:",
+    "opciones": [
+     "Solo las entidades locales con más de 20.000 habitantes",
+     "Solo la Administración General del Estado",
+     "La Administración General del Estado, las Comunidades Autónomas, las entidades locales, los organismos públicos y las universidades públicas",
+     "Cualquier empresa privada que reciba una subvención pública"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2 TREBEP incluye a la AGE, las CCAA y Ciudades de Ceuta y Melilla, las entidades locales, los organismos públicos y las universidades públicas.",
+    "articulo": "Art. 2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "¿Cuál de los siguientes colectivos NO tiene legislación específica propia, de modo que el Estatuto se les aplica directamente (art. 4 TREBEP)?",
+    "opciones": [
+     "Los jueces, magistrados y fiscales",
+     "El personal militar de las Fuerzas Armadas",
+     "El personal del Centro Nacional de Inteligencia",
+     "El personal funcionario de los ayuntamientos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 4 solo aplica el Estatuto directamente a esos colectivos si su legislación específica lo dispone; el personal funcionario local sí está en el ámbito general (arts. 2 y 3).",
+    "articulo": "Art. 4 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 9.2 del TREBEP, corresponde exclusivamente a los funcionarios públicos el ejercicio de las funciones que impliquen:",
+    "opciones": [
+     "La atención telefónica al ciudadano",
+     "La participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguarda de los intereses generales",
+     "El mantenimiento y limpieza de los edificios públicos",
+     "Cualquier tarea de carácter auxiliar o de apoyo"
+    ],
+    "correcta": 1,
+    "explicacion": "Las funciones que implican ejercicio de potestades públicas o salvaguarda de los intereses generales se reservan a funcionarios (art. 9.2).",
+    "articulo": "Art. 9.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La condición de personal eventual, según el TREBEP:",
+    "opciones": [
+     "Es mérito puntuable en todas las oposiciones",
+     "No podrá constituir mérito para el acceso a la función pública ni para la promoción interna",
+     "Otorga derecho a ser nombrado funcionario interino",
+     "Da derecho a la inamovilidad en el puesto"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 12.3 dispone que ser personal eventual no es mérito para el acceso a la función pública ni para la promoción interna.",
+    "articulo": "Art. 12.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La relación del personal laboral al servicio de las Administraciones Públicas se formaliza mediante:",
+    "opciones": [
+     "Un contrato de trabajo formalizado por escrito",
+     "Un acuerdo verbal ratificado por el Pleno",
+     "Un nombramiento legal publicado en el Diario Oficial",
+     "Un acto de toma de posesión ante la autoridad"
+    ],
+    "correcta": 0,
+    "explicacion": "Según el art. 11.1, el personal laboral presta servicios retribuidos en virtud de contrato de trabajo formalizado por escrito (fijo, indefinido o temporal).",
+    "articulo": "Art. 11.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La designación del personal directivo profesional atenderá a principios de:",
+    "opciones": [
+     "Libre designación sin necesidad de publicidad",
+     "Antigüedad en el cuerpo de origen únicamente",
+     "Mérito y capacidad y a criterios de idoneidad, mediante procedimientos que garanticen la publicidad y concurrencia",
+     "Confianza política exclusivamente"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 13.2 exige mérito, capacidad, idoneidad, publicidad y concurrencia.",
+    "articulo": "Art. 13.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Entre los derechos individuales de los empleados públicos se encuentra el derecho a:",
+    "opciones": [
+     "Percibir las mismas retribuciones que cualquier otro cuerpo",
+     "Ser destinado siempre a su localidad de residencia",
+     "Elegir libremente su horario de trabajo",
+     "La defensa jurídica y protección de la Administración en los procedimientos derivados del ejercicio legítimo de sus funciones"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 14 reconoce la defensa jurídica y protección de la Administración por el ejercicio legítimo de las funciones o cargos públicos.",
+    "articulo": "Art. 14 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el TREBEP, la formación continua y la actualización permanente de los conocimientos del empleado público se realizará preferentemente:",
+    "opciones": [
+     "Fuera del horario laboral",
+     "Solo los sábados",
+     "En horario laboral",
+     "Durante el periodo vacacional"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 14 reconoce el derecho a la formación continua, preferentemente en horario laboral.",
+    "articulo": "Art. 14 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El TREBEP reconoce el derecho de los empleados públicos al respeto de su intimidad, orientación sexual, propia imagen y dignidad en el trabajo, especialmente frente al acoso:",
+    "opciones": [
+     "Físico y económico",
+     "Sexual y por razón de sexo, moral y laboral",
+     "Únicamente sexual",
+     "Solo laboral"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 14 protege frente al acoso sexual y por razón de sexo, moral y laboral.",
+    "articulo": "Art. 14 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El Código de Conducta de los empleados públicos está configurado por:",
+    "opciones": [
+     "Los principios éticos del artículo 52 y los de conducta del artículo 53",
+     "Los principios éticos del artículo 53 y los principios de conducta del artículo 54",
+     "Solo los principios del artículo 54",
+     "Los artículos 50 y 51"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 52 señala que los principios que inspiran el Código de Conducta se concretan en los principios éticos (art. 53) y de conducta (art. 54).",
+    "articulo": "Art. 52 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "¿Cuál de los siguientes NO figura entre los principios que inspiran el Código de Conducta de los empleados públicos (art. 52 TREBEP)?",
+    "opciones": [
+     "Transparencia",
+     "Discrecionalidad absoluta",
+     "Ejemplaridad",
+     "Objetividad"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 52 cita objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez, promoción del entorno cultural y medioambiental y respeto a la igualdad.",
+    "articulo": "Art. 52 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según los principios éticos del artículo 53 TREBEP, los empleados públicos ajustarán su actuación a los principios de:",
+    "opciones": [
+     "Obediencia ciega a los superiores",
+     "Competencia y rivalidad con sus compañeros",
+     "Reserva frente a los ciudadanos",
+     "Lealtad y buena fe con la Administración, con sus superiores, compañeros, subordinados y con los ciudadanos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 53.3 exige lealtad y buena fe con la Administración, superiores, compañeros, subordinados y ciudadanos.",
+    "articulo": "Art. 53.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según los principios éticos, los empleados públicos se abstendrán de toda actividad privada o interés que pueda suponer:",
+    "opciones": [
+     "Un contacto con otros empleados públicos",
+     "Una mejora de su formación profesional",
+     "Un aumento de sus conocimientos técnicos",
+     "Un riesgo de conflicto de intereses con su puesto público"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 53.5 obliga a abstenerse en asuntos con interés personal y de actividades privadas que puedan generar conflicto de intereses con el puesto público.",
+    "articulo": "Art. 53.5 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 53 TREBEP, los empleados públicos NO aceptarán:",
+    "opciones": [
+     "Ningún trato de favor o situación que implique privilegio o ventaja injustificada por parte de personas físicas o entidades privadas",
+     "Funciones que correspondan a su puesto",
+     "Cursos de formación gratuitos de la propia Administración",
+     "Instrucciones escritas de sus superiores"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 53 prohíbe aceptar tratos de favor o situaciones que impliquen privilegio o ventaja injustificada.",
+    "articulo": "Art. 53 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 54.3 TREBEP, los empleados públicos obedecerán las instrucciones y órdenes profesionales de los superiores, salvo que constituyan:",
+    "opciones": [
+     "Una molestia para el empleado",
+     "Un cambio en sus tareas habituales",
+     "Una orden dada de forma verbal",
+     "Una infracción manifiesta del ordenamiento jurídico, en cuyo caso las pondrán en conocimiento inmediato de los órganos de inspección procedentes"
+    ],
+    "correcta": 3,
+    "explicacion": "El deber de obediencia cede ante una infracción manifiesta del ordenamiento, que debe comunicarse a los órganos de inspección.",
+    "articulo": "Art. 54.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 54 TREBEP, el desempeño de las tareas del puesto de trabajo se realizará de forma:",
+    "opciones": [
+     "Voluntaria fuera de la jornada habitual",
+     "Flexible y a criterio del empleado",
+     "Rotatoria entre todos los puestos del servicio",
+     "Diligente y cumpliendo la jornada y el horario establecidos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 54.2 exige diligencia y cumplimiento de la jornada y el horario.",
+    "articulo": "Art. 54.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los empleados públicos rechazarán cualquier regalo, favor o servicio en condiciones ventajosas que vaya más allá de:",
+    "opciones": [
+     "Los 100 euros de valor",
+     "Los obsequios entre compañeros",
+     "Los usos y costumbres de la mera cortesía y los de simple hospitalidad",
+     "Los que reciba el superior jerárquico"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 54.6 solo tolera lo que no excede de los usos de cortesía y simple hospitalidad.",
+    "articulo": "Art. 54.6 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 54.5 TREBEP, los empleados públicos administrarán los recursos y bienes públicos:",
+    "opciones": [
+     "Con austeridad, sin utilizarlos en beneficio propio o de personas allegadas, y velando por su conservación",
+     "Con prioridad para el propio servicio, aunque se deterioren",
+     "Con total libertad de uso fuera de la jornada",
+     "Solo si pertenecen a su propia unidad"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 54.5 exige austeridad, prohíbe su uso en beneficio propio o de allegados e impone el deber de velar por su conservación.",
+    "articulo": "Art. 54.5 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Entre los principios de conducta del artículo 54 TREBEP figura mantener actualizado el grado de capacitación y:",
+    "opciones": [
+     "Elegir las tareas según preferencias personales",
+     "Observar las normas sobre seguridad y salud laboral",
+     "Limitar el trato con los ciudadanos",
+     "Rechazar los cursos de formación"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 54.8 exige mantener actualizada la capacitación y observar las normas de seguridad y salud laboral.",
+    "articulo": "Art. 54.8 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 55.2 TREBEP, ¿cuál NO es uno de los principios que deben garantizar los procedimientos de selección?",
+    "opciones": [
+     "Reserva de las bases de la convocatoria a los aspirantes admitidos",
+     "Publicidad de las convocatorias y de sus bases",
+     "Agilidad, sin perjuicio de la objetividad",
+     "Transparencia"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 55.2 incluye publicidad, transparencia, imparcialidad y profesionalidad, independencia y discrecionalidad técnica, adecuación entre pruebas y funciones, y agilidad.",
+    "articulo": "Art. 55.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Para participar en los procesos selectivos de empleo público se exige tener cumplidos:",
+    "opciones": [
+     "Dieciocho años y no haber cumplido 45",
+     "Dieciséis años, sin que exista edad máxima alguna",
+     "Veintiún años sin límite de edad",
+     "Dieciséis años y no exceder, en su caso, de la edad máxima de jubilación forzosa"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 56.1.c exige 16 años cumplidos y no exceder de la edad máxima de jubilación forzosa.",
+    "articulo": "Art. 56.1.c TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Es requisito general para participar en los procesos selectivos:",
+    "opciones": [
+     "Residir en el municipio que convoca",
+     "Haber trabajado antes en una Administración Pública",
+     "Tener más de 25 años",
+     "No haber sido separado del servicio de cualquier Administración Pública ni estar inhabilitado para empleos o cargos públicos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 56.1.d exige no haber sido separado del servicio ni hallarse en inhabilitación absoluta o especial para empleos o cargos públicos.",
+    "articulo": "Art. 56.1.d TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 60 TREBEP, no podrán formar parte de los órganos de selección:",
+    "opciones": [
+     "Los funcionarios de carrera del grupo A",
+     "Los funcionarios con más de 20 años de antigüedad",
+     "Los representantes sindicales",
+     "El personal de elección o designación política, los funcionarios interinos y el personal eventual"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 60.2 excluye al personal de elección o designación política, a los funcionarios interinos y al personal eventual.",
+    "articulo": "Art. 60.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La pertenencia a los órganos de selección será siempre:",
+    "opciones": [
+     "Por designación vitalicia",
+     "En representación de la autoridad que los nombra",
+     "A título individual, sin que pueda ostentarse en representación o por cuenta de nadie",
+     "En representación de los sindicatos"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 60.3 establece que la pertenencia es siempre a título individual.",
+    "articulo": "Art. 60.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los órganos de selección serán colegiados y su composición se ajustará a los principios de imparcialidad y profesionalidad, tendiendo además a:",
+    "opciones": [
+     "La incorporación de aspirantes como vocales",
+     "La mayoría de miembros de designación política",
+     "La presencia de al menos un cargo electo",
+     "La paridad entre mujer y hombre"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 60.1 exige órganos colegiados imparciales y profesionales con tendencia a la paridad entre mujer y hombre.",
+    "articulo": "Art. 60.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Solo en virtud de ley podrá aplicarse, con carácter excepcional, para los funcionarios de carrera el sistema selectivo de:",
+    "opciones": [
+     "Concurso-oposición",
+     "Libre designación",
+     "Concurso, que consiste únicamente en la valoración de méritos",
+     "Oposición"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 61.6 establece oposición y concurso-oposición como sistemas ordinarios; el concurso solo por ley y excepcionalmente.",
+    "articulo": "Art. 61.6 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los procesos selectivos tendrán carácter:",
+    "opciones": [
+     "Cerrado a los empleados de la propia Administración",
+     "Abierto, garantizando la libre concurrencia, sin perjuicio de la promoción interna y de las medidas de discriminación positiva previstas",
+     "Restringido a quienes hayan sido interinos",
+     "Reservado a los residentes en el territorio"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 61.1 exige procesos abiertos que garanticen la libre concurrencia.",
+    "articulo": "Art. 61.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El nombramiento de un funcionario de carrera, como requisito para adquirir tal condición, debe ser publicado en:",
+    "opciones": [
+     "El Diario Oficial correspondiente",
+     "Un periódico de ámbito provincial",
+     "El portal de empleo de la Seguridad Social",
+     "El tablón de anuncios del órgano de selección"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 62.1.b exige nombramiento por el órgano competente, publicado en el Diario Oficial correspondiente.",
+    "articulo": "Art. 62.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "No procederá la aceptación de la renuncia a la condición de funcionario cuando:",
+    "opciones": [
+     "El funcionario esté sometido a expediente disciplinario o se haya dictado contra él auto de procesamiento o de apertura de juicio oral por delito",
+     "El funcionario no haya cumplido 30 años",
+     "El funcionario haya pedido una excedencia previa",
+     "El funcionario lleve menos de cinco años de servicio"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 64.3 impide aceptar la renuncia en esos casos.",
+    "articulo": "Art. 64.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La jubilación forzosa de los funcionarios se declara al cumplir 65 años, y a petición del funcionario puede prolongarse hasta un máximo de:",
+    "opciones": [
+     "Setenta y cinco años",
+     "Sesenta y siete años",
+     "Setenta años",
+     "Sesenta y ocho años"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 67.3 fija la jubilación forzosa a los 65 años, con posibilidad de prolongar la permanencia en servicio activo hasta los 70 si el funcionario lo solicita.",
+    "articulo": "Art. 67.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El procedimiento de provisión de puestos de trabajo se basa en los principios de:",
+    "opciones": [
+     "Antigüedad, jerarquía y disponibilidad",
+     "Confianza, rapidez y economía",
+     "Residencia, edad y titulación",
+     "Igualdad, mérito, capacidad y publicidad"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 78.1 señala que la provisión se basa en los principios de igualdad, mérito, capacidad y publicidad.",
+    "articulo": "Art. 78.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La libre designación con convocatoria pública consiste en:",
+    "opciones": [
+     "El sorteo entre los funcionarios que lo soliciten",
+     "La adjudicación por orden de antigüedad",
+     "La comprobación y valoración objetiva de los méritos de los candidatos",
+     "La apreciación discrecional por el órgano competente de la idoneidad de los candidatos en relación con los requisitos del puesto"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 79.1 define la libre designación como la apreciación discrecional de la idoneidad de los candidatos.",
+    "articulo": "Art. 79.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El sistema normal de provisión de puestos de trabajo de los funcionarios de carrera es:",
+    "opciones": [
+     "La comisión de servicios",
+     "El concurso, que consiste en la comprobación y valoración de los méritos de los candidatos",
+     "La libre designación",
+     "El sorteo"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 80.1 establece el concurso como sistema normal de provisión.",
+    "articulo": "Art. 80.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Es una falta muy grave de los funcionarios:",
+    "opciones": [
+     "Un único retraso de diez minutos en la hora de entrada",
+     "Olvidar firmar un documento interno",
+     "El abandono del servicio, así como no hacerse cargo voluntariamente de las tareas o funciones asignadas",
+     "Cambiar el orden de las tareas asignadas"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 95.2 incluye el abandono del servicio entre las faltas muy graves.",
+    "articulo": "Art. 95.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Constituye falta muy grave, según el TREBEP:",
+    "opciones": [
+     "Toda actuación que suponga discriminación por origen, religión, discapacidad, edad, orientación sexual, lengua, opinión, sexo u otra condición personal o social",
+     "La falta de puntualidad ocasional",
+     "Una discusión puntual con un compañero",
+     "Llevar un uniforme incompleto"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 95.2.b tipifica como muy grave toda actuación discriminatoria, así como el acoso por esas causas y el acoso moral, sexual y por razón de sexo.",
+    "articulo": "Art. 95.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las faltas graves serán establecidas por las leyes de Función Pública que desarrollen el Estatuto o por convenio colectivo, atendiendo, entre otros, al criterio de:",
+    "opciones": [
+     "La antigüedad del funcionario infractor",
+     "El grupo de clasificación al que pertenezca",
+     "El sexo del empleado",
+     "El grado en que se haya vulnerado la legalidad, la gravedad de los daños al interés público y el descrédito para la imagen pública de la Administración"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 95.3 lista tres criterios: grado de vulneración de la legalidad, gravedad de los daños al interés público o patrimonio, y descrédito para la imagen pública.",
+    "articulo": "Art. 95.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "¿Cuál de las siguientes NO es una sanción disciplinaria prevista en el artículo 96 TREBEP?",
+    "opciones": [
+     "Apercibimiento",
+     "Demérito",
+     "Multa de haberes",
+     "Traslado forzoso"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 96.1 prevé separación del servicio, despido disciplinario, suspensión firme, traslado forzoso, demérito, apercibimiento y las que establezca la ley; no menciona la multa.",
+    "articulo": "Art. 96.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La sanción de separación del servicio de los funcionarios solo podrá imponerse por la comisión de faltas:",
+    "opciones": [
+     "Muy graves",
+     "Leves",
+     "Graves",
+     "Leves o graves indistintamente"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 96.1.a limita la separación del servicio a las faltas muy graves.",
+    "articulo": "Art. 96.1.a TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según el artículo 97 TREBEP, las faltas leves prescribirán a los:",
+    "opciones": [
+     "Seis meses",
+     "Un año",
+     "Un mes",
+     "Dos años"
+    ],
+    "correcta": 0,
+    "explicacion": "Las faltas leves prescriben a los seis meses (graves, dos años; muy graves, tres).",
+    "articulo": "Art. 97 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las sanciones impuestas por faltas leves prescribirán:",
+    "opciones": [
+     "A los tres años",
+     "A los seis meses",
+     "Al año",
+     "A los dos años"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 97 fija la prescripción de las sanciones en tres años (muy graves), dos (graves) y uno (leves).",
+    "articulo": "Art. 97 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La imposición de sanciones por faltas leves se llevará a cabo mediante:",
+    "opciones": [
+     "Procedimiento judicial",
+     "Expediente disciplinario ordinario con informe del Pleno",
+     "Procedimiento sumario con audiencia al interesado",
+     "Resolución sin audiencia del interesado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 98.1 prevé procedimiento sumario con audiencia al interesado para las faltas leves.",
+    "articulo": "Art. 98.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "En las unidades electorales que cuenten entre 6 y 30 funcionarios, la representación corresponde a:",
+    "opciones": [
+     "Una Junta de Personal de cinco miembros",
+     "Un Delegado de Personal",
+     "Un Comité de Empresa",
+     "Tres Delegados de Personal"
+    ],
+    "correcta": 1,
+    "explicacion": "Los Delegados de Personal representan a los funcionarios en unidades de 6 a 49 (uno hasta 30; tres de 31 a 49); a partir de 50 hay Junta de Personal.",
+    "articulo": "Art. 39 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los Delegados de Personal y las Juntas de Personal son elegidos por un mandato de:",
+    "opciones": [
+     "Tres años",
+     "Cuatro años",
+     "Dos años",
+     "Seis años"
+    ],
+    "correcta": 1,
+    "explicacion": "El mandato de los representantes de los funcionarios es de cuatro años.",
+    "articulo": "Art. 42 TREBEP"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 1 de la LO 3/2007, la Ley tiene por objeto hacer efectivo el derecho de igualdad de trato y de oportunidades entre mujeres y hombres, en particular mediante:",
+    "opciones": [
+     "La sustitución de las normas laborales vigentes",
+     "La eliminación de la discriminación de la mujer, sea cual fuere su circunstancia o condición, en cualquiera de los ámbitos de la vida",
+     "La reserva de la mitad de los puestos públicos a mujeres",
+     "La creación de un régimen laboral exclusivo para mujeres"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 1 persigue la igualdad real y efectiva eliminando la discriminación de la mujer en todos los ámbitos.",
+    "articulo": "Art. 1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Las obligaciones de la LO 3/2007 son aplicables a toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su:",
+    "opciones": [
+     "Estado civil",
+     "Edad y sexo únicamente",
+     "Nacionalidad, domicilio o residencia",
+     "Profesión"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 2.2 las extiende a todas las personas que se encuentren o actúen en España, con independencia de nacionalidad, domicilio o residencia.",
+    "articulo": "Art. 2 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 4 de la LO 3/2007, la igualdad de trato y de oportunidades entre mujeres y hombres es un principio:",
+    "opciones": [
+     "Informador del ordenamiento jurídico, que se integrará y observará en la interpretación y aplicación de las normas",
+     "Reservado al ámbito penal",
+     "Aplicable solo al empleo público",
+     "Meramente programático, sin efectos jurídicos"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 4 lo configura como principio informador del ordenamiento jurídico.",
+    "articulo": "Art. 4 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 5 de la LO 3/2007, no constituye discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:",
+    "opciones": [
+     "Dicha característica constituya un requisito profesional esencial y determinante, el objetivo sea legítimo y el requisito proporcionado",
+     "La plantilla sea mayoritariamente de un sexo",
+     "El convenio colectivo lo prevea siempre",
+     "El empresario lo considere conveniente"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 5 admite la excepción solo si el requisito es esencial y determinante, con objetivo legítimo y requisito proporcionado.",
+    "articulo": "Art. 5 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 6.2 de la LO 3/2007, la discriminación indirecta se produce cuando una disposición, criterio o práctica aparentemente neutros:",
+    "opciones": [
+     "Trata expresamente peor a las mujeres",
+     "Pone a personas de un sexo en desventaja particular respecto de personas del otro, salvo justificación objetiva y proporcionada",
+     "Siempre está prohibida, sin excepciones",
+     "Se aplica solo a un sexo por ley"
+    ],
+    "correcta": 1,
+    "explicacion": "La discriminación indirecta admite justificación si hay finalidad legítima y los medios son necesarios y adecuados.",
+    "articulo": "Art. 6.2 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 6.3 de la LO 3/2007, se considera en cualquier caso discriminatoria:",
+    "opciones": [
+     "Solo la orden de discriminar dada por escrito",
+     "Toda orden de discriminar, directa o indirectamente, por razón de sexo",
+     "Solo la que provenga de un superior jerárquico",
+     "Ninguna orden, mientras no se ejecute"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 6.3 declara discriminatoria toda orden de discriminar por razón de sexo.",
+    "articulo": "Art. 6.3 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Constituye acoso sexual, según el artículo 7 de la LO 3/2007, cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de:",
+    "opciones": [
+     "Facilitar la conciliación familiar",
+     "Mejorar el clima laboral",
+     "Atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo",
+     "Aumentar la productividad de la plantilla"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 7.1 define el acoso sexual por su propósito o efecto de atentar contra la dignidad, creando un entorno intimidatorio, degradante u ofensivo.",
+    "articulo": "Art. 7.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 7 de la LO 3/2007, el condicionamiento de un derecho o de una expectativa de derecho a la aceptación de una situación constitutiva de acoso sexual o por razón de sexo se considerará:",
+    "opciones": [
+     "Una conducta lícita si hay consentimiento tácito",
+     "Una práctica empresarial habitual",
+     "Una falta leve disciplinaria",
+     "Acto de discriminación por razón de sexo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 7.4 considera acto de discriminación por razón de sexo ese condicionamiento; además el acoso es siempre discriminatorio (art. 7.3).",
+    "articulo": "Art. 7.4 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 9 de la LO 3/2007 (indemnidad frente a represalias), también se considerará discriminación por razón de sexo:",
+    "opciones": [
+     "Cualquier trato adverso que se produzca como consecuencia de la presentación de una queja, reclamación, denuncia, demanda o recurso destinado a impedir su discriminación",
+     "La negativa a trabajar en festivos",
+     "El trato adverso por llegar tarde al trabajo",
+     "El cambio de turno acordado en convenio"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 9 protege a quien reclama contra una discriminación frente a cualquier represalia.",
+    "articulo": "Art. 9 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 10 de la LO 3/2007, los actos y cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo se considerarán:",
+    "opciones": [
+     "Válidos si hay consentimiento del afectado",
+     "Anulables a instancia de parte, sin responsabilidad",
+     "Válidos si no han causado perjuicio económico",
+     "Nulos y sin efecto, dando lugar a responsabilidad mediante un sistema de reparaciones o indemnizaciones"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 10 declara nulos y sin efecto esos actos y cláusulas, con reparación o indemnización.",
+    "articulo": "Art. 10 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Las medidas de acción positiva del artículo 11 de la LO 3/2007 han de ser:",
+    "opciones": [
+     "Razonables y proporcionadas en relación con el objetivo perseguido, y aplicables en tanto subsistan las situaciones de desigualdad de hecho",
+     "Ilimitadas e indiscriminadas",
+     "Permanentes, aunque desaparezca la desigualdad",
+     "Voluntarias para los poderes públicos"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 11.1 exige razonabilidad y proporcionalidad y su aplicación solo mientras subsista la desigualdad.",
+    "articulo": "Art. 11.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 11.2 de la LO 3/2007, las medidas de acción positiva:",
+    "opciones": [
+     "Están prohibidas a las empresas privadas",
+     "Requieren autorización judicial previa",
+     "Solo pueden ser adoptadas por el Gobierno",
+     "También podrán ser adoptadas por personas físicas y jurídicas privadas, en los términos de la Ley"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 11.2 permite que también las personas privadas adopten acciones positivas en los términos de la Ley.",
+    "articulo": "Art. 11.2 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 12 de la LO 3/2007, en los litigios sobre acoso sexual y acoso por razón de sexo estará legitimada, además de las personas afectadas, la persona:",
+    "opciones": [
+     "Que presencie los hechos",
+     "Que tenga la categoría de superior jerárquico",
+     "Acosada, que será la única legitimada en los litigios sobre este acoso",
+     "Que forme parte del sindicato mayoritario"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 12.3 señala que en los litigios sobre acoso la persona acosada es la única legitimada.",
+    "articulo": "Art. 12.3 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "En los procedimientos en los que las alegaciones de la parte actora se fundamenten en actuaciones discriminatorias por razón de sexo, corresponderá a la parte demandada:",
+    "opciones": [
+     "Probar la discriminación en todo caso a la parte actora",
+     "Solo declarar si el juez lo pide",
+     "Probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad",
+     "Aportar un informe del Instituto de las Mujeres"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 13 invierte la carga de la prueba, salvo en los procesos penales.",
+    "articulo": "Art. 13 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Entre los criterios generales de actuación de los Poderes Públicos del artículo 14 de la LO 3/2007 figura:",
+    "opciones": [
+     "La eliminación de las estadísticas por sexo",
+     "El uso exclusivo del masculino genérico",
+     "La implantación de un lenguaje no sexista en el ámbito administrativo y su fomento en las relaciones sociales, culturales y artísticas",
+     "La prohibición del lenguaje administrativo tradicional"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 14.11 recoge la implantación de un lenguaje no sexista en el ámbito administrativo.",
+    "articulo": "Art. 14 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 14 de la LO 3/2007, los poderes públicos fomentarán la corresponsabilidad en:",
+    "opciones": [
+     "Las pruebas selectivas",
+     "Las labores domésticas y en la atención a la familia",
+     "Los trabajos de mayor riesgo",
+     "La negociación colectiva"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 14.8 prevé medidas de conciliación y el fomento de la corresponsabilidad en las labores domésticas y la atención a la familia.",
+    "articulo": "Art. 14 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 15 de la LO 3/2007 (transversalidad), el principio de igualdad de trato y de oportunidades entre mujeres y hombres informará:",
+    "opciones": [
+     "Solo la política laboral",
+     "Con carácter transversal, la actuación de todos los Poderes Públicos",
+     "Solo a las Administraciones estatales",
+     "Solo la actuación del Poder Judicial"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 15 impone integrar la igualdad, con carácter transversal, en la actuación de todos los poderes públicos.",
+    "articulo": "Art. 15 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 16 de la LO 3/2007, los poderes públicos procurarán atender al principio de presencia equilibrada de mujeres y hombres en:",
+    "opciones": [
+     "Las votaciones del Pleno",
+     "Las subvenciones a asociaciones",
+     "Los nombramientos y designaciones de cargos de responsabilidad que les correspondan",
+     "Los contratos de obras"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 16 se refiere a los nombramientos y designaciones de cargos de responsabilidad de los poderes públicos.",
+    "articulo": "Art. 16 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 17 de la LO 3/2007, el Gobierno aprobará periódicamente:",
+    "opciones": [
+     "Un Plan Estratégico de Igualdad de Oportunidades",
+     "Un Código de Conducta de la Función Pública",
+     "Un Plan Nacional de Vivienda",
+     "Un Plan General de Educación"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 17 prevé el Plan Estratégico de Igualdad de Oportunidades, con medidas para eliminar la discriminación por razón de sexo.",
+    "articulo": "Art. 17 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Con el fin de contribuir a la conciliación de la vida personal, laboral y familiar, el artículo 22 de la LO 3/2007 prevé que las Corporaciones locales puedan establecer:",
+    "opciones": [
+     "Calendarios laborales obligatorios",
+     "Planes Municipales de organización del tiempo de la ciudad",
+     "Planes de empleo municipal",
+     "Programas de urbanismo"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 22 regula las acciones de planificación equitativa de los tiempos, con Planes Municipales de organización del tiempo de la ciudad.",
+    "articulo": "Art. 22 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 44.1 de la LO 3/2007, los derechos de conciliación de la vida personal, familiar y laboral se reconocerán a los trabajadores y las trabajadoras:",
+    "opciones": [
+     "Solo a quienes tengan hijos menores de tres años",
+     "Solo a los empleados públicos",
+     "De forma que fomenten la asunción equilibrada de las responsabilidades familiares, evitando toda discriminación basada en su ejercicio",
+     "Solo a las trabajadoras"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 44.1 reconoce los derechos de conciliación a ambos sexos para fomentar la corresponsabilidad.",
+    "articulo": "Art. 44.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 45 de la LO 3/2007, las empresas de 50 o más trabajadores deberán:",
+    "opciones": [
+     "Reservar el 50 % de los puestos a mujeres",
+     "Contratar a una persona experta en igualdad",
+     "Crear un departamento de igualdad independiente",
+     "Elaborar y aplicar un plan de igualdad"
+    ],
+    "correcta": 3,
+    "explicacion": "Desde la reforma del RDL 6/2019, el plan de igualdad es obligatorio en empresas de 50 o más trabajadores (art. 45.2).",
+    "articulo": "Art. 45 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 46 de la LO 3/2007, un plan de igualdad de las empresas es:",
+    "opciones": [
+     "Un informe anual de la inspección",
+     "Un convenio colectivo de ámbito sectorial",
+     "Un conjunto ordenado de medidas, adoptadas tras realizar un diagnóstico de situación, para alcanzar la igualdad de trato y oportunidades y eliminar la discriminación por razón de sexo",
+     "Una auditoría contable de plantillas"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 46.1 define el plan de igualdad como conjunto ordenado de medidas tras un diagnóstico de situación.",
+    "articulo": "Art. 46.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 48 de la LO 3/2007, las empresas deberán promover condiciones de trabajo que eviten el acoso sexual y por razón de sexo y arbitrar:",
+    "opciones": [
+     "Procedimientos específicos para su prevención y para dar cauce a las denuncias o reclamaciones de quienes lo hayan sufrido",
+     "Un registro público de denunciantes",
+     "Sanciones económicas para toda la plantilla",
+     "Un régimen de turnos rotatorios"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 48.1 obliga a las empresas a promover condiciones que eviten el acoso y a arbitrar procedimientos de prevención y denuncia.",
+    "articulo": "Art. 48.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Entre los criterios de actuación de las Administraciones públicas en el empleo público (art. 51 LO 3/2007) figura:",
+    "opciones": [
+     "Reservar el 50 % de las plazas a mujeres",
+     "Excluir la formación en igualdad de la carrera profesional",
+     "Facilitar la conciliación de la vida personal, familiar y laboral, sin menoscabo de la promoción profesional",
+     "Evaluar la igualdad cada diez años"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 51 incluye remover obstáculos, facilitar la conciliación sin menoscabo de la promoción, fomentar la formación en igualdad, promover la presencia equilibrada en órganos de selección, medidas contra el acoso, eliminar la discriminación retributiva y evaluar periódicamente la efectividad del principio.",
+    "articulo": "Art. 51 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 51 de la LO 3/2007, las Administraciones públicas promoverán la presencia equilibrada de mujeres y hombres:",
+    "opciones": [
+     "Solo en los cargos directivos de empresas privadas",
+     "Solo en las listas electorales",
+     "En los órganos de selección y valoración",
+     "Solo en las Fuerzas Armadas"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 51.d promueve la presencia equilibrada en los órganos de selección y valoración.",
+    "articulo": "Art. 51 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 51 de la LO 3/2007, las Administraciones públicas establecerán medidas efectivas para eliminar:",
+    "opciones": [
+     "Cualquier discriminación retributiva, directa o indirecta, por razón de sexo",
+     "Las retribuciones complementarias",
+     "Las pagas extraordinarias",
+     "Los trienios de los empleados"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 51.f exige medidas contra la discriminación retributiva por razón de sexo.",
+    "articulo": "Art. 51 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 52 de la LO 3/2007, el Gobierno atenderá al principio de presencia equilibrada de mujeres y hombres en los nombramientos de:",
+    "opciones": [
+     "Los alcaldes",
+     "Los miembros del Tribunal Constitucional",
+     "Los consejeros delegados de empresas privadas",
+     "Los titulares de los órganos directivos de la Administración General del Estado y de sus organismos públicos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 52 se refiere a los titulares de órganos directivos de la AGE y de los organismos públicos vinculados o dependientes.",
+    "articulo": "Art. 52 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 53 de la LO 3/2007, los tribunales y órganos de selección y las comisiones de valoración tenderán a:",
+    "opciones": [
+     "Una composición equilibrada de mujeres y hombres, salvo razones fundadas y objetivas debidamente motivadas",
+     "Estar presididos siempre por una mujer",
+     "Estar formados solo por mujeres",
+     "Ser nombrados por sorteo"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 53 exige composición equilibrada salvo razones fundadas y objetivas debidamente motivadas.",
+    "articulo": "Art. 53 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 55 de la LO 3/2007, todo proyecto de convocatoria de pruebas selectivas para el acceso al empleo público se acompañará, salvo urgencia, de:",
+    "opciones": [
+     "Un informe de impacto de género",
+     "Un dictamen del Consejo de Estado",
+     "Una memoria económica de la Intervención",
+     "Un informe de la Inspección de Trabajo"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 55 exige informe de impacto de género en las pruebas de acceso al empleo público.",
+    "articulo": "Art. 55 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 60 de la LO 3/2007, se otorga preferencia durante un año en la adjudicación de plazas para cursos de formación a quienes:",
+    "opciones": [
+     "Pertenezcan al grupo A",
+     "Hayan sido nombrados cargos directivos",
+     "Hayan superado los 10 años de servicio",
+     "Se hayan incorporado al servicio activo procedentes del permiso de maternidad o paternidad, o hayan reingresado desde la excedencia por cuidado de familiares"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 60.1 otorga preferencia durante un año tras permisos de maternidad o paternidad o reingreso desde excedencia por cuidado de familiares.",
+    "articulo": "Art. 60 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 61 de la LO 3/2007, las Administraciones públicas incluirán en los temarios de las pruebas de acceso al empleo público contenidos relativos a:",
+    "opciones": [
+     "El principio de igualdad entre mujeres y hombres",
+     "La contratación administrativa únicamente",
+     "Los procedimientos judiciales",
+     "Las funciones de los sindicatos"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 61 prevé formación para la igualdad, incluida su presencia en los temarios de acceso.",
+    "articulo": "Art. 61 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Para la prevención del acoso sexual y por razón de sexo, el artículo 62 de la LO 3/2007 establece que las Administraciones públicas negociarán con la representación legal de los trabajadores:",
+    "opciones": [
+     "Un protocolo de actuación",
+     "Una oferta de empleo público",
+     "Un régimen de incompatibilidades",
+     "Un convenio colectivo específico"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 62 exige negociar un protocolo de actuación frente al acoso sexual y por razón de sexo.",
+    "articulo": "Art. 62 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Entre los principios del protocolo frente al acoso del artículo 62 de la LO 3/2007 figura:",
+    "opciones": [
+     "El tratamiento reservado de las denuncias de hechos que pudieran ser constitutivos de acoso, sin perjuicio del régimen disciplinario",
+     "La resolución sin audiencia de las partes",
+     "La publicación de los nombres de los denunciantes",
+     "El anonimato de los responsables del procedimiento"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 62 incluye el compromiso de la Administración, la instrucción al personal sobre el deber de respeto, el tratamiento reservado de las denuncias y la identificación de los responsables de atenderlas.",
+    "articulo": "Art. 62 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 64 de la LO 3/2007, el Plan para la Igualdad entre mujeres y hombres en la Administración General del Estado se aprobará:",
+    "opciones": [
+     "Al inicio de cada legislatura",
+     "Solo cuando lo pida el Parlamento",
+     "Una sola vez, de forma indefinida",
+     "Cada diez años"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 64 prevé un Plan para la Igualdad en la AGE al comienzo de cada legislatura, negociado con la representación de los empleados públicos y evaluado anualmente por el Consejo de Ministros.",
+    "articulo": "Art. 64 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 77 de la LO 3/2007, en todos los Ministerios se encomendará a uno de sus órganos directivos:",
+    "opciones": [
+     "La contratación de personal laboral",
+     "La gestión de los inmuebles",
+     "La elaboración de los presupuestos",
+     "El desarrollo de las funciones relacionadas con el principio de igualdad de oportunidades entre mujeres y hombres (Unidades de Igualdad)"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 77 crea las Unidades de Igualdad en cada Ministerio.",
+    "articulo": "Art. 77 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "A los efectos de la LO 3/2007, se entiende por composición equilibrada de mujeres y hombres la presencia de:",
+    "opciones": [
+     "Al menos un 25 % de cada sexo",
+     "Cada sexo en una proporción que no supere el 60 % ni sea inferior al 40 %",
+     "Un máximo del 70 % de cada sexo",
+     "Un mínimo del 50 % de mujeres"
+    ],
+    "correcta": 1,
+    "explicacion": "La disposición adicional primera define la presencia equilibrada como la que no supere el 60 % ni sea menos del 40 % de cada sexo.",
+    "articulo": "Disp. adic. 1.ª LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 1.1 de la LO 1/2004, la Ley actúa contra la violencia que se ejerce sobre las mujeres por parte de quienes sean o hayan sido:",
+    "opciones": [
+     "Sus familiares hasta el cuarto grado",
+     "Cualquier persona de su entorno laboral",
+     "Sus cónyuges o de quienes estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia",
+     "Únicamente sus cónyuges convivientes"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 1.1 incluye a cónyuges, exparejas y relaciones análogas de afectividad, aun sin convivencia.",
+    "articulo": "Art. 1.1 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 1.3 de la LO 1/2004, la violencia de género comprende todo acto de violencia física y psicológica, incluidas:",
+    "opciones": [
+     "Solo las agresiones físicas con lesiones",
+     "Únicamente las agresiones con arma",
+     "Solo los delitos con sentencia firme",
+     "Las agresiones a la libertad sexual, las amenazas, las coacciones o la privación arbitraria de libertad"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1.3 enumera violencia física y psicológica, agresiones a la libertad sexual, amenazas, coacciones y privación arbitraria de libertad.",
+    "articulo": "Art. 1.3 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La finalidad de las medidas de protección integral de la LO 1/2004 (art. 1.2) es:",
+    "opciones": [
+     "Solo sancionar penalmente al agresor",
+     "Regular los permisos laborales de las víctimas",
+     "Atender únicamente a los hijos de las víctimas",
+     "Prevenir, sancionar y erradicar esta violencia y prestar asistencia a sus víctimas"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 1.2 fija como finalidad prevenir, sancionar y erradicar la violencia y asistir a las víctimas.",
+    "articulo": "Art. 1.2 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Entre los principios rectores de la LO 1/2004 (art. 2) figura consagrar derechos de las mujeres víctimas, exigibles ante:",
+    "opciones": [
+     "Las empresas privadas exclusivamente",
+     "Únicamente el Ministerio Fiscal",
+     "Solo los tribunales penales",
+     "Las Administraciones Públicas"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 2.b recoge la consagración de derechos de las víctimas exigibles ante las Administraciones Públicas.",
+    "articulo": "Art. 2 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 4 de la LO 1/2004, el sistema educativo español incluirá entre sus fines la formación en:",
+    "opciones": [
+     "La separación de alumnos por sexos",
+     "El respeto de los derechos y libertades fundamentales y de la igualdad entre hombres y mujeres, y en la resolución pacífica de conflictos",
+     "El estudio exclusivo de materias técnicas",
+     "La competitividad entre alumnos de distinto sexo"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4 incluye el respeto de derechos y libertades, la igualdad entre hombres y mujeres, la tolerancia y la prevención y resolución pacífica de conflictos.",
+    "articulo": "Art. 4 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 6 de la LO 1/2004, la Administración educativa velará para que en los materiales educativos:",
+    "opciones": [
+     "Se omita toda referencia a la igualdad",
+     "Se potencien los roles tradicionales",
+     "Solo figuren autores varones",
+     "Se eliminen los estereotipos sexistas o discriminatorios y se fomente el igual valor de mujeres y hombres"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 6 exige eliminar estereotipos sexistas y fomentar el igual valor de mujeres y hombres.",
+    "articulo": "Art. 6 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 14 de la LO 1/2004, en la difusión de informaciones sobre violencia contra la mujer los medios de comunicación tendrán especial cuidado en:",
+    "opciones": [
+     "Evitar cualquier mención al problema",
+     "Reproducir los detalles del agresor",
+     "El tratamiento gráfico de las informaciones, garantizando la defensa de los derechos humanos, la libertad y la dignidad de las víctimas y de sus hijos",
+     "Publicar siempre la identidad de la víctima"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 14 exige perspectiva de género y atención al tratamiento gráfico.",
+    "articulo": "Art. 14 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 15 de la LO 1/2004, las Administraciones sanitarias, en el seno del Consejo Interterritorial del SNS, promoverán actuaciones de los profesionales sanitarios para:",
+    "opciones": [
+     "La creación de juzgados especializados",
+     "El cambio de domicilio de las víctimas",
+     "La sanción de los agresores",
+     "La detección precoz de la violencia de género"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 15 impulsa la detección precoz de la violencia de género desde el ámbito sanitario.",
+    "articulo": "Art. 15 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 17 de la LO 1/2004, los derechos reconocidos por la Ley están garantizados a todas las mujeres víctimas de violencia de género, con independencia de su:",
+    "opciones": [
+     "Nacionalidad española únicamente",
+     "Lugar de residencia en un municipio concreto",
+     "Situación laboral",
+     "Origen, religión o cualquier otra condición o circunstancia personal o social"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 17.1 garantiza los derechos a todas las víctimas sin distinción de origen, religión o circunstancia personal o social.",
+    "articulo": "Art. 17 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 18 de la LO 1/2004, las mujeres víctimas tienen derecho a recibir:",
+    "opciones": [
+     "Información solo si la solicitan por escrito",
+     "Plena información y asesoramiento adecuado a su situación personal, a través de los servicios, organismos u oficinas que dispongan las Administraciones Públicas",
+     "Solo la información que decida el agresor",
+     "Información parcial limitada a la vía penal"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 18 reconoce el derecho a plena información y asesoramiento.",
+    "articulo": "Art. 18 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 19 de la LO 1/2004, la organización de los servicios sociales de atención, emergencia, apoyo y acogida y recuperación integral corresponde a:",
+    "opciones": [
+     "Exclusivamente a los juzgados",
+     "Únicamente a las Fuerzas y Cuerpos de Seguridad",
+     "Las Comunidades Autónomas y las Corporaciones Locales",
+     "Solo a la Administración General del Estado"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 19.2 atribuye la organización de estos servicios a las Comunidades Autónomas y las Corporaciones Locales.",
+    "articulo": "Art. 19 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La organización de los servicios sociales de las víctimas (art. 19 LO 1/2004) responderá a los principios de:",
+    "opciones": [
+     "Atención diaria, actuación ordinaria y generalidad",
+     "Atención permanente, actuación urgente, especialización de prestaciones y multidisciplinariedad profesional",
+     "Cooperación, reserva y sencillez",
+     "Gratuidad, voluntariedad y anonimato"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 19.2 enumera esos cuatro principios.",
+    "articulo": "Art. 19 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 20 de la LO 1/2004, las víctimas tienen derecho a la defensa y asesoramiento jurídico gratuito e inmediato en todos los procesos y procedimientos relacionados con la violencia padecida, garantizándose:",
+    "opciones": [
+     "Solo asesoramiento oral",
+     "Una misma dirección letrada para todos los procesos y procedimientos",
+     "Un abogado distinto en cada proceso",
+     "Defensa gratuita únicamente en vía penal"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 20 garantiza una misma dirección letrada.",
+    "articulo": "Art. 20 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "¿Cuál de los siguientes NO es un derecho laboral de la trabajadora víctima de violencia de género reconocido en el artículo 21 de la LO 1/2004?",
+    "opciones": [
+     "Reducción o reordenación de su tiempo de trabajo",
+     "Movilidad geográfica y cambio de centro de trabajo",
+     "Suspensión de la relación laboral con reserva del puesto",
+     "Excedencia retribuida con el sueldo íntegro durante cinco años"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 21 reconoce reducción o reordenación del tiempo, movilidad, cambio de centro, suspensión con reserva de puesto y extinción del contrato.",
+    "articulo": "Art. 21 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La suspensión de la relación laboral con reserva del puesto de trabajo por violencia de género tendrá una duración inicial que no podrá exceder de:",
+    "opciones": [
+     "Un año prorrogable indefinidamente",
+     "Seis meses, prorrogables por periodos de tres meses hasta un máximo de dieciocho",
+     "Dieciocho meses desde el inicio",
+     "Tres meses sin posible prórroga"
+    ],
+    "correcta": 1,
+    "explicacion": "El periodo inicial es de seis meses y el juez puede prorrogarlo de tres en tres meses hasta dieciocho.",
+    "articulo": "Art. 21 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Las ausencias totales o parciales de la trabajadora víctima motivadas por su situación física o psicológica se considerarán justificadas cuando así lo determinen:",
+    "opciones": [
+     "El comité de empresa por mayoría",
+     "La policía local",
+     "El empresario exclusivamente",
+     "Los servicios sociales de atención o los servicios de salud, según proceda"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 21 considera justificadas las ausencias cuando así lo determinen los servicios sociales de atención o de salud.",
+    "articulo": "Art. 21 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 22 de la LO 1/2004, el Gobierno incluirá en el Plan de Empleo:",
+    "opciones": [
+     "Una reserva del 50 % de los contratos",
+     "Una bonificación general para todas las empresas",
+     "Un régimen de contratación forzosa",
+     "Un programa de acción específico para las víctimas de violencia de género inscritas como demandantes de empleo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 22 prevé un programa específico de empleo para las víctimas inscritas como demandantes.",
+    "articulo": "Art. 22 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La situación de violencia de género ejercida sobre las trabajadoras se acreditará mediante:",
+    "opciones": [
+     "Un certificado del empresario",
+     "Solo una sentencia firme de más de cinco años",
+     "La orden de protección a favor de la víctima o, excepcionalmente, el informe del Ministerio Fiscal que indique la existencia de indicios",
+     "Una declaración jurada ante notario únicamente"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 23 admite sentencia condenatoria, orden de protección o resolución de medida cautelar y, excepcionalmente, el informe del Ministerio Fiscal.",
+    "articulo": "Art. 23 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 24 de la LO 1/2004, la funcionaria víctima de violencia de género tendrá derecho a:",
+    "opciones": [
+     "Cambiar de cuerpo sin proceso selectivo",
+     "La reducción o reordenación de su tiempo de trabajo, la movilidad geográfica de centro de trabajo y la excedencia, en los términos de su legislación específica",
+     "Jubilarse anticipadamente a cualquier edad",
+     "Ser nombrada funcionaria de carrera de forma automática"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 24 reconoce estos derechos a las funcionarias públicas.",
+    "articulo": "Art. 24 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Las víctimas de violencia de género que carezcan de rentas superiores al 75 % del salario mínimo interprofesional (excluida la parte proporcional de las pagas extraordinarias) y tengan especiales dificultades para obtener empleo recibirán:",
+    "opciones": [
+     "Una pensión vitalicia",
+     "Una renta mensual indefinida",
+     "Una ayuda de pago único",
+     "Una exención del IRPF"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 27 prevé una ayuda de pago único equivalente a seis meses de subsidio por desempleo, con importes superiores si hay discapacidad o responsabilidades familiares.",
+    "articulo": "Art. 27 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 28 de la LO 1/2004, las víctimas de violencia de género serán consideradas colectivos prioritarios en el acceso a:",
+    "opciones": [
+     "Viviendas protegidas y residencias públicas para mayores",
+     "Los centros deportivos municipales",
+     "Las oposiciones a plazas de la Administración",
+     "Las becas universitarias"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 28 las considera colectivo prioritario en vivienda protegida y residencias públicas para mayores.",
+    "articulo": "Art. 28 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 32 de la LO 1/2004, las Administraciones Públicas, en el ámbito de sus competencias, elaborarán para ordenar sus actuaciones en prevención, asistencia y persecución de la violencia de género:",
+    "opciones": [
+     "Planes de colaboración y protocolos de actuación",
+     "Planes de urbanismo",
+     "Convenios colectivos sectoriales",
+     "Ordenanzas fiscales"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 32 prevé planes de colaboración y protocolos que garanticen la actuación coordinada de los servicios implicados.",
+    "articulo": "Art. 32 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 62 de la LO 1/2004, la orden de protección se tramita conforme a la Ley de Enjuiciamiento Criminal ante:",
+    "opciones": [
+     "El Juzgado de Violencia sobre la Mujer o, en su caso, el juez de guardia",
+     "El Defensor del Pueblo",
+     "La Inspección de Trabajo",
+     "El Registro Civil"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 62 remite al art. 544 ter LECrim y atribuye la competencia al Juzgado de Violencia sobre la Mujer o al juez de guardia.",
+    "articulo": "Art. 62 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 63 de la LO 1/2004, para proteger los datos de las víctimas y sus hijos, los jueces podrán acordar:",
+    "opciones": [
+     "La publicación de la sentencia con todos los datos",
+     "Que las vistas se desarrollen a puerta cerrada y que las actuaciones sean reservadas",
+     "La entrega del expediente al agresor",
+     "La retransmisión de las vistas"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 63 permite vistas a puerta cerrada y actuaciones reservadas.",
+    "articulo": "Art. 63 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 64 de la LO 1/2004, el juez podrá ordenar al inculpado:",
+    "opciones": [
+     "La salida obligatoria del domicilio en el que haya convivido con la víctima y la prohibición de volver a él",
+     "El cambio forzoso de empleo",
+     "El ingreso en un centro de salud",
+     "El pago anticipado de la hipoteca"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 64 prevé la salida del domicilio, el alejamiento y la prohibición de comunicación.",
+    "articulo": "Art. 64 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 65 de la LO 1/2004, el juez podrá suspender respecto del inculpado por violencia de género:",
+    "opciones": [
+     "Su derecho a contraer matrimonio",
+     "Su derecho de sufragio",
+     "Su derecho a trabajar",
+     "La patria potestad o la guarda y custodia de los menores"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 65 permite suspender la patria potestad o la custodia de menores.",
+    "articulo": "Art. 65 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 67 de la LO 1/2004, el juez podrá acordar respecto del inculpado la suspensión del derecho a:",
+    "opciones": [
+     "Ejercer una profesión liberal",
+     "Conducir cualquier vehículo",
+     "La tenencia, porte y uso de armas, con obligación de depositarlas",
+     "Percibir su salario"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 67 prevé la suspensión del derecho a la tenencia, porte y uso de armas.",
+    "articulo": "Art. 67 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 68 de la LO 1/2004, las medidas restrictivas de derechos se adoptarán mediante:",
+    "opciones": [
+     "Decreto del letrado de la Administración de Justicia",
+     "Resolución verbal en el momento de la denuncia",
+     "Auto motivado que ponga de manifiesto su proporcionalidad y necesidad, con intervención del Ministerio Fiscal y audiencia de las partes",
+     "Providencia sin motivación"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 68 exige auto motivado, proporcionalidad, necesidad, intervención del Fiscal y audiencia de las partes.",
+    "articulo": "Art. 68 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 69 de la LO 1/2004, las medidas de protección y seguridad podrán mantenerse tras la sentencia definitiva:",
+    "opciones": [
+     "Solo durante un mes",
+     "Durante la tramitación de los eventuales recursos, haciéndolo constar la sentencia",
+     "Nunca, al terminar el proceso",
+     "Solo si el agresor lo acepta"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 69 permite mantener las medidas tras sentencia definitiva y durante los recursos, si así lo declara la sentencia.",
+    "articulo": "Art. 69 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 70 de la LO 1/2004, el Ministerio Fiscal cuenta con:",
+    "opciones": [
+     "Un Fiscal elegido por los Ayuntamientos",
+     "Un Fiscal designado por el Congreso",
+     "Un Fiscal de Sala contra la Violencia sobre la Mujer, nombrado por el Fiscal General del Estado",
+     "Un Fiscal único para todo el territorio sin funciones de supervisión"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 70 prevé un Fiscal de Sala encargado de supervisar y coordinar la actuación del Ministerio Fiscal en esta materia.",
+    "articulo": "Art. 70 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según el artículo 71 de la LO 1/2004, en cada Fiscalía de los Tribunales Superiores de Justicia y de las Audiencias Provinciales existirá:",
+    "opciones": [
+     "Una Sección contra la Violencia sobre la Mujer",
+     "Un Juzgado de Menores",
+     "Un Registro de Antecedentes",
+     "Una Oficina de Atención a Víctimas Municipal"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 71 crea la Sección contra la Violencia sobre la Mujer en las Fiscalías.",
+    "articulo": "Art. 71 LO 1/2004"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 2 de la Ley 31/1995, la Ley tiene por objeto:",
+    "opciones": [
+     "Promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas y el desarrollo de las actividades necesarias para la prevención de riesgos derivados del trabajo",
+     "Regular la jubilación anticipada",
+     "Fijar las retribuciones por trabajos peligrosos",
+     "Establecer el régimen sancionador de las mutuas"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 2.1 define el objeto como la promoción de la seguridad y salud mediante la prevención.",
+    "articulo": "Art. 2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las disposiciones de carácter laboral de la Ley de Prevención de Riesgos Laborales tienen el carácter de:",
+    "opciones": [
+     "Derecho necesario mínimo indisponible, pudiendo ser mejoradas y desarrolladas en los convenios colectivos",
+     "Normas meramente orientativas",
+     "Derecho dispositivo que el empresario puede excluir",
+     "Derecho supletorio de los convenios"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 2.2 las configura como derecho necesario mínimo indisponible.",
+    "articulo": "Art. 2.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Queda excluida de la LPRL (art. 3.4):",
+    "opciones": [
+     "La relación laboral de carácter especial del servicio del hogar familiar",
+     "La relación laboral de los trabajadores a tiempo parcial",
+     "La relación del personal funcionario local",
+     "La relación laboral de los trabajadores temporales"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 3.4 excluye el servicio del hogar familiar, aunque el titular debe cuidar de que el trabajo se realice en condiciones seguras.",
+    "articulo": "Art. 3.4 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 4 de la LPRL, se entiende por «prevención»:",
+    "opciones": [
+     "La vigilancia exclusiva de los EPI",
+     "El conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa con el fin de evitar o disminuir los riesgos derivados del trabajo",
+     "La formación única al ser contratado",
+     "Las indemnizaciones por accidentes"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4.1 define la prevención como el conjunto de medidas en todas las fases de la actividad.",
+    "articulo": "Art. 4.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 4 de la LPRL, riesgo laboral grave e inminente es aquel que resulte probable racionalmente que se materialice:",
+    "opciones": [
+     "Solo si hay baja médica previa",
+     "En un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores",
+     "Únicamente en trabajos nocturnos",
+     "En un plazo de un año"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 4.4 exige probabilidad racional de materialización en un futuro inmediato y daño grave.",
+    "articulo": "Art. 4.4 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 4 de la LPRL, se entiende por «condición de trabajo»:",
+    "opciones": [
+     "Cualquier característica del trabajo que pueda tener una influencia significativa en la generación de riesgos para la seguridad y la salud del trabajador",
+     "Únicamente el tipo de contrato",
+     "Solo el horario laboral",
+     "Solo el salario percibido"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 4.7 incluye características de locales, instalaciones, agentes físicos, químicos y biológicos, procedimientos y la organización y ordenación del trabajo.",
+    "articulo": "Art. 4.7 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 9 de la LPRL, la función de vigilancia y control del cumplimiento de la normativa de prevención de riesgos laborales corresponde a:",
+    "opciones": [
+     "Los servicios de prevención ajenos",
+     "Las mutuas colaboradoras",
+     "La Inspección de Trabajo y Seguridad Social",
+     "El Comité de Seguridad y Salud"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 9 atribuye la vigilancia y control a la Inspección de Trabajo y Seguridad Social.",
+    "articulo": "Art. 9 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La Comisión Nacional de Seguridad y Salud en el Trabajo es, según el artículo 13 de la LPRL:",
+    "opciones": [
+     "Un órgano colegiado asesor de las Administraciones Públicas en la formulación de las políticas de prevención y órgano de participación institucional",
+     "Un sindicato representativo",
+     "Un servicio de prevención ajeno",
+     "Un órgano judicial especializado"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 13 la configura como órgano asesor y de participación institucional con representación de las Administraciones y de las organizaciones empresariales y sindicales.",
+    "articulo": "Art. 13 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 14.5 de la LPRL, el coste de las medidas relativas a la seguridad y salud en el trabajo:",
+    "opciones": [
+     "Lo asumirá el trabajador si usa EPI",
+     "Se descontará de la nómina cuando haya baja",
+     "Se repartirá al 50 % entre empresario y trabajadores",
+     "No deberá recaer en modo alguno sobre los trabajadores"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 14.5 impide trasladar el coste de la prevención a los trabajadores.",
+    "articulo": "Art. 14.5 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 14.4 de la LPRL, las obligaciones de los trabajadores, la atribución de funciones preventivas a trabajadores o servicios y el concierto con entidades especializadas:",
+    "opciones": [
+     "Sustituyen las obligaciones del empresario",
+     "Solo afectan a empresas de más de 250 trabajadores",
+     "Eximen al empresario de su deber de prevención",
+     "Complementarán las acciones del empresario, sin eximirle del cumplimiento de su deber en esta materia"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 14.4 mantiene la responsabilidad del empresario aunque delegue o concierte actividades.",
+    "articulo": "Art. 14.4 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "¿Cuál NO es un principio de la acción preventiva del artículo 15 de la LPRL?",
+    "opciones": [
+     "Anteponer la protección individual a la colectiva",
+     "Sustituir lo peligroso por lo que entrañe poco o ningún peligro",
+     "Combatir los riesgos en su origen",
+     "Evitar los riesgos"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 15.1.h exige adoptar medidas que antepongan la protección colectiva a la individual.",
+    "articulo": "Art. 15.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Entre los principios de la acción preventiva figura adaptar el trabajo a la persona, en particular en lo que respecta a:",
+    "opciones": [
+     "El horario de vacaciones",
+     "La antigüedad en la empresa",
+     "La retribución del puesto",
+     "La concepción de los puestos de trabajo, la organización del trabajo, las condiciones de trabajo, las relaciones sociales y la influencia de los factores ambientales"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 15.1.d exige adaptar el trabajo a la persona, también para atenuar el trabajo monótono y repetitivo.",
+    "articulo": "Art. 15.1.d LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 15 de la LPRL, el empresario tomará en consideración las capacidades profesionales de los trabajadores en materia de seguridad y salud:",
+    "opciones": [
+     "Solo en el periodo de prueba",
+     "En el momento de encomendarles las tareas",
+     "Únicamente cuando haya accidente",
+     "Solo al finalizar el contrato"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 15.2 impone valorar las capacidades al encomendar las tareas.",
+    "articulo": "Art. 15.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 15 de la LPRL, el empresario garantizará que solo puedan acceder a las zonas de riesgo grave y específico:",
+    "opciones": [
+     "Solo los directivos",
+     "Los visitantes autorizados sin formación",
+     "Los trabajadores que hayan recibido información suficiente y adecuada",
+     "Todos los trabajadores de la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 15.3 limita el acceso a zonas de riesgo grave y específico a quienes tengan información suficiente y adecuada.",
+    "articulo": "Art. 15.3 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 15 de la LPRL, la efectividad de las medidas preventivas deberá prever:",
+    "opciones": [
+     "Solo las imprudencias temerarias",
+     "Las distracciones o imprudencias no temerarias que pudiera cometer el trabajador",
+     "La exoneración total de responsabilidad del empresario",
+     "Que el trabajador nunca cometerá errores"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 15.4 obliga a prever distracciones o imprudencias no temerarias.",
+    "articulo": "Art. 15.4 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 16 de la LPRL, la prevención de riesgos laborales deberá integrarse en el sistema general de gestión de la empresa a través de:",
+    "opciones": [
+     "La implantación y aplicación de un plan de prevención de riesgos laborales",
+     "Un seguro de responsabilidad civil únicamente",
+     "Un reglamento interno de disciplina",
+     "Un acuerdo verbal con los trabajadores"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 16.1 exige un plan de prevención que integre la prevención en todas las actividades y decisiones.",
+    "articulo": "Art. 16.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 17.2 de la LPRL, el empresario proporcionará equipos de protección individual adecuados cuando:",
+    "opciones": [
+     "El convenio lo prevea siempre",
+     "El trabajador lo prefiera",
+     "Los riesgos no se puedan evitar o limitar suficientemente por medios técnicos de protección colectiva o mediante medidas de organización del trabajo",
+     "Haya ya sufrido un accidente"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 17.2 reserva los EPI para riesgos no evitables por protección colectiva u organización.",
+    "articulo": "Art. 17.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 18 de la LPRL, el empresario adoptará las medidas adecuadas para que los trabajadores reciban toda la información necesaria sobre:",
+    "opciones": [
+     "Los planes de expansión",
+     "Las retribuciones de los directivos",
+     "Los beneficios de la empresa",
+     "Los riesgos para la seguridad y la salud, las medidas de protección y prevención aplicables y las medidas de emergencia"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 18.1 enumera riesgos, medidas de prevención y medidas de emergencia.",
+    "articulo": "Art. 18.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 18.2 de la LPRL, el empresario deberá consultar a los trabajadores y permitir su participación en:",
+    "opciones": [
+     "Únicamente las vacaciones",
+     "Solo los accidentes mortales",
+     "Solo la elección de los EPI",
+     "El marco de todas las cuestiones que afecten a la seguridad y a la salud en el trabajo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 18.2 reconoce consulta y participación en todas las cuestiones de seguridad y salud.",
+    "articulo": "Art. 18.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 19 de la LPRL, la formación en materia preventiva deberá impartirse, siempre que sea posible:",
+    "opciones": [
+     "Fuera de la jornada sin compensación",
+     "Solo en periodo vacacional",
+     "Dentro de la jornada de trabajo o, en su defecto, en otras horas con el descuento en aquélla del tiempo invertido",
+     "Con coste a cargo del trabajador"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 19.2 impone impartirla en jornada o descontar el tiempo; su coste no recaerá en los trabajadores.",
+    "articulo": "Art. 19.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La formación preventiva teórica y práctica debe darse al trabajador, según el artículo 19 de la LPRL:",
+    "opciones": [
+     "Una vez cada diez años",
+     "Solo al finalizar el periodo de prueba",
+     "Únicamente a los trabajadores indefinidos",
+     "En el momento de su contratación, cualquiera que sea la modalidad o duración, y cuando se produzcan cambios en funciones, nuevas tecnologías o cambios en los equipos"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 19.1 exige formación al contratar y ante cambios de funciones, tecnologías o equipos.",
+    "articulo": "Art. 19.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 20 de la LPRL, el empresario debe adoptar las medidas necesarias en materia de:",
+    "opciones": [
+     "Pago de nóminas y vacaciones",
+     "Primeros auxilios, lucha contra incendios y evacuación de los trabajadores",
+     "Reparto de beneficios",
+     "Control del absentismo"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 20 obliga a analizar situaciones de emergencia y designar personal formado, suficiente y con material adecuado.",
+    "articulo": "Art. 20 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 21.2 de la LPRL, el trabajador tiene derecho a interrumpir su actividad y abandonar el lugar de trabajo cuando considere que dicha actividad entraña:",
+    "opciones": [
+     "Un trabajo con horas extra",
+     "Un cambio de turno",
+     "Un riesgo grave e inminente para su vida o su salud",
+     "Un riesgo leve y probable"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 21.2 reconoce ese derecho ante riesgo grave e inminente.",
+    "articulo": "Art. 21.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 21.4 de la LPRL, los trabajadores o sus representantes no podrán sufrir perjuicio alguno por interrumpir la actividad ante un riesgo grave e inminente, salvo que:",
+    "opciones": [
+     "Hayan tenido una amonestación previa",
+     "Hubieran obrado de mala fe o cometido negligencia grave",
+     "Hayan perdido tiempo de producción",
+     "Lo hayan comunicado por escrito"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 21.4 excluye la protección solo en caso de mala fe o negligencia grave.",
+    "articulo": "Art. 21.4 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 24 de la LPRL, cuando en un mismo centro de trabajo desarrollen actividades trabajadores de dos o más empresas, estas deberán:",
+    "opciones": [
+     "Cooperar en la aplicación de la normativa sobre prevención de riesgos laborales",
+     "Ignorar los riesgos de las otras empresas",
+     "Designar una única empresa responsable sin informar a las demás",
+     "Celebrar reuniones anuales sin efecto"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 24.1 impone cooperación y el 24.2 que el titular del centro informe a las demás empresas sobre los riesgos.",
+    "articulo": "Art. 24.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 24.3 de la LPRL, las empresas que contraten o subcontraten obras o servicios de su propia actividad que se desarrollen en sus centros de trabajo deberán:",
+    "opciones": [
+     "Asumir las sanciones de la contrata sin vigilar",
+     "Desentenderse de las obligaciones de la contrata",
+     "Comunicarlo solo a las mutuas",
+     "Vigilar el cumplimiento por los contratistas y subcontratistas de la normativa de prevención de riesgos laborales"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 24.3 obliga a vigilar el cumplimiento preventivo de contratistas y subcontratistas.",
+    "articulo": "Art. 24.3 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 25 de la LPRL, el empresario garantizará de manera específica la protección de los trabajadores que, por sus propias características personales o estado biológico conocido, incluidos los que tengan reconocida la situación de discapacidad física, psíquica o sensorial:",
+    "opciones": [
+     "Pertenezcan a empresas de más de 250 trabajadores",
+     "Trabajen a tiempo parcial",
+     "Tengan menos de un año de antigüedad",
+     "Sean especialmente sensibles a los riesgos derivados del trabajo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 25.1 se refiere a los trabajadores especialmente sensibles.",
+    "articulo": "Art. 25.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando la adaptación de las condiciones o del tiempo de trabajo de una trabajadora embarazada no resulte posible o pueda influir negativamente, se aplicará, según el artículo 26 de la LPRL:",
+    "opciones": [
+     "La reducción automática del salario",
+     "El despido objetivo",
+     "El traslado forzoso a otra provincia",
+     "El cambio de puesto de trabajo o función compatible con su estado"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 26.2 prevé el cambio a un puesto compatible con el estado de la trabajadora; si no es posible, la suspensión del contrato por riesgo durante el embarazo (art. 26.3).",
+    "articulo": "Art. 26.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 26.5 de la LPRL, las trabajadoras embarazadas tendrán derecho a ausentarse del trabajo, con derecho a remuneración, para:",
+    "opciones": [
+     "Realizar compras personales",
+     "Acompañar a familiares sin límite",
+     "Realizar exámenes prenatales y técnicas de preparación al parto, previo aviso y justificación de la necesidad de hacerlo dentro de la jornada",
+     "Viajar durante las vacaciones escolares"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 26.5 reconoce ausencias remuneradas para exámenes prenatales y preparación al parto.",
+    "articulo": "Art. 26.5 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Antes de la incorporación al trabajo de jóvenes menores de dieciocho años, el empresario deberá, según el artículo 27 de la LPRL:",
+    "opciones": [
+     "Eximirlos de la formación",
+     "Efectuar una evaluación de los puestos de trabajo a desempeñar, para determinar la naturaleza, el grado y la duración de su exposición a riesgos",
+     "Contratarlos solo en turno de noche",
+     "Exigir un informe del Ayuntamiento"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 27 exige evaluar puestos antes de incorporar a menores de 18 años e informar a ellos y a sus padres o tutores.",
+    "articulo": "Art. 27 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 28 de la LPRL, los trabajadores temporales o de duración determinada y los contratados por ETT disfrutarán:",
+    "opciones": [
+     "De la misma protección salvo la formación",
+     "De protección solo tras seis meses de antigüedad",
+     "Del mismo nivel de protección en materia de seguridad y salud que los restantes trabajadores de la empresa",
+     "De un nivel de protección inferior mientras dure el contrato"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 28.1 equipara la protección de los temporales a la del resto.",
+    "articulo": "Art. 28.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Entre las obligaciones de los trabajadores del artículo 29.2 de la LPRL figura:",
+    "opciones": [
+     "Esperar a la siguiente evaluación de riesgos para comunicarlo",
+     "Informar de inmediato a su superior jerárquico directo de cualquier situación que, a su juicio, entrañe por motivos razonables un riesgo para la seguridad y la salud",
+     "Retirar por su cuenta las protecciones que dificulten el trabajo",
+     "Elegir qué EPI utilizar según su criterio"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 29.2 obliga a informar de inmediato, usar adecuadamente medios y EPI, no desactivar dispositivos de seguridad y cooperar con el empresario.",
+    "articulo": "Art. 29.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 30 de la LPRL, los trabajadores designados para ocuparse de las actividades de prevención deberán:",
+    "opciones": [
+     "Ser funcionarios del grupo A",
+     "Ser siempre delegados de personal",
+     "Trabajar fuera de su jornada",
+     "Tener la capacidad necesaria, disponer del tiempo y de los medios precisos y ser suficientes en número"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 30.4 exige capacidad, tiempo, medios y número suficiente.",
+    "articulo": "Art. 30.4 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las entidades especializadas que actúen como servicios de prevención ajenos deberán, según el artículo 31 de la LPRL:",
+    "opciones": [
+     "Ser autorizadas por el Ayuntamiento",
+     "Estar inscritas en el Registro Civil",
+     "Ser objeto de acreditación por la Administración laboral",
+     "Pertenecer a una mutua"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 31 exige acreditación por la Administración laboral y un seguro de responsabilidad civil.",
+    "articulo": "Art. 31 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 33 de la LPRL, el empresario deberá consultar a los trabajadores, con la debida antelación, la adopción de decisiones relativas, entre otras, a:",
+    "opciones": [
+     "El reparto de dividendos",
+     "La planificación y organización del trabajo y la introducción de nuevas tecnologías, en lo que afecte a la seguridad y salud, y el proyecto y la organización de la formación preventiva",
+     "La elección de proveedores",
+     "La fijación de precios de venta"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 33.1 enumera las decisiones objeto de consulta.",
+    "articulo": "Art. 33.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 34 de la LPRL, en las empresas o centros de trabajo que cuenten con seis o más trabajadores, la participación de estos se canalizará a través de:",
+    "opciones": [
+     "El empresario",
+     "Un referéndum de la plantilla",
+     "Sus representantes y de la representación especializada",
+     "Una comisión nombrada por la Inspección"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 34.2 canaliza la participación mediante representantes y representación especializada.",
+    "articulo": "Art. 34.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los Delegados de Prevención son, según el artículo 35 de la LPRL:",
+    "opciones": [
+     "Los técnicos nombrados por el empresario",
+     "Los responsables del servicio de prevención ajeno",
+     "Los inspectores de la autoridad laboral",
+     "Los representantes de los trabajadores con funciones específicas en materia de prevención de riesgos en el trabajo"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 35.1 los define como representantes de los trabajadores con funciones específicas de prevención.",
+    "articulo": "Art. 35.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las empresas de 50 a 100 trabajadores, según la escala del artículo 35 de la LPRL, habrá:",
+    "opciones": [
+     "Cuatro",
+     "Dos Delegados de Prevención",
+     "Uno",
+     "Tres"
+    ],
+    "correcta": 1,
+    "explicacion": "La escala es: 50 a 100, 2; 101 a 500, 3; 501 a 1.000, 4; 1.001 a 2.000, 5; 2.001 a 3.000, 6; 3.001 a 4.000, 7; más de 4.000, 8.",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las empresas de 101 a 500 trabajadores, según la escala del artículo 35 de la LPRL, habrá:",
+    "opciones": [
+     "Cinco",
+     "Cuatro",
+     "Dos",
+     "Tres Delegados de Prevención"
+    ],
+    "correcta": 3,
+    "explicacion": "De 101 a 500 trabajadores corresponden tres Delegados de Prevención.",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las empresas de hasta treinta trabajadores, según el artículo 35 de la LPRL, el Delegado de Prevención será:",
+    "opciones": [
+     "El Delegado de Personal",
+     "Un técnico del servicio de prevención",
+     "El trabajador de mayor antigüedad",
+     "El empresario"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 35.2 dispone que en empresas de hasta 30 trabajadores el Delegado de Prevención es el Delegado de Personal.",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las empresas de treinta y uno a cuarenta y nueve trabajadores, según el artículo 35 de la LPRL, habrá un Delegado de Prevención que será elegido:",
+    "opciones": [
+     "Por sorteo entre toda la plantilla",
+     "Por el empresario",
+     "Por la Inspección de Trabajo",
+     "Por y entre los Delegados de Personal"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 35.2 prevé un Delegado de Prevención elegido por y entre los Delegados de Personal.",
+    "articulo": "Art. 35.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Es una competencia de los Delegados de Prevención (art. 36.1 LPRL):",
+    "opciones": [
+     "Nombrar a los miembros del servicio de prevención",
+     "Sancionar a los trabajadores incumplidores",
+     "Elaborar la evaluación de riesgos en lugar del empresario",
+     "Ejercer una labor de vigilancia y control sobre el cumplimiento de la normativa de prevención de riesgos laborales"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 36.1 incluye colaborar con la dirección, promover la cooperación de los trabajadores, ser consultados y vigilar el cumplimiento.",
+    "articulo": "Art. 36.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Entre las facultades de los Delegados de Prevención (art. 36.2 LPRL) figura:",
+    "opciones": [
+     "Acompañar a los técnicos en las evaluaciones de carácter preventivo y a los Inspectores de Trabajo en sus visitas y verificaciones",
+     "Despedir al personal incumplidor",
+     "Aprobar el presupuesto de la empresa",
+     "Imponer sanciones al empresario"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 36.2 incluye acompañar a técnicos e inspectores, acceder a la información, visitar los lugares de trabajo y proponer la paralización.",
+    "articulo": "Art. 36.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los informes que deban emitir los Delegados de Prevención tras la consulta previa del empresario deberán elaborarse en el plazo de:",
+    "opciones": [
+     "Quince días, o en el tiempo imprescindible cuando se trate de adoptar medidas dirigidas a prevenir riesgos inminentes",
+     "Tres meses",
+     "Cinco días hábiles",
+     "Un mes"
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 36.3 fija quince días; transcurrido el plazo sin informe, el empresario podrá poner en práctica su decisión.",
+    "articulo": "Art. 36.3 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 37 de la LPRL, el tiempo correspondiente a las reuniones del Comité de Seguridad y Salud se considerará:",
+    "opciones": [
+     "Tiempo de descanso no retribuido",
+     "Tiempo de formación voluntaria",
+     "Tiempo de trabajo efectivo, sin imputación al crédito horario de representación",
+     "Descontado del crédito horario sindical"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 37.1 considera tiempo de trabajo efectivo el de las reuniones del Comité y otras convocadas por el empresario en materia preventiva.",
+    "articulo": "Art. 37.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Los Delegados de Prevención deberán observar, respecto de las informaciones a que tengan acceso por su actuación en la empresa:",
+    "opciones": [
+     "Libre difusión en redes",
+     "Sigilo profesional",
+     "Comunicación inmediata a la competencia",
+     "Publicidad plena"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 37 impone a los Delegados de Prevención el deber de sigilo profesional.",
+    "articulo": "Art. 37 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "En las reuniones del Comité de Seguridad y Salud participarán, con voz pero sin voto:",
+    "opciones": [
+     "Solo los Delegados de Prevención",
+     "Cualquier trabajador sin invitación",
+     "Los delegados sindicales y los responsables técnicos de la prevención en la empresa ajenos al Comité",
+     "Los clientes de la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 38.2 permite participar, con voz pero sin voto, a delegados sindicales y responsables técnicos de prevención; también pueden hacerlo trabajadores con especial cualificación e, incluso, técnicos ajenos, si lo solicita alguna representación.",
+    "articulo": "Art. 38.2 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Entre las competencias del Comité de Seguridad y Salud (art. 39 LPRL) figura:",
+    "opciones": [
+     "Fijar las retribuciones de los trabajadores",
+     "Sancionar a la empresa por incumplimientos",
+     "Participar en la elaboración, puesta en práctica y evaluación de los planes y programas de prevención de riesgos en la empresa",
+     "Contratar al personal de la empresa"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 39.1 le atribuye participar en los planes y programas de prevención y promover iniciativas sobre métodos y procedimientos de prevención.",
+    "articulo": "Art. 39.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Según el artículo 40 de la LPRL, los trabajadores y sus representantes podrán recurrir a la Inspección de Trabajo y Seguridad Social si consideran que:",
+    "opciones": [
+     "El salario no es el pactado",
+     "Hay retraso en las vacaciones",
+     "Las medidas adoptadas y los medios utilizados por el empresario no son suficientes para garantizar la seguridad y la salud en el trabajo",
+     "El convenio no se aplica a su categoría"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 40.1 reconoce este derecho de acudir a la Inspección.",
+    "articulo": "Art. 40.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El incumplimiento por los empresarios de sus obligaciones en materia de prevención de riesgos laborales dará lugar a responsabilidades:",
+    "opciones": [
+     "Solo civiles",
+     "Solo penales",
+     "Solo administrativas",
+     "Administrativas y, en su caso, penales y civiles por los daños y perjuicios que puedan derivarse"
+    ],
+    "correcta": 3,
+    "explicacion": "El art. 42.1 establece la triple responsabilidad: administrativa, penal y civil.",
+    "articulo": "Art. 42.1 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Cuando el Inspector de Trabajo compruebe una infracción en materia de prevención, podrá requerir al empresario:",
+    "opciones": [
+     "El cierre inmediato del centro en todo caso",
+     "Por escrito, la subsanación de las deficiencias observadas, señalando el plazo, con copia a los Delegados de Prevención",
+     "Verbalmente y sin plazo",
+     "El pago de una indemnización a la plantilla"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 43 prevé el requerimiento escrito con plazo; si no se cumple, se levanta acta de infracción.",
+    "articulo": "Art. 43 LPRL (Ley 31/1995)"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Ante un riesgo grave e inminente para la seguridad y salud de los trabajadores, el Inspector de Trabajo podrá, según el artículo 44 de la LPRL:",
+    "opciones": [
+     "Esperar a que el empresario subsane en dos meses",
+     "Ordenar la paralización inmediata de los trabajos o tareas",
+     "Pedir autorización previa al Ayuntamiento",
+     "Solo comunicarlo a la mutua"
+    ],
+    "correcta": 1,
+    "explicacion": "El art. 44 faculta al Inspector para ordenar la paralización; la empresa puede impugnarla ante la autoridad laboral en tres días hábiles y esta resuelve en veinticuatro horas.",
+    "articulo": "Art. 44 LPRL (Ley 31/1995)"
+   }
+  ],
+  "id": "70-trebep-igualdad-lo1-2004-prl"
  }
 ];
