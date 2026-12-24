@@ -31944,5 +31944,714 @@ window.LOTES_BASE = [
    }
   ],
   "id": "70-trebep-igualdad-lo1-2004-prl"
+ },
+ {
+  "titulo": "Test de academias: TREBEP, Igualdad y PRL (revisado)",
+  "fecha": "2026-12-24",
+  "orden": 248,
+  "origen": "Academias (Alpe, Olimpia, Aragón) revisado por Claude",
+  "preguntas": [
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres desarrolla dos artículos de la Constitución Española. ¿Cuáles son?",
+    "opciones": [
+     "Los artículos 9.2 y 14.",
+     "El artículo 1.1.",
+     "El artículo 32.",
+     "El artículo 149.1.1."
+    ],
+    "correcta": 0,
+    "explicacion": "La LO 3/2007 desarrolla el derecho de igualdad y no discriminación por razón de sexo: arts. 9.2 y 14 CE.",
+    "articulo": "Art. 1 y Exposición de motivos LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Señale en cuál de los siguientes supuestos están las empresas obligadas a elaboración y aplicación de un plan de igualdad:",
+    "opciones": [
+     "En el caso de las empresas cuya plantilla esté integrada por más de un 10% de personas con discapacidad.",
+     "En el caso de las empresas de 50 o más trabajadores.",
+     "En todo caso, cualquier empresa debe elaborar y aplicar obligatoriamente un plan de igualdad.",
+     "En el caso de las empresas de 250 o más trabajadores."
+    ],
+    "correcta": 1,
+    "explicacion": "Las empresas de 50 o más personas trabajadoras están obligadas a elaborar y aplicar un plan de igualdad (el umbral de 250 se redujo a 50 por el RDL 6/2019).",
+    "articulo": "Art. 45 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "El artículo 2 de la Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres establece que las obligaciones nacidas de esta ley se aplicarán:",
+    "opciones": [
+     "A todos los ciudadanos de la Unión Europea, que se encuentren o actúen en territorio español.",
+     "A toda persona física de nacionalidad española, que se encuentre en actúe en territorio español.",
+     "A toda persona, física o jurídica, de nacionalidad española que actúe en territorio nacional.",
+     "A toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que fuese su nacionalidad, domicilio o residencia."
+    ],
+    "correcta": 3,
+    "explicacion": "Las obligaciones de la ley se aplican a toda persona, física o jurídica, que se encuentre o actúe en territorio español, cualquiera que sea su nacionalidad, domicilio o residencia.",
+    "articulo": "Art. 2 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La igualdad de trato y de oportunidades entre mujeres y hombres es un principio:",
+    "opciones": [
+     "Informador.",
+     "Fundamental.",
+     "Rector.",
+     "Jurídico."
+    ],
+    "correcta": 0,
+    "explicacion": "La igualdad de trato y oportunidades es un principio informador del ordenamiento jurídico, que se integra y observa en la interpretación y aplicación de las normas.",
+    "articulo": "Art. 4 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Una diferencia de trato basada en una característica relacionada con el sexo cuando, debido a la naturaleza de las actividades profesionales concretas o al contexto en el que se lleven a cabo, dicha característica constituya un requisito profesional esencial y determinante, siempre y cuando el objetivo sea legítimo y el requisito proporcionado:",
+    "opciones": [
+     "Constituirá discriminación en el acceso al empleo, salvo la formación necesaria.",
+     "No constituirá discriminación en el acceso al empleo, incluida la formación necesaria.",
+     "No constituirá discriminación en el acceso al empleo, salvo la formación necesaria.",
+     "Constituirá discriminación en el acceso al empleo, incluida la formación necesaria."
+    ],
+    "correcta": 1,
+    "explicacion": "Si la característica constituye un requisito profesional esencial y determinante y el objetivo es legítimo y proporcionado, no hay discriminación en el acceso al empleo, incluida la formación necesaria.",
+    "articulo": "Art. 5 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "El principio de igualdad de trato entre mujeres y hombres según la Ley Orgánica 3/2007, de 22 de marzo, supone:",
+    "opciones": [
+     "La ausencia de toda diferencia de trato basada en una característica relacionada con el sexo.",
+     "La ausencia de toda discriminación, directa o indirecta, por razón de sexo.",
+     "Únicamente la ausencia de discriminación directa por razón de sexo.",
+     "La ausencia de toda diferenciación, directa o indirecta."
+    ],
+    "correcta": 1,
+    "explicacion": "El principio de igualdad de trato supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo.",
+    "articulo": "Art. 3 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La situación en una persona sea, haya sido o pudiera ser tratada de manera menos favorable, en atención a su sexo, que otra en situación comparable, se denomina:",
+    "opciones": [
+     "Discriminación directa.",
+     "Discriminación positiva.",
+     "Discriminación indirecta.",
+     "Ninguna es correcta."
+    ],
+    "correcta": 0,
+    "explicacion": "Es la definición de discriminación directa por razón de sexo.",
+    "articulo": "Art. 6.1 LO 3/2007",
+    "fijo": true
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La ley define la discriminación directa por razón de sexo como:",
+    "opciones": [
+     "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+     "La situación en que se encuentra una mujer que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que un varón en situación comparable.",
+     "Toda disposición, criterio o práctica aparentemente neutros que puedan poner a la mujer en desventaja particular con respecto al varón.",
+     "Toda disposición, criterio o práctica aparentemente neutros que puedan poner a personas de un sexo en desventaja particular con respecto a personas de otro sexo."
+    ],
+    "correcta": 0,
+    "explicacion": "Discriminación directa: situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+    "articulo": "Art. 6.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "¿A qué concepto corresponde la siguiente definición? “La situación en que una disposición, criterio o práctica aparentemente neutros, pone a personas de un sexo en desventaja particular con respecto a personas del otro.”",
+    "opciones": [
+     "Discriminación indirecta.",
+     "Principio de igualdad de trato entre mujeres y hombres.",
+     "Discriminación directa.",
+     "Acoso sexual."
+    ],
+    "correcta": 0,
+    "explicacion": "Es la definición de discriminación indirecta: disposición, criterio o práctica aparentemente neutros que ponen a personas de un sexo en desventaja particular, salvo justificación objetiva.",
+    "articulo": "Art. 6.2 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "En la LO 3/2007 para la igualdad efectiva de mujeres y hombres, se dispone que constituye acoso sexual a los efectos de esta ley:",
+    "opciones": [
+     "La situación en que se encuentra una mujer que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que un varón en situación comparable.",
+     "Cualquier atentado contra la libertad sexual de una mujer, realizado por razón de su sexo, con el propósito de crear un entorno intimidatorio, degradante u ofensivo.",
+     "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo.",
+     "Cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo."
+    ],
+    "correcta": 2,
+    "explicacion": "Acoso sexual: comportamiento, verbal o físico, de naturaleza sexual con el propósito o efecto de atentar contra la dignidad de una persona, en particular creando un entorno intimidatorio, degradante u ofensivo.",
+    "articulo": "Art. 7.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "En la LO 3/2007 para la igualdad efectiva de hombres y mujeres, se dispone que constituye acoso por razón de sexo:",
+    "opciones": [
+     "Cualquier comportamiento, verbal o físico, de naturaleza sexual que tenga el propósito o produzca el efecto de atentar contra la dignidad de una persona, en particular cuando se crea un entorno intimidatorio, degradante u ofensivo.",
+     "Cualquier atentado contra la libertad sexual de una mujer, realizado por razón de su sexo, con el propósito de crear un entorno intimidatorio, degradante u ofensivo.",
+     "Cualquier comportamiento realizado en función del sexo de una persona, con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.",
+     "Cualquier comportamiento, verbal o físico, de naturaleza sexual que provoque una situación gravemente intimatoria, hostil o humillante contra una mujer."
+    ],
+    "correcta": 2,
+    "explicacion": "Acoso por razón de sexo: comportamiento realizado en función del sexo de una persona con el propósito o efecto de atentar contra su dignidad y crear un entorno intimidatorio, degradante u ofensivo.",
+    "articulo": "Art. 7.2 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Cualquier trato desfavorable relacionado con el embarazo de la mujer constituye...:",
+    "opciones": [
+     "Discriminación directa o indirecta, dependiendo del supuesto.",
+     "No necesariamente es discriminatorio, si está basado en circunstancias objetivas.",
+     "Discriminación directa.",
+     "Discriminación indirecta."
+    ],
+    "correcta": 2,
+    "explicacion": "Todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye discriminación directa por razón de sexo.",
+    "articulo": "Art. 8 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo darán lugar a responsabilidad a través de un sistema de reparaciones o indemnizaciones que sean:",
+    "opciones": [
+     "reales, efectivas y superiores al perjuicio sufrido.",
+     "reales, efectivas y proporcionadas al perjuicio sufrido.",
+     "probables, efectivas y superiores al perjuicio sufrido.",
+     "probables, eficaces y proporcionadas al perjuicio sufrido."
+    ],
+    "correcta": 1,
+    "explicacion": "Las consecuencias de los actos discriminatorios darán lugar a un sistema de reparaciones o indemnizaciones reales, efectivas y proporcionadas al perjuicio sufrido.",
+    "articulo": "Art. 10 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según la Ley Orgánica 3/2007 para la igualdad efectiva de mujeres y hombres, en los procedimientos que la parte actora alegue discriminación por razón de sexo, ¿a quién corresponde probar la ausencia de discriminación en las medidas adoptadas?",
+    "opciones": [
+     "A la parte actora.",
+     "A la parte demandada.",
+     "Al órgano judicial que conozca del caso, previo informe del organismo público competente.",
+     "Al Ministerio Fiscal."
+    ],
+    "correcta": 1,
+    "explicacion": "Corresponde a la parte demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad (inversión de la carga de la prueba).",
+    "articulo": "Art. 13 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "En los litigios sobre acoso sexual y acoso por razón de sexo está legitimada:",
+    "opciones": [
+     "La persona acosada, el Ministerio Fiscal y cualquier persona que haya tenido conocimiento efectivo y real de la situación de acoso.",
+     "Cualquier persona que haya tenido conocimiento efectivo y real de la situación de acoso.",
+     "La persona acosada y cualquier persona que haya tenido conocimiento efectivo y real de la situación de acoso.",
+     "Solamente la persona acosada."
+    ],
+    "correcta": 3,
+    "explicacion": "En los litigios sobre acoso sexual y por razón de sexo la única parte legitimada es la persona acosada.",
+    "articulo": "Art. 12.3 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "¿Quién aprobará periódicamente un Plan Estratégico de Igualdad de Oportunidades, que incluirá medidas para alcanzar el objetivo de igualdad entre mujeres y hombres y eliminar la discriminación por razón de sexo?",
+    "opciones": [
+     "El Ministro de Justicia.",
+     "El Consejo General del Poder Judicial.",
+     "El Gobierno.",
+     "El Congreso de los Diputados."
+    ],
+    "correcta": 2,
+    "explicacion": "El Gobierno aprobará periódicamente un Plan Estratégico de Igualdad de Oportunidades.",
+    "articulo": "Art. 17 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "¿Los planes de especial relevancia económica que se sometan a la aprobación del Consejo de Ministros deberán incorporar un informe sobre su impacto por razón de género?",
+    "opciones": [
+     "No. Sólo será obligatorio en los planes de especial relevancia social.",
+     "Sí, necesariamente.",
+     "Sólo si afecta de manera relevante a la materia de igualdad de género.",
+     "No es obligatorio."
+    ],
+    "correcta": 1,
+    "explicacion": "Los planes de especial relevancia económica, social, cultural y artística sometidos al Consejo de Ministros deberán incorporar un informe sobre su impacto por razón de género.",
+    "articulo": "Art. 19 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Un informe periódico sobre el conjunto de sus actuaciones en relación con la efectividad del principio de igualdad entre mujeres y hombres será elaborado en los términos que reglamentariamente se determinen por:",
+    "opciones": [
+     "El Congreso. De este informe se dará cuenta al Consejo de Ministros.",
+     "El Consejo de Ministros. De este informe se dará cuenta al Gobierno.",
+     "El Ministerio de Trabajo y Asuntos Sociales. De este informe se dará cuenta a las Cortes Generales.",
+     "El Gobierno. De este informe se dará cuenta a las Cortes Generales."
+    ],
+    "correcta": 3,
+    "explicacion": "El Gobierno elaborará un informe periódico sobre sus actuaciones en materia de igualdad, del que se dará cuenta a las Cortes Generales.",
+    "articulo": "Art. 18 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "En qué sentido se pronuncia la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, sobre los informes de impacto de género, en su caso?",
+    "opciones": [
+     "Los proyectos de disposiciones normativas con rango de Ley, los proyectos de disposiciones de carácter general y los planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Ministros velarán por incorporar un informe sobre su impacto por razón de género.",
+     "La citada Ley Orgánica no lo prevé, los informes se introdujeron en una disposición posterior, el Real Decreto 1083/2009, de 3 de julio, por el que se regula la memoria del análisis de impacto normativo.",
+     "Los proyectos de disposiciones de carácter general y los planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Ministros velarán por incorporar un informe sobre su impacto por razón de género.",
+     "Los proyectos de disposiciones de carácter general y los planes de especial relevancia económica, social, cultural y artística que se sometan a la aprobación del Consejo de Ministros deberán incorporar un informe sobre su impacto por razón de género."
+    ],
+    "correcta": 3,
+    "explicacion": "Los proyectos de disposiciones de carácter general y los planes de especial relevancia que se sometan al Consejo de Ministros deberán incorporar un informe de impacto por razón de género.",
+    "articulo": "Art. 19 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La composición y funcionamiento de la Comisión Interministerial de Igualdad entre mujeres y hombres se determinarán:",
+    "opciones": [
+     "Reglamentariamente.",
+     "Mediante ley ordinaria.",
+     "Mediante norma con rango de ley.",
+     "Mediante ley orgánica."
+    ],
+    "correcta": 0,
+    "explicacion": "La composición y funcionamiento de la Comisión Interministerial de Igualdad se determinarán reglamentariamente.",
+    "articulo": "Art. 77 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Respetarán la igualdad entre mujeres y hombres, evitando cualquier forma de discriminación:",
+    "opciones": [
+     "Los medios de comunicación públicos.",
+     "Los medios de comunicación privados.",
+     "Todos los medios de comunicación.",
+     "Ninguna es correcta."
+    ],
+    "correcta": 2,
+    "explicacion": "Todos los medios de comunicación, públicos y privados, respetarán la igualdad entre mujeres y hombres evitando cualquier forma de discriminación.",
+    "articulo": "Art. 39 LO 3/2007",
+    "fijo": true
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Los poderes públicos en los nombramientos y designaciones de los cargos de responsabilidad:",
+    "opciones": [
+     "No están vinculados por el principio de presencia equilibrada de mujeres y hombres, sino por el principio de mérito y capacidad.",
+     "Primarán la presencia de mujeres en aquellos puestos que tradicionalmente hayan sido ocupados por hombres.",
+     "Procurará primar la presencia de mujeres.",
+     "Procurarán atender al principio de presencia equilibrada de mujeres y hombres."
+    ],
+    "correcta": 3,
+    "explicacion": "Los poderes públicos procurarán atender al principio de presencia equilibrada de mujeres y hombres en nombramientos y designaciones de cargos de responsabilidad.",
+    "articulo": "Art. 16 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Las empresas están obligadas a respetar la igualdad de trato y de oportunidades en el ámbito laboral y, con esta finalidad, deberán adoptar medidas dirigidas a evitar cualquier tipo de discriminación laboral entre mujeres y hombres, medidas que deberán negociar, y en su caso acordar, con:",
+    "opciones": [
+     "Los representantes legales de los trabajadores.",
+     "Las organizaciones sindicales.",
+     "Los delegados de personal en cualquier caso.",
+     "Los trabajadores."
+    ],
+    "correcta": 0,
+    "explicacion": "Las empresas deben adoptar medidas contra la discriminación laboral y negociarlas y, en su caso, acordarlas con la representación legal de los trabajadores.",
+    "articulo": "Art. 45.1 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "De acuerdo con la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, ¿cómo se denomina el órgano colegiado de consulta y asesoramiento, que tiene el fin esencial de servir de cauce para la participación de las mujeres en la consecución efectiva del principio de igualdad de trato y de oportunidades entre mujeres y hombres, y la lucha contra la discriminación por razón de sexo?",
+    "opciones": [
+     "Instituto de la Mujer y para la Igualdad de Oportunidades.",
+     "Unidad de Igualdad.",
+     "Consejo de Participación de la Mujer.",
+     "Comisión Interministerial de Igualdad entre mujeres y hombres."
+    ],
+    "correcta": 2,
+    "explicacion": "El Consejo de Participación de la Mujer es el órgano colegiado de consulta y asesoramiento para la participación de las mujeres en la consecución de la igualdad.",
+    "articulo": "Art. 78 LO 3/2007"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "De acuerdo con el artículo 10 de la Ley de Medidas de Protección Integral contra la Violencia de Género, señale cómo se denomina la publicidad que utiliza la imagen de la mujer con carácter vejatorio o discriminatorio:",
+    "opciones": [
+     "Publicidad engañosa.",
+     "Publicidad subliminal.",
+     "Publicidad ilícita.",
+     "Publicidad desleal."
+    ],
+    "correcta": 2,
+    "explicacion": "La publicidad que utilice la imagen de la mujer de forma vejatoria o discriminatoria se considera publicidad ilícita.",
+    "articulo": "Art. 10 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Las víctimas de violencia de género:",
+    "opciones": [
+     "Tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida.",
+     "Tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia.",
+     "Tienen derecho a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida.",
+     "Tienen derecho a recibir asesoramiento jurídico gratuito en el momento inmediatamente previo a la interposición de la denuncia, y a la defensa y representación gratuitas por abogado y procurador en todos los procesos y procedimientos administrativos que tengan causa directa o indirecta en la violencia padecida, siempre que acrediten insuficiencia de recursos"
+    ],
+    "correcta": 0,
+    "explicacion": "Las víctimas de violencia de género tienen derecho a asesoramiento jurídico gratuito inmediatamente antes de la denuncia y a defensa y representación gratuitas en los procesos con causa directa o indirecta en la violencia, sin exigir acreditar insuficiencia de recursos.",
+    "articulo": "Art. 20 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "¿Qué implica, entre otros, la atención multidisciplinar a las víctimas de violencia de género?",
+    "opciones": [
+     "Información a las víctimas.",
+     "Atención psicológica.",
+     "Apoyo social.",
+     "Todas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "La atención multidisciplinar implica, entre otros, información a las víctimas, atención psicológica, apoyo social, seguimiento de las reclamaciones de derechos, apoyo educativo, formación en valores, apoyo a la formación e inserción laboral y atención jurídica.",
+    "articulo": "Art. 19 LO 1/2004",
+    "fijo": true
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, establece los siguientes tres derechos específicos para las funcionarias víctimas de violencia de género:",
+    "opciones": [
+     "La reducción o reordenación de su tiempo de trabajo, la movilidad geográfica de centro de trabajo y la excedencia por este motivo.",
+     "La reducción o reordenación de su tiempo de trabajo y la reserva de un 3% de las plazas en los procesos de promoción interna.",
+     "La excedencia por este motivo, la reserva de un 2% de las plazas en los procesos de promoción interna, y la movilidad geográfica de centro de trabajo.",
+     "La movilidad geográfica de centro de trabajo, la excedencia por este motivo y la reserva de un 3% de las plazas en los procesos de promoción interna."
+    ],
+    "correcta": 0,
+    "explicacion": "Las funcionarias víctimas de violencia de género tienen derecho a reducción o reordenación del tiempo de trabajo, movilidad geográfica de centro de trabajo y excedencia.",
+    "articulo": "Art. 24 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "¿La Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género prevé la excedencia a la funcionaria pública víctima de la violencia de género? Señale la respuesta correcta.",
+    "opciones": [
+     "La funcionaria víctima de violencia de género tendrá derecho a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica de centro de trabajo y a la excedencia en casos excepcionales.",
+     "La funcionaria víctima de violencia de género tendrá derecho a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica de centro de trabajo.",
+     "No, es una disposición recogida en el Estatuto Básico del Empleado Público aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+     "La funcionaria víctima de violencia de género tendrá derecho a la reducción o a la reordenación de su tiempo de trabajo, a la movilidad geográfica de centro de trabajo y a la excedencia en los términos que se determinen en su legislación específica."
+    ],
+    "correcta": 3,
+    "explicacion": "La LO 1/2004 reconoce a la funcionaria reducción/reordenación de jornada, movilidad geográfica y excedencia en los términos de su legislación específica.",
+    "articulo": "Art. 24 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "Según lo establecido en la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, a las trabajadores por cuenta propia víctimas de violencia de género que cesen en su actividad para hacer efectiva su protección o su derecho a la asistencia social integral, se les suspenderá la obligación de cotizar durante un periodo de:",
+    "opciones": [
+     "Doce meses.",
+     "Tres meses.",
+     "Nueve meses.",
+     "Seis meses."
+    ],
+    "correcta": 3,
+    "explicacion": "La obligación de cotizar queda suspendida durante seis meses.",
+    "articulo": "Art. 21.5 LO 1/2004"
+   },
+   {
+    "categoria": "Igualdad y violencia de género",
+    "pregunta": "La Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género le encomienda la tutela institucional a la Delegación del Gobierno contra la Violencia sobre la Mujer. ¿Cuáles son sus funciones al respecto? Señale la respuesta correcta.",
+    "opciones": [
+     "Llevará a cabo el asesoramiento, el apoyo técnico y, en su caso, la gestión directa en relación con las funciones de planificación, programación y presupuestación en el ámbito de políticas de violencia contra de género.",
+     "Formulará las políticas públicas en relación con la violencia de género a desarrollar por el Gobierno, y coordinará e impulsará cuantas acciones se realicen en dicha materia, trabajando en colaboración y coordinación con las Administraciones con competencia en la materia.",
+     "Llevará a cabo funciones de asesoramiento, evaluación y relaciones de colaboración institucional en materia de políticas contra la violencia de género.",
+     "Ninguna de las anteriores respuestas son correctas."
+    ],
+    "correcta": 1,
+    "explicacion": "La Delegación del Gobierno contra la Violencia de Género formula las políticas públicas en la materia y coordina e impulsa las acciones que se realicen, en colaboración con las Administraciones competentes.",
+    "articulo": "Art. 29 LO 1/2004",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Se puede clasificar a los funcionarios en (señala la falsa):",
+    "opciones": [
+     "De carrera",
+     "Interinos",
+     "Indefinidos",
+     "Todas las anteriores son falsas"
+    ],
+    "correcta": 2,
+    "explicacion": "Según el art. 8.2 TREBEP los funcionarios son de carrera o interinos. Los «indefinidos» no son una clase de funcionarios (son personal laboral).",
+    "articulo": "Art. 9 TREBEP",
+    "fijo": true
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Respecto al personal eventual es cierto que:",
+    "opciones": [
+     "Son una modalidad de funcionarios",
+     "Son un tipo de laborales temporales",
+     "La ley los considera empleados públicos",
+     "Son funcionarios pero con la condición de autoridad"
+    ],
+    "correcta": 2,
+    "explicacion": "El art. 8 TREBEP incluye al personal eventual entre los empleados públicos, junto a funcionarios de carrera, interinos y personal laboral.",
+    "articulo": "Art. 8 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Un funcionario de carrera adquiere esta condición a través de:",
+    "opciones": [
+     "Publicación en el BOE de su condición",
+     "Nombramiento legal",
+     "Juramento y promesa",
+     "Contrato"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 9.1 TREBEP: funcionarios de carrera son quienes, en virtud de nombramiento legal, están vinculados a una Administración por una relación estatutaria regulada por el Derecho Administrativo.",
+    "articulo": "Art. 9.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "¿Qué tipo de normas regulan la relación profesional de un funcionario?",
+    "opciones": [
+     "El Estatuto de los Trabajadores",
+     "Las del derecho administrativo",
+     "El Convenio Colectivo",
+     "Depende de la consejería"
+    ],
+    "correcta": 1,
+    "explicacion": "La relación de los funcionarios es estatutaria y está regulada por el Derecho Administrativo (art. 9.1 TREBEP).",
+    "articulo": "Art. 9.1 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "¿En qué casos podrá un empleado laboral ejercer funciones que impliquen el ejercicio de potestades públicas?",
+    "opciones": [
+     "En ninguno",
+     "Cuando se lo ordene un superior",
+     "Siempre",
+     "Depende de lo que establezca el convenio colectivo"
+    ],
+    "correcta": 0,
+    "explicacion": "El ejercicio de funciones que impliquen participación directa o indirecta en el ejercicio de potestades públicas está reservado a funcionarios públicos (art. 9.2 TREBEP).",
+    "articulo": "Art. 9.2 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "¿Cuándo se producirá el cese del funcionario interino?",
+    "opciones": [
+     "Cuando la administración lo considere oportuno",
+     "Cuando cese el órgano que lo nombró",
+     "Cuando finalice la causa que dio lugar a su nombramiento",
+     "En el plazo máximo de 1 año, prorrogable a 2"
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 10.3 TREBEP: el cese se produce, entre otros supuestos, cuando finalice la causa que dio lugar a su nombramiento.",
+    "articulo": "Art. 10.3 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Las plazas vacantes cubiertas por interinos deben incluirse en la oferta de empleo público. ¿Cuál es la excepción?",
+    "opciones": [
+     "Que la administración decida laboralizar la plaza",
+     "Que la administración decida amortizar la plaza",
+     "Que la administración por razones de urgencia decida no hacerlo",
+     "Que un juzgado establezca la posibilidad de continuar con la relación temporal"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 10.4 TREBEP: se incluirán en la OEP «salvo que se decida su amortización».",
+    "articulo": "Art. 10.4 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "¿En qué medida son aplicables a los funcionarios interinos las normas propias de los funcionarios de carrera?",
+    "opciones": [
+     "En ningún caso",
+     "Cuando ocupen una vacante o una sustitución más de un año",
+     "En cuanto sea adecuado a la naturaleza de su condición",
+     "Solo en defecto de normas propias"
+    ],
+    "correcta": 2,
+    "explicacion": "Art. 10.5 TREBEP: se les aplica, en cuanto sea adecuado a la naturaleza de su condición, el régimen general de los funcionarios de carrera.",
+    "articulo": "Art. 10.5 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "El personal eventual adquiere esta condición mediante:",
+    "opciones": [
+     "Contratación",
+     "Nombramiento",
+     "Libre designación entre funcionarios",
+     "Concurso"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 12.1 TREBEP: es el que, en virtud de nombramiento y con carácter no permanente, desempeña funciones expresamente calificadas como de confianza o asesoramiento especial.",
+    "articulo": "Art. 12 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "La condición de personal eventual no constituirá mérito para:",
+    "opciones": [
+     "Para ningún puesto político pero sí funcionarial",
+     "Para los traslados pero sí para el acceso",
+     "El acceso a la función pública pero sí para la promoción",
+     "El acceso a la función pública o la promoción interna"
+    ],
+    "correcta": 3,
+    "explicacion": "Art. 12.5 TREBEP: la condición de personal eventual no podrá constituir mérito para el acceso a la función pública o para la promoción interna.",
+    "articulo": "Art. 12.5 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Los funcionarios, a su vez, se clasifican en:",
+    "opciones": [
+     "De carrera e interinos",
+     "Fijos y contratados",
+     "Interinos y de empleo",
+     "De carrera y temporales"
+    ],
+    "correcta": 0,
+    "explicacion": "Art. 8.2 TREBEP: los empleados públicos se clasifican en funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual.",
+    "articulo": "Art. 9 y 10 TREBEP"
+   },
+   {
+    "categoria": "Tema 3: TREBEP",
+    "pregunta": "Según la ley, los funcionarios de carrera reúnen la siguiente característica:",
+    "opciones": [
+     "Firman un contrato",
+     "Son nombrados legalmente",
+     "Acceden a la administración mediante concurso",
+     "Todas son ciertas"
+    ],
+    "correcta": 1,
+    "explicacion": "Art. 9.1 TREBEP: están vinculados a la Administración por nombramiento legal y una relación estatutaria.",
+    "articulo": "Art. 9.1 TREBEP",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "El ordenamiento jurídico español en materia de seguridad y salud en el trabajo está formado por instrumentos normativos que actúan:",
+    "opciones": [
+     "Estableciendo derechos y deberes para los sujetos que intervienen en la relación mercantil",
+     "Estableciendo derechos y deberes para los sujetos que intervienen en la relación laboral",
+     "Estableciendo derechos y deberes para los sujetos que intervienen en la relación penal",
+     "Todas son correctas"
+    ],
+    "correcta": 1,
+    "explicacion": "Las normas de seguridad y salud laboral establecen derechos y deberes de los sujetos de la relación laboral.",
+    "articulo": "Ley 31/1995",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "De las Directivas comunitarias sobre seguridad y salud en el trabajo, la más significativa es la Directiva:",
+    "opciones": [
+     "«Marco», incorporada al derecho español mediante la Ley de Prevención de Riesgos Laborales",
+     "«Macro», incorporada al derecho español mediante la Ley de Prevención de Riesgos Laborales",
+     "«Manco», incorporada al derecho español mediante la Ley de Prevención de Riesgos Laborales",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "La Directiva 89/391/CEE («Directiva Marco») fue transpuesta por la Ley 31/1995 de Prevención de Riesgos Laborales.",
+    "articulo": "Directiva 89/391/CEE",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La política de «Seguridad y Salud de los trabajadores en el lugar de trabajo» de la UE tiene como propósito:",
+    "opciones": [
+     "Fijar unos niveles máximos de protección que se apliquen por igual a los trabajadores de la Unión",
+     "Fijar unos niveles mínimos de protección que se apliquen por igual a los trabajadores de todos los países de la Unión",
+     "Fijar unos niveles máximos de rendimiento aplicables a los trabajadores",
+     "Fijar unos niveles mínimos de rendimiento aplicables a los trabajadores"
+    ],
+    "correcta": 1,
+    "explicacion": "Las Directivas sobre la materia fijan niveles mínimos de protección, que los Estados pueden mejorar.",
+    "articulo": "Directiva 89/391/CEE"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las directivas comunitarias son actos jurídicos de carácter vinculante cuyos destinatarios son:",
+    "opciones": [
+     "Los Estados miembros",
+     "Los trabajadores",
+     "Los Estados miembros y los trabajadores",
+     "Ninguna es correcta"
+    ],
+    "correcta": 0,
+    "explicacion": "Las directivas obligan a los Estados miembros en cuanto al resultado, dejándoles la elección de forma y medios.",
+    "articulo": "Art. 288 TFUE",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "La «transposición» de una directiva consiste en:",
+    "opciones": [
+     "Convertir esa directiva en una norma voluntaria",
+     "Convertir esa directiva en una norma legal de obligado cumplimiento en el país",
+     "Convertir esa directiva en una norma civil de obligado cumplimiento en la Unión",
+     "Convertir esa directiva en una norma voluntaria en el país"
+    ],
+    "correcta": 1,
+    "explicacion": "Transponer es incorporar la directiva al derecho interno mediante una norma de obligado cumplimiento.",
+    "articulo": "Art. 288 TFUE"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Se entenderá como «riesgo laboral»:",
+    "opciones": [
+     "La posibilidad de que un trabajador sufra acoso en el trabajo",
+     "La posibilidad de que un trabajador sufra un determinado daño derivado del trabajo",
+     "La posibilidad de que un trabajador sufra una enfermedad en el trabajo",
+     "La posibilidad de que un trabajador solicite baja médica continuada"
+    ],
+    "correcta": 1,
+    "explicacion": "Riesgo laboral es la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo.",
+    "articulo": "Art. 4.2 Ley 31/1995"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Se entenderá por «equipo de protección individual»:",
+    "opciones": [
+     "Los agentes físicos, químicos y biológicos presentes en el ambiente de trabajo",
+     "Cualquier máquina, aparato, instrumento o instalación utilizada en el trabajo",
+     "Cualquier equipo destinado a ser llevado o sujetado por el trabajador para que le proteja de uno o varios riesgos que puedan amenazar su seguridad o su salud, así como cualquier complemento o accesorio destinado a tal fin",
+     "Cualquier máquina, aparato, instrumento o instalación que proteja de uno o varios riesgos"
+    ],
+    "correcta": 2,
+    "explicacion": "Definición de EPI de la Ley 31/1995.",
+    "articulo": "Art. 4.8 Ley 31/1995"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Entre los principios de la acción preventiva están:",
+    "opciones": [
+     "Evitar los riesgos, evaluar los que no se puedan evitar, combatirlos en su origen, adaptar el trabajo a la persona y tener en cuenta la evolución de la técnica",
+     "Sustituir lo peligroso por lo que entrañe poco o ningún peligro, planificar la prevención y anteponer la protección colectiva a la individual",
+     "Son correctas a) y b)",
+     "Ninguna es correcta"
+    ],
+    "correcta": 2,
+    "explicacion": "Ambos grupos de medidas son principios de la acción preventiva recogidos en el art. 15.1.",
+    "articulo": "Art. 15.1 Ley 31/1995",
+    "fijo": true
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Las trabajadoras embarazadas tienen derecho a ausentarse del trabajo para exámenes prenatales y técnicas de preparación al parto:",
+    "opciones": [
+     "Con derecho a remuneración, previo aviso al empresario y justificación de la necesidad de realizarlos dentro de la jornada",
+     "Sin derecho a remuneración",
+     "No tienen ese derecho",
+     "Con derecho a remuneración y sin necesidad de aviso al empresario"
+    ],
+    "correcta": 0,
+    "explicacion": "Es un derecho retribuido, con aviso previo y justificación de la necesidad de realizarlos dentro de la jornada de trabajo.",
+    "articulo": "Art. 26.4 Ley 31/1995"
+   },
+   {
+    "categoria": "Prevención de riesgos laborales",
+    "pregunta": "Respecto a la contratación de jóvenes menores de dieciocho años:",
+    "opciones": [
+     "El Gobierno establecerá limitaciones a su contratación en trabajos que presenten riesgos específicos",
+     "El empresario informará a los jóvenes y a sus padres o tutores de los posibles riesgos y medidas adoptadas",
+     "No está permitida en ningún caso su contratación en trabajos con riesgos específicos",
+     "Son correctas a) y b)"
+    ],
+    "correcta": 3,
+    "explicacion": "La ley no prohíbe en todo caso esa contratación: el Gobierno establece limitaciones y el empresario debe informar a los jóvenes y a sus padres o tutores.",
+    "articulo": "Art. 27 Ley 31/1995",
+    "fijo": true
+   }
+  ],
+  "id": "71-academias-trebep-igualdad-prl"
  }
 ];
