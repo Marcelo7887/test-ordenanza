@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Test Ordenanza Córdoba</title>
 <link rel="manifest" href="manifest.json">
@@ -137,6 +138,9 @@
   .opcion:disabled, .opcion:disabled span { color: var(--ink); -webkit-text-fill-color: var(--ink); }
   .opcion:disabled .letra { color: var(--muted); -webkit-text-fill-color: var(--muted); }
   .opcion.correcta, .opcion.incorrecta { color: var(--ink); -webkit-text-fill-color: var(--ink); }
+  .opcion.correcta:disabled .letra, .opcion.incorrecta:disabled .letra { color: var(--surface); -webkit-text-fill-color: var(--surface); }
+  button { -webkit-tap-highlight-color: transparent; }
+  .opcion:disabled { filter: none; }
   .opcion.correcta { background: var(--ok-bg); border-color: var(--ok); }
   .opcion.incorrecta { background: var(--bad-bg); border-color: var(--bad); }
   .duda-box { margin: 10px 0; } .duda-box textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--border, #8884); background: transparent; color: inherit; margin: 8px 0; } .duda-botones { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
@@ -448,7 +452,7 @@
     <button id="descanso-seguir" class="principal" type="button">Seguir ya</button>
   </div>
 </div>
-<script src="preguntas.js?v=202612301040"></script>
+<script src="preguntas.js?v=202612301050"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -2135,6 +2139,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 30/12/2026 10:40</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 30/12/2026 10:50</p>
 </body>
 </html>
