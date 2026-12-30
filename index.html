@@ -134,6 +134,9 @@
   .opcion .letra { font-family: var(--font-head); font-weight: 700; color: var(--muted); }
   .opcion:not(:disabled):hover { border-color: var(--accent); }
   .opcion:disabled { cursor: default; opacity: 1; }
+  .opcion:disabled, .opcion:disabled span { color: var(--ink); -webkit-text-fill-color: var(--ink); }
+  .opcion:disabled .letra { color: var(--muted); -webkit-text-fill-color: var(--muted); }
+  .opcion.correcta, .opcion.incorrecta { color: var(--ink); -webkit-text-fill-color: var(--ink); }
   .opcion.correcta { background: var(--ok-bg); border-color: var(--ok); }
   .opcion.incorrecta { background: var(--bad-bg); border-color: var(--bad); }
   .duda-box { margin: 10px 0; } .duda-box textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 8px; border-radius: 8px; border: 1px solid var(--border, #8884); background: transparent; color: inherit; margin: 8px 0; } .duda-botones { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
@@ -445,7 +448,7 @@
     <button id="descanso-seguir" class="principal" type="button">Seguir ya</button>
   </div>
 </div>
-<script src="preguntas.js?v=202612301010"></script>
+<script src="preguntas.js?v=202612301025"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -2132,6 +2135,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 30/12/2026 10:10</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 30/12/2026 10:25</p>
 </body>
 </html>
