@@ -227,6 +227,24 @@
     h1 { font-size: 1.6rem; }
   }
   @media (prefers-reduced-motion: reduce) { .progreso > div { transition: none; } }
+
+  /* Modo enfoque */
+  .enfoque-info { display:flex; gap:14px; align-items:center; flex-wrap:wrap; font-weight:600; color:var(--accent); }
+  .enfoque-info button { margin-left:auto; padding:6px 12px; font-size:.85rem; }
+  body.enfoque #pantalla-test #tema-actual, body.enfoque #duda-box, body.enfoque #aviso-box, body.enfoque #quitar-box { display:none!important; }
+  body.enfoque #enunciado { font-size:1.5rem; line-height:1.5; font-weight:600; margin:14px 0 18px; }
+  body.enfoque .opcion { padding:18px 16px; font-size:1.15rem; }
+  body.enfoque .explicacion { font-size:1.05rem; line-height:1.6; }
+  body.enfoque #btn-siguiente { width:100%; padding:16px; font-size:1.15rem; position:sticky; bottom:12px; }
+  body.enfoque .progreso { height:12px; }
+  .enf-toast { position:fixed; left:50%; transform:translateX(-50%); bottom:84px; background:var(--accent); color:var(--accent-ink); padding:12px 18px; border-radius:14px; font-weight:600; max-width:90vw; z-index:50; box-shadow:0 6px 24px rgba(0,0,0,.25); text-align:center; }
+  .descanso { position:fixed; inset:0; background:rgba(28,23,48,.92); z-index:100; display:flex; align-items:center; justify-content:center; padding:20px; }
+  .descanso-caja { background:var(--surface); color:var(--ink); border-radius:18px; padding:26px; max-width:420px; text-align:center; display:grid; gap:12px; }
+
+  /* Paletas alternativas (menos estímulo visual) */
+  body.col-calma { --bg:#eaf3f0; --surface:#f8fcfb; --ink:#1d2b28; --muted:#52645f; --line:#cfe0da; --accent:#2f7d6d; --accent-ink:#fff; --accent-soft:#d7ebe5; --hero-a:#3f9a87; --hero-b:#1d4f45; }
+  body.col-crema { --bg:#f6efe0; --surface:#fffaf0; --ink:#2b2418; --muted:#6b5f49; --line:#e5d9bd; --accent:#8a5a1f; --accent-ink:#fff; --accent-soft:#f0e3c6; --hero-a:#a97530; --hero-b:#5c3b10; }
+  body.col-noche { --bg:#161a22; --surface:#1f2530; --ink:#e6e9ef; --muted:#9aa3b2; --line:#303949; --accent:#8fb4ff; --accent-ink:#10203f; --accent-soft:#26334d; --ok:#6fd39a; --ok-bg:#1d3a2b; --bad:#ff8a80; --bad-bg:#42222a; --warn:#f0c36a; --warn-bg:#3a3018; --hero-a:#2b3a5c; --hero-b:#161a22; color-scheme:dark; }
 </style>
 
 <body>
@@ -263,6 +281,18 @@
     <label class="check" for="chk-barajar">
       <input type="checkbox" id="chk-barajar" checked>
       <span>Mezclar el orden de las respuestas</span>
+    </label>
+    <label for="sel-color">Colores
+      <select id="sel-color">
+        <option value="">Violeta (actual)</option>
+        <option value="calma">Calma (verde suave)</option>
+        <option value="crema">Crema (papel, menos brillo)</option>
+        <option value="noche">Noche suave (oscuro)</option>
+      </select>
+    </label>
+    <label class="check" for="chk-enfoque">
+      <input type="checkbox" id="chk-enfoque" checked>
+      <span>Modo enfoque: letra grande, sin distracciones, racha, avisos suaves y descansos (ayuda para concentrarse)</span>
     </label>
 
     <label class="check" for="chk-simulacro">
@@ -359,6 +389,10 @@
       <p id="contador" class="muted small"></p>
       <p id="reloj" class="reloj" hidden></p>
     </div>
+    <div id="enfoque-info" class="enfoque-info" hidden>
+      <span id="enf-racha"></span><span id="enf-quedan"></span><span id="enf-tiempo"></span>
+      <button id="enf-voz" type="button" class="secundario">🔊 Leer en voz alta</button>
+    </div>
     <p id="tema-actual" class="tema-chip"></p>
     <h2 id="enunciado"></h2>
     <div id="opciones" class="opciones"></div>
@@ -402,7 +436,16 @@
 </main>
 
 
-<script src="preguntas.js?v=202612240930"></script>
+<div id="enf-toast" class="enf-toast" hidden></div>
+<div id="descanso" class="descanso" hidden>
+  <div class="descanso-caja">
+    <h2>Toca descansar</h2>
+    <p>Llevas un buen rato. Levántate, bebe agua, estira y mira lejos unos minutos. Tu progreso está guardado.</p>
+    <p id="descanso-reloj" class="reloj" style="font-size:2rem"></p>
+    <button id="descanso-seguir" class="principal" type="button">Seguir ya</button>
+  </div>
+</div>
+<script src="preguntas.js?v=202612300955"></script>
 <script>
 /* Sustituye la base de datos de Claude por la memoria de tu navegador (localStorage). */
 (function () {
@@ -1370,6 +1413,7 @@
     esSimulacro = simulacro;
     if (simulacro) arrancarReloj(); else pararReloj();
     mostrar("pantalla-test");
+    enfIniciar();
     pregunta();
   }
 
@@ -1471,6 +1515,7 @@
     $("duda-box").hidden = true; $("duda-form").hidden = true; $("duda-texto").value = ""; $("duda-msg").textContent = "";
     $("aviso-box").hidden = true; $("aviso-form").hidden = true; $("aviso-texto").value = ""; $("aviso-msg").textContent = ""; $("btn-aviso").disabled = false;
     $("btn-siguiente").hidden = true;
+    enfPregunta();
     var cont = $("opciones");
     cont.innerHTML = "";
     p.opciones.forEach(function (op, i) {
@@ -1507,6 +1552,7 @@
       b.disabled = true;
       if (p.opciones[k].ok) b.classList.add("correcta");
     });
+    enfRespuesta(acierto);
     if (acierto) {
       aciertos++;
     } else {
@@ -1589,8 +1635,93 @@
 
   function siguiente() {
     idx++;
-    if (idx < test.length) pregunta(); else resultados(false);
+    if (idx < test.length) { if (!enfDescanso()) pregunta(); } else { enfFin(); resultados(false); }
   }
+
+
+  function aplicarColor(v) {
+    ["calma", "crema", "noche"].forEach(function (c) { document.body.classList.toggle("col-" + c, c === v); });
+  }
+  try { var cv = localStorage.getItem("ordenanza_color") || ""; $("sel-color").value = cv; aplicarColor(cv); } catch (e) {}
+  $("sel-color").addEventListener("change", function () {
+    aplicarColor(this.value);
+    try { localStorage.setItem("ordenanza_color", this.value); } catch (e) {}
+  });
+  // ---------- modo enfoque (ayuda para concentrarse) ----------
+  var enf = { on: true, racha: 0, t0: 0, tid: null, nudge: null, oculto: 0, toastT: null, descT: null, descSeg: 0, pend: false };
+  try { var gv = localStorage.getItem("ordenanza_enfoque"); if (gv === "0") $("chk-enfoque").checked = false; } catch (e) {}
+  function enfToast(t, ms) {
+    var el = $("enf-toast"); el.textContent = t; el.hidden = false;
+    clearTimeout(enf.toastT); enf.toastT = setTimeout(function () { el.hidden = true; }, ms || 4500);
+  }
+  $("chk-enfoque").addEventListener("change", function () {
+    try { localStorage.setItem("ordenanza_enfoque", this.checked ? "1" : "0"); } catch (e) {}
+    if (this.checked && Number($("sel-cantidad").value) > 15 && !$("sel-cantidad").disabled) {
+      var ok = Array.prototype.some.call($("sel-cantidad").options, function (o) { return o.value === "15"; });
+      if (ok) $("sel-cantidad").value = "15";
+    }
+  });
+  function enfTiempo() {
+    var m = Math.floor((Date.now() - enf.t0) / 60000);
+    $("enf-tiempo").textContent = "⏱ " + m + " min";
+  }
+  function enfIniciar() {
+    enf.on = $("chk-enfoque").checked;
+    document.body.classList.toggle("enfoque", enf.on);
+    $("enfoque-info").hidden = !enf.on;
+    enf.racha = 0; enf.t0 = Date.now(); enf.pend = false;
+    clearInterval(enf.tid);
+    if (enf.on) { enf.tid = setInterval(function () { enfTiempo(); if (Date.now() - enf.t0 >= 20 * 60000) enf.pend = true; }, 15000); enfTiempo(); }
+  }
+  function enfFin() { clearInterval(enf.tid); clearTimeout(enf.nudge); $("enf-toast").hidden = true; document.body.classList.remove("enfoque"); }
+  function enfPregunta() {
+    if (!enf.on) return;
+    $("enf-racha").textContent = enf.racha >= 2 ? "🔥 racha " + enf.racha : "";
+    $("enf-quedan").textContent = "Quedan " + (test.length - idx);
+    clearTimeout(enf.nudge);
+    enf.nudge = setTimeout(function () { if (!respondida) enfToast("¿Sigues ahí? Vuelve a leer la pregunta despacio, sin prisa.", 6000); }, 60000);
+    try { window.speechSynthesis && window.speechSynthesis.cancel(); } catch (e) {}
+  }
+  function enfRespuesta(acierto) {
+    if (!enf.on) return;
+    clearTimeout(enf.nudge);
+    enf.racha = acierto ? enf.racha + 1 : 0;
+    $("enf-racha").textContent = enf.racha >= 2 ? "🔥 racha " + enf.racha : "";
+    var n = idx + 1;
+    if (n % 5 === 0 && n < test.length) enfToast("¡" + n + " de " + test.length + "! Respira hondo y sigue, vas genial.", 4500);
+    else if (acierto && (enf.racha === 3 || enf.racha === 5 || enf.racha === 10)) enfToast("🔥 ¡" + enf.racha + " seguidas!", 3000);
+  }
+  function enfDescanso() {
+    if (!enf.on || !enf.pend) return false;
+    enf.pend = false; enf.descSeg = 5 * 60;
+    $("descanso").hidden = false;
+    function pintar() { var m = Math.floor(enf.descSeg / 60), s = enf.descSeg % 60; $("descanso-reloj").textContent = m + ":" + (s < 10 ? "0" : "") + s; }
+    pintar();
+    clearInterval(enf.descT);
+    enf.descT = setInterval(function () { enf.descSeg--; if (enf.descSeg <= 0) { cerrarDescanso(); } else pintar(); }, 1000);
+    return true;
+  }
+  function cerrarDescanso() {
+    clearInterval(enf.descT); $("descanso").hidden = true;
+    enf.t0 = Date.now();
+    pregunta();
+  }
+  $("descanso-seguir").addEventListener("click", cerrarDescanso);
+  $("enf-voz").addEventListener("click", function () {
+    try {
+      var ss = window.speechSynthesis; if (!ss) { enfToast("Tu navegador no puede leer en voz alta.", 3000); return; }
+      if (ss.speaking) { ss.cancel(); return; }
+      var p = test[idx];
+      var t = p.pregunta + ". " + p.opciones.map(function (o, k) { return "Opción " + String.fromCharCode(65 + k) + ": " + o.texto; }).join(". ");
+      var u = new SpeechSynthesisUtterance(t); u.lang = "es-ES"; ss.speak(u);
+    } catch (e) {}
+  });
+  document.addEventListener("visibilitychange", function () {
+    if (!enf.on || $("pantalla-test").hidden) return;
+    if (document.hidden) { enf.oculto = Date.now(); return; }
+    if (enf.oculto && Date.now() - enf.oculto > 30000 && !respondida) enfToast("Bienvenido de vuelta. Estás en la pregunta " + (idx + 1) + " de " + test.length + ".", 5000);
+    enf.oculto = 0;
+  });
 
   // ---------- resultados ----------
   function resultados(tiempoAgotado) {
@@ -1657,6 +1788,7 @@
   }
 
   function volverAlInicio() {
+    enfFin();
     pararReloj();
     guardarProgreso();
     mostrar("pantalla-inicio");
@@ -2000,6 +2132,6 @@
   pintarLista();
 })();
 </script>
-<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 24/12/2026 09:30</p>
+<p style="text-align:center;font-size:.72rem;opacity:.6;margin:18px 0">Versión 30/12/2026 09:55</p>
 </body>
 </html>
