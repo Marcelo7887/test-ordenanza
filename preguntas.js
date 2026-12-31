@@ -33126,5 +33126,420 @@ window.LOTES_BASE = [
    }
   ],
   "id": "72-academias-oficina-cargas-atencion"
+ },
+ {
+  "titulo": "Test de academias: atención al público y a la persona administrada (revisado)",
+  "fecha": "2026-12-31",
+  "orden": 250,
+  "origen": "Academias (simplificatusopos, temario atención al público) revisado por Claude",
+  "preguntas": [
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "No es una función comprendida dentro de los servicios de atención personalizada al ciudadano:",
+    "opciones": [
+     "El Servicio de gestión",
+     "El Servicio de recepción de sugerencias",
+     "El Servicio de recepción de quejas",
+     "El Servicio de asistencia a los ciudadanos en el ejercicio del derecho de representación"
+    ],
+    "correcta": 3,
+    "explicacion": "No es función de atención personalizada la asistencia en el «derecho de representación»; sí lo son recepción y acogida, orientación e información, gestión y recepción de quejas y sugerencias.",
+    "articulo": "Art. 4 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Un ciudadano puede acceder:",
+    "opciones": [
+     "A un archivo que comprenda datos relativos a la intimidad de las personas",
+     "A un archivo que comprenda datos relativos a la seguridad del Estado",
+     "A un archivo administrativo en determinados casos",
+     "A un archivo que comprenda datos relativos a la averiguación de delitos"
+    ],
+    "correcta": 2,
+    "explicacion": "El acceso a archivos y registros administrativos es posible solo en los casos que establece la ley; hay límites por intimidad, seguridad del Estado o averiguación de delitos.",
+    "articulo": "Art. 105.b CE y Art. 13 Ley 39/2015"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información administrativa puede lesionar derechos de los interesados:",
+    "opciones": [
+     "En ningún caso",
+     "Cuando se solicite de manera formal",
+     "Cuando se envíe por escrito",
+     "Cuando se solicite por escrito"
+    ],
+    "correcta": 0,
+    "explicacion": "La información administrativa tiene carácter meramente informativo: no puede lesionar derechos de los interesados en ningún caso.",
+    "articulo": "Art. 2 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información administrativa puede ser invocada como mecanismo de prescripción por los ciudadanos que la requieran:",
+    "opciones": [
+     "Cuando se solicite de manera formal",
+     "Cuando se solicite por escrito formalmente",
+     "En ningún caso",
+     "Cuando se envíe por escrito"
+    ],
+    "correcta": 2,
+    "explicacion": "La información administrativa no puede invocarse como mecanismo de prescripción: tiene carácter informativo y no vinculante.",
+    "articulo": "Art. 2 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información particular es aportada, en la Administración General del Estado por:",
+    "opciones": [
+     "Todas las unidades administrativas",
+     "Los responsables de los archivos intermedios exclusivamente",
+     "Las unidades de gestión",
+     "Sólo los responsables de los departamentos ministeriales"
+    ],
+    "correcta": 2,
+    "explicacion": "La información particular la aportan las unidades de gestión, que conocen cada procedimiento.",
+    "articulo": "RD 208/1996",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información que se facilita con requerimiento al interesado de su identificación es:",
+    "opciones": [
+     "La información ordinaria",
+     "La información particular",
+     "La información común",
+     "La información general"
+    ],
+    "correcta": 1,
+    "explicacion": "La información particular es la que se facilita identificando al interesado: se refiere al estado o contenido de procedimientos en tramitación.",
+    "articulo": "Art. 3 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "El servicio que tiene por objeto facilitar ayuda inicial a los ciudadanos es:",
+    "opciones": [
+     "El Servicio de acogida a los ciudadanos",
+     "El Servicio de orientación",
+     "El Servicio de recepción de información",
+     "El Servicio de gestión"
+    ],
+    "correcta": 1,
+    "explicacion": "El servicio de orientación facilita ayuda inicial a los ciudadanos.",
+    "articulo": "Art. 4 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información suministrada a un ciudadano debe ser:",
+    "opciones": [
+     "Clara y extensa",
+     "Clara y sucinta",
+     "Compleja y técnica",
+     "Sucinta y técnica"
+    ],
+    "correcta": 1,
+    "explicacion": "La información suministrada debe ser clara y sucinta.",
+    "articulo": "RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "No es un órgano colegiado relacionado con la información administrativa:",
+    "opciones": [
+     "Las oficinas de información y atención al ciudadano",
+     "La Comisión interministerial y las Comisiones Ministeriales de información",
+     "La Comisión interministerial de información",
+     "Las Comisiones Ministeriales de información"
+    ],
+    "correcta": 0,
+    "explicacion": "Las oficinas de información son unidades administrativas, no órganos colegiados. Los órganos colegiados son la Comisión Interministerial y las Comisiones Ministeriales de información administrativa.",
+    "articulo": "RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En el ámbito de la Administración General del Estado ¿qué unidad dirige las oficinas de información y atención al ciudadano?:",
+    "opciones": [
+     "Las comisiones ministeriales de información administrativa",
+     "Las unidades departamentales de información administrativa",
+     "La Comisión interministerial de información administrativa",
+     "El Secretario General Técnico del departamento"
+    ],
+    "correcta": 1,
+    "explicacion": "Las unidades departamentales de información administrativa dirigen las oficinas de información y atención al ciudadano de su departamento.",
+    "articulo": "RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las oficinas de información y atención al ciudadano en el ámbito de la Administración General del Estado se encuentran:",
+    "opciones": [
+     "En todos los Ministerios",
+     "En los niveles central y periférico",
+     "En todos los órganos administrativos centrales",
+     "En todos los entes administrativos periféricos"
+    ],
+    "correcta": 1,
+    "explicacion": "Las oficinas de información y atención al ciudadano de la AGE se encuentran en los niveles central y periférico.",
+    "articulo": "RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información que requiere un ciudadano sobre la localización de una unidad administrativa es:",
+    "opciones": [
+     "Información común",
+     "Información ordinaria",
+     "Información general",
+     "Información particular"
+    ],
+    "correcta": 2,
+    "explicacion": "La información sobre la localización de una unidad administrativa es información general.",
+    "articulo": "Art. 2 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información que requiere un ciudadano sobre las reglas de tramitación de los procedimientos es:",
+    "opciones": [
+     "Información particular",
+     "Información común",
+     "Información ordinaria",
+     "Información general"
+    ],
+    "correcta": 3,
+    "explicacion": "La información sobre las reglas de tramitación de procedimientos es información general.",
+    "articulo": "Art. 2 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información que se facilita sin requerir al interesado ningún tipo de identificación es:",
+    "opciones": [
+     "La información común",
+     "La información general",
+     "La información ordinaria",
+     "La información particular"
+    ],
+    "correcta": 1,
+    "explicacion": "La información general se facilita sin exigir identificación alguna ni acreditar legitimación.",
+    "articulo": "Art. 2 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las oficinas de información y atención al ciudadano de los órganos territoriales de la Administración General del Estado dependen:",
+    "opciones": [
+     "Del Ministerio del Interior",
+     "Del Ministerio de Administraciones Públicas",
+     "Del Subdelegado del Gobierno",
+     "Del Delegado del Gobierno"
+    ],
+    "correcta": 3,
+    "explicacion": "Las oficinas de información y atención al ciudadano de los órganos territoriales de la AGE dependen del Delegado del Gobierno.",
+    "articulo": "RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La unidad afectada por una queja de la comunicación realizada al ciudadano que la interpuso debe dar cuenta a:",
+    "opciones": [
+     "A la comisión interministerial",
+     "A la comisión ministerial",
+     "Al ministro del departamento",
+     "A la Inspección General de servicios"
+    ],
+    "correcta": 3,
+    "explicacion": "La unidad afectada por una queja debe dar cuenta de la comunicación hecha al ciudadano a la Inspección General de Servicios del departamento.",
+    "articulo": "RD 951/2005"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La información administrativa es:",
+    "opciones": [
+     "Ordinaria y extraordinaria",
+     "Particular o general",
+     "Singular y especial",
+     "Común o especial"
+    ],
+    "correcta": 1,
+    "explicacion": "La información administrativa puede ser particular o general.",
+    "articulo": "Arts. 2 y 3 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano comprenderá:",
+    "opciones": [
+     "El asesoramiento sobre sus derechos jurídicos o económicos en la tramitación de recursos frente a la Administración.",
+     "Facilitar su acceso a cuantos archivos y registros solicite.",
+     "Las funciones de recepción y acogida a los ciudadanos.",
+     "Facilitar la interpretación de aquellas normas que revistan especial dificultad."
+    ],
+    "correcta": 2,
+    "explicacion": "La atención personalizada comprende, entre otras, las funciones de recepción y acogida, orientación y asistencia, gestión y recepción de quejas y peticiones.",
+    "articulo": "Art. 4 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Señale la afirmación falsa en relación con el Derecho de Petición:",
+    "opciones": [
+     "Es un derecho constitucionalmente reconocido.",
+     "Su ejercicio puede ser orientado por las unidades de información administrativa.",
+     "Está regulado mediante Ley Orgánica.",
+     "Puede ser solicitado de manera anónima o verbal, según los supuestos."
+    ],
+    "correcta": 3,
+    "explicacion": "La petición debe formularse por escrito e identificar al peticionario: no puede ser anónima ni verbal.",
+    "articulo": "Art. 4 LO 4/2001"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Señale la afirmación correcta. El Real Decreto 366/2007, de 16 de marzo, por el que se establecen las condiciones de accesibilidad y no discriminación de las personas con discapacidad en sus relaciones con la Administración General del Estado establece que:",
+    "opciones": [
+     "En la señalización interior de las oficinas, la información relevante se dispondrá, al menos, en dos de las tres modalidades sensoriales: visual, acústica y táctil.",
+     "Las Oficinas, tendrán disponibles, necesariamente, documentos impresos normalizados en otros formatos utilizando tipografías ampliadas.",
+     "Las páginas Web públicas deben cumplir con los estándares WAI AAA, que permitan una completa accesibilidad a su información.",
+     "En las oficinas de información departamental, al menos un empleado deberá poder comunicarse mediante el lenguaje de signos."
+    ],
+    "correcta": 0,
+    "explicacion": "En la señalización interior de las oficinas, la información relevante se dispone al menos en dos de las tres modalidades sensoriales: visual, acústica y táctil.",
+    "articulo": "Art. 7 RD 366/2007",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Cuál es el plazo para resolver y notificar una petición de un ciudadano?:",
+    "opciones": [
+     "Quince días hábiles.",
+     "Tres meses.",
+     "Un mes.",
+     "Veinte días naturales."
+    ],
+    "correcta": 1,
+    "explicacion": "El plazo para resolver y notificar una petición es de tres meses.",
+    "articulo": "Art. 11 LO 4/2001"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De acuerdo con el Real Decreto 208/1996, señale la afirmación correcta en relación con la aportación de información administrativa:",
+    "opciones": [
+     "La información administrativa no entrañará, con carácter general, interpretación de las normas.",
+     "Habrá una Oficina de Información Administrativa en cada Subdirección General de la Administración General del Estado.",
+     "La información general se facilitará previa acreditación de interés legítimo.",
+     "La petición de información sobre requisitos técnicos exigidos por disposiciones vigentes a un proyecto que un ciudadano se propone realizar se considera información particular."
+    ],
+    "correcta": 0,
+    "explicacion": "La información administrativa general no entraña, con carácter general, más que un valor informativo y no vinculante para la Administración.",
+    "articulo": "RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Señale qué oficinas habrán de ajustarse a las condiciones de accesibilidad y no discriminación de las personas con discapacidad en sus relaciones con la Administración, previstas en el Real Decreto 366/2007:",
+    "opciones": [
+     "Todas las oficinas de atención al ciudadano de la Administración General del Estado.",
+     "Todas las oficinas de atención al ciudadano, excepto las que se encuentren fuera del territorio nacional.",
+     "Las oficinas de atención al ciudadano que se determinen mediante resolución de la Secretaría General para la Administración Pública, previa consulta con los Departamentos ministeriales afectados.",
+     "Las oficinas de atención al ciudadano que se determinen por cada uno de los Departamentos ministeriales mediante la correspondiente Orden ministerial."
+    ],
+    "correcta": 2,
+    "explicacion": "Se ajustan a las condiciones de accesibilidad las oficinas de atención al ciudadano que se determinen mediante resolución del Secretario de Estado correspondiente.",
+    "articulo": "Art. 3 RD 366/2007",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Señale cómo podrán los usuarios formular sus quejas y sugerencias de acuerdo con el Real Decreto 951/2005, 29 de julio:",
+    "opciones": [
+     "Presencialmente, por correo postal y por medios telemáticos",
+     "Presencialmente en soporte papel, y supletoriamente por medios telemáticos.",
+     "Presencialmente, y supletoriamente por correo postal.",
+     "Sólo presencialmente en soporte papel."
+    ],
+    "correcta": 0,
+    "explicacion": "Las quejas y sugerencias pueden presentarse presencialmente, por correo postal y por medios telemáticos.",
+    "articulo": "Art. 15 RD 951/2005"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Señale la afirmación correcta. Según el artículo 53 de la Ley 39/2015, los ciudadanos tienen derecho a:",
+    "opciones": [
+     "Obtener copias de documentos contenidos en los procedimientos sólo cuando se acabe la tramitación de éstos.",
+     "Conocer, en cualquier momento, el estado de la tramitación de los procedimientos y a obtener copias de documentos contenidos en ellos, tengan o no la condición de interesados.",
+     "Obtener copias de los documentos contenidos en los procedimientos administrativos tengan o no la condición de interesados.",
+     "Conocer, en cualquier momento, el estado de la tramitación de los procedimientos en los que tengan la condición de interesados y a obtener copia de documentos contenidos en ellos."
+    ],
+    "correcta": 3,
+    "explicacion": "Los ciudadanos tienen derecho a conocer en cualquier momento el estado de tramitación de los procedimientos en que sean interesados.",
+    "articulo": "Art. 53.1.a Ley 39/2015"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Señale la afirmación correcta. Las quejas formuladas conforme a lo previsto en el Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en la Administración General del Estado:",
+    "opciones": [
+     "Condicionan el ejercicio de las restantes acciones o derechos de los procedimientos en que tengan la condición de interesados.",
+     "No tendrán la calificación de recurso administrativo.",
+     "Tienen la condición de recurso administrativo.",
+     "Su presentación interrumpirá los plazos establecidos en la normativa vigente."
+    ],
+    "correcta": 1,
+    "explicacion": "Las quejas no tienen la calificación de recurso administrativo, no interrumpen plazos ni condicionan el ejercicio de otras acciones.",
+    "articulo": "Art. 11 RD 951/2005"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los Servicios de Información Administrativa y Atención al Ciudadano, la información general se facilitará obligatoriamente a los ciudadanos:",
+    "opciones": [
+     "Tras exigir para ello la acreditación de legitimación mediante documento original o fotocopia compulsada.",
+     "Sin exigir para ello la acreditación de legitimación alguna.",
+     "Tras exigir para ello la acreditación de legitimación mediante documento acreditativo de la misma.",
+     "Tras exigir para ello la acreditación de legitimación mediante documento original."
+    ],
+    "correcta": 1,
+    "explicacion": "La información general se facilita sin exigir acreditación de legitimación alguna.",
+    "articulo": "Art. 2.1 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las zonas y sistemas de recepción de las Oficinas de Atención al Ciudadano han de organizarse de modo que se garantice su utilización por las personas con discapacidad. Por ello, se recomienda:",
+    "opciones": [
+     "Si la oficina estuviera dotada de zona de espera, ésta contará con mobiliario concebido con arreglo a criterios de diseño para todos.",
+     "El vestíbulo de recepción contará con una persona que oriente al ciudadano sin ningún otro requisito.",
+     "Cuando el sistema de seguridad y control de acceso no tenga las dimensiones suficientes para permitir el paso a personas en silla de ruedas, se les informará de aquellas oficinas adaptadas y a las que puede acudir.",
+     "Los sistemas de seguridad tienen que estar debidamente señalizados y ofrecer indicaciones básicas."
+    ],
+    "correcta": 0,
+    "explicacion": "Si la oficina tiene zona de espera, esta contará con mobiliario concebido con criterios de diseño para todos.",
+    "articulo": "Art. 6 RD 366/2007"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "En relación con la presentación y tramitación de quejas y sugerencias regulada en el Real Decreto 951/2005, de 29 de julio, por el que se establece el marco general para la mejora de la calidad en al Administración General del Estado, es cierto que:",
+    "opciones": [
+     "Los usuarios deberán formular sus quejas y sugerencias presencialmente.",
+     "La presentación de una queja impide la interposición de recurso administrativo mientras no se resuelva la queja.",
+     "Los funcionarios no pueden auxiliar a los usuarios en la formulación de las quejas y sugerencias.",
+     "Recibida la queja o sugerencia, la unidad responsable informará al interesa de las actuaciones realizadas en el plazo de 20 días hábiles."
+    ],
+    "correcta": 3,
+    "explicacion": "Recibida la queja o sugerencia, la unidad responsable informará al ciudadano de las actuaciones realizadas en el plazo de 20 días hábiles.",
+    "articulo": "Art. 16 RD 951/2005"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "De acuerdo con el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano, se entiende como información particular aquella relativa a:",
+    "opciones": [
+     "La identificación de las autoridades y personal al servicio de las Administración General del Estado y de las entidades de derecho público vinculadas o dependientes de la misma bajo cuya responsabilidad se tramiten procedimientos.",
+     "La identificación, fines, competencia, estructura, funcionamiento y localización de organismos y unidades administrativas.",
+     "La referente a la tramitación de procedimientos, a los servicios públicos y prestaciones, así como a cualesquiera otros datos que aquellos tengan necesidad de conocer en sus relaciones con las Administraciones públicas, en su conjunto, o con alguno de sus ámbitos de actuación.",
+     "La referida a los requisitos jurídicos o técnicos que las disposiciones impongan a los proyectos, actuaciones o solicitudes que los ciudadanos se propongan realizar."
+    ],
+    "correcta": 0,
+    "explicacion": "La información particular incluye la identificación de las autoridades y personal bajo cuya responsabilidad se tramitan los procedimientos.",
+    "articulo": "Art. 3 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según lo establecido en el Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano, señale en cuál de los siguientes casos estamos ante una información administrativa general:",
+    "opciones": [
+     "Información sobre los requisitos jurídicos o técnicos que las disposiciones establezcan para presentar una solicitud.",
+     "Información sobre la identidad del personal al servicio de la Administración bajo cuya responsabilidad se tramita un procedimiento.",
+     "Información sobre la resolución recaída en un procedimiento administrativo.",
+     "Información sobre el estado en que se encuentra la tramitación de un procedimiento administrativo."
+    ],
+    "correcta": 0,
+    "explicacion": "Entre la información general está la relativa a los requisitos jurídicos o técnicos que las disposiciones imponen a los proyectos, actuaciones o solicitudes de los ciudadanos.",
+    "articulo": "Art. 2.1 RD 208/1996"
+   }
+  ],
+  "id": "73-academias-atencion-publico"
  }
 ];
