@@ -32653,5 +32653,478 @@ window.LOTES_BASE = [
    }
   ],
   "id": "71-academias-trebep-igualdad-prl"
+ },
+ {
+  "titulo": "Test de academias: atención al ciudadano, oficina y cargas (revisado)",
+  "fecha": "2026-12-31",
+  "orden": 249,
+  "origen": "Academias (USIPA, GoConqr, temariosenpdf) revisado por Claude",
+  "preguntas": [
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Qué tipos de información pueden ser encomendados a las unidades y oficinas administrativas?",
+    "opciones": [
+     "Solo información particular.",
+     "Tanto información general como particular.",
+     "Solo información general."
+    ],
+    "correcta": 1,
+    "explicacion": "Las unidades y oficinas de información administrativa pueden encargarse tanto de la información general como de la particular.",
+    "articulo": "RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Teniendo en cuenta Real Decreto 208/1996, de 9 de febrero, por el que se regulan los servicios de información administrativa y atención al ciudadano, ¿qué medios de difusión pueden utilizarse para la información administrativa?",
+    "opciones": [
+     "Solo publicaciones en papel.",
+     "Cualquier forma de comunicación tecnológica adecuada.",
+     "Solo sistemas telefónicos."
+    ],
+    "correcta": 1,
+    "explicacion": "La información administrativa puede difundirse por cualquier forma de comunicación tecnológica adecuada, no solo en papel o por teléfono.",
+    "articulo": "Art. 2 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Qué cambio de denominación se produce respecto a las oficinas de registro con la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": [
+     "Pasan a denominarse oficinas presenciales administrativas, permitiendo a los interesados no obligados a comunicarse electrónicamente con las Administraciones Públicas, que en el caso en que así lo deseen, presentar sus solicitudes en papel, las cuales se convertirán a formato electrónico.",
+     "Pasan a denominarse oficinas de asistencia en materia de registros, permitiendo a los interesados no obligados a comunicarse electrónicamente con las Administraciones Públicas, que en el caso en que así lo deseen, presentar sus solicitudes en papel, las cuales se convertirán a formato electrónico.",
+     "Pasan a denominarse oficinas europeas, permitiendo a los interesados no obligados a comunicarse electrónicamente con las Administraciones Públicas, que en el caso en que así lo deseen, presentar sus solicitudes en papel, las cuales se convertirán a formato electrónico."
+    ],
+    "correcta": 1,
+    "explicacion": "Con la Ley 39/2015 las oficinas de registro pasan a llamarse «oficinas de asistencia en materia de registros».",
+    "articulo": "Art. 16.7 Ley 39/2015"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Qué establece la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en relación a las oficinas de asistencia en materia de registros?",
+    "opciones": [
+     "Deben mantener actualizado un directorio geográfico en su sede electrónica.",
+     "Deben hacer pública y mantener actualizada una relación de las oficinas que ofrecen asistencia electrónica y publicar los días y horarios de apertura de las oficinas que brindan asistencia electrónica.",
+     "Las dos respuestas son correctas."
+    ],
+    "correcta": 2,
+    "explicacion": "Las oficinas de asistencia en materia de registros deben mantener actualizado su directorio y hacer pública la relación de oficinas, con días y horarios de apertura.",
+    "articulo": "Art. 16.7 Ley 39/2015",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Cuál de las siguientes funciones no corresponde a las Oficinas de asistencia en materia de registros?",
+    "opciones": [
+     "Digitalización de las solicitudes en papel y anotación en el Registro Electrónico General.",
+     "Emisión de copias electrónicas auténticas de documentos presentados.",
+     "Emisión de certificados bancarios."
+    ],
+    "correcta": 2,
+    "explicacion": "Digitalizar solicitudes en papel y emitir copias electrónicas auténticas son funciones de estas oficinas. Emitir certificados bancarios no lo es.",
+    "articulo": "Art. 16.5 Ley 39/2015"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Qué función cumplen las Oficinas de asistencia en materia de registros en relación a las notificaciones?",
+    "opciones": [
+     "Enviar acuerdos por correo postal a las personas físicas.",
+     "Practicar notificaciones cuando el interesado comparezca en la oficina y lo solicite.",
+     "Enviar acuerdos de manera electrónica a las personas físicas."
+    ],
+    "correcta": 1,
+    "explicacion": "Estas oficinas practican notificaciones cuando el interesado comparece en ellas y lo solicita.",
+    "articulo": "Art. 41 Ley 39/2015"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Teniendo en cuenta la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en las oficinas de asistencia en materia de registros, se podrán presentar documentos dirigidos a:",
+    "opciones": [
+     "A las empresas privadas y públicas.",
+     "La ciudadanía.",
+     "Los órganos de las Administraciones Públicas."
+    ],
+    "correcta": 2,
+    "explicacion": "En las oficinas de asistencia en materia de registros pueden presentarse documentos dirigidos a los órganos de cualquier Administración Pública.",
+    "articulo": "Art. 16.4 Ley 39/2015"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Las lesiones más frecuentes derivadas de la manipulación manual de cargas son:",
+    "opciones": [
+     "Contusiones y fracturas.",
+     "Cortes y heridas.",
+     "Lesiones músculo-esqueléticas.",
+     "Todas son correctas."
+    ],
+    "correcta": 2,
+    "explicacion": "Las lesiones más frecuentes en la manipulación manual de cargas son las músculo-esqueléticas, en especial dorsolumbares.",
+    "articulo": "RD 487/1997",
+    "fijo": true
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Cuáles son las zonas del cuerpo más sensibles a sufrir lesiones debido a la manipulación manual de cargas?",
+    "opciones": [
+     "Los miembros superiores.",
+     "Los miembros inferiores.",
+     "Las piernas.",
+     "Los miembros superiores, y la espalda, en especial en la zona dorsolumbar"
+    ],
+    "correcta": 3,
+    "explicacion": "Las zonas más sensibles son los miembros superiores y la espalda, en especial la zona dorsolumbar.",
+    "articulo": "RD 487/1997"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Qué tipo de lesiones trata de prevenir el Real Decreto 487/1997, de 14 de abril sobre las disposiciones mínimas de seguridad y salud relativas a la manipulación manual de cargas?",
+    "opciones": [
+     "En cualquier parte del cuerpo.",
+     "En especial las producidas en la espalda, en la zona dorsolumbar.",
+     "En especial a las producidas en las piernas.",
+     "En especial a las producidas en las cervicales."
+    ],
+    "correcta": 1,
+    "explicacion": "El RD 487/1997 busca prevenir sobre todo los riesgos dorsolumbares.",
+    "articulo": "RD 487/1997"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Cuál es la opción incorrecta sobre los factores de riesgo?",
+    "opciones": [
+     "Características del medio de trabajo.",
+     "Características de la carga.",
+     "Exigencias de la actividad.",
+     "Factores colectivos de riesgo."
+    ],
+    "correcta": 3,
+    "explicacion": "Los factores de riesgo del anexo son: características de la carga, esfuerzo físico necesario, características del medio de trabajo, exigencias de la actividad y factores individuales. «Factores colectivos» no es uno de ellos.",
+    "articulo": "Anexo RD 487/1997"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Un esfuerzo físico (factor de riesgo) puede entrañar un riesgo, en particular dorsolumbar, en los casos siguientes: (Señalar incorrecta)",
+    "opciones": [
+     "La inadecuación de las ropas, el calzado u otros efectos personales que lleve el trabajador.",
+     "Cuando se realiza mientras el cuerpo está en posición inestable.",
+     "Cuando no puede realizarse más que por un movimiento de torsión o de flexión del tronco.",
+     "Cuando es demasiado importante."
+    ],
+    "correcta": 0,
+    "explicacion": "La inadecuación de la ropa o el calzado es un factor individual de riesgo, no un esfuerzo físico.",
+    "articulo": "Anexo RD 487/1997"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "Las características del medio de trabajo pueden aumentar el riesgo, en particular dorsolumbar, en los casos siguientes: (Señalar la correcta)",
+    "opciones": [
+     "Cuando la carga, debido a su aspecto exterior o a su consistencia, puede ocasionar lesiones al trabajador, en particular en caso de golpe.",
+     "La falta de aptitud física para realizar las tareas en cuestión.",
+     "Cuando la temperatura, humedad o circulación del aire son inadecuados.",
+     "Distancias demasiado grandes de elevación, descenso o transporte."
+    ],
+    "correcta": 2,
+    "explicacion": "Temperatura, humedad o circulación del aire inadecuadas son características del medio de trabajo que aumentan el riesgo.",
+    "articulo": "Anexo RD 487/1997"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "¿Qué medidas podrá optar el empresario para reducir los riesgos a un nivel tolerable? (Señalar la incorrecta)",
+    "opciones": [
+     "Utilización de ayudas manuales.",
+     "Actuación sobre la organización del trabajo.",
+     "Mejora del entorno de trabajo.",
+     "Reducción o rediseño de la carga"
+    ],
+    "correcta": 0,
+    "explicacion": "Para reducir riesgos se usan ayudas mecánicas (no «manuales»), se rediseña la carga, se organiza el trabajo y se mejora el entorno.",
+    "articulo": "Guía técnica INSST sobre manipulación manual de cargas"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "El empresario debe proporcionar los medios apropiados para que los trabajadores reciban esta formación e información, por medio de \"Programas de entrenamiento\" que incluyan: (Señalar la incorrecta)",
+    "opciones": [
+     "El uso correcto de las ayudas mecánicas.",
+     "Información y formación acerca de los factores que no están presentes en la manipulación y de la forma de prevenir los riesgos debidos a ellos.",
+     "Formación y entrenamiento en técnicas seguras para la manipulación de las cargas.",
+     "Información sobre el peso y el centro de gravedad."
+    ],
+    "correcta": 1,
+    "explicacion": "La formación debe tratar los factores de riesgo presentes en la manipulación y cómo prevenirlos, no los que están ausentes.",
+    "articulo": "Art. 5 RD 487/1997"
+   },
+   {
+    "categoria": "Correspondencia y cargas",
+    "pregunta": "La actividad sanitaria se llevará a cabo mediante:",
+    "opciones": [
+     "Una evaluación inicial de la salud de los trabajadores después de la incorporación al trabajo o después de la asignación de tareas que comparten nuevos riesgos.",
+     "Exámenes de salud periódicos en función del riesgo específico al que está expuesto el trabajador.",
+     "Una nueva evaluación de la salud de los trabajadores que reanuden el trabajo tras prolongadas ausencias del mismo por motivos de salud, para poder detectar el eventual origen profesional de tales ausencias y recomendar una acción apropiada para proteger al trabajador.",
+     "Todas son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "La vigilancia de la salud incluye evaluación inicial, exámenes periódicos según el riesgo y nueva evaluación tras ausencias prolongadas por motivos de salud.",
+    "articulo": "RD 487/1997 y Ley 31/1995",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El papel que va a utilizar una fotocopiadora para reproducir un original está depositado en:",
+    "opciones": [
+     "El cargador de papel.",
+     "La bandeja de papel.",
+     "La bandeja portapapeles.",
+     "La bandeja transmisora."
+    ],
+    "correcta": 1,
+    "explicacion": "El papel de la fotocopiadora se coloca en la bandeja de papel."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Según su tamaño y capacidad, las fotocopiadoras se clasifican en:",
+    "opciones": [
+     "Personales, de oficina y de alta producción.",
+     "Xerográficas y electrostáticas.",
+     "Manuales y automáticas.",
+     "Las tres respuestas anteriores son correctas."
+    ],
+    "correcta": 0,
+    "explicacion": "Según su tamaño y capacidad, las fotocopiadoras se clasifican en personales, de oficina y de alta producción.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Tipo de fotocopiadora que almacena el tóner en unas cubetas para que se disuelva con un líquido llamado dispersante:",
+    "opciones": [
+     "Fotocopiadora de tóner bicomponente.",
+     "Fotocopiadora de tóner en polvo.",
+     "Fotocopiadora de tóner líquido.",
+     "Fotocopiadora de tóner monocomponente."
+    ],
+    "correcta": 2,
+    "explicacion": "La fotocopiadora de tóner líquido guarda el tóner en cubetas y lo disuelve con un líquido llamado dispersante."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La reproducción en la que no intervienen diluyentes se llama:",
+    "opciones": [
+     "Digital.",
+     "Electrostática.",
+     "Reprográfica.",
+     "Xerográfica."
+    ],
+    "correcta": 3,
+    "explicacion": "La reproducción xerográfica es «en seco»: no intervienen diluyentes."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Las encuadernadoras que incorporan una sustancia calentada y que une las hojas una vez enfriada, se llaman:",
+    "opciones": [
+     "Fresadoras.",
+     "Engargoladoras.",
+     "Encuadernadoras de discos plásticos.",
+     "Termoencuadernadoras."
+    ],
+    "correcta": 3,
+    "explicacion": "Las termoencuadernadoras usan una sustancia calentada que une las hojas al enfriarse."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Es la máquina de oficina utilizada para presentar documentos que permitirán su ordenamiento y/o clasificación, incorporándoles, en su caso, portadas y contraportadas:",
+    "opciones": [
+     "Grapadora.",
+     "Impresora.",
+     "Encuadernadora.",
+     "Etiquetadora."
+    ],
+    "correcta": 2,
+    "explicacion": "La encuadernadora presenta los documentos ordenados, con portadas y contraportadas."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El tóner líquido debe se disuelve en otro líquido llamado:",
+    "opciones": [
+     "Dispersante.",
+     "Monocomponente.",
+     "Develóper.",
+     "Bicomponente."
+    ],
+    "correcta": 0,
+    "explicacion": "El tóner líquido se disuelve en un líquido llamado dispersante."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El escáner de un equipo multifunción son del tipo:",
+    "opciones": [
+     "Escáner de rodillo.",
+     "Escáner cenital.",
+     "Escáner manual.",
+     "Escáner plano."
+    ],
+    "correcta": 3,
+    "explicacion": "El escáner de un equipo multifunción es de tipo plano: el original se coloca sobre el cristal."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El fax es conocido también con el nombre de…:",
+    "opciones": [
+     "Telefax.",
+     "Facsímil.",
+     "Telecopia.",
+     "Las tres respuestas anteriores son correctas."
+    ],
+    "correcta": 3,
+    "explicacion": "El fax se conoce también como telefax, facsímil y telecopia.",
+    "fijo": true
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Las resoluciones dictadas en materia de acceso a la información pública son recurribles directamente ante:",
+    "opciones": [
+     "La Jurisdicción Contencioso-administrativa",
+     "La Jurisdicción Social",
+     "La Jurisdicción Civil",
+     "La Jurisdicción Penal"
+    ],
+    "correcta": 0,
+    "explicacion": "Las resoluciones en materia de acceso a la información pública son recurribles directamente ante la jurisdicción contencioso-administrativa (con la reclamación ante el Consejo de Transparencia como vía previa potestativa).",
+    "articulo": "Art. 20 y 24 Ley 19/2013"
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "De los elementos básicos de la fotocopiadora, también es llamado \"corona\":",
+    "opciones": [
+     "El cargador de transferencia del papel",
+     "La lámpara de exposición",
+     "El vidrio de contacto",
+     "El tambor"
+    ],
+    "correcta": 0,
+    "explicacion": "El cargador de transferencia del papel también se llama «corona»."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El sistema más económico de encuadernación es:",
+    "opciones": [
+     "La encuadernación de canutillo de plástico",
+     "La encuadernación en cartoné",
+     "La encuadernación en wire (doble espiral)",
+     "La encuadernación térmica"
+    ],
+    "correcta": 0,
+    "explicacion": "La encuadernación de canutillo de plástico es el sistema más económico."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Dentro de una empresa o institución pública el servicio de almacén se encarga de la siguiente función:",
+    "opciones": [
+     "Conservar los diferentes productos en las condiciones adecuadas y evitar su deterioro",
+     "Registrar las entradas y salidas (movimiento) de todos los materiales",
+     "Solicitar las mercancías necesarias a los proveedores",
+     "Todas las contestaciones anteriores son correctas riosenpdf.es Test de Repaso - Pág. 129"
+    ],
+    "correcta": 3,
+    "explicacion": "El almacén conserva los productos, registra entradas y salidas y gestiona los pedidos a proveedores.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "El almacenamiento de productos y materiales no debe garantizar:",
+    "opciones": [
+     "La caducidad de los productos",
+     "La adecuada rotación de los productos almacenados",
+     "El mantenimiento de las características físicas y químicas que certifica el fabricante",
+     "El seguimiento de la circulación de sustancias y productos sometidos a una vigilancia especial"
+    ],
+    "correcta": 0,
+    "explicacion": "El almacenamiento no puede garantizar la caducidad de los productos; garantiza sus características, la rotación y el seguimiento."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Para garantizar la seguridad en el almacén:",
+    "opciones": [
+     "La iluminación será adecuada para la tarea que se realiza",
+     "El edificio debe ser estable y sólido, en función de las cargas que englobe",
+     "Los suelos, paredes y techos serán de materiales acordes a las características de las existencias almacenadas. En general serán lisos, no resbaladizos y de fácil limpieza",
+     "Todas las contestaciones anteriores son correctas"
+    ],
+    "correcta": 3,
+    "explicacion": "La seguridad del almacén exige buena iluminación, edificio sólido y estable y suelos, paredes y techos adecuados a lo almacenado.",
+    "fijo": true
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "En relación con la colocación del material al almacenarlo, señale la modalidad de almacenamiento incorrecta:",
+    "opciones": [
+     "Cuando el material ocupa un volumen muy grande, se colocará en soportes de madera (palés) y/o formando bloques",
+     "Los productos resistentes, con carácter general, se colocarán en contenedores de diferentes formas y tamaños según el material que alberguen www.temar",
+     "En estanterías de metal, se colocarán en los niveles superiores los materiales de mayor peso y volumen para dar más estabilidad a la estructura",
+     "Los productos peligrosos, así como los caducados, estarán en áreas correctamente identificadas y separadas del resto de materiales"
+    ],
+    "correcta": 2,
+    "explicacion": "En estanterías metálicas lo pesado y voluminoso va en los niveles inferiores, no en los superiores."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "La elección del sistema de almacenamiento de materiales no depende del siguiente factor:",
+    "opciones": [
+     "Tipo de embalaje",
+     "Velocidad de atención necesaria",
+     "Espacio disponible",
+     "Fecha de envasado"
+    ],
+    "correcta": 3,
+    "explicacion": "El sistema de almacenamiento depende del espacio, el embalaje y la velocidad de atención, no de la fecha de envasado."
+   },
+   {
+    "categoria": "Máquinas y material de oficina",
+    "pregunta": "Según la normativa relativa a la retirada y al reciclaje de residuos, el corcho blanco o poliexpan será reciclado a través de su depósito en los contenedores de color:",
+    "opciones": [
+     "Verde",
+     "Marrón riosenpdf.es Test de Repaso - Pág. 130",
+     "Amarillo",
+     "Azul"
+    ],
+    "correcta": 2,
+    "explicacion": "El corcho blanco o poliexpán se deposita en el contenedor amarillo (envases)."
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "¿Cómo deberá ser el contenido de la información gráfica, referente a la señalización interior según el RD 366/07?",
+    "opciones": [
+     "Extenso, pero básico y sencillo.",
+     "Conciso, básico y con símbolos sencillos, fácilmente comprensible.",
+     "Conciso y complejo para el personal.",
+     "Es indiferente."
+    ],
+    "correcta": 1,
+    "explicacion": "La información gráfica de la señalización interior debe ser concisa, básica y con símbolos sencillos.",
+    "articulo": "RD 366/2007"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "La atención personalizada al ciudadano comprenderá las funciones siguientes conforme al RD 208/1996 (señale la incorrecta):",
+    "opciones": [
+     "De trato de favor en sus trámites.",
+     "De gestión.",
+     "De recepción de las quejas y reclamaciones de los ciudadanos.",
+     "De recepción y acogida a los ciudadanos."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 4 RD 208/1996 incluye recepción y acogida, orientación y asistencia, gestión y recepción de peticiones y quejas. No existe función de «trato de favor».",
+    "articulo": "Art. 4 RD 208/1996"
+   },
+   {
+    "categoria": "Atención al ciudadano",
+    "pregunta": "Según la Resolución de 3 de febrero de 1993, cuando un empleado público telefonea, se identificará:",
+    "opciones": [
+     "Se identificará cuando le pregunten.",
+     "En el momento que inicie la conversación.",
+     "No se identificará.",
+     "Tras indicar el motivo de la llamada."
+    ],
+    "correcta": 1,
+    "explicacion": "Al telefonear, el empleado público se identifica al iniciar la conversación.",
+    "articulo": "Resolución 3-2-1993 (identificación del personal AGE)"
+   }
+  ],
+  "id": "72-academias-oficina-cargas-atencion"
  }
 ];
